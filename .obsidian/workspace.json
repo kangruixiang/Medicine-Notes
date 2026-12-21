@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Medicine.md",
+                "file": "tolearn.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Medicine"
+              "title": "tolearn"
             }
           }
         ]
@@ -260,6 +260,9 @@
   },
   "active": "6266a7073da67bf5",
   "lastOpenFiles": [
+    "esophageal perforation.md",
+    "GI gastroenterology.md",
+    "Medicine.md",
     "Pulmonary Diseases.md",
     "pulmonary hypertension.md",
     "attachments/Screenshot 2026-11-27 202139.png",
@@ -295,9 +298,6 @@
     "CRRT pressures and troubleshooting.md",
     "CRRT modes and indications.md",
     "medical treatment summary for infective endocarditis.md",
-    "use of esophageal manometry to guide PEEP.md",
-    "methemoglobinemia pathophysiology and causes.md",
-    "02 Step 2/Neuro/Neuromuscular.md",
     "2022 ESC",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults - A Report of the American College of Cardiology",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM",

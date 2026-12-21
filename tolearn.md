@@ -123,6 +123,8 @@ date: 2021-10-05
 - cefepime instead of zosyn for klebsiella
 - [[management of tracheostomy]]
 - https://derangedphysiology.com/main/home
+- T tube vs trach
+- tpmt test: check before immunosuppression
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240916102147.png)
 

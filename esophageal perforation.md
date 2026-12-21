@@ -9,6 +9,8 @@ date: 2022-07-10
 
 ---
 
+- order esophogram: order CT chest wo with comment for oral contrast
+
 <!-- esophageal perforation diagnosis and management b:296232545986-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220710104032.png)
