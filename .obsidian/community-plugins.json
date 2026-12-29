@@ -2,7 +2,6 @@
   "better-word-count",
   "cmdr",
   "various-complements",
-  "typing-transformer-obsidian",
   "customizable-menu",
   "obsidian-filename-heading-sync",
   "obsidian-hider",
@@ -21,5 +20,6 @@
   "adamantine-pick",
   "obsidian-regex-pipeline",
   "obsidian-zotero-desktop-connector",
-  "recent-files-obsidian"
+  "recent-files-obsidian",
+  "typing-transformer-obsidian"
 ]
