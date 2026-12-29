@@ -16,6 +16,7 @@ date: 2020-09-07
 - all 3 red molecules are ketone bodies. Acetone can't be used as a fuel.
 - Acetone is exhaled.
 - acetone cause of fruity smell in high ketone bodies
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/F6D411A4-43F1-4D0E-AF34-25DF6EA6E4BB.jpg)
 
 - liver synthesizes ketones and release them because can't metabolize them
@@ -29,6 +30,7 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/90FC78F4-6EC8-492D-896D-22C8ACB6F606.jpg)
 
 - Ogroups can release protons and lower pH
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/60FF0E15-235F-4BAE-AE32-4349CF88CA90.jpg)
 - low insulin level => oxaloacetate diverted to make glucose => acetyl coa shunted towards ketones
 - FA oxidation produces NADH that drives OOA to malate

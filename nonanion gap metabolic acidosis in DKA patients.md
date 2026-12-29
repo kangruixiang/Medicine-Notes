@@ -10,7 +10,7 @@ date: 2026-12-28
 
 <!-- how does DKA patients get NAGMA during resuscitation? -->
 
-![[20261228212726.png]]
+![](https://photos.thisispiggy.com/file/wikiFiles/20261228212726.png)
 
 - when using NS resuscitation => chloride added. No AG because ketones are excreted
 - when using LR with lactate, lactate is metabolized by liver into bicarb. Some of the anions are replaced with bicarbonate and chloride.
