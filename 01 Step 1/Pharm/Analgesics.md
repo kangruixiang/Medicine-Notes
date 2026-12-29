@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Analgesics
 
-<!-- opiates MOA.. b:1358276168870-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Utopia: opiates
@@ -17,16 +15,12 @@ date: 2020-09-07
 
 ![](http://www.uworld.com/media/L29658.jpg)
 
-<!-- opioid analgesic drugs and MOA.. b:1098520947178-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Fantasy sign:: fentanyl (opioid analgesic), post operative, chronic pain
 - More fun: morphine (opioid analgesic)
 - Distant tram: tramadol (a weak u-opioid receptor agonist used to manage chronic pain)
 - North-South compass: tramadol also inhibits reuptake of norepinephrine and serotonin
-
-<!-- opioid GI uses, drugs.. b:808574090-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
@@ -35,15 +29,11 @@ date: 2020-09-07
 - Loping back and forth: loperamide increases colonic phasic segmentation (increase stool transit time)
 - Dolphins hoping back and fourth: diphenoxylate (opioid antidiarrheal)
 
-<!-- opioid cough drugs, MOA.. b:903271272297-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Barcode: codeine (opioid antitussive)
 - Orphan: dextromethorphan (opioid antitussive)
 - Tethered nomadic camel: dextromethorphan antagonizes NMDA receptors
-
-<!-- opioid SE.. b:1722898682094-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
@@ -58,13 +48,9 @@ date: 2020-09-07
 - Causing pain: opiate induced hyperalgesia can occur with chronic use
 - **bradycardia, hypotension** from histamine release
 
-<!-- opioid withdraw symptoms.. b:1270336476171-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Anxious, hot, and moist: opioid withdrawal (rhinorrhea, lacrimation, yawning, hyperventilation, hyperthermia, muscle aches, vomiting, diarrhea, anxiety)
-
-<!-- opioid withdrawal drugs.. b:534220846153-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
@@ -72,21 +58,15 @@ date: 2020-09-07
 - Long tapering flag: methadone and buprenorphine have a long half lives (used in opioid detoxification), less withdrawal
 - Blueprint: buprenorphine (long acting partial u-opioid agonist used to attenuate withdrawal symptoms)
 
-<!-- neonatal abstinence symptoms.. b:1168583872689-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Irritable, moist, tachypneic baby: neonatal abstinence syndrome (diarrhea, sweating, sneezing, crying, tachypnea, irritability)
-
-<!-- partial opioid agonists, SE.. b:1337261339083-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
 - Partial ussage: partial u-opioid agonists (e.g. buprenorphine, nalbuphine, butorphanol)
 - Bluefin: buphin in names of partial u-opioid agonists (e.g. buprenorphine, nalbuphine, butorphanol)
 - Falling into the withdraw spa: partial u-opioid agonists can induce withdrawals
-
-<!-- opioid antagonists drugs, uses, SE.. b:201092216651-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7FgTY72.jpg)
 
@@ -97,13 +77,9 @@ date: 2020-09-07
 
 # Propofol, etomidate, ketamine, IV anesthetics
 
-<!-- IV general anesthetics examples.. b:819267961058-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O35QKMQ.jpg)
 
 - Ivy: IV anesthetics (e.g. propofol, etomidate, ketamine)
-
-<!-- propofol uses, MOA, SE.. b:949003576260-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O35QKMQ.jpg)
 
@@ -113,16 +89,12 @@ date: 2020-09-07
 - Cab-A: propofol and etomidate potentiate chloride current through the GABAA receptor complex
 - Dilated sleeves and pants: propofol causes profound vasodilation (arterial and venous) -> hypotension
 
-<!-- etomidate uses, MOA, advantages.. b:71423653045-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O35QKMQ.jpg)
 
 - "Intimidator": etomidate (IV anesthetic for induction)
 - "Introducing": etomidate can be used for induction of anesthesia
 - Cab-A: propofol and etomidate potentiate chloride current through the GABAA receptor complex
 - Stabilized patient: etomidate preserves cardiovascular stability, minimum changes to BP, CO, HR
-
-<!-- ketamine uses, MOA, SE.. b:237617189526-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O35QKMQ.jpg)
 
@@ -132,8 +104,6 @@ date: 2020-09-07
 - Dissociative trance: ketamine causes "dissociative anesthesia" (eyes remain open with a slow nystagmic gaze)
 - colors, glasses, snake shadows: ketamine can cause unpleasant emergence reactions (e.g. vivid colorful dreams, hallucinations, out of body experiences)
 - Stimulated heart cobra: ketamine causes cardiovascular stimulation (e.g. increased blood pressure, heart rate, cardiac output)
-
-<!-- Other GABA-A general anesthetics and uses.. b:1274381758426-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O35QKMQ.jpg)
 
@@ -145,21 +115,15 @@ date: 2020-09-07
 
 # Inhaled Anesthetics, great for kids
 
-<!-- inhaled anesthetics examples, gas vs liquid.. b:961790313403-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Inhaled anesthetics, great for children
 - "laughing" girl: nitrous oxide (N2O - a gaseous anesthetic)
 - Air tank in water: volatile anesthetics (e.g. enflurane, isoflurane, halothane) are liquid at room temperature
 
-<!-- volatile anesthetics contains.. b:475812317605-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Balloon flower: volatile anesthetics (e.g. enflurane, isoflurane, halothane) are fluorinated
-
-<!-- onset and duration of gas vs liquid inhaled anesthetics.. b:1723368790407-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
@@ -172,20 +136,14 @@ Uptake from alveoli into circulation and distribution to tissues:
 - Passed out later: more soluble inhaled anesthetics (e.g. halothane) have a slower onset of action
 - Long tapering flag: more soluble inhaled anesthetics (e.g. halothane) have a longer duration of action
 
-<!-- Blood:gas partition coefficient and inhaled anesthetics.. b:1206940628586-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Partition>>>: higher blood:gas partition coefficient (e.g. halothane) -> higher solubility -> slower onset of action
-
-<!-- arterial tension curve and inhaled anesthetics.. b:1108961918294-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Steeper arterial tension curve (e.g. N2O) -> lower blood:gas partition coefficient -> lower solubility -> faster onset of action. Partial pressure of N2O raises rapidly
 - Less steep arterial tension curve (e.g. halothane) -> higher blood:gas partition coefficient -> higher solubility -> slower onset of action
-
-<!-- MAC is. What does it measure for inhaled anesthetics.. b:456219557259-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
@@ -193,28 +151,20 @@ Uptake from alveoli into circulation and distribution to tissues:
 - 1 out of 2 kids unresponsive: MAC corresponds to the dose of anesthetic that causes 50% of patients to become unresponsive to painful stimuli, corresponds to ED50
 - Inverted bowl of potent mac and cheese: 1/MAC corresponds to the **potency** of an inhaled anesthetic. Lower the MAC, the more potent
 
-<!-- inhaled anesthetics CV, brain SE.. b:802579683437-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Deflating heart balloon: inhaled anesthetics can cause myocardial depression (leading to decreased cardiac output and hypotension)
 - Deflating lung balloons: inhaled anesthetics can cause respiratory depression (leading to decreased minute ventilation and hypercapnia)
 - Red brain wig: fluorinated anesthetics increase cerebral blood flow (decrease cerebral vascular resistance), increases ICP
 
-<!-- halothane SE.. b:707601683035-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Cracked liver: halothane can be hepatotoxic (e.g. massive hepatic necrosis)
-
-<!-- enflurane SE.. b:1160841702802-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
 - Smacked in the flank: enflurane can be nephrotoxic
 - Shaking: enflurane can induce seizures
-
-<!-- Volatile anesthetics metabolism SE. What other drug also causes this. MOA. Symptoms.. b:140053363081-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 
@@ -223,8 +173,6 @@ Uptake from alveoli into circulation and distribution to tissues:
 - Defective RYAN: malignant hyperthermia is related to a defect in ryanodine receptors (RyR) in the sarcoplasmic reticulum
 - Flame theme: defective RyR release excess Ca2+ ->excessive ATP dependant uptake by the SR -> heat production
 - Bite out of muscle: excessive heat production and consumption of ATP induces muscle damage (e.g. rhabdomyolysis), can also present with tachy/hypertension after surgery
-
-<!-- Dantrolene moa, treats.. b:728470695541-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t91seHp.jpg)
 

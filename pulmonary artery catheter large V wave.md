@@ -7,7 +7,6 @@ date: 2025-07-24
 - related: [[pulmonary artery catheter]]
 - tags: #literature #cardiology #icu
 ---
-<!-- what does large V wave tracing mean on pulmonary artery catheter? b:1169670336245-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724081052.png)
 

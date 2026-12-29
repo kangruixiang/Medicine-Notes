@@ -9,8 +9,6 @@ date: 2022-05-30
 
 ---
 
-<!-- warm vs cold AIHA cause, sx, rx b:1513826878068-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220530145620.png)
 
 This patient's presentation suggests ==autoimmune hemolytic anemia== (AIHA), a complication in about 10% of patients with ==systemic lupus erythematosus== (SLE).  AIHA is due to autoantibodies (warm agglutinins or IgG antibodies and cold agglutinins or IgM antibodies) destroying red blood cells.  Nearly 80% of cases of AIHA are due to warm agglutinin disease.  Patients typically present with signs and symptoms of anemia.

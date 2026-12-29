@@ -5,9 +5,6 @@ date: 2020-09-07
 # foreign body aspiration
 
 - Keywords: [[Pediatric]]
-
-<!-- pediatric foreign body aspiration management, which ones to treat b:1639659815885-->
-
 - Obtain **2-view** (posteroanterior [PA] and lateral) neck and chest x-ray top confirm the location of the foreign body
 	- an esophageal coin appears linear on lateral x-ray; a tracheal coin appears linear (project on end) in the PA view.
 - Xray also distinguishes between a coin and battery (the latter can cause perforation in just a few hours).

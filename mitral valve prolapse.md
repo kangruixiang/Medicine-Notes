@@ -16,8 +16,6 @@ Myxomatous degeneration is an **increase in spongiosa** (composed of _dermatan s
 
 The majority of patients are **asymptomatic**, but some may complain of **palpitations** and **chest pain**.
 
-<!-- mitral valve prolapse murmur b:479249693248-->
-
 Cardiac auscultation in patients with **mitral valve prolapse** (MVP) typically reveals a **nonejection click** due to snapping of the mitral chordae as the valve cusps extend into the atrium during systole, followed by a **soft late systolic murmur of mitral regurgitation**. The click varies with maneuvers (earlier with decreased left ventricular end-diastolic volume (LVEDV), later with increased LVEDV).
 
 Standing and valsalva **decrease preload, reducing the LVEDV** and relieving the chordae tendineae of some tension. This makes the click occur **earlier in systole**.
@@ -25,8 +23,6 @@ Standing and valsalva **decrease preload, reducing the LVEDV** and relieving the
 Squatting **increases preload, augmenting the LVEDV** and placing greater tension on the chordae tendineae. This makes the click occur **later in systole**.
 
 ### Diagnosis
-
-<!-- ignore -->
 
 **Echocardiography** is the most useful tool in diagnosing and evaluating MVP. It can determine the degree of prolapse, severity of mitral valve thickening, presence and amount of regurgitation as well as other determinants of cardiac function such as LVEF.
 

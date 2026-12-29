@@ -8,8 +8,6 @@ date: 2025-10-08
 - tags: #literature #id
 ---
 
-<!-- what is NDM-1 enzyme? How to treat? -->
-
 ==NDM-1== is an enzyme that ==hydrolyzes almost all β-lactams==, with the ==exception of== monobactams, such as ==aztreonam==. The enzyme is encoded on a transmissible genetic element and therefore easily spread via horizontal transfer. NDM-1 was initially identified in 2009 in a ==_K pneumoniae_== isolate resistant to all drugs except colistin. Since then, it has been identified predominantly in ==Enterobacterales== and less commonly in _Pseudomonas_ and _Acinetobacter_ species. At present, there are limited therapies for NDM-1-producing isolates aside from colistin or tigecycline, both of which have unfavorable side effect profiles.
 
 Clinical studies suggest that ==combination of aztreonam and ceftazidime-avibactam== provides synergy, potentially because avibactam provides protection against hydrolysis of aztreonam, allowing aztreonam to inhibit cell wall synthesis. Several small studies have demonstrated that this synergistic combination can lead to successful treatment of infections caused by NDM-1-producing _K pneumoniae_. An observational study of 102 adults with bloodstream infections caused by metallo-β-lactamase-producing Enterobacterales reported that ==30-day mortality== was 19% for the ceftazidime-avibactam plus aztreonam group and 44% for the alternative arm. The 2023 published guidance from the Infectious Diseases Society of America recommends ==ceftazidime-avibactam plus aztreonam== as a treatment option for ==NDM-1-producing bacteria==. Critical care clinicians should be aware of this therapeutic option because of the limited alternative agents and the high mortality associated with inappropriate treatment of drug-resistant organisms.

@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Ischemic Syndrome
 
-<!-- Different types of ischemic syndrome b:1445667185096-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qxCAtYi.jpg)
 
 Angina vs MI:
@@ -27,15 +25,11 @@ Angina vs MI:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Oxpx5kV.jpg)
 
-<!-- sudden death causes b:892693740572-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tNddGQD.jpg)
 
 - coronary ischemia most cause of sudden death, except with HCM in young people
 
 # Symptoms
-
-<!-- ischemic syndrome symptoms, pathogenesis b:432486635367-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BqHryML.jpg)
 
@@ -48,8 +42,6 @@ Angina vs MI:
 
 # Risks
 
-<!-- ischemic syndrome risks b:643319804855-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/a6ASJDQ.jpg)
 
 - angina, MI in past highest risks
@@ -58,8 +50,6 @@ Angina vs MI:
 ![](https://photos.thisispiggy.com/file/wikiFiles/pgQc3Ra.jpg)
 
 # Cardiac Markers
-
-<!-- differen types of cardiac markers b:1189144553843-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/amoALu4.jpg)
 
@@ -77,8 +67,6 @@ Angina vs MI:
 
 ## ST depression
 
-<!-- ST depression pathogenesis b:1129632028416-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/o0g6uIL.jpg)
 
 - blue: small area of subendocardial ischemia
@@ -93,16 +81,12 @@ Angina vs MI:
 
 ## T inversion
 
-<!-- T inversion pathogenesis b:83924456632-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SbAL442.jpg)
 
 - normally: subendo repolarizes first, current goes to T, create upward T wave from current heading towards it
 - subendo ischemia: subendocardium repolarizes last, reversing wave of repolarization, going away from T, inverted T
 
 ## ST Elevation
-
-<!-- ST elevation pathogenesis b:405393637635-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Oxpx5kV.jpg)
 
@@ -114,8 +98,6 @@ Angina vs MI:
 
 ## STEMI
 
-<!-- STEMI evolution b:273330821887-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LUV3S70.jpg)
 
 - transmural MI progression
@@ -125,8 +107,6 @@ Angina vs MI:
 - T wave normal, Q wave remain
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aSqf1Bw.jpg)
-
-<!-- STEMI anterior, lateral, inferior infarct EKG b:589496533032-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5Eovsdy.jpg)
 
@@ -140,8 +120,6 @@ Angina vs MI:
 ![](https://photos.thisispiggy.com/file/wikiFiles/gYveCa1.jpg)
 
 # Progression and Complications
-
-<!-- gross and micro change progression with infarct b:1567165234896-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wpmmSto.jpg)
 
@@ -215,8 +193,6 @@ months:
 
 - aneurysm
 
-<!-- reperfusion injury is, pathogenesis, histology b:1455432543453-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YKNfy1o.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hNzqYPe.jpg)
@@ -226,8 +202,6 @@ months:
 - reperfusion: free radicals from O2 coming back. Cardiac enzyme continue to rise after open up clot
 
 # Complications
-
-<!-- infarct complications, time, pathogenesis b:1599487749998-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wpmmSto.jpg)
 
@@ -269,8 +243,6 @@ months:
 
 ## Revascularization
 
-<!-- ischemia different treatment, when to use b:1689877609629-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YdearW2.jpg)
 
 - dye with fluoroscope
@@ -305,13 +277,9 @@ months:
 
 # Prevention
 
-<!-- secondary prevention of MI b:1615562530438-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0P4RdmZ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZvATSog.jpg)
-
-<!-- stent problems, prevent how b:1637333912575-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XMjKk0V.jpg)
 
@@ -324,8 +292,6 @@ months:
 - endothelialization: scar tissue grew over stent
 
 # STEMI Treatment
-
-<!-- STEMI treatment, caution b:540860745582-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/P5SksHn.jpg)
 
@@ -361,13 +327,9 @@ months:
 
 # NSTEMI
 
-<!-- NSTEMI labs and EKG b:1502309259807-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/frBONZD.jpg)
 
 - damage to heart tissues but absence of EKG elevation
-
-<!-- NSTEMI treatment b:28723767272-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lOXE24o.jpg)
 
@@ -380,8 +342,6 @@ months:
 ![](https://photos.thisispiggy.com/file/wikiFiles/F7w0p29.jpg)
 
 # Unstable Angina
-
-<!-- unstable angina labs, ST, treatment b:1016297826481-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5732f3p.jpg)
 

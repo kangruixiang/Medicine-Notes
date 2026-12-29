@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 13 Sickle Cell
 
-<!-- sickle cell anemia pathogenesis, inheritance, histology, ESR.. b:1031254694996-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1KwdMym.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sTQDaFb.jpg)
@@ -26,16 +24,12 @@ date: 2020-09-07
 
 # Symptoms
 
-<!-- Sickle cell 2 major problems.. b:1585179530180-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gKNJfd8.jpg)
 
 - hemolytic anemia similar to beta thalassemia major
 - vaso occlusion: more dangerous and unique symptoms
 
 ## Hemolysis
-
-<!-- hemolysis in sickle cell, result, infection risk.. b:1033294516670-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TN7yvDn.jpg)
 
@@ -50,8 +44,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/B4xj9LH.jpg)
 
 ## Vasoocclusion
-
-<!-- vasoocclusion in sickle cell symptoms.. b:163774016035-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t7LGDaH.jpg)
 
@@ -114,27 +106,19 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- sickle cell anemia treatment, lifespan.. b:449303173007-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ShqNTua.jpg)
 
 # Trait
 
-<!-- sickle cell trait is, symptoms, association.. b:645630797311-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LUT3mLB.jpg)
 
 # Diagnosis
-
-<!-- sickle cell diagnosis.. b:1191388822901-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/SYKC7XL.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QsilJYm.jpg)
 
 # Malaria
-
-<!-- malaria and sickle cell.. b:1617661423250-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hIGCoo5.jpg)
 
@@ -143,15 +127,11 @@ date: 2020-09-07
 
 # Thalassemia
 
-<!-- thalassemia and sickle cell.. b:1136871121180-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pGtBwQd.jpg)
 
 - less beta production depending on how severe infection is
 
 # HbC
-
-<!-- HbC and sickle cell.. b:807195661391-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8B16mXR.jpg)
 
@@ -162,8 +142,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/TRBsxXr.jpg)
 
 # Hb SC
-
-<!-- Hb SC and sickle cell.. b:345031023058-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ThQPqm3.jpg)
 

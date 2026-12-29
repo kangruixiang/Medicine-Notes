@@ -11,8 +11,6 @@ sr-ease: 310
 - tags: #permanent #pulmonology
 ---
 
-<!-- sensitivity and specificity. Rules in vs rules out. How do they relate to true or false positives and negatives? What does a positive test or negative test mean? b:659165582927-->
-
 SPin, SNout
 
 - For a high sensitive test, a negative test rules out a disease (low false negative).

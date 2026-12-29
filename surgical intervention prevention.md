@@ -5,9 +5,6 @@ date: 2020-10-26
 # surgical intervention prevention
 
 - related: [[preop shaving]], [[Infectious Disease ID]], [[notes]]
-
-<!-- surgical intervention prevention, temperature and volume b:642345595928-->
-
 - hyperglycemia: glucose < 180 during first 48 hours after sugery
 - immunosuppression: reduce dose of agents
 - tobacco: cease 30 days prior
@@ -18,8 +15,6 @@ date: 2020-10-26
 - incision drainage: sterile dressing 24-48 hours
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20201026090641.png)
-
-<!-- preoperative shaving? b:1005728883098-->
 
 - Preoperative shaving in the area of the planned incision increases the risk of SSI. Shaving causes microscopic abrasions of the skin, which promotes bacterial proliferation. Recommendations indicate only removing hair from the surgical site if it will interfere with the procedure, in which case clipping is preferred.
 

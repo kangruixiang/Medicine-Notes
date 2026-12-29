@@ -5,9 +5,6 @@ date: 2020-10-26
 # staph surgical infection
 
 - related: [[Infectious Disease ID]], [[notes]], [[preop shaving]]
-
-<!-- staph aureus, prevent surgical site infection ppx, preop, postop b:1221119982514-->
-
 - S. aureus is the most common pathogen (23%) associated with surgical site infections (SSIs)
 - SSIs after CABG can be serious and devastating, with mediastinitis related to S. aureus of particular concern.
 - evaluate for nasal carriage 2 weeks before surgery and decolonize if positive.

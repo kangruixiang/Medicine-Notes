@@ -8,8 +8,6 @@ date: 2024-10-10
 - tags: #literature #pulmonology
 ---
 
-<!-- nocardia and actinomyces b:760171419921-->
-
 - nocardia is weakly acid fast, aerobic
 - actinomyces is not acid fast, anaerobic
 

@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- sickle cell patients with pulmonary arterial hypertension treatment, contraindications b:1220514200461-->
-
 This patient has the subacute onset of dyspnea on exertion, and his evaluation, including right heart catheterization, shows ==pulmonary arterial hypertension== (PAH; World Health Organization [WHO] group 1 pulmonary hypertension) by virtue of his mean pulmonary arterial pressure >20 mm Hg, pulmonary capillary wedge pressure <15 mm Hg, and pulmonary vascular resistance >3 Wood units. Of note, the presence of pulmonary hypertension of any type correlates with worsened mortality in patients with sickle cell disease. In patients such as this one with sickle cell disease, PAH, and mild to moderate symptoms (WHO functional class II or III), ==endothelin-1 receptor== antagonists such as ==ambrisentan== are considered the treatment of choice (choice A is correct).
 
 Because of the ==complexities of its continuous IV administration== and the ==potential for complications== such as infection of indwelling central catheters, treatment with ==epoprostenol== would not be appropriate in this patient (choice B is incorrect). However, if the patient progresses to more advanced disease, with the inability to carry out any physical activity without symptoms, develops signs of right heart failure and dyspnea and/or fatigue at rest (WHO functional class IV), then therapy with an IV prostanoid would be appropriate.

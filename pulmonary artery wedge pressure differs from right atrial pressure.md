@@ -8,8 +8,6 @@ date: 2025-07-24
 - tags: #literature #cardiology #icu
 ---
 
-<!-- how does PCWP tracing differ from RAP tracing? b:1655290296546-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724080302.png)
 
 - RAP: estimate of RV filling pressure

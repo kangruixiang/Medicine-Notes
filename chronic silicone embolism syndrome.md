@@ -7,7 +7,6 @@ date: 2024-10-01
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- chronic silicone embolism syndrome cause, sx, CT imaging, pathology b:297052389817-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241001063010.png)
 

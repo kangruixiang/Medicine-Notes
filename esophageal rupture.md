@@ -8,8 +8,6 @@ date: 2025-09-12
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- esophageal rupture pleural fluid study b:1269994373149-->
-
 This patient's chest radiographs reveal a pneumomediastinum, which in the clinical context of protracted vomiting raises reasonable concern for ==esophageal rupture== (Boerhaave's syndrome). Assessment for possible esophageal leak by fluoroscopic study would be the next appropriate step. When this study was performed (Figure 6), an esophageal leak was identified, and the patient was taken for emergent surgical repair. CT scanning can also be helpful to determine the extent of injury.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250912093113.png)

@@ -8,8 +8,6 @@ date: 2025-09-28
 - tags: #literature #icu #pulmonology
 ---
 
-<!-- chronic cavitary pulmonary aspergillosis cause, sx, dx, treatment b:468400878866-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145152.png)
 
 - aspergillosis invades space damaged by something else

@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #id
 ---
 
-<!-- oseltamivir dosing and route b:519394458376-->
-
 Patients should be treated with neuraminidase inhibitors and sialic acid analogues that prevent new virions from being released from cells, in addition to evidence-based management for ARDS. Approved agents for influenza include ==oseltamivir==, ==peramivir==, and ==zanamivir==. Observational studies and meta-analyses have reported mortality benefit with neuraminidase inhibitors compared with placebo in hospitalized patients, with oseltamivir being used in the majority of studies. Benefits are greatest when treatment is started within 48 h of illness onset, and even though guidelines recommend initiation of therapy within this time frame, treatment still has benefit when initiated outside this window. Baloxavir, a cap-dependent endonuclease, is also approved for treatment.
 
 ==Enteric oseltamivir== is an effective treatment for patients who are critically ill, and studies have demonstrated that appropriate plasma concentrations are achieved when administered via nasogastric tube in patients in the ICU. Similarly, ==therapeutic concentrations of oseltamivir are found in individuals with and without obesity who are treated with the drug==; therefore, Infectious Diseases Society of America guidelines recommend standard oseltamivir dosing regardless of BMI in adults.[^1][^2][^3][^4][^5]

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # avoid fruit juice in viral gastroenteritis
 
-<!-- viral gastroenteritis in peds management b:12837891160-->
-
 - fluid rehydration
 	- if PO rehydration, use hypo-osmolar solution with electrolytes and small amount of glucose
 	- avoid water alone

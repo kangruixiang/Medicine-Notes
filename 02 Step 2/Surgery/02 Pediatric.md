@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Developmental Dysplasia of the Hip
 
-<!-- DDH path b:180295854608-->
-
 ### Pathogenesis
 
 Result of **abnormal development of the acetabulum, which leads to displacement of the femoral head**.
@@ -22,8 +20,6 @@ Result of **abnormal development of the acetabulum, which leads to displacement 
 
 ### Risks
 
-<!-- DDH risks b:918967840501-->
-
 Risk factors include:
 
 - **Female gender (6:1 over males)**
@@ -33,8 +29,6 @@ Risk factors include:
 - **Family history**.,
 
 ### Diagnosis
-
-<!-- DDH PE and diagnosis b:867719771237-->
 
 Positive physical exam findings within the first 3 months of age include:
 
@@ -59,8 +53,6 @@ X-ray imaging is the preferred method of viewing developmental dysplasia of the 
 
 ### Treatment
 
-<!-- DDH treatment and complications.. b:66056244013-->
-
 Treatment of developmental dysplasia involves a **pavlik harness** in children less than 6 months of age.
 
 Pvlik harness:
@@ -81,8 +73,6 @@ Developmental dysplasia of the hip **is not corrected** in children older than a
 
 ## Torus
 
-<!-- torus fracture aka, path, locations, diagnosis, treatment.. b:370785179171-->
-
 A Torus fracture, also known as a buckle fracture, is a common injury seen in children. It is a **compression failure of bone.**
 
 Because the **bones of children may be softer on one side**, one side may buckle when stressed without affecting the other side.
@@ -97,8 +87,6 @@ Torus fractures are inherently stable and heal in 2-3 weeks with **simple immobi
 
 ## Greenstick
 
-<!-- greenstick fracture path, location, diagnosis, treatment.. b:435853538347-->
-
 A Greenstick fracture is an **incomplete fracture of long bones** that is commonly seen in children. The bone bends and cracks but does not break into pieces, largely due to the softness and flexibility of bones in children.
 
 These fractures occur **when the bone is bent** and there is **failure on the tensile (convex) side** of the bone. This is different than in torus fractures where the concave side buckles.
@@ -112,8 +100,6 @@ X-ray imaging will show a **mid-diaphyseal break, usually with angulation and di
 It may be necessary to break the bone on the concave side in order to achieve reduction of the fracture because the plastic deformation recoils it back to the deformed position. **Immobilization with casting for 2-3 weeks** allows this fracture to heal.
 
 ## Toddler
-
-<!-- toddler's fracutre path, location, age, symptoms, diagnosis, treatment.. b:1668468964578-->
 
 A toddler’s fracture is a **nondisplaced spiral fracture of the distal tibial metaphysis**.
 
@@ -133,8 +119,6 @@ The treatment of a toddler's fracture involves the use of **an above-knee cast f
 
 ## Neonatal Bilious
 
-<!-- neonatal bilious emesis ddx.. b:1609550671196-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/D77A2DCE-BE69-4C86-8763-CEA89DC3C881.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A8C766A0-569D-4941-A62D-3084E59FE497.jpg)
@@ -153,8 +137,6 @@ The absence of distal bowel gas in the above radiograph secures the diagnosis of
 
 ### Demographics
 
-<!-- Duodenal atresia demographics and association.. b:1624128876495-->
-
 Congenital duodenal obstruction most commonly results from **duodenal atresia**.
 
 One-third of affected infants have **trisomy 21**.
@@ -162,8 +144,6 @@ One-third of affected infants have **trisomy 21**.
 Duodenal atresia has been described in association with **congenital rubella and Prader-Willi syndromes**.
 
 ### Symptoms
-
-<!-- duodenal atresia symptoms, PE, diagnosis, treatment.. b:1688602073929-->
 
 Presentation of duodenal atresia is **within the first few days of life** and **usually follows the first feed**.
 
@@ -183,15 +163,11 @@ Treatment for duodenal atresia is **surgical correction**, which is performed at
 
 ## Malrotation
 
-<!-- normal midgut rotation.. b:46795264773-->
-
 During embryologic development of the midgut, **the bowel lengthens, herniates into a U-shaped (around 33 days)** loop into the base of the umbilical cord and **rotates around the SMA axis 270° counterclockwise (after 44 days)**. It then **reenters the abdomen** and undergoes fixation.
 
 Malrotation is defined as a failure of normal rotation of any portion of the gastrointestinal tract. It also implies abnormal fixation, which is the predisposing factor for the development of a **volvulus**.
 
 ### Demographics
-
-<!-- intestinal malrotation association, gender association.. b:432082835797-->
 
 Intestinal malrotation is associated with the following conditions:
 
@@ -202,8 +178,6 @@ Intestinal malrotation is associated with the following conditions:
 Intestinal malrotation is **twice as common in males** as in females.
 
 ### Omphalocele, gastroschisis
-
-<!-- ignore.. b:1019320253078-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L21924.jpg)
 
@@ -218,8 +192,6 @@ An **umbilical hernia** is due to an incomplete closure of the abdominal muscles
 Small umbilical hernias typically **close spontaneously** by concentric fibrosis and scar tissue formation. Spontaneous closure is less likely with large (>1.5 cm diameter) hernias or in patients with underlying medical problems. Surgery is recommended around age 5 for persistent hernias, or sooner if it is bothersome or causing complications.
 
 ### Volvulus
-
-<!-- volvulus symptoms, acute vs chronic. PE.. b:259056474821-->
 
 The clinical presentation of acute midgut volvulus includes:
 
@@ -239,8 +211,6 @@ Chronic midgut volvulus typically presents with **recurrent abdominal pain and i
 
 ### PE, Diagnosis, Treatment
 
-<!-- malrotation symptoms, diagnosis, treatment.. b:30443407941-->
-
 Some degree of **abdominal distention** should be seen on physical examination.
 
 The gold standard for diagnosing intestinal malrotation is an **upper gastrointestinal series**. Ultrasound imaging is also associated with a 0% false positive rate in the hands of an experienced user.
@@ -250,8 +220,6 @@ Intestinal congenital defects, such as malrotation, require **surgical correctio
 ![](https://photos.thisispiggy.com/file/wikiFiles/4D20E8D3-90FF-4527-8A0F-03F473BCB087.jpg)
 
 ## Meckel's
-
-<!-- ignore.. b:935849904352-->
 
 Meckel’s diverticulum is an anomalous remnant of the vitelline duct present in the terminal ileum that results from **incomplete obliteration of the omphalomesenteric duct.** It is a true diverticulum.
 
@@ -269,8 +237,6 @@ For exam purposes, it is good to know the five rules of 2s:
 
 ### Symptoms
 
-<!-- Meckel's symptoms, PE, diagnosis.. b:560368653695-->
-
 Meckel’s diverticulum causes **lower GI bleeding** resulting from the ulceration of adjacent ileal mucosa by acid-secreting heterotopic gastric mucosa contained in the diverticulum. **Bleeding is often brisk and painless**.
 
 **Meckel’s diverticulum** most common cause of significant lower GI bleeding in infants and young children.
@@ -284,8 +250,6 @@ Radionuclide scan findings associated with Meckel’s diverticulum show the pres
 If radionuclide scan results are equivocal, arteriography may be used which will show an **anomalous branch of the superior mesenteric artery feeding the diverticulum**.
 
 ### Treatment
-
-<!-- Meckel's treatment and complications.. b:1167348842500-->
 
 The treatment of choice for Meckel’s diverticulum is **surgical excision**.
 

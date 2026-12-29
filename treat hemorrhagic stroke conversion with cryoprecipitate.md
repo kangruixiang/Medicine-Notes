@@ -8,8 +8,6 @@ date: 2025-09-30
 - tags: #literature #icu #neuro
 ---
 
-<!-- what to do with ischemic stroke hemorrhagic conversion after tPa? Timeline? -->
-
 IV tPa is an important intervention after ==acute ischemic stroke==. The most important complication associated with ==tPa is intracerebral hemorrhage==, particularly hemorrhagic conversion of the ischemic tissue in the stroke bed. The mainstay of management when a patient develops hemorrhagic conversion after tPa administration is to administer ==reversal medication==. The half-life of the two commonly used tPa formulations in the United States is 4 to 5 min for alteplase and 17 min for tenecteplase. Despite this, the recommendations are to administer reversal medications for ==secondary hemorrhages up to 24 h== after administration of tPa on the basis of data that (1) the fibrinogen levels do not normalize until long after the half-life of tPa and (2) tPa has been shown to adhere to clot, which can prolong its effective half-life many hours after the blood half-life. Reconstitution of factors in the coagulation cascade with focus on fibrinogen is considered the best option ==(cryoprecipitate)==.
 
 Although checking fibrinogen levels makes sense, guidelines suggest that fibrinogen levels may not predict future bleeding risk, and definitive treatment should not be delayed while awaiting results. Fibrinogen levels are recommended to guide adequacy of initial therapy, and low levels should prompt additional cryoprecipitate doses. Activated factor VIIa has been tried in case series, but expert opinion suggests that cryoprecipitate, rich in fibrinogen, is a more appropriate treatment.[^1][^2][^3][^4]

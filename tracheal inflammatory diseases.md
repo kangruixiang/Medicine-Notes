@@ -8,8 +8,6 @@ date: 2024-09-18
 - tags: #literature #pulmonology
 ---
 
-<!-- tracheal inflammatory diseases relapsing polychondritis, amyloidosis, tracheobronchopathia osteochondroplastica, GPA airway finding and CT b:650949110804-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240918095228.png)![](https://photos.thisispiggy.com/file/wikiFiles/20240918095321.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240918095525.png)

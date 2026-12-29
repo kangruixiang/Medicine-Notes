@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- ehlers danlos vs marfans b:10169708631-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200218202449332.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200218202352386.png)

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # CNS Infections
 
-<!-- ignore.. b:202566582216-->
-
 **Bacterial meningitis** is due to **bacterial invasion of the meninges and CSF of the subarachnoid space that produces an inflammatory response**, which can cause neurologic injury. This can be a medical emergency that must be treated quickly to avoid neurologic damage.
 
 ## Causes
@@ -49,8 +47,6 @@ The most common causes of bacterial meningitis in the **immunocompromised** in d
 
 ## Symptoms
 
-<!-- bacterial meningitis symptoms and PE.. b:1328074175593-->
-
 The classic clinical presentation of bacterial meningitis includes the triad of **fever, nuchal rigidity,** and **change in mental status.**
 
 **Bacterial meningitis** can be further complicated by the following symptoms:
@@ -66,8 +62,6 @@ Physical exam findings associated with bacterial meningitis include:
 
 ## Diagnosis
 
-<!-- bacterial meningitis diagnosis, CI.. b:1126265664300-->
-
 The diagnosis of bacterial meningitis is made with a **lumbar puncture.**
 
 Note: do NOT perform an LP if you suspect a **space occupying lesion, elevated intracranial pressure or any focal neurologic deficits** because it can lead to herniation. In these cases, obtain a **CT first.**
@@ -80,15 +74,11 @@ The CSF Profile of bacterial meningitis consists of
 
 ## Treatment
 
-<!-- bacterial, fungal meningitis treatment.. b:235953225161-->
-
 Treatment of bacterial meningitis consists of empiric antibiotic therapy with **vancomycin** and **cephalosporins** (**3rd or 4th generation** for CSF penetration) until the infectious agent is identified. If the patient is an **infant, >50 yrs old or immunocompromised, then ampicillin is also added to the empiric therapy**.
 
 **Fungal meningitis** should be treated with **amphotericin B** and **tuberculosis meningitis** should be treated with **rifampin, isoniazid, pyrazinamide, and ethambutol**, which can be remembered using the mnemonic RIPE.
 
 Prophylaxis for close contacts of patients with Neisseria meningitidis consists of either **ciprofloxacin or rifampin.**
-
-<!-- vaccination for meningitis when.. b:483601100584-->
 
 Immunocompromised hosts for whom vaccination is recommended include:
 
@@ -97,8 +87,6 @@ Immunocompromised hosts for whom vaccination is recommended include:
 - **Asplenic patients** against _N. meningitidis, S. pneumoniae_\*\*,\*\*and _H. influenzae_
 
 ## Complications
-
-<!-- bacterial meningitis complications.. b:1265170890515-->
 
 Complications of bacterial meningitis include:
 
@@ -112,8 +100,6 @@ Complications of bacterial meningitis include:
 
 ## Causes
 
-<!-- viral meningitis aka, causes.. b:1532962435449-->
-
 **Viral meningitis**, or **aseptic meningitis**, is meningitis caused by viral infection by:
 
 - **Enterovirus**, such as echovirus
@@ -123,8 +109,6 @@ Complications of bacterial meningitis include:
 - **Mumps virus**
 
 ## Symptoms
-
-<!-- viral meningitis symptoms, vs bacterial.. b:994261013088-->
 
 The clinical presentation of viral meningitis is similar to bacterial meningitis, consisting of the classic triad of:
 
@@ -143,8 +127,6 @@ In addition to the classic triad, other symptoms associated with viral meningiti
 
 ## Diagnosis
 
-<!-- viral meningitis diagnosis.. b:1313742068574-->
-
 The diagnosis of viral meningitis is made based on the CSF profile, which will show:
 
 - Increased WBC count (**lymphocyte** predominant)
@@ -153,19 +135,13 @@ The diagnosis of viral meningitis is made based on the CSF profile, which will s
 
 ## Treatment
 
-<!-- viral meningitis treatment.. b:415679772820-->
-
 Viral meningitis is **generally self-limiting**, but empiric antibiotic treatment is usually started until a viral cause is confirmed. An exception to this would be meningitis found to be caused by HSV. This circumstance would be treated with acyclovir.
 
 # Encephalitis
 
-<!-- encephalitis is.. b:333648403077-->
-
 Encephalitis is **inflammation of the brain parenchyma** most commonly caused by **viral** infections.
 
 ## Causes
-
-<!-- encephalitis causes.. b:910468772924-->
 
 Viral etiologies of encephalitis include:
 
@@ -181,13 +157,9 @@ Nonviral etiologies of encephalitis include:
 
 ## Symptoms
 
-<!-- encephalitis vs aseptic meningitis.. b:1521656805026-->
-
 **The presence of abnormal brain function** is the differentiating feature between encephalitis and aseptic meningitis. Patients with aseptic meningitis, while uncomfortable and lethargic, will have normal cerebral function. In patients with encephalitis, altered mental status and brain abnormalities (such as motor or **sensory deficits, altered behavior and personality changes**) are expected.
 
 Thorough history is important to **narrow the differentials of potential viruses** causing the encephalitis. For example, arbovirus is more likely to be possible during seasons or activities with increased mosquito exposure while herpes simplex virus can be transmitted any time of the year.
-
-<!-- encephalitis symptoms.. b:1445884786505-->
 
 Patients with encephalitis will present with an **altered mental status ranging from subtle deficits to complete unresponsiveness.**
 
@@ -208,8 +180,6 @@ Findings of dermatomal vesicular lesions in association with symptoms of encepha
 
 ## Diagnosis
 
-<!-- encephalitis diagnosis.. b:695137664552-->
-
 Diagnosis of a patient with encephalitis relies upon **history, physical exam, lumbar puncture and imaging**.
 
 Lumbar puncture in patients with viral encephalitis shows:
@@ -226,8 +196,6 @@ The most important viral pathogen to rule out in a patient with suspected enceph
 
 ## Treatment
 
-<!-- encephalitis treatment.. b:922861553915-->
-
 Treatment of encephalitis patients **entails supportive therapy**.
 
 Patients with encephalitis without a known etiology should receive empiric therapy with **acyclovir** for HSV-1 infection due to the morbidity and mortality associated with delayed treatment for HSV-1 encephalitis. Empiric therapy should be initiated while the CSF PCR results are pending.
@@ -235,8 +203,6 @@ Patients with encephalitis without a known etiology should receive empiric thera
 CMV encephalitis can be treated with **ganciclovir** or **foscarnet**.
 
 # GBS
-
-<!-- ignore.. b:948035380569-->
 
 Guillain-Barré syndrome is an **inflammatory demyelinating polyneuropathy that affects motor neurons**.
 
@@ -251,8 +217,6 @@ Common infections that cause Guillain-Barré syndrome include:
 - _Mycoplasma pneumoniae_
 
 ## Symptoms
-
-<!-- GBS symptoms.. b:1326215138274-->
 
 **Guillain-Barré syndrome** presents with abrupt onset of rapidly ascending **weakness and paralysis** in all four extremities with **decreased or absent deep tendon reflexes** (spinal cord compression has weakness and increased reflex. GBS also does not have sensory symptoms that cord compression has).
 
@@ -278,8 +242,6 @@ These are dangerous complications often **associated with sudden death**.
 
 ## Diagnosis
 
-<!-- GBS diagnosis.. b:1440134651930-->
-
 Diagnosis of Guillain-Barré syndrome is typically made through **history and physical** along with **electrodiagnostic studies and CSF analysis.**
 
 CSF analysis in Guillain-Barré syndrome reveals **increased CSF protein with a normal CSF white blood cell count**. This is known as albuminocytologic dissociation.
@@ -287,8 +249,6 @@ CSF analysis in Guillain-Barré syndrome reveals **increased CSF protein with a 
 Electrodiagnostic studies in Guillain-Barré syndrome reveal **decreased motor nerve conduction velocity**.
 
 ## Treatment
-
-<!-- GBS treatment.. b:556580295987-->
 
 The major disease-modifying treatments for Guillain-Barré syndrome are **plasma exchange** (aka plasmapheresis) and **intravenous immune globulin** (IVIG).
 
@@ -302,8 +262,6 @@ Guillain-Barré syndrome usually progresses over a period of about two weeks and
 
 # Tick Born Paralysis
 
-<!-- tick born paralysis cause, symptoms, diagnosis, treatment.. b:931326931836-->
-
 - cause: The etiology of the paralysis is **neurotoxin release**; the tick needs to feed fo**r 4-7 days** for the release of neurotoxin.
 - symptoms: Patients usually present with progressive **ascending paralysis** over hours to days. Paralysis may be localized or more pronounced in 1 leg or arm, as in this patient. **Fever is typically not present**. **Sensation is usually normal**. There is **no autonomic dysfunction** noted in these patients, unlike that seen in the majority of patients with Guillain Barré syndrome (GBS).
 - diagnosis: The **CSF examination is typically normal**.
@@ -312,8 +270,6 @@ Guillain-Barré syndrome usually progresses over a period of about two weeks and
 # Intracranial Abscess
 
 ## Causes
-
-<!-- intracranial abscess causes, spread how. Organisms involved.. b:94479709539-->
 
 An intracranial abscess is usually the **result of infection elsewhere in the body**.
 
@@ -329,13 +285,9 @@ Immunocompromised patients (particularly with in HIV+ with CD 4 counts < 50 – 
 
 ## Symptoms
 
-<!-- Intracranial abscess symptoms.. b:1455260381264-->
-
 Patients often present with some combination of **headache, fever, and focal neurological deficits. Seizures** are also commonly seen in patients with an intracranial abscess. (e.g. Tetralogy kid with seizure)
 
 ## Diagnosis
-
-<!-- Intracranial abscess diagnosis.. b:1169585091122-->
 
 Diagnosis of intracranial abscess is based on **CT with contrast** showing a **ring-enhancing lesion**.
 
@@ -343,23 +295,17 @@ Diagnosis of intracranial abscess is based on **CT with contrast** showing a **r
 
 ## Treatment
 
-<!-- Intracranial abscess treatment.. b:870990315781-->
-
 Treatment involves **incision and drainage** with sterotactic guidance, and **antibiotic therapy**.
 
 **Empiric, broad coverage** antibiotics should be the initial therapy, and narrowed upon culture and sensitivity analysis. Commonly used empiric coverage includes **metronidazole** (for patients with a brain abscess arising from an oral, otogenic, or sinus source) and **vancomycin** (for patients with a brain abscess from hematogenous spread).
 
 # Rabies
 
-<!-- ignore.. b:1682223003059-->
-
 **Rabies** is a **lethal CNS infection** caused by rabies virus, which is **transmitted to humans by the bite of an infected animal.**
 
 The rabies virus is a rhabdovirus, a **bullet-shaped** virion that contains a single-stranded RNA virus.
 
 ## Symptoms
-
-<!-- rabies symptoms, time period.. b:931219305744-->
 
 The virus causes a severe encephalitis resulting in **neuronal degeneration and inflammation.**
 
@@ -377,8 +323,6 @@ Progressive cases of rabies have a more severe presentation, which includes:
 - **Alternating mania and stupor**
 
 ## Diagnosis
-
-<!-- Rabies diagnosis. Who should be tested. What happens to the animal, the patient.. b:940382522344-->
 
 **Laboratory testing** is recommended with **both the offending (biting) animal and the patient who was bitten**. **Viral testing** (CSF, skin, and serum) in humans with symptoms is confirmatory of the disease.
 

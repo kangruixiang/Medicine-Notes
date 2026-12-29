@@ -8,8 +8,6 @@ date: 2024-10-26
 - tags: #literature #pulmonology
 ---
 
-<!-- premenstrual asthma treatment b:1078895105210-->
-
 This patient has premenstrual asthma (PMA). While there are no evidence-based treatment algorithms for PMA, usual strategies for the management of asthma should be initiated first, so adding a ==long-acting β2-agonist== to this patient with ==poorly controlled asthma== who is maintained on an ==inhaled corticosteroid and a leukotriene receptor antagonist== would be consistent with established asthma guidelines (choice A is correct). Some have advocated perimenstrual adjustment of medications in patients with PMA, including one randomized double-blind cross-over study that showed that long-acting β2-agonists given during the second half of the menstrual cycle prevented premenstrual exacerbations in most patients.
 
 PMA refers to ==worsening of asthma symptoms== prior to or during the first days of ==menstruation==. About 20% of women report worsening of asthma control in the premenstrual phase, though this number is likely an underestimate because menstrual histories are not consistently taken. Asthma flares vary from mild to severe, with reports of PMA related to increases in asthma-related ED visits, hospitalizations, ICU admissions, intubations, and near-fatal and fatal events. Patients commonly report dysmenorrhea as well as premenstrual bloating and swelling. Characteristics of patients with PMA demonstrate heterogeneity; however, in general, patients are older, have a higher BMI, and more frequently have aspirin-exacerbated respiratory disease (choice B is incorrect).

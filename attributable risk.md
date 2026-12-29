@@ -8,8 +8,6 @@ date: 2020-09-11
 - tags: #literature #pulmonology
 ---
 
-<!-- attributable risk calculation b:394022734279-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013125608.png)
 
 In a small observational study, 100 industrial workers are followed for one year to assess for the development of respiratory symptoms (defined as productive cough lasting at least one week). 30 of 60 smokers experience respiratory symptoms over the year versus 10 of 40 non-smokers. Which of the following is the best estimate of the attributable risk of respiratory disease in smokers?

@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Overview
 
-<!-- ignore.. b:219362338707-->
-
 Shock is a **pathophysiologic state of systemic tissue hypoperfusion** in which **oxygen demand exceeds the supply capabilities of the circulatory system**. It is a **medical emergency**.
 
 The four broad categories of shock pathophsiology include:
@@ -65,8 +63,6 @@ Anaphylactic shock is a type of **distributive shock** that occurs in the settin
 
 # Intrinsic Cardiogenic Shock
 
-<!-- intrinsic cardiogenic shock causes.. b:1322681775497-->
-
 Intrinsic cardiogenic shock occurs when the heart **fails to generate sufficient cardiac output (CO)** to adequately perfuse the tissues due to **cardiomyopathies**, **arrhythmias**, or **mechanical abnormalities**.
 
 The most common cause of cardiogenic shock is acute cardiac dysfunction due to **ventricular arrhythmia following myocardial infarction (MI)**. Other causes include:
@@ -76,8 +72,6 @@ The most common cause of cardiogenic shock is acute cardiac dysfunction due to *
 - **(Acute) mechanical abnormalities**: acute valvular abnormalities (including papillary muscle rupture), acute septal disruption, and retrograde aortic dissection that distorts the aortic valve annulus. _Note that in general, mechanical abnormalities that develop over time allow remodelling to occur such that intrinsic cardiogenic shock does not develop until an acutely decompensating stressor is present._
 
 ## PE
-
-<!-- ignore.. b:1370479508296-->
 
 Physical exam findings associated with cardiogenic shock include:
 
@@ -110,8 +104,6 @@ Mechanical support devices such as an **intra-aortic balloon pump (IABP)** can r
 
 # Obstructive Cardiogenic Shock
 
-<!-- obstructive cardiogenic shock causes.. b:527033135797-->
-
 Obstructive cardiogenic shock is the result of **extrinsic pump failure due to compression of the heart or massive obstruction to blood flow in the large vessels of the proximal arterial circulations** that has the effect of **reduced ventricular filling (insufficient preload)** or **impedance to ventricular emptying (insurmountable afterload).**
 
 Obstructive cardiogenic shock can develop in the following situations:
@@ -124,8 +116,6 @@ Obstructive cardiogenic shock can develop in the following situations:
 
 ## Symptoms
 
-<!-- obstructive cardiogenic shock symptoms.. b:181299398655-->
-
 Obstructive cardiogenic shock presents with the **cardinal features of shock** (hypotension, altered mentation, cool and clammy skin) **along with features suggestive of an underlying condition**:
 
 - Patients with a large pulmonary embolus may have **signs of deep vein thrombosis (DVT)**, **pleuritic chest pain**, and **dyspnea**.
@@ -134,8 +124,6 @@ Obstructive cardiogenic shock presents with the **cardinal features of shock** (
 - Patients with constrictive pericarditis may present with a **pericardial knock** and **Kussmaul’s sign**.
 
 ## Treatment
-
-<!-- obstructive cardiogenic shock treatment.. b:302642358810-->
 
 Conditions that cause obstructive cardiogenic shock can progress rapidly with high morbidity, so diagnosis is most appropriately made based on available history and rapid physical assessment, followed by **immediate treatment of the underlying cause**. _Treatment of obstructive causes of shock should never be delayed for the purpose of further diagnostic workup_
 
@@ -148,8 +136,6 @@ The best treatment for cardiogenic obstructive shock is to address the underlyin
 - **Constrictive pericarditis** requires **surgical pericardectomy**
 
 # SIRS
-
-<!-- SIRS is, criteria, vs sepsis, vs septic shock.. b:1593004423493-->
 
 Systemic inflammatory response syndrome (SIRS) is a clinical condition related to sepsis characterized by dysregulated inflammatory response to an infectious or noninfectious process. A patient must meet **two or more** of the following criteria to be diagnosed with SIRS:
 
@@ -174,8 +160,6 @@ Septic shock is a subset of sepsis in which the patient has _hypotension refract
 _Note that these findings occur despite adequate fluid resuscitation._
 
 Septic shock is caused by **peripheral vasodilation leading to a severe drop in systemic vascular resistance**. This is why patients with septic shock are described as having flushed, warm skin compared to patients with hypovolemic shock whose skin is cool due to peripheral vasoconstriction.
-
-<!-- ignore.. b:1358456425110-->
 
 Risk factors for sepsis include:
 
@@ -203,15 +187,9 @@ _MVO2 = mixed venous oxygen saturation_
 
 _PCWP = pulmonary capillary wedge pressure_
 
-<!-- sepsis and venous O2 saturation.. b:1324646931557-->
-
 **Impaired cellular metabolism** and **dysregulation of the microcirculation** (e.g. arteriovenous shunts that bypass capillaries) in septic shock lead to impaired oxygen extraction and delivery. This results in elevated mixed venous oxygen saturation (MVO2) and increased blood lactate despite the presence of an increased cardiac index and circulatory volume.
 
-<!-- ignore.. b:199568942913-->
-
 **Obtaining blood, sputum or urine samples for culture and gram staining** are important to diagnosis sepsis and to administer appropriate antibiotic therapy. It is critical that samples are taken **BEFORE** administration of empiric antibiotic therapy, to avoid interfering with culture growth and giving a false negative result.
-
-<!-- sepsis organisms causes, abx coverage.. b:193137378698-->
 
 **Two thirds** of sepsis cases in the U.S. are caused by gram positive bacteria. _**Staphylococcus aureus**_ is the most commonly isolated gram positive pathogen.
 
@@ -225,8 +203,6 @@ Patients who acquire sepsis in a hospital setting must be empirically treated wi
 - **_Pseudomonas_**
 - _**E. coli**_
 
-<!-- ignore.. b:1231682448171-->
-
 Early and aggressive treatment of sepsis and septic shock includes the use of:
 
 - **Broad spectrum antibiotics**
@@ -239,11 +215,7 @@ Patients who present with symptoms of sepsis should be **immediately** started o
 
 # Tamponade
 
-<!-- ignore.. b:170465134213-->
-
 Cardiac tamponade occurs when **fluid accumulates under high pressure in the pericardial space**, compressing the heart's chambers and **elevating the filling pressure**. _In other words, the diastolic filling pressure in each chamber becomes equal to the pressure in the pericardial space._
-
-<!-- tamponade causes.. b:1454443284101-->
 
 The most common etiologies of cardiac tamponade are those causing acute pericarditis:
 
@@ -261,8 +233,6 @@ Acute hemopericardium can also cause tamponade physiology. This generally result
 
 ## Symptoms
 
-<!-- ignore.. b:1168979380138-->
-
 Because the right and left atria cannot accommodate systemic and pulmonary return, respectively, **blood may back up leading to acute signs of right-sided failure (e.g, hypotension, jugular venous distention) and left-sided failure (e.g. dyspnea, tachypnea)**.
 
 Cardiac tamponade results in a **decrease in preload**, **decrease in systolic stroke volume**, and **diminished cardiac output**.
@@ -271,16 +241,12 @@ Key physical findings include **jugular venous distention (JVD)**, **muffled hea
 
 Pulsus paradoxus refers to a **drop of 10 or more mm Hg in systolic pressure with inspiration**. _Note that this is not actually physiologically paradoxical, but rather an exaggeration of normal physiology._
 
-<!-- tamponade echocardiogram.. b:1543834868057-->
-
 Manifestations of cardiac tamponade on echocardiography include:
 
 - **Diastolic collapse of the right atrium and ventricle**
 	- Since the right side of the heart is under lower pressures, it is most susceptible to compression by pericardial effusion
 - **Bulging of the interventricular septum into the left ventricle**
 	- Due to constriction of right ventricle and underfilling of the left ventricle; accentuated by inspiration
-
-<!-- ignore.. b:1163285923354-->
 
 _However, under no circumstances should the definitive treatment of clinically evident or suspected hemodynamically significant tamponade be delayed for the purpose of confirming the diagnosis._
 
@@ -292,12 +258,8 @@ Immediate removal of the high-pressure fluid surrounding the heart is the only d
 
 Hemodynamic compromise in the setting of a high clinical suspicion for cardiac tamponade is an indication for **emergent pericardiocentesis** _without further diagnostic workup_.
 
-<!-- tamponade and ventilation.. b:124904856590-->
-
 The use of positive pressure ventilation in patients with cardiac tamponade should be **avoided** since the increased intrathoracic pressure can decrease venous return (preload), thereby further reducing cardiac output.
 
 _This can result in life-threatening hypotension._
-
-<!-- ignore.. b:889062791171-->
 
 Untreated, acute cardiac tamponade can rapidly progress to **extra-cardiac obstructive shock** with insufficient forward cardiac output to supply the systemic demands.

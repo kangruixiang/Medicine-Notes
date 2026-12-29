@@ -13,8 +13,6 @@ Venous stasis ulcers, arterial insufficiency ulcers, and neuropathic ulcers are 
 
 ## Venous Stasis Ulcers
 
-<!-- venous stasis ulcers are, sx, rx b:963496914566-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220810195640.png)
 
 ==Venous stasis ulcers== account for up to 70% of all leg ulcers. They occur on the ==lower extremities== in the area from the midcalf to the ankle, most commonly near the medial malleolus, and are associated with signs of chronic venous insufficiency. Venous stasis ulcers can be single or multiple and are typically ==irregularly shaped, shallow, and often weep serous fluid== (**[Figure 157](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f157)**). The presence of fibrinous tissue is common, and ulcers are ==rarely necrotic==. Pain may or may not be present.
@@ -35,8 +33,6 @@ Supplementation with oral zinc sulfate has been proposed for the treatment of ar
 
 ## Arterial Insufficiency Ulcers
 
-<!-- arterial insufficiency ulcers sx, rx b:585421550602-->
-
 Arterial leg ulcers account for up to 25% of leg ulcers. Arterial insufficiency is typically due to atherosclerosis, which leads to inadequate oxygenation of the tissue and ulcer formation. Common risk factors are smoking, obesity, diabetes, hyperlipidemia, hypertension, and increased age. Common locations are the distal toes, on the anterior portion of the lower leg where minimal collateral arterial circulation is present, and at sites of trauma. Arterial ulcers are ==usually painful== and have ==sharply demarcated borders with a dry, pale gray or yellow wound base== without evidence of granulation tissue (**[Figure 158](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f158)**). ==Claudication and rest pain== are commonly present. If tissue necrosis is present, the wound may be covered by an ==eschar==. Other findings include cool extremities with ==digital hair loss==; shiny, taunt skin around the ulcer; and ==delayed capillary refill time==. The key diagnostic test is an ankle-brachial index less than or equal to 0.9.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220423203804.png)
@@ -46,8 +42,6 @@ Arterial insufficiency ulcers appear sharply demarcated or “punched out” wit
 Treatment must involve ==aggressive risk factor management== and measures to increase blood supply to the affected area. ==Surgical revascularization==, ==percutaneous balloon angioplasty==, or ==stent placement== is usually necessary. Arterial ulcers are treated with local wound care similar to venous stasis ulcers.
 
 ## Neuropathic Ulcers
-
-<!-- ignore -->
 
 Neuropathic ulcers arise secondary to repetitive trauma to the skin, typically in patients with diabetic peripheral neuropathy and a reduced awareness of pressure or trauma to the skin. Diabetic ulcers are painless, are most common on the plantar surface of the feet, and have associated callus and foot deformity (Charcot foot) (**[Figure 159](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f159)**). The skin is warm and dry with signs of fissuring and breakdown. Polymicrobial infections are common, and patients are at increased risk of osteomyelitis (see [MKSAP 18 Infectious Disease](https://mksap18.acponline.org/app/topics/id/mk18_b_id_s3/mk18_b_id_s3_7)). Surgical debridement of necrotic tissue along with redistributing pressure is important to achieve healing. Offloading measures include foot inserts, therapeutic shoes, and removable cast walkers.
 

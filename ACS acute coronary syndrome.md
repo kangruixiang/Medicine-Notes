@@ -208,8 +208,6 @@ The choice of revascularization strategy (PCI or CABG) in patients with diabetes
 
 ## PCI timing
 
-<!-- PCI timing b:1674780302373-->
-
 Prompt coronary reperfusion with PCI or fibrinolytic therapy restores blood flow, limits myocardial damage, and reduces mortality. Current guidelines recommend primary PCI for patients with acute STEMI as follows:
 
 - Within **12 hours of symptom onset** AND

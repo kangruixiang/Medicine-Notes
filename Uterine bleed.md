@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # Uterine bleed
 
-<!-- endometrial hyperplasia or cancer sx, dx, rx b:494921475357-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200716085512953.png)
 
 Uterine fibroids typically present with heavy, regular menstrual bleeding. This patient's **intermenstrual bleeding** and **sudden onset of heavy, prolonged menses** are atypical of fibroids and concerning for another etiology, particularly **endometrial cancer**. She also has multiple risk factors for endometrial cancer, including obesity, diabetes mellitus, and hypertension. Other risk factors include a history of polycystic ovary syndrome, tamoxifen use, and a history of heritable genetic disorders (eg, Lynch syndrome). Women age <45 with abnormal uterine bleeding and risk factors for endometrial cancer require evaluation of the endometrial lining with an **endometrial biopsy (EMB)**. If the EMB is normal, the uterine fibroids can be treated with either hormonal therapy (eg, oral contraceptives) or surgical intervention **(Choices D and E)**.
 
 ## Uterine bleed
-
-<!-- uterine bleed causes, management b:703652700282-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200307135628965.png)
 

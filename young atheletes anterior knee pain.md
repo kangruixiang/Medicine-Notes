@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - Keywords: [[Step 3]], [[Medicine]], [[MSK]]
 
-<!-- young atheletes anterior knee pain ddx b:263205375815-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14488.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200831082517092.png)
@@ -17,8 +15,6 @@ Prepatellar bursitis occurs with chronic irritation of the anterior knee. Sympto
 Patellar tendonitis is an overuse syndrome resulting from repetitive jumping or kicking. Patients present with anterior knee pain after exercise. Unlike Osgood-Schlatter disease, patients have point tenderness at the inferior pole of the patella.
 
 # Sartorius
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A767C4D3-1D08-4F5D-A408-E8684E2E3C93.png)
 

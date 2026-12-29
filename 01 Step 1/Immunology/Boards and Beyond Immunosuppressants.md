@@ -8,15 +8,11 @@ date: 2020-09-07
 - tags: #literature
 ---
 
-<!-- ignore -->
-
 ![](https://i.imgur.com/tw9X14e.jpg)
 
 - autoimmune disease, RA, transplant rejection
 
 # Cyclosporine, Tacrolimus
-
-<!-- cyclosporine, tacrolimus, moa, se b:606108908646-->
 
 ![](https://i.imgur.com/VoxBne6.jpg)
 
@@ -41,8 +37,6 @@ date: 2020-09-07
 - usually with phenytoin
 
 # Sirolimus
-
-<!-- sirolimus aka, uses, moa, se b:969360372832-->
 
 ![](https://i.imgur.com/96zGeNB.jpg)
 
@@ -92,8 +86,6 @@ date: 2020-09-07
 
 # Muromonab
 
-<!-- muromonab moa, uses, se b:1512407596888-->
-
 ![](https://i.imgur.com/uQy9QRY.jpg)
 
 - CD3 surface marker, carry signal inside
@@ -105,8 +97,6 @@ date: 2020-09-07
 
 # Infliximab
 
-<!-- TNF alpha inhibitors include b:1259976688807-->
-
 ![](https://i.imgur.com/4iIT9Gt.jpg)
 
 ![](https://i.imgur.com/LRJ4fNx.jpg)
@@ -114,8 +104,6 @@ date: 2020-09-07
 - TNF binds Etanercept instead of TNF receptor
 
 # Malaria
-
-<!-- malaria drugs include, moa, other uses b:1321811512782-->
 
 ![](https://i.imgur.com/4dI8OIX.jpg)
 

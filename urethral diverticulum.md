@@ -6,8 +6,6 @@ date: 2020-10-27
 
 - related: [[UTI]]
 
-<!-- urethral diverticulum sx, physical exam, dx b:1624141412312-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200208092720463.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200208092600860.png)

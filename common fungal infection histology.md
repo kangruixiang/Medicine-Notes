@@ -12,8 +12,6 @@ date: 2024-10-10
 
 - most are azole treatment except for candida
 
-<!-- blastomycosis, histoplasmosis, coccidioidomycosis, cryptococcus, sporothrichosis, PJP histology b:786920786242-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010100142.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017145655.png)[^1]
@@ -29,11 +27,15 @@ date: 2024-10-10
 - coccidioidomycosis: Large thick-walled spherules measuring 20 to 200 μm, with or without granular basophilic endospores, represent the microscopic features of _Coccidioides immitis_ infection.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010091412.png)
+
 \
+
 - cryptococcus
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010091548.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010092620.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010092627.png)
 
 - sporotrichosis:

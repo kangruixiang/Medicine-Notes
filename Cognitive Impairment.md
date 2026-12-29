@@ -77,8 +77,6 @@ In younger-onset Alzheimer disease, nonmemory symptoms are more frequently the p
 
 ##### Evaluation
 
-<!-- Alzheimer imaging b:1229264385324-->
-
 MRI of the brain supports the diagnosis of Alzheimer disease when it shows ==evidence of decreased volume of the hippocampi== (**[Figure 16](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f16)**), although this is a nonspecific finding. When seen in MCI, decreased hippocampal volume predicts a higher likelihood of progression to Alzheimer disease. When the MRI is normal and the diagnosis is in question or a non–Alzheimer disease process is being considered, functional brain scans (FDG-PET or perfusion SPECT) can be used to look for the Alzheimer disease pattern of decreased brain function in the bilateral parietal and temporal regions.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327092211.png)
@@ -88,8 +86,6 @@ MRI findings showing bilateral hippocampal atrophy (_arrows_), which is a typica
 In situations involving an uncertain diagnosis or a younger patient, Alzheimer disease–specific biomarkers also can be sought. A ==CSF test for Alzheimer disease biomarkers is FDA approved and frequently covered by insurers==. In the presence of dementia, a pattern of ==decreased Aβ42 and increased tau and phosphorylated tau levels== is highly specific for Alzheimer disease; conversely, a normal Aβ42 level has a high negative-predictive probability for Alzheimer disease. Three Aβ plaque PET scans are FDA approved for detecting these findings, but their role in the diagnosis of dementia is unclear. Trials are currently underway that may further delineate the role of amyloid scanning in the evaluation of dementia and Alzheimer disease.
 
 ##### Treatment
-
-<!-- alzheimer treatment b:1524175279518-->
 
 The nonpharmacologic management of Alzheimer disease includes aggressively treating possible factors contributing to disease progression, such as ==sleep disorders== (including obstructive sleep apnea) and ==cardiovascular disease==; risk factors for cardiovascular disease also should be addressed. Adhering to an ==exercise program== should be encouraged. Dietary recommendations for slowing cognitive decline in Alzheimer disease or MCI remain uncertain. Given the links between cardiovascular disease risk factors and Alzheimer disease, it is generally recommended that affected patients follow a ==“heart-healthy” diet== (a diet rich in whole grains, fruits, and vegetables and low in simple carbohydrates, polyunsaturated or trans-fatty acids, nitrates, and alcohol). The use of nutraceuticals (supplements enriched with nutrient precursors of many substrates for healthy brain function) has shown benefit in some, but not all, trials and remains controversial. If homocysteine levels are elevated, folic acid supplementation is recommended. There is ==moderate evidence showing a benefit of vitamin E== (200-400 U/d) for moderate Alzheimer disease but not for MCI. No conclusive data have shown a link between statin use and development of Alzheimer disease, and meta-analyses of randomized controlled trials have shown no clear benefit or harm to cognition from statins. However, given the numerous case reports of cognitive decline after statin therapy, the FDA has issued a warning about possible worsening cognition after initiation of some statins. Clinicians should ==consider discontinuing statin therapy== if there is a clear temporal link between starting this therapy and significant cognitive decline.
 
@@ -101,8 +97,6 @@ Antibodies targeting Aβ plaques represent another potential means of treatment 
 
 #### Frontotemporal Dementia
 
-<!-- frontotemporal dementia sx b:392757484680-->
-
 The frontotemporal dementias (FTDs), which comprise ==language-variant== and ==behavioral-variant== types, are the second most common cause of neurodegenerative dementia in patients younger than 65 years. The language-variant FTDs consist of the ==primary progressive aphasias== and are discussed separately in Language-Predominant Dementias. In behavioral-variant FTD, there is a slight male predominance and shorter disease duration than in Alzheimer disease. As many as 10% of patients with behavior-variant FTD have a family history consistent with an autosomal-dominant inheritance of dementia, and as many as 30% to 40% have evidence of a family history of a dementia. Amyotrophic lateral sclerosis occurs in as many as 20% to 30% of patients with behavior-variant FTD and generally portends a much more rapid progression than other forms of FTD. The pathology underlying FTD involves neurofibrillary tau tangles or transactive-response DNA-binding protein 43 inclusions.
 
 The most prominent feature of behavioral-variant FTD is an ==alteration in personality and behavior== that typically ==develops years before the onset of cognitive impairment==. A clue to the diagnosis early in the disease is discordance between normal or near-normal performance on objective cognitive testing and a significant degree of functional impairment. Because these behaviors often manifest as ==obsessive-compulsive tendencies, impulsivity, apathy, and impaired judgment==, patients with this disorder are often misdiagnosed as having bipolar disorder, obsessive-compulsive disorder, and depression. Other common symptoms are emotional coldness, disinhibition, excessive spending, and excessive eating, particularly of high-calorie foods. These behaviors occasionally result in legal troubles. Unlike patients with Alzheimer disease, those with behavioral-variant FTD often have poor insight into their disease.
@@ -110,8 +104,6 @@ The most prominent feature of behavioral-variant FTD is an ==alteration in perso
 Diagnostic criteria have been proposed, with the diagnosis of behavioral-variant FTD being established when three of the following six criteria are met: early behavioral disinhibition, early apathy or inertia, early loss of sympathy or empathy, perseverative or compulsive behaviors, hyperorality and dietary changes, and neuropsychological deficits in executive function with memory and visuospatial sparing.
 
 ##### Evaluation
-
-<!-- frontotemporal dementia diagnosis b:1360004896309-->
 
 Because cognitive testing results can be normal early in the disease course, ==Alzheimer disease screening tools are not helpful== for evaluating FTD. When this diagnosis is suspected, detailed cognitive testing by a neuropsychologist is indicated.
 
@@ -127,8 +119,6 @@ Finally, because of the association with amyotrophic lateral sclerosis, all pati
 
 ##### Treatment
 
-<!-- frontotemporal dementia treatment b:735285424290-->
-
 There are currently ==no approved therapies== to treat behavioral-variant FTD, and clinical trials testing the effectiveness of acetylcholinesterase inhibitors and memantine have shown no benefit (and, in the case of memantine, possible detriment). Treatment is symptomatic and can involve collaboration with a psychiatrist.
 
 This patient should be given the ==selective serotonin reuptake inhibitor== citalopram to control her ==obsessive-compulsive behaviors==. Early changes in ==social behavior and personality== are the defining characteristics of behavioral-variant frontotemporal dementia (FTD). Apathy, diminished interest, loss of empathy, lack of initiative, increased emotionality, disinhibition, euphoria, impulsivity, changes in eating behaviors, hyperorality, and compulsiveness are the most common symptoms reported by families. Other changes include irritability, aggression, verbal abuse, hypomania, and restlessness. The treatment of behavioral-variant FTD is symptom based and should target the most troubling manifestations of the disorder. This patient's obsessive-compulsive tendencies not only have had embarrassing consequences but have resulted in a confrontation with family members. Selective serotonin reuptake inhibitors, such as citalopram, have the potential to alleviate these symptoms. Tricyclic antidepressants may also have this effect.
@@ -137,13 +127,9 @@ This patient should be given the ==selective serotonin reuptake inhibitor== cita
 
 #### Language-Predominant Dementias
 
-<!-- primary progressive aphasia dementia types, sx b:1247877679380-->
-
 The ==primary progressive aphasias== (PPA) are a group of neurodegenerative dementia syndromes in which a ==progressive impairment in language== is the principal cognitive deficit and cause of functional impairment. PPAs can be subdivided into ==nonfluent and fluent== (semantic) variants. In nonfluent PPA, patients predominantly have problems with language production; those with fluent PPA largely have problems with comprehension. Although language decline is common in many dementia syndromes, in PPA it is the symptom noted first, and language is often the only cognitive domain affected for years before the development of additional cognitive deterioration. Pathologically, the PPAs are related to FTD and Alzheimer disease but typically occur at a younger age. Because of the relationship to FTD, the fluent (semantic) variant of PPA often has significantly more behavioral symptoms than the nonfluent variant.
 
 ##### Evaluation
-
-<!-- primary progressive aphasia dx b:871862658084-->
 
 The language components of the cognitive screening evaluation are disproportionately affected in language-predominant dementias. Sentence or phrase repetition, timed word production, and object naming are all impaired. Because most cognitive tests are language based, patients with PPA often perform worse than expected given their level of day-to-day functioning (the opposite of what is seen in behavioral-variant FTD).
 
@@ -157,21 +143,15 @@ As with FTD, CSF evaluation can be helpful in diagnosing a language-predominant 
 
 ##### Treatment
 
-<!-- ignore -->
-
 There are no pharmacologic therapies specifically approved for PPA. All affected patients should be assessed by a speech therapist. If language comprehension is an issue, assistive language devices can be helpful.
 
 #### Chronic Traumatic Encephalopathy
-
-<!-- chronic traumatic encephalopathy sx b:1225258995443-->
 
 Chronic traumatic encephalopathy (CTE) is technically a ==pathologic diagnosis==. Because of its relationship with a history of head injuries—most commonly, repeated head trauma—the term also is used clinically. The ==frontal and temporal lobes== are most susceptible to damage from head trauma, and symptoms often reflect damage to these areas. CTE ==may develop over many years==, which makes the diagnosis challenging, particularly when it occurs in patients in their sixties and seventies when the prevalence of other dementias also increases.
 
 A major clinical feature of the disease is the ==greater frequency of somatic symptoms==, particularly ==headache==, that precede the onset of cognitive symptoms. Similarly, the ==behavioral and mood findings== of apathy, irritability, impulsivity, emotional outbursts, and depression often occur before overt cognitive impairment. The cognitive pattern is often one of cognitive slowing and disorganized thought processing, with less involvement of memory and visuospatial function early in the disease course. As the disease progresses, symptoms of mild parkinsonism, such bradykinesia and gait changes, frequently occur.
 
 ##### Evaluation
-
-<!-- ignore -->
 
 A history of repeated head trauma is necessary for the diagnosis. Cognitive testing often will demonstrate a pattern of ==cognitive slowing== (problems with timed tasks) as a prominent finding. In patients with more advanced disease, memory impairment may occur. No specific pattern of brain atrophy is seen on structural brain imaging, which can help differentiate CTE from FTD (which is associated with frontal lobe atrophy).
 
@@ -181,11 +161,7 @@ No clinical trials comparing various treatments have been performed in CTE. Chol
 
 #### Dementia with Lewy Bodies and Parkinson Disease Dementia
 
-<!-- lewy body dementia pathogenesis b:1569999170212-->
-
 DLB is the second most common neurodegenerative dementia after Alzheimer disease. ==α-Synuclein deposits, or Lewy bodies==, are the chief pathologic feature of DLB and commonly coexist with pathologic features of Alzheimer disease.
-
-<!-- parkinson vs Lewy body b:183847206289-->
 
 Because Parkinson disease is a progressive neurodegenerative disorder, cognitive symptoms frequently develop at some point in the disease course. When ==dementia occurs well after the motor symptoms==, it is considered Parkinson disease dementia. When ==dementia and motor symptoms develop within 1 to 2 years of each other==, it is classified as dementia with Lewy bodies (DLB).
 
@@ -199,13 +175,9 @@ Making the diagnosis of DLB as early as possible is important because the behavi
 
 ##### Evaluation
 
-<!-- ignore -->
-
 The evaluation of DLB is similar to that of the other dementia syndromes, and the cognitive impairment is often similar to that of Alzheimer disease. CSF evaluation is often inconclusive in DLB. The best diagnostic tools remain the clinical history and examination.
 
 ##### Treatment
-
-<!-- Lewy body dementia treatment b:399388319952-->
 
 Although not formally approved for DLB, ==acetylcholinesterase inhibitors== (donepezil) can be effective in treating the cognitive symptoms of the disorder, according to expert opinion. Rivastigmine has been approved for treating Parkinson disease dementia but not DLB; there is no evidence that memantine is beneficial. The treatment of behavioral symptoms is often necessary, but ==first-generation antipsychotic agents are strongly contraindicated==. In the case of severe hypersomnolence, stimulant-type medications can be considered.
 
@@ -217,8 +189,6 @@ Many patients with dementia with Lewy bodies are ==extremely sensitive to neurol
 
 #### Treatment Approach to Neurobehavioral Symptoms of Dementia
 
-<!-- ignore -->
-
 Behavioral and psychiatric symptoms of dementia are a common problem in patients with dementia disorders and are among the most common reasons for admission to long-term care facilities. ==Multidisciplinary care, massage and touch therapy, and music== combined with massage and touch therapy were clinically more efficacious than usual care, including pharmacologic care, in treating aggressive and agitated behaviors in patients with dementia, according to a recent systematic review. Nonpharmacologic environmental and behavioral treatments should be emphasized for these patients, although some pharmacologic therapies may improve function and patient safety. ==Antidepressant agents== should be considered the first-line therapy for symptoms related to ==mood and anxiety==. If appropriate, ==acetylcholinesterase inhibitors== also may be tried early in the disease course. ==Benzodiazepines should be avoided==, except in cases of extreme anxiety.
 
 The use of antipsychotic agents to treat behavioral and psychiatric symptoms of dementia should be considered on an individual basis. Strong evidence links use of ==antipsychotic agents with increased mortality== in older persons with dementia. At the same time, there is evidence of benefit for certain antipsychotic agents (such as ==risperidone, aripiprazole, and olanzapine==). If antipsychotic agents are needed, newer-generation medications should be ==started at low doses with a regimented titration== and a plan for regular follow-up evaluation and dose decreases. These drugs are associated with an increased risk of sudden death (likely cardiac), especially in the first 3 to 6 months of taking the medication; this risk should be clearly discussed with families before initiating the therapy and only after all other treatments have been tried. It is also advisable to ==obtain an electrocardiogram== before the first dose to ensure that the patient's QT interval is normal; ==if the corrected QT interval is prolonged== (>450 ms for men and >470 ms for women), antipsychotic agents should not be used.
@@ -228,8 +198,6 @@ The use of antipsychotic agents to treat behavioral and psychiatric symptoms of 
 Two of the most common nonneurodegenerative dementias are normal pressure hydrocephalus (NPH) and vascular cognitive impairment. Both share the symptoms of prominent gait impairment and a pattern of cognitive slowing with less memory impairment.
 
 #### Normal Pressure Hydrocephalus
-
-<!-- NPH sx, dx, rx b:1006348741791-->
 
 NPH is characterized by the triad of gait changes, urinary incontinence, and cognitive impairment. Gait impairment, the most prominent feature, is characterized by a wide-based gait, short step length, and often problems with starting ambulation (hesitation).
 
@@ -248,8 +216,6 @@ Multiple axial fluid-attenuated inversion recovery (FLAIR) MRIs of a 68-year-old
 CSF diversion through a ventriculoperitoneal shunt is the definitive treatment. Gait disturbance is the clinical symptom most amenable to ventricular shunting. The longer cognitive impairment has been present and the more pronounced the memory problem, the less certain is the response to shunting. If response to high-volume CSF removal is uncertain, referral to a neurosurgeon for a lumbar drain can be pursued. In the absence of a clear response to either high-volume CSF removal or lumbar drainage, a permanent ventricular shunt should not be pursued, and another diagnosis should be considered.
 
 #### Vascular Cognitive Impairment
-
-<!-- vascular dementia sx, dx, rx b:745609120235-->
 
 Vascular cognitive impairment encompasses a category of disorders in which the causal link between cerebrovascular disease and cognitive impairment is strong. In older populations, vascular cognitive impairment is likely second only to Alzheimer disease as the most common primary cause of dementia (but not of neurodegenerative dementia; see earlier discussion of [Dementia with Lewy bodies](https://mksap18.acponline.org/app/topics/nr/mk18_a_nr_s5/mk18_a_nr_s5_3_1_6)). This disorder may occur concurrently with Alzheimer disease in older patients.
 
@@ -271,21 +237,13 @@ Medications useful in treating Alzheimer disease are not approved for use in vas
 
 #### Rapidly Progressive Dementia
 
-<!-- rapidly progressive dementia ddx b:963437160042-->
-
 Because of the many possibly treatable causes of rapidly progressive dementia, a systematic approach is required and can identify the underlying cause in most patients. The differential diagnosis includes ==Creutzfeldt-Jakob disease== (CJD), ==paraneoplastic syndromes==, ==autoimmune/inflammatory encephalopathy== (lupus encephalopathy, Sjögren syndrome, Hashimoto encephalopathy, multiple sclerosis), ==granulomatous disease== (central nervous system sarcoidosis, Behçet syndrome, neurosyphilis), ==vasculitis== (primary or secondary), some ==infections== (HIV, herpes simplex virus, _Borrelia burgdorferi_–caused disease), and ==toxicities== (from alcohol or drug abuse, exposure to heavy metals).
 
-<!-- creutzfeldt-jakob pathogenesis, sx, dx b:1190139205989-->
-
 CJD is a potentially transmissible prion-related disorder that often presents with rapidly progressive dementia. Time from disease onset to death is approximately 12 months in as many as 80% of patients with CJD. The rapid cognitive decline seen with this disorder is associated with ==myoclonus, gait problems, and interruption of the circadian rhythm==. ==MRI== is one of the most sensitive diagnostic tools for CJD, typically showing a pattern of ==increased intensity in the diffusion-weighted sequence in the basal ganglia== and various cortical regions. ==Periodic sharp wave complexes== are often seen on ==electroencephalography== and are helpful but not necessary in making the diagnosis. ==CSF testing== may establish the presence of 14-3-3 protein and an elevation in total tau protein levels.
-
-<!-- ignore -->
 
 Paraneoplastic syndromes can also present with rapidly progressive dementia, and many of these disorders are treatable if diagnosed early (see [Neuro-oncology](https://mksap18.acponline.org/app/topics/nr/mk18_a_nr_s10/mk18_a_nr_s10_5) for further discussion of these syndromes).
 
 ## Delirium
-
-<!-- ignore -->
 
 Although rarely considered in the same light as acute dysfunction of other major organs, delirium is an acute alteration of brain function and should be approached with the same intent of alleviating the dysfunction as rapidly as possible. The clinical consequences of delirium are substantial because delirium is associated with greater hospital morbidity, more medical complications, longer lengths of stay, and a higher rate of discharge to long-term care facilities. The frequency of delirium depends on the setting and the patient population. Postsurgical and ICU patients, particularly older populations, have the highest prevalence of delirium. Risk also increases with the presence of baseline dementia, multiple medical problems, polypharmacy, and hypoxia.
 

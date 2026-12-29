@@ -25,6 +25,5 @@ The benefits of triple inhaled therapy (ICS/LABA/LAMA) vs either LABA/LAMA or IC
 It has been assumed that the primary reason for ICS use in COPD is to reduce the frequency of AECOPD, and this has now been confirmed. But it is important to acknowledge that symptomatic patients may also experience AECOPD even in the absence of a frequent history of AECOPD. Therefore, in addition to supporting the use of triple therapy in patients with high exacerbation risk, there is a significant reduction in the frequency of AECOPD in symptomatic patients without a history of AECOPD, coupled with a statistically significant, albeit modest, improvement in lung function.[^3]
 
 [^1]: https://goldcopd.org/2023-gold-report-2/
-
 [^2]: [[SEEK Questionnaires]]
 [^3]: [[SEEK Questionnaires]]

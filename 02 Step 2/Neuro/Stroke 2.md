@@ -10,11 +10,7 @@ date: 2020-09-07
 
 ## Broca's
 
-<!-- Broca's aphasia aka.. b:1416739408537-->
-
 Broca’s aphasia is an **expressive aphasia**, which is a loss of the ability to produce language.
-
-<!-- ignore.. b:855557082076-->
 
 Broca aphasia results from damage to Broca’s area (language motor area), which includes the following areas of the dominant hemisphere:
 
@@ -31,11 +27,7 @@ Patients with **Broca aphasia** show the following symptoms:
 
 ## Wernicke
 
-<!-- Wernicke aphasia aka.. b:166958668400-->
-
 Wernicke’s aphasia is a **receptive aphasia**, which is a loss of the ability to understand language.
-
-<!-- ignore.. b:1100870629576-->
 
 Wernicke’s aphasia results from damage to Wernicke’s area (language understanding area), which includes the following areas of the brain:
 
@@ -48,8 +40,6 @@ Patients with **Wernicke’s aphasia** show the following symptoms:
 - **Poor comprehension**, which presents as word substitutions, meaningless words, or meaningless phrases.
 
 ## Conductive
-
-<!-- conductive aphasia aka, pathogenesis, symptoms.. b:1414197576656-->
 
 Conduction aphasia, also known as **associative aphasia**, is a **loss of the ability to tie in language production and language understanding.**
 
@@ -68,8 +58,6 @@ Symptoms of patients with **conduction aphasia** include:
 
 ## Global
 
-<!-- global aphasia pathogenesis, symptoms.. b:422571745787-->
-
 Global aphasia is a **complete loss of language expression, understanding, and association**.
 
 Global aphasia results from **decreased blood flow through the middle cerebral artery** (MCA), leading to massive **infarcts of the left cerebral hemisphere**, thereby damaging:
@@ -85,21 +73,15 @@ Symptoms of patients with global aphasia include:
 - **Difficulty producing words**
 - **Limb ataxia, which is a result of damage to adjacent motor cortex**
 
-<!-- broca, wernicke, conduction, speech, comprehension, repetition, association features.. b:1586710545916-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12233.jpg)
 
 # Stroke
-
-<!-- 2 types of stroke.. b:382778858441-->
 
 - 2 types of strokes in general: ischemic, hemorrhagic
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A4D8C40A-91F3-4FDA-971E-0834D5435140.jpg)
 
 ## Ischemic
-
-<!-- ischemic stroke pathogenesis, 3 types.. b:1506107070697-->
 
 Ischemic stroke results when **blood flow to the brain is limited, resulting in decreased oxygenation of brain parenchyma.**
 
@@ -108,8 +90,6 @@ Ischemic stroke results when **blood flow to the brain is limited, resulting in 
 \*\*Thrombosis \*\*and **emboli** are the two mechanisms by which an ischemic stroke can occur. Can also be **lacunar.**
 
 ### Embolic
-
-<!-- ignore.. b:846880375384-->
 
 Embolic stroke is the most common etiology of CVA, most commonly originating from:
 
@@ -134,8 +114,6 @@ Patients who have lacunar strokes typically have a **history of hypertension**.
 
 ### Risks
 
-<!-- ischemic stroke risk factors, comorbidities.. b:111895892760-->
-
 Risk Factors for ischemic stroke include both lifestyle risk factors and comorbidities of the patient.
 
 Life style risk factors:
@@ -155,8 +133,6 @@ Comorbidities associated with stroke:
 
 \###Symptoms
 
-<!-- embolic vs thrombotic symptoms.. b:532878661336-->
-
 Clinical features of CVA depend on the **type of ischemic stroke** and the **location of the occlusion**.
 
 Embolic strokes are **very rapid in onset** and **present with maximal deficits.**
@@ -169,8 +145,6 @@ Complications of ischemic stroke include:
 - **Cerebral edema leading to mass effects**
 - **Hemorrhage**
 - **Seizures**
-
-<!-- ACA, MCA, PCA, vertebrobasilar, lacunar strokes symptoms.. b:364572947584-->
 
 Strokes that occur in the **anterior cerebral artery (ACA)** present with contralateral lower extremity motor and sensory deficiencies.
 
@@ -199,8 +173,6 @@ Strokes that occur within the **vertebral or basilar arteries** present with:
 Lacunar strokes typically present as **pure motor or pure sensory deficits.**
 
 ### Management
-
-<!-- ischemic stroke diagnosis and management.. b:606513529755-->
 
 Careful observation for stroke progression and cerebral edema in patients with acute stroke is indicated for **24-36 hours.** Patients should be monitored on a **telemetry floor**, and neurologic checks should be performed every 4 hours.
 
@@ -249,8 +221,6 @@ Other long term preventative measures for future ischemic stroke include:
 
 ### Pathogenesis
 
-<!-- intracerebral hemorrhage aka, pathogenesis, causes in different populations.. b:1558672083251-->
-
 Parenchymal hemorrhage, also known as intracerebral hemorrhage, is **bleeding within the brain tissue**.
 
 Parenchymal hemorrhage has multiple mechanisms that lead to brain injury, including:
@@ -267,11 +237,7 @@ Parenchymal hemorrhage has multiple mechanisms that lead to brain injury, includ
 
 **Intracranial vascular anomalies** (e.g. **arteriovenous malformations**) are the most common cause of parenchymal hemorrhage in children.
 
-<!-- children IVH risks.. b:329148704843-->
-
 Exposure to vascular perfusion injuries have also been associated with IVH. Examples of such events are: (1) hypoxic or ischemic episodes, (2) hypotension, (3) reperfusion of damaged vessels, (4) increased venous pressure, and (5) abrupt changes in cerebral flow.
-
-<!-- ICH locations in HTN vs amyloid.. b:882420494147-->
 
 Parenchymal hemorrhages due to _hypertension_ most commonly occur in the **basal ganglia** (especially the **putamen**), **thalamus**, and **pons**.
 
@@ -279,27 +245,19 @@ In contrast, parenchymal hemorrhages due to _cerebral amyloid angiopathy_ most c
 
 ### Symptoms
 
-<!-- intracerebral hemorrhage symptoms, vs subarachnoid.. b:932715404856-->
-
 Patients with **parenchymal hemorrhage** present with focal neurologic symptoms (e.g. hemiplegia, homonymous hemianopsia) that are followed by manifestations of increased intracranial pressure (e.g. headache, vomiting). These manifestations intensify _gradually_ over time.
 
 In contrast, patients with subarachnoid hemorrhage present _abruptly_ with an _intense_ headache _without_ focal neurologic symptoms.
 
 **Seizures** can occur in the days following a parenchymal hemorrhage; this is especially common in patients with superficial (e.g. lobar) hemorrhages.
 
-<!-- basal ganglia, cerebellar, thalamus, cerebral lobe, pons hemorrhage symptoms.. b:532037911895-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8773.jpg)
 
 ### Cerebellar Symptoms
 
-<!-- cerebellar IPH symptoms.. b:1535620725855-->
-
 Typical features of cerebellar hemorrhage include **occipital headache** (may radiate to neck/shoulders), **neck stiffness** (due to extension of blood into the 4th ventricle), nausea/vomiting, and nystagmus. Patients may also have **ipsilateral hemiataxia** of the trunk (cerebellar vermis) and/or limbs (cerebellar hemispheres) as the corticopontocerebellar fibers decussate twice. Hemiparesis and sensory loss are usually absent, but extension of the bleed to the brainstem can cause cranial neuropathies (eg, **ipsilateral facial nerve palsy**). Further hematoma expansion may lead to brainstem compression resulting in stupor, coma, and ultimately death. Early diagnosis with **noncontrast head CT scan** is crucial as emergency decompression may be life-saving, especially if the hemorrhage is >3 cm.
 
 ### Diagnosis and Management
-
-<!-- ICH diagnosis and management.. b:222422466990-->
 
 **Noncontrast head CT scan** is most widely used to diagnose parenchymal hemorrhage.
 
@@ -318,8 +276,6 @@ Surgical repair of any **arteriovenous malformations or aneurysms** may be requi
 
 ## Subarachnoid Hemorrhage
 
-<!-- subarachnoid hemorrhage pathogenesis, causes, risk factors.. b:1336644509014-->
-
 **Subarachnoid Hemorrhage** is a **brain bleed that occurs below the arachnoid layer** of the meninges and is most commonly due to the **rupture of a berry aneurysm**.
 
 Other causes include **trauma to the circle of Willis, or an arteriovenous malformation.**
@@ -332,8 +288,6 @@ Risk factors for subarachnoid hemorrhage include:
 - **Ehlers-Danlos syndrome**
 - **Smoking** (most important preventable risk factor)
 
-<!-- SAH locations.. b:224772498034-->
-
 Common sites for the occurrence of a subarachnoid hemorrhage include:
 
 - **Junction of the anterior communicating artery and anterior cerebral artery**
@@ -342,15 +296,11 @@ Common sites for the occurrence of a subarachnoid hemorrhage include:
 
 ### Symptoms
 
-<!-- SAH symptoms.. b:1486934763900-->
-
 Many patients who have a **subarachnoid hemorrhage** will present with the sudden onset of a severely painful headache (“worst headache of my life”). **Thunderclap headache**
 
 The onset of the headache may or may not be associated with a **brief loss of consciousness, nausea or vomiting, and meningismus.**
 
 ### Diagnosis
-
-<!-- SAH diagnosis, management.. b:1014303470039-->
 
 Diagnosis of a subarachnoid hemorrhage is made by a **noncontrast CT scan**.
 
@@ -366,15 +316,11 @@ The patient must be medically managed to reduce the risk of rebleeding. This inc
 
 Symptomatic vasospasm and cerebral infarction are important contributors to unfavorable outcomes after SAH. It typically begins after day three post hemorrhage, reaching a peak at days seven to eight. **Nimodipine** may mitigate this complication.
 
-<!-- SAH complications b:1389741386933-->
-
 **Hyponatremia** is a potential complication due to "cerebral salt-wasting syndrome" or SIADH.,
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13726.jpg)
 
 # Transient Ischemic Attack
-
-<!-- ignore.. b:1580399087241-->
 
 **Transient ischemic attack** (TIA) is defined as an **acute episode of neurologic dysfunction** caused by focal brain, spinal cord, or retinal **ischemia, without acute infarction**. A TIA becomes an ischemic stroke only when infarction of CNS tissue occurs, and not necessarily a time course of greater than 24 hours.
 
@@ -396,13 +342,9 @@ Symptoms of a TIA present very much like that of a stroke, with a **patient expe
 
 The symptoms appear suddenly, but **typically abate within one day**, with many cases resolving within an hour.
 
-<!-- TIA PE.. b:1146756573535-->
-
 Physical exam may reveal **carotid bruits or harsh systolic murmurs** indicative of carotid atherosclerosis and aortic stenosis respectively. Physical exam may also reveal an **irregularly irregular rhythm** that is indicative of atrial fibrillation.
 
 ## Diagnosis
-
-<!-- ignore.. b:711330437337-->
 
 Diagnosis can be based on a thorough **history and physical exam accompanied by CT or MRI findings.** MRI is more likely to identify infarction of tissue.
 
@@ -419,8 +361,6 @@ Patients with TIA due to atherosclerosis should be given **antiplatelet** (e.g. 
 Patients with TIA due to severe carotid stenosis (i.e. 70 to 99% occlusion, symptomatic disease) should undergo **carotid endarterectomy** to increase blood flow to the brain.
 
 Patients with TIA due to aortic stenosis should be offered **beta blockers, valvuloplasty or valve replacement**.
-
-<!-- ischemic stroke different presentation managements.. b:877701587464-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13667.jpg)
 

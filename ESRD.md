@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ---
 
-<!-- anemia in ESRD management b:949415997194-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200822090610747.png)
 
 ## Causes
@@ -34,8 +32,6 @@ date: 2020-09-07
 - ESAs such as erythropoietin are recommended for ESRD patients with hemoglobin <10 g/dL. The goal is to increase hemoglobin by 1.5-2 g/dL over 4-6 weeks to target hemoglobin to 10-11.5 g/dL.
 - Iron supplementation is recommended for ESRD patients with transferrin saturation <30% and ferritin <500 ng/mL. These patients can have higher iron requirements than they can absorb from the gastrointestinal tract and may not respond to oral iron. As a result, intravenous iron is suggested for patients on hemodialysis or peritoneal dialysis (oral iron is preferred for non-dialysis patients due to cost and convenience).
 - Patients with ferritin >500 ng/mL (generally reflecting good iron stores) usually respond to increased ESA dose but may require intravenous iron if there is no response. This patient had an adequate initial response to ESA but now has recurrent anemia with low ferritin that suggests iron deficiency requiring treatment with intravenous iron.
-
-<!-- gout in renal failure management b:36498472790-->
 
 The management of acute monoarticular gout is challenging in patients with renal failure or in those who have just undergone a renal transplant. Appropriate treatment options are the administration of intraarticular glucocorticoids or increasing the dosage of systemic glucocorticoids if the patient is on a lower dose. Since many patients receive glucocorticoids during the post-transplant period, they may respond to an increased dose of systemic glucocorticoids. However, the disadvantage with systemic glucocorticoids lies in their systemic side effects. For this reason, most rheumatologists prefer to use intraarticular glucocorticoids in the treatment of renal failure and post-transplant patients.
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Rubella
 
-<!-- rubella congenital/child sx, vs cmv, toxo, HSV, syphyllis b:1655724966845-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200601200706343.png)
 
 **Congenital rubella** syndrome (CRS) is a rare but debilitating complication of prenatal rubella infection, especially if the infection occurred during the first trimester. CRS classically presents with ocular abnormalities, sensorineural **hearing loss**, and cardiac defects. In addition to a failed hearing screen, this patient has an absent red reflex bilaterally, suggestive of **cataracts**, and a continuous cardiac murmur consistent with a **patent ductus arteriosus**, both classic findings of CRS. Low birth weight and microcephaly are also common, although brain imaging is typically normal, as in this patient. In addition, **purpuric lesions** ("blueberry muffin" rash, blue/purple nonblanching nodules) may be present in a minority of cases due to extramedullary hematopoiesis.

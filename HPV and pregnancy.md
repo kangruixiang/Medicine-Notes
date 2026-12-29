@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # HPV and pregnancy
 
-<!-- HPV and pregnancy risk, sx, management b:1344110560380-->
-
 Human papillomavirus (HPV) is a common sexually transmitted virus that causes cervical cancer. In immunocompetent women, HPV usually causes a transient infection. Immunosuppressed patients (eg, HIV infection) are unable to clear HPV and are at increased risk for **persistent HPV** infection that can progress to cervical dysplasia and cancer. Therefore, patients newly diagnosed with HIV are recommended to have a Pap test immediately after diagnosis followed by close interval screening. In patients with HIV, invasive cervical cancer is an **AIDS-defining illness**.
 
 Most patients diagnosed with cervical dysplasia are asymptomatic. **Invasive cervical cancer** typically presents in patients who have not had routine Pap test screening and can be asymptomatic. However, the most common presenting features of invasive cervical cancer are **irregular vaginal bleeding** and a **friable, exophytic cervical mass**. Other features of cervical cancer include postcoital bleeding; watery, mucoid vaginal discharge; and ulcerative cervical lesions. Suspicious cervical lesions require a **cervical biopsy** to evaluate for cancer. Additional risk factors for cervical cancer include tobacco use, prior sexually transmitted infection, and multiple sexual partners.

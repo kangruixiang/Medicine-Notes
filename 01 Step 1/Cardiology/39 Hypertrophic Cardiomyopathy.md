@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 39 Hypertrophic Cardiomyopathy
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wbAiPTX.jpg)
 
 # Pathogenesis
-
-<!-- HCM pathogenesis, variants, mutation, gene, inheritance b:1625245046612-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/84LRJWA.jpg)
 
@@ -25,16 +21,12 @@ date: 2020-09-07
 
 # Histology
 
-<!-- HCM histology b:814908765079-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xwYJ0eo.jpg)
 
 - right: normal, straight, organized
 - left: HCM, swirly
 
 # Symptoms
-
-<!-- HCM symptoms b:324731772563-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YxC2y7D.jpg)
 
@@ -60,8 +52,6 @@ date: 2020-09-07
 
 ## Murmur
 
-<!-- HCM murmur type, maneuver changes how, difference from AS b:1297860203870-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HvEpwaz.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6t4htIE.jpg)
@@ -81,8 +71,6 @@ date: 2020-09-07
 
 # Associations
 
-<!-- HCM association b:760933568025-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6ZlCwn5.jpg)
 
 - lots of sugar/fuel to heart, thickened heart
@@ -90,8 +78,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/5l2MVEH.jpg)
 
 # Other Hypertrophies
-
-<!-- other causes for cardiac hypertrophies b:787806249246-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/G5ju20M.jpg)
 

@@ -71,15 +71,11 @@ CLABSI is suspected when a patient with a ==CVC has bacteremia not resulting fro
 
 ### Treatment
 
-<!-- CLABSI management b:75392240182-->
-
 ==Infected CVCs should be removed==. CVC removal is particularly important for ==_S. aureus_, _P. aeruginosa_, and _Candida_== species infections. The duration of therapy for most cases of uncomplicated non–_S. aureus_ CLABSI is ==7 to 14 days== (**[Table 60](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t60)**). ==_S. aureus_ CLABSI is usually treated for at least 4 weeks==; however, shorter-term therapy may be considered in select patients who have immediate catheter removal with ==resolution of fever and bacteremia within 72 hours== of starting appropriate therapy and who have ==no implanted prosthetic devices==, ==no evidence of endocarditis== by echocardiography (preferably transesophageal), no evidence of ==suppurative thrombophlebitis==, no evidence of ==metastatic infection==, and neither ==diabetes mellitus nor immunosuppression==. Bacteremia clearance should be confirmed with ==follow-up blood cultures==. If ==bacteremia persists== after CVC removal and appropriate antimicrobial therapy, evaluation for a deeper source of infection, including endocarditis, should be performed. All patients with ==candidemia should be evaluated by an ophthalmologist== to rule out the presence of ==candida endophthalmitis== within 1 to 2 weeks.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515094322.png)
 
 ### Prevention
-
-<!-- ignore -->
 
 CVCs should be inserted only by experienced personnel using the insertion bundle of hand hygiene, chlorhexidine skin antisepsis of the insertion site using recommended application methods and contact time, maximal barrier precautions (mask, cap, gown, sterile gloves, large sterile drape covering patient), and optimal catheter site selection (subclavian site preferred, avoid femoral site). See **[Table 59](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t59)** for further modifiable factors to prevent CLABSI. Insertion bundles, checklists, and staff education have significantly reduced CLABSIs. If CLABSI rates remain high despite adherence to these strategies, patient chlorhexidine bathing and antimicrobial-impregnated catheters (silver-sulfadiazine–chlorhexidine, minocycline-rifampin) may be considered. Routine CVC exchange or replacement or administration of systemic antimicrobial prophylaxis at time of insertion or during CVC use should be avoided.
 

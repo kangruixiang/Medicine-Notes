@@ -8,24 +8,14 @@ date: 2020-09-07
 
 ## Lumbar Spinal Stenosis
 
-<!-- lumbar spinal stenosis path, demographics, symptoms, diagnosis.. b:140133961370-->
-
 - path: may result from any condition that narrows the spinal canal and compresses nerve roots. The most common cause is degenerative joint disease (DJD). In DJD, disc herniation and facet osteophytes impinge upon the spinal cord.
 - demographics: This is most commonly seen in middle-aged and elderly patients.
 - Symptoms: flexion of the spine causes widening of the spinal canal, while extension causes narrowing of the canal. Therefore, the symptoms of lumbar spinal stenosis are **exacerbated by extension of the spine** (e.g. standing and downhill walking), and **improved by flexion of the spine** (e.g. sitting and uphill walking). Weakness, sensory loss, numbness/tingling, and discomfort of the legs may all be seen. **Neurologic examination may be entirely normal** and **only 10% of patients have a positive straight leg test**.
 - Diagnosis: The diagnosis is confirmed radiologically. **MRI** demonstrates bony anatomy, neural structures, and soft tissue, making it the study of choice for suspected lumbar spinal stenosis.
-
-<!-- PVD is, symptoms, diagnosis, vs spinal stenosis.. b:1158170311300-->
-
 - PVD: Ankle-brachial index measurements are performed to evalutate peripheral vascular disease (PVD). **PVD presents with leg and buttock pain that are worse with activity and relieved by rest**. On the other hand, the pain of spinal stenosis is posture-dependent, persisting when standing but improving when walking uphill. Furthermore, this patient has 2+ dorsalis pedis pulses.
-
-<!-- ankylosing spondylitis demographics, symptoms.. b:602001806047-->
-
 - Ankylosing Spondylitis: There is a strong association between HLA-B27 and ankylosing spondylitis (AS). AS presents in young males (aged 15-30 years) and symptoms include low back pain with limited spinal mobility. **Symptoms improve with exercise early in the disease.**
 
 ## Gait Disorders
-
-<!-- Gait disorders. Cerebellar, gait apraxia, parkisonian, steppage, vestibular. Symptoms and causes for each.. b:361208783491-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B55525BA-0104-4221-929C-EA598127A3B2.jpg)
 
@@ -46,21 +36,15 @@ Lesions in the basal ganglia can present with a slow shuffling gait as seen in p
 
 ## Spinal Cord Compression
 
-<!-- spinal cord compression causes, symptoms, diagnosis.. b:1575009470989-->
-
 - Causes: Possible etiologies for spinal cord compression are **disk herniation, abscess, and malignancy**. An epidural abscess (even without fever) is of particular concern in IV drug abusers.
 - Symptoms: Isolated, symmetric lower-extremity symptoms, including loss of sensation, and signs of upper motor neuron disease. Signs of an upper motor neuron lesion include weakness without fasciculations, hyperreflexia, and positive Babinski sign. The presence of upper motor neuron symptoms indicates involvement of the central nervous system. Because the symptoms are bilateral and present only in the lower extremities, the lesion can be localized to the spinal cord.
 - Diagnosis: Spinal cord compression is a medical emergency and must be evaluated immediately with an **MRI** of the spine. Lumbar puncture is not recommended when there may be an epidural abscess as bacteria can be introduced into the spinal fluid.
 
 ## Hypokalemia Neuropathy
 
-<!-- hypokalemia symptoms.. b:1268662700103-->
-
 Symptoms of hypokalemia depend on the severity of the imbalance, but can include **weakness, fatigue, and muscle cramps. Flaccid paralysis, hyporeflexia, tetany, rhabdomyolysis, and arrhythmias** may occur with severe hypokalemia (serum concentration <2.5 mEq/L). An ECG will show **broad flat T waves**, U waves, ST depression, and **premature ventricular beats**. Atrial fibrillation, torsades de pointes, and ventricular fibrillation can occur. This woman is taking a potassium-wasting diuretic, which is the most likely cause of her hypokalemia. Other common causes include diarrhea, vomiting, anorexia, and hyperaldosteronism. This patient's symptoms should resolve with potassium supplementation.
 
 ## Glioblastoma
-
-<!-- glioblastoma vs brain abscess.. b:349104446147-->
 
 - Glio: The CT/MRI findings of a butterfly appearance with central necrosis is classic for GBM, and the heterogenous, serpiginous contrast enhancement is typical of high-grade.
 - Patients with brain abscess usually have fever, acute onset of symptoms and evidence of a systemic infectious process. On neuroimaging, there is uniform contrast enhancement.
@@ -71,35 +55,25 @@ Symptoms of hypokalemia depend on the severity of the imbalance, but can include
 
 ## Diffuse Axonal Injury
 
-<!-- diffuse axonal injury happens where. CT shows.. b:354024312438-->
-
 It is frequently due to traumatic deceleration injury and results in vegetative state as in this patient. Sudden acceleration-deceleration impact produces rotational forces that affect the brain areas where the density difference is the maximum, thus most of the diffuse axonal injury occur at gray white matter junction.
 
 CT scan characteristically shows numerous minute punctate hemorrhages with blurring of grey white interface.
 
 ## Pseudodementia vs Alzheimers
 
-<!-- pseudodementia vs Alzheimer dementia symptoms.. b:402530022259-->
-
 A key distinguishing factor is that patients with pseudodementia are frequently distressed by their impaired memory; those with Alzheimer dementia are often relatively unconcerned and confabulate.
 
 ## Ulnar compression
 
-<!-- most common site of ulnar compression.. b:935736758308-->
-
 - most common compression site at medial epicondyle at elbow
 
 ## Heat stroke
-
-<!-- heat stroke symptoms.. b:1491606800837-->
 
 - in direct sunlight for hours
 - core temp > 40 degrees, tachycardia, and altered mental status
 - Complications of heat stroke include rhabdomyolysis, renal failure, ARDS, and coagulopathic bleeding. Coagulopathic bleeding explains this patient’s persistent epistaxis.
 
 ## Cavernous Sinus Thrombosis
-
-<!-- cavernous sinus thrombosis causes and symptoms.. b:1619548759888-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/91B0692F-4FD5-4D4E-8FCE-E6A186078EF3.jpg)
 
@@ -111,15 +85,11 @@ case: A 23-year-old man comes to the physician complaining of worsening headache
 
 ## GIM
 
-<!-- glucocorticoid induced myopathy pathogenesis, symptoms.. b:418450280264-->
-
 GIM is one the most common types of drug-induced myopathy and typically occurs weeks to months after starting glucocorticoid therapy. Acute myopathy following very high-dose pulse glucocorticoid therapy can occur in critically ill patients but is not as common as chronic myopathy complicating long-term glucocorticoid use. The mechanism is thought to be due to increased muscle catabolism and decreased anabolism as a direct effect of glucocorticoids.
 
 This risk of GIM rises with higher doses of glucocorticoids (generally >40 mg hydrocortisone daily or its equivalent). Patients typically develop **painless** proximal muscle **weakness** (lower extremity before upper extremity) that manifests as difficulty in daily activities such as getting up from a chair, climbing stairs, or brushing hair. There is no muscle inflammation or tenderness, and creatine kinase and erythrocyte sedimentation rate (ESR) are normal. Muscle power improves after discontinuation of glucocorticoids, but recovery can take weeks to months.
 
 ## Fibular Compression
-
-<!-- common fibular neuropathy cause, symptoms.. b:122913458651-->
 
 This patient with intermittent foot drop likely has **common fibular neuropathy**.
 
@@ -134,15 +104,11 @@ Diagnosis is typically made with electromyography and nerve conduction studies. 
 
 ## Glaucoma
 
-<!-- acute angle glaucoma demographics, symptoms, complication.. b:842716734840-->
-
 - demographics: is more common in women (especially age >40), Asian and Inuit populations, and individuals with farsightedness. Dim light, antimuscarinic can trigger.
 - symptoms: Patients typically develop rapid onset of **severe eye pain** and **may see halos** around lights. The affected eye will appear injected and the **pupil will be dilated and poorly responsive to light**. Patients can also develop tearing and **headache** with subsequent **nausea and vomiting** as the intraocular pressure increases.
 - complication: Untreated acute ACG can lead to severe and permanent **vision loss** within 2-5 hours of symptom onset.
 
 ## Corneal Abrasion
-
-<!-- corneal abrasion causes, symptoms, management.. b:655712127212-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6E6AF4DE-C043-439D-AA15-2A23675B9F46.jpg)
 
@@ -151,8 +117,6 @@ This patient's presentation suggests a **corneal abrasion**. Common causes of co
 Although the patient has a corneal abrasion, he does not complain of eye pain. This indicates a likely cranial nerve (CN) V lesion. CN V (trigeminal nerve) contains sensory fibers in its 3 branches; the V3 (mandibular) branch also contains motor fibers. The V1 (ophthalmic) branch carries sensory fibers to the scalp, forehead, upper eyelid, conjunctiva, cornea, nose, and frontal sinuses. Damage to the V1 branch (specifically to the nasociliary nerve mediating the afferent limb of the corneal reflex) causes **corneal anesthesia**. Common causes of **trigeminal nerve dysfunction** include tumor, trauma, or prior herpes zoster infection.
 
 ## Spinal Epidural Infection
-
-<!-- spinal epidural abscess causes, symptoms, diagnosis, treatment.. b:856685644936-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/577760BA-DC0A-413C-9049-9179B986064C.jpg)
 
@@ -166,8 +130,6 @@ case: A 68-year-old hospitalized man is evaluated for new-onset leg weakness. Si
 
 ## Hearing Loss
 
-<!-- hearing loss 2 types, causes.. b:1009188690808-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8165C061-76BA-4BF2-98BF-14DAC4C1574D.jpg)
 
 - Meniere: vertigo, tinnitus. Unilateral.
@@ -175,27 +137,19 @@ case: A 68-year-old hospitalized man is evaluated for new-onset leg weakness. Si
 - cholesteatoma: abnormal PE. White plaque on TM
 - otosclerosis: normal PE. Sclerosis in middle ear
 
-<!-- presbycusis is, symptoms.. b:1315785083948-->
-
 **Presbycusis** (**age-related hearing loss**) is characterized by **progressive bilaterally symmetric** and predominantly **high-frequency sensorineural** hearing loss that occurs over many years. The condition affects more than half of all adults by age 75 and is due to degenerative changes of the inner ear or cochlear portion of the eighth cranial nerve. Patients with presbycusis will often hear well in one-on-one conversations in a quiet room; however, this ability will decline even if a small amount of competing noise is present. Subjective bilateral **tinnitus** can develop as the hearing loss progresses and is typically described as a steady or **continuous ringing** or rushing sound.
 
 The presence of unilateral tinnitus, pulsatile tinnitus (eg, due to vascular malformations or pseudotumor cerebri), or tinnitus associated with other unilateral otologic symptoms should generally prompt the clinician to evaluate for other etiologies.
 
 ## Botulism
 
-<!-- botulism management.. b:515360514293-->
-
 Patients with suspected foodborne botulism should be checked for toxin in the blood. In addition to supportive care, treatment for adults and children age >1 involves passive immunity through administration of **horse-derived (equine) antitoxin**.
 
 ## Parkinson drug SE
 
-<!-- parkinson drug SE.. b:486307719625-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/23A0A379-EB3D-4987-9B8A-8DED8CF6188E.jpg)
 
 ## CNS Lymphoma
-
-<!-- CNS lymphoma cause, imaging, ddx.. b:1696628364477-->
 
 This patient has a primary CNS lymphoma. The presence of EBV DNA in the CSF is specific for this condition. MRI reveals a weakly ring-enhancing mass that is usually **solitary and periventricular**.
 
@@ -213,8 +167,6 @@ In patients with AIDS dementia complex imaging studies reveal **cortical and sub
 
 ## MG
 
-<!-- MG association b:603637501965-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F56FE877-8CBC-4D2C-B3D3-3ADBF2ED9795.jpg)
 
 .,
@@ -222,8 +174,6 @@ In patients with AIDS dementia complex imaging studies reveal **cortical and sub
 - thymoma
 
 ## Head Trauma
-
-<!-- pediatric head trauma management.. b:1305375558771-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FCB8B1BE-908C-4B14-B5C4-794789F94980.jpg)
 
@@ -233,21 +183,15 @@ Head trauma can be categorized as minor, mild traumatic brain injury (TBI), or s
 
 ## CNS Malignancy Treatment
 
-<!-- CNS malignancy treatment.. b:1271375801899-->
-
 **Chemotherapy may be coupled with surgical resection and radiation** in patients with highly malignant primary brain tumors (eg, glioblastoma multiforme, medulloblastoma). It can also be considered in patients with highly chemosensitive metastatic brain disease (eg, due to testicular germ cell tumor).
 
 **Whole brain radiation** is not indicated for the treatment of meningioma; rather, it is usually considered for the treatment of diffuse metastatic brain disease. **Focused tumor radiation** (stereotactic radiosurgery) may be considered for partially resected or unresectable meningiomas.
 
 ## Phenytoin
 
-<!-- fetal phenytoin syndrome symptoms.. b:860801228073-->
-
 The fetal hydantoin syndrome is characterized by midfacial hypoplasia, microcephaly, cleft lip and palate, digital hypoplasia, hirsutism and developmental delay.
 
 ## Absence Seizure
-
-<!-- absence seizure vs inattentive staring spells.. b:157774915432-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29513.jpg)
 
@@ -257,23 +201,17 @@ Absence seizures can usually be provoked by **hyperventilation** and are diagnos
 
 ## Gentamicin Toxicity
 
-<!-- gentamicin toxicity symptoms, diagnosis.. b:445482319900-->
-
 Aminoglycosides can cause **ototoxicity** (hearing loss) by damaging the cochlear cells. In addition, some aminoglycosides (especially gentamicin) can also damage the motion-sensitive hair cells in the inner ear to cause selective vestibular injury (**vestibulopathy**) _with or without significant ototoxicity_.
 
 Because both vestibular end organs are equally affected, patients usually **do not experience significant vertigo** as there is no left or right imbalance in vestibular input to the central nervous system. Patients can experience **oscillopsia**, a sensation of objects moving around in the visual field when looking in any direction. This deficient vestibulo-ocular reflex can lead to **gait disturbances**. An abnormal **head thrust** test can help detect vestibular dysfunction due to gentamicin. The patient is asked to look at a fixed target. Rapid head movement away from the target normally causes the eyes to remain fixed on the target. However, patients with vestibulopathy are unable to maintain their eyes on the target. The eyes move away and then return back to the target with a horizontal saccade. Patients with aminoglycoside toxicity occasionally have severe bilateral vestibulopathy, which can lead to chronic symptoms.
 
 ## Warfarin Antidote
 
-<!-- warfarin antidote.. b:835354957835-->
-
 Initial therapy should include intravenous **vitamin K**, which has a sustained response but takes approximately 12-24 hours to be effective (promotes clotting factor synthesis in the liver). **Prothrombin complex concentrate (PCC)** should also be provided as it contains vitamin K-dependent clotting factors (eg, II, VII, IX, X) that offer rapid (minutes) and short-term (hours) reversal of warfarin. **Fresh frozen plasma** can be considered if PCC is not available; however, it takes longer to prepare/administer and requires more volume infusion compared to PCC.
 
 Tranexamic acid is an antifibrinolytic agent that may be used to treat heavy menstrual bleeding and prevent excessive blood loss during certain types of surgery. However, it would not reverse this patient's elevated INR and does not have a role in the treatment of warfarin-associated hemorrhage.
 
 ## Amaurosis Fugax
-
-<!-- amaurosis fugax pathogenesis, symptoms.. b:1339432360619-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26061.jpg)
 
@@ -285,27 +223,19 @@ Other causes of transient monocular vision loss are uncommon and include cardioe
 
 ## Tonometry
 
-<!-- ocular tonometry is, uses.. b:125714441593-->
-
 Ocular tonometry is indicated for measuring intraocular pressure in patients with acute angle-closure glaucoma, which typically presents with painful monocular vision loss, headache, and nausea/vomiting.
 
 ## Heat Stroke
 
-<!-- heat stroke risks, symptoms, management.. b:793930248773-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2230F4C5-B087-4D84-9F58-4BAD4C89FB70.jpg)
 
 ## Cancer Pain
-
-<!-- cancer pain management for mild, moderate, severe.. b:5758224114-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CD0F5908-5336-4F4B-83B8-58CBB08CFD6B.jpg)
 
 Mild to moderate cancer-related pain can usually be managed with nonopioid analgesics (eg, acetaminophen, nonsteroidal anti-inflammatory drugs [NSAIDs]). However, for **severe pain**, or if initial interventions are not effective, **short-acting opioids** (eg, morphine, hydromorphone, oxycodone) should be offered. Short-acting opioids are safe and well-tolerated if taken as directed, and the dose and schedule can be varied depending on the patient's pain pattern. If the patient has pain requiring frequent dosing or if bedtime dosing does not provide adequate relief through the night, a **long-acting opioid** (eg, sustained-release morphine) may be added **(Choice A)**.
 
 ## Carotid Dissection
-
-<!-- traumatic carotid injury causes, symptoms, diagnosis.. b:1696541686441-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/75CD2DF4-1D4D-4723-9933-EFE97F97F241.jpg)
 
@@ -315,33 +245,23 @@ Intimal injury to the internal carotid artery can result in dissection or thromb
 
 ## Supraspinatous vs Axilliary
 
-<!-- supraspinatous vs axillary nerve damage.. b:873765728086-->
-
 A complete supraspinatus tear causes weakness of abduction, which can be appreciated in the **drop arm test**.
 
 Although the deltoid is responsible for shoulder abduction between 15-90 degrees, deltoid weakness is best appreciated at extreme extension rather than abduction.
 
 ## HTN and Stroke
 
-<!-- stroke highest risk factor.. b:755319095313-->
-
 Although he has many risk factors for cerebrovascular accident (CVA), **hypertension** has the **strongest association** with both ischemic and hemorrhagic stroke due to elevated shearing force on the intracerebral vascular endothelium, which accelerates the atherosclerotic process and promotes thrombi formation.
 
 ## Hemorrhage
-
-<!-- Brain bleed symptoms. Basal ganglia, cerebellum, thalamus, cerebral lobe, pons.. b:802084216717-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D878DC2D-EA22-4418-8A10-68BE6FEB46BA.jpg)
 
 ## Spinal cord
 
-<!-- ignore.. b:1006884781608-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EF20EC91-2FA9-4842-A022-62D7B70B03F2.jpg)
 
 ## Ophthalmic Veins
-
-<!-- ignore.. b:1258687037909-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4CCA9C34-47FC-4211-A10C-4EB412E31C04.jpg)
 
@@ -349,13 +269,9 @@ Although he has many risk factors for cerebrovascular accident (CVA), **hyperten
 
 ## Brain Blood Supply
 
-<!-- brain blood supply.. b:774987171248-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/999945E3-5844-4D90-9F41-CBCBCB41287B.jpg)
 
 ## Meningioma
-
-<!-- meningioma location.. b:1309327846059-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C9B9C95F-977A-4241-AE1A-C7C307A1C9C5.jpg)
 

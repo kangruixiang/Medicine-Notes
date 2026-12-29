@@ -8,8 +8,6 @@ date: 2024-10-23
 - tags: #literature #pulmonology
 ---
 
-<!-- schwannoma characteristic CT and histology b:237742919130-->
-
 The combination of clinical and imaging features—incidental finding; no chest pain or chest wall tenderness; location of a ==smoothly marginated, well-circumscribed low-density mass== near the neurovascular bundle of the rib with minor scalloping of the adjacent bone—makes Figure 2 the CT image most in keeping with a schwannoma diagnosis (choice A is correct). These lesions can show contrast enhancement, and a cystic component may be present that is best seen at MRI.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241023104647.png)

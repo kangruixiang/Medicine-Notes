@@ -9,8 +9,6 @@ date: 2022-05-12
 
 ---
 
-<!-- common pulmonary fungal infection treatment b:494378673298-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241027104016.png)
 
 - itraconazole as second line for cocci
@@ -19,8 +17,6 @@ date: 2022-05-12
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026100337.png)
 
 Posaconazole is for salvage therapy only if liposomal amphotericin is not tolerated, but that is not the case here (choice A is incorrect). Fluconazole has no activity and should not be used (choice B is incorrect). Itraconazole may have some activity but is largely used for salvage therapy (choice C is incorrect).[^1]
-
-<!-- ignore -->
 
 ---
 
@@ -42,8 +38,6 @@ When the _Candida_ genus is identified from a sterile site (blood or tissue), sp
 
 ## Aspergillosis and Aspergilloma
 
-<!-- ignore -->
-
 _Aspergillus_ is ubiquitous in the environment. The most common species are _A. fumigatus_, _A. flavus_, _A_. _niger_, and the amphotericin-resistant _A. terreus_. _Aspergillus_ produces disease after inhalation of airborne spores (90%) and only occasionally by traumatic skin inoculation. Of all the fungi, _Aspergillus_ is notable for the diverse settings in which it can occur and the various clinical manifestations it can produce.
 
 Invasive pulmonary aspergillosis, the most serious form of _Aspergillus_ infection, most often occurs in immunosuppressed patients who are neutropenic or are hematopoietic stem cell transplant recipients (**[Table 28](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t28)**). This type of aspergillosis usually begins in the respiratory tract and then enters the circulatory system (angioinvasion). This is followed by the formation of a fungus-septic emboli complex with subsequent hematogenous dissemination. The most common manifestation of angioinvasive disease is pulmonary aspergillosis (60%), but sinusitis, brain abscess, endocarditis, disseminated infection, and osteomyelitis also may occur. Timely diagnosis of invasive aspergillosis is essential to decrease morbidity and mortality, but symptoms and signs are nonspecific (**[Table 29](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t29)**), and blood culture results are generally negative. In those with suspected invasive pulmonary aspergillosis, serum galactomannan testing is recommended. If the serum galactomannan result is negative, but the patient has strong risk factors, bronchoalveolar lavage with galactomannan and _Aspergillus_ polymerase chain reaction (PCR) are recommended, followed by tissue biopsy, if necessary, to establish a definitive diagnosis. Early CT of the chest in patients with suspected invasive pulmonary aspergillosis—with typical findings suggestive of septic emboli (nodules, often with a “halo sign”) (**[Figure 11](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f11)**), thromboembolic pulmonary infarction (wedge-shaped peripheral densities), or necrosis with cavitation and a crescent sign—and the serum galactomannan assay can be useful in establishing a presumptive diagnosis of invasive infection, especially in neutropenic patients and hematopoietic stem cell transplant recipients, in whom the assay has a sensitivity of approximately 80%. First-line treatment of invasive aspergillosis is with a triazole (voriconazole, posaconazole, or isavuconazole); amphotericin B deoxycholate or liposomal amphotericin B can be used for amphotericin-sensitive _Aspergillus_ species if triazoles are not available. When possible, reversal of immunosuppression improves treatment response.
@@ -58,15 +52,11 @@ Pulmonary aspergillomas (fungus balls consisting of hyphae, mucus, and cellular 
 
 _Cryptococcus_ is an ==encapsulated yeast== that is ubiquitous in the environment. Although cryptococcal infection can occur in healthy persons, most infected patients have advanced ==immune suppression==, such as AIDS, neutropenia, or organ transplantation. _C. neoformans_ is the most commonly identified species, but _C. gattii_ is seen with increased frequency in the Pacific Northwest region of North America and has been associated with severe and recalcitrant infection. Pathogenesis of cryptococcosis involves inhalation of spores into the respiratory tract, followed by dissemination into susceptible tissues, especially the CNS.
 
-<!-- cryptococcal meningitis dx b:1713705220905-->
-
 Cryptococcal infection most commonly manifests in the ==CNS==, and cryptococcosis is the most common cause of fungal meningitis worldwide. Clinical manifestations are listed in **[Table 30](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t30)**, and indicators of a poor prognosis in cryptococcal meningitis are provided in **[Table 31](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t31)**. Because patients with cryptococcosis-related ==increased intracranial pressure== (ICP) may develop sudden blindness, deafness, or coma, initial opening pressure should be documented during lumbar puncture. ==Cerebrospinal fluid analysis is essential== to diagnose CNS involvement; classic findings include an ==increased leukocyte count== (mainly lymphocytes), an ==increased protein level==, a ==low to normal glucose level==, and the presence of ==cryptococcal antigen==. ==Serum cryptococcal antigen== also is positive in greater than 95% of infected patients; occasionally, ==blood culture results are positive== and thus indicate disseminated disease.
 
 Many symptoms of increased ICP may be improved by cerebrospinal ==fluid removal through daily lumbar puncture== or insertion of a ==shunt==. Aggressive reduction of ICP reduces early morbidity and mortality. ==Amphotericin B plus flucytosine== is the treatment of choice and is effective in more than 90% of patients. HIV-infected patients require maintenance antifungal therapy until they have maintained their CD4 cell counts above 100/µL (100 × 106/L) for a minimum of 3 months and have a suppressed viral load.
 
 ## Histoplasmosis
-
-<!-- ignore -->
 
 _Histoplasma capsulatum_ is responsible for one of the most common endemic mycoses in the world. Acquired by inhalation of ==airborne== conidia (bats), this organism primarily produces asymptomatic pulmonary infection. It is distributed along the ==Mississippi River Valley== (Ohio, Missouri, Indiana, Mississippi) in the United States, in Central and South America, in the Caribbean, and in regions of Africa, Australia, and India.
 

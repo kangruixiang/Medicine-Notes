@@ -7,7 +7,6 @@ date: 2023-06-07
 - related: [[anion gap metabolic acidosis]]
 - tags: #permanent
 ---
-<!-- differences between ethanol, ethelyne glycol, methanol, isopropyl alcohol ingestions -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220807095100.png)
 

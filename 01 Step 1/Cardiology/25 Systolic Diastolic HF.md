@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 25 Systolic Diastolic HF
 
-<!-- systolic vs diastolic HF symptoms, heart structures, PV curves b:926733607909-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dk5K8dl.jpg)
 
 - left: can't squeeze at all
@@ -23,8 +21,6 @@ date: 2020-09-07
 
 # Systolic
 
-<!-- systolic HF PV curve, starling curve b:1310018697231-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vdVYcZ4.jpg)
 
 - VR: venous return
@@ -33,13 +29,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VxHmpBi.jpg)
 
-<!-- systolic HF causes b:141550343519-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OEiuE4d.jpg)
 
 ## Nonischemic Cardiomyopathy
-
-<!-- causes of nonischemic cardiomyopathy b:898196403009-->
 
 - Selenium
 
@@ -84,8 +76,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wd2XI3Y.jpg)
 
-<!-- systolic HF heart sounds b:881003992128-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2iqwfT4.jpg)
 
 - quick moving blood hits wall
@@ -94,19 +84,13 @@ date: 2020-09-07
 
 # Diastolic
 
-<!-- diastolic HF PV curve b:745860000938-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/zctBgGg.jpg)
 
 - major problem is pressure increase
 
-<!-- diastolic HF causes, aka b:1257802244568-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C0vtyYt.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FqKEx9C.jpg)
-
-<!-- diastolic HF heart sounds b:1334162495431-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E5H6qt0.jpg)
 
@@ -116,8 +100,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/Acyscr9.jpg)
 
 # High Output
-
-<!-- high output HF causes, symptoms b:1286016541673-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZoThQ2O.jpg)
 

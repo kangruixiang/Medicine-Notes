@@ -9,13 +9,9 @@ date: 2020-09-07
 
 ---
 
-<!-- nephrotic syndrome risk for thrombic event why b:262770316355-->
-
 Patients with severe nephrotic syndrome are predisposed to thrombotic events. One possible mechanism for hypercoagulability is loss of natural anticoagulants in the urine. Thromboses occur most commonly in the renal veins and deep veins of the lower extremities. Chronic renal vein thrombi are usually asymptomatic. (Acute renal vein thrombi often lead to renal infarction but are not typically seen in nephrotic syndrome.) Lower extremity deep vein thromboses can sometimes lead to pulmonary embolism. Patients with nephrotic syndrome are also at increased risk for venous clots in the cerebral veins and arterial clots in the cerebral or lower limb vasculature. The highest risk patients include those with underlying membranous nephropathy, serum albumin < 2.0 g/dl, and massive proteinuria. There is no clear evidence to support prophylactic anticoagulation for nephrotic syndrome.
 
 ## Orthostatic Proteinuria
-
-<!-- orthostatic proteinuria is, age group, pathophysiology, diagnosis, treatment b:773345478166-->
 
 This patient's isolated proteinuria on urinalysis is consistent with **orthostatic proteinuria**, a higher than normal protein excretion during the day (when upright) but normal protein excretion at night (when supine). Orthostatic proteinuria is the most common cause of proteinuria in **adolescents** (60%-75% prevalence) and rarely occurs after age 30. Possible mechanisms of proteinuria include an exaggerated normal response to upright posture, increased glomerular capillary pressure due to an exaggerated angiotensin II response with standing, subtle glomerular abnormality (eg, focal mesangial hypercellularity and/or basement membrane thickening), or left renal vein entrapment.
 

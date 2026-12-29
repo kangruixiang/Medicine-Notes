@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #literature #icu #nephrology
 ---
 
-<!-- salicylate toxicity symptoms, lab, treatment -->
-
 Salicylate toxicity most commonly presents in adults as ==respiratory alkalosis== or with features of both respiratory alkalosis and increased ==anion gap metabolic acidosis==.
 
 - symptoms: tinnitus, nausea, abd pain

@@ -4,19 +4,13 @@ date: 2020-09-07
 
 # 15 Basal Ganglia
 
-<!-- basal ganglia includes, location on coronal section.. b:1089790384233-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6BEmC2E.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nOEAsiI.jpg)
 
-<!-- what are striatum and lentiform nucleus.. b:1509030767056-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ypUFFSu.jpg)
 
 # Function
-
-<!-- basal ganglia function, at rest, during movement.. b:306609496200-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uKb7elY.jpg)
 
@@ -33,8 +27,6 @@ date: 2020-09-07
 
 # Direct Pathway
 
-<!-- basal ganglia direct pathway.. b:1601836768335-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oPN1F2d.jpg)
 
 - cortex activate striatum via glutamate, which then inhibits pars reticulata and globus pallidus internus via GABA
@@ -43,8 +35,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOwkTrK.jpg)
 
 # Indirect Pathway
-
-<!-- basal ganglia indirect pathway.. b:648029856496-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/P2qMqhH.jpg)
 
@@ -56,8 +46,6 @@ date: 2020-09-07
 
 # Summary
 
-<!-- inhibitory and stimulatory basal ganglia neurons.. b:863055173740-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/66dVLkC.jpg)
 
 ![](https://i.imgur.com/kTBc041.jpg)
@@ -66,15 +54,11 @@ date: 2020-09-07
 
 # Pars Compacta
 
-<!-- pars compacta functions. Why important.. b:987614924328-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JWuUXOv.jpg)
 
 - important because destroyed in parkinson's
 
 # Movement disorders
-
-<!-- movement disorders and where in basal ganglia disorders.. b:844787650248-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/joNhnyI.jpg)
 

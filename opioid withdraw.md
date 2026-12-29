@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # opioid withdraw
 
-<!-- opioid withdrawal sx, management b:1198337917199-->
-
 - Sx: rhinorrhea, lacrimation, diarrhea, and body aches. Mydriasis, yawning, abdominal cramping, piloerection, and elevated pulse and blood pressure
 - Management: **Withdrawal** can be managed with **methadone or nonopioid medications** such as **clonidine**. Methadone is preferred over buprenorphine (also an opioid agonist) due potential worsening of withdrawal from buprenorphine (from its partial opioid antagonist effects).
 

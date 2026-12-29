@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- what does flow desynchrony look like b:505710438003-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250922173550.png)
 
 Ventilator graphics including pressure vs time (top), flow vs time (middle), and volume vs time (bottom) that demonstrate flow asynchrony (arrows) and double trigger (bar) asynchronies.

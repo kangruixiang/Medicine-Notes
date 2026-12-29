@@ -8,8 +8,6 @@ date: 2025-09-23
 - tags: #literature #icu
 ---
 
-<!-- how to confirm anaphylaxis? b:102021671048-->
-
 This patient presents with signs and symptoms concerning for anaphylaxis, with potential triggers including recent food and exercise exposure. Diagnostic evaluation is often performed to confirm a diagnosis of severe anaphylaxis, as a single life-threatening episode can result in significant long-term ramifications and lifestyle modifications. ==Tryptase levels== peak at 60 to 90 min after an anaphylaxis event and remain elevated for at least 5 h, making it the ==preferred laboratory test in this setting==.
 
 Anaphylaxis is a common problem encountered by emergency and acute care providers, with an estimated prevalence between 1.6% and 5.1% in the United States. Although the presence of antigen-specific IgE antibodies is considered the key risk factor for the development of anaphylaxis following subsequent antigen exposure, immunologic mechanisms involve a wide variety of effector cells and complement-, leukotriene-, and prostaglandin-mediated inflammatory pathways in addition to mast cells and histamine. Prodromal symptoms include headache, dyspnea, flushing, pruritus, cough, abdominal pain, and rhinorrhea. The diagnosis of anaphylaxis requires an acute-onset illness (minutes to hours) that involves the skin (hives, urticaria, flushing, angioedema) or mucous membranes (lips, tongue, uvula) in combination with respiratory compromise (bronchospasm), hypotension, or evidence of end-organ dysfunction after exposure to a likely trigger.

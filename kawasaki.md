@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Kawasaki
 
-<!-- kawasaki sx, dx, rx, complications, follow up b:132488876857-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200205201251221.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200205201225183.png)

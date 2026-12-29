@@ -7,7 +7,6 @@ date: 2024-10-17
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- post lung transplant infections by timeline b:1400816858845-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017105718.png)
 

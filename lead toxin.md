@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # lead toxin
 
-<!-- lead exposure cause, sx, dx, rx b:1543253846872-->
-
 - cause: lead based paint, dust (old houses before 1978)
 - sx: asymptomatic, pica, abd pain, cognitive impairment, encephalopathy if severe
 - dx: finger stick testing confirmed by venous blood level

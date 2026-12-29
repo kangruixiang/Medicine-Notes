@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 20 Plasma Cell Disorders
 
-<!-- multiple myeloma pathogenesis.. b:946804613870-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lsvBqAx.jpg)
 
 - symptoms from Ig
@@ -26,8 +24,6 @@ date: 2020-09-07
 - deposit in tissues and form amyloid structures
 
 ## Symptoms
-
-<!-- multiple myeloma symptoms.. b:547369401794-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZH1XJ6Y.jpg)
 
@@ -59,8 +55,6 @@ date: 2020-09-07
 
 ## Diagnosis
 
-<!-- multiple myeloma diagnosis, histology.. b:464249995154-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cRqMKK9.jpg)
 
 - gamma spike last spike
@@ -81,15 +75,11 @@ date: 2020-09-07
 
 # MGUS
 
-<!-- MGUS is, symptoms, pathogenesis, prognosis.. b:1454575795031-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gg9rYVy.jpg)
 
 - no symptoms
 
 # Waldenstrom Macroglobulinemia
-
-<!-- waldenstrom macroglobulinemia pathogenesis, symptoms, diagnosis.. b:869843930202-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2kFbfOP.jpg)
 

@@ -7,7 +7,6 @@ date: 2025-07-28
 - related: [[pulmonary embolism and DVT]]
 - tags: #literature #cardiology
 ---
-<!-- PE risk stratifications b:266538621301-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728095544.png)
 

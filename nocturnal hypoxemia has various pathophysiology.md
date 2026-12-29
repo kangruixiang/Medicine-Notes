@@ -7,7 +7,7 @@ date: 2023-08-16
 - related: [[Sleep and Sleep Disordered Breathing]]
 - tags: #permanent
 ---
-- hypoxemia can occur in anyone on the steep curve of oxyhemoglobin dissociation curve[^2]
+- hypoxemia can occur in anyone on the steep curve of oxyhemoglobin dissociation curve[^1]
 - overnight oximetry cannot discriminate between different etiologies of hypoxemia
 - use PSG to determine presence of apneas and capnography to determine presence of hypoventilation
 - patients with OSA/CSA have hypoxemia from apnea ([[using Aa gradient to determine reason for hypoxemia]], [[sleep disordered breathing is characterized by apnea, hyponea, hypoventilation, RERA]])
@@ -15,7 +15,7 @@ date: 2023-08-16
 	- hypoventilation
 		- presence of OSA or CSA
 		- change in O2 sensor from leptin and resultant central hypoventilation
-	- V/Q mismatch and increased deadspace ventilation[^1]
+	- V/Q mismatch and increased deadspace ventilation[^2]
 		- decreased chest wall and abdominal wall compliance causing restriction
 		- increased airway resistance from bronchospasm
 		- decreased muscle strength
@@ -23,5 +23,5 @@ date: 2023-08-16
 - in patients with COPD, there's V/Q mismatch and deadspace from air trapping and emphysema
 - in patients with restrictive lung disease, there's decreased lung compliance. Hypoxia can also happen with NMS and diaphragmatic paralysis
 
-[^1]: https://www-ncbi-nlm-nih-gov.wake.idm.oclc.org/pmc/articles/PMC4444067/
-[^2]: [[Murray and Nadel Ch 122 Sleep Disordered Breathing Treatment]]
+[^1]: [[Murray and Nadel Ch 122 Sleep Disordered Breathing Treatment]]
+[^2]: https://www-ncbi-nlm-nih-gov.wake.idm.oclc.org/pmc/articles/PMC4444067/

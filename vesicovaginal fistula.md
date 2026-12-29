@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Vesicovaginal fistula
 
-<!-- vesicovaginal fistula risks, symptoms, diagnosis.. b:1658565303900-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29721.jpg)
 
 | **Vesicovaginal fistula** |                                                              |

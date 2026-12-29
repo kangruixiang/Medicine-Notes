@@ -8,8 +8,6 @@ date: 2023-12-22
 - tags: #permanent #pulmonology
 ---
 
-<!-- cystic lung diseases differentials b:1506276393430-->
-
 Cystic lung disease can have multiple etiologies. You must first distinguish between cysts and emphysema ([[emphysema vs cyst on CT imaging]])
 
 The common cystic lung diseases to think about in outpatient settings are the "L" diseases:

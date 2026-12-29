@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #biostat
 ---
 
-<!-- what is clinical equipoise? b:1735215253586-->
-
 The stem in this case describes a common preparatory step in the IRB approval of a clinical trial in which patients will be allocated to one of two different treatments (ie, the demonstration of clinical equipoise). ==Clinical equipoise== can exist only if there is ==substantial uncertainty about which of two treatments is better than the other==. It is usual that investigators think that one of the treatments is better, but ==there must be enough uncertainty to justify the exposure of research subjects to the potential research risks of either treatment==. Obviously, investigators can provide only estimates of the potential risks and benefits because if the true risks and benefits of two treatments were known, there would be no need to perform a research study. In fact, it would be unethical to enroll research subjects into a study in which one of the treatment arms was already known to be inferior to the other.
 
 ==One method of establishing equipoise== is to compare the efficacy of two different therapies that are within the range of usual care practice, for example comparing acetaminophen to ibuprofen for fever management. It is helpful that in the present study, both ECMO + apneic lung ventilation and conventional low tidal volume ventilation with high PEEP are commonly being used in your institution. In addition, as evidenced by the survey results at your hospital, the treating physicians have substantial uncertainty about which treatment is better. Among the options offered, this fact is the most compelling evidence of clinical equipoise (choice D is correct).

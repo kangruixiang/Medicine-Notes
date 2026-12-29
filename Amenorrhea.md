@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Amenorrhea
 
-<!-- primary ovarian insufficiency sx, cause management b:1202930199375-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200208090840574.png)
 
 This patient has amenorrhea with low estrogen, elevated FSH, and hypoestrogenic symptoms. This is consistent with **primary ovarian insufficiency** (POI), which is a common complication of cancer treatment with chemotherapy and radiation therapy. In addition, she has low bone density as evidenced by a low (age-adjusted) Z-score on DXA. Patients with POI can rapidly lose bone mass, leading to an increased risk of fragility fractures.
@@ -13,8 +11,6 @@ This patient has amenorrhea with low estrogen, elevated FSH, and hypoestrogenic 
 In the absence of specific risk factors (eg, history of breast cancer), most patients with POI should receive oral or transdermal **estrogen therapy**, which should be combined with a progestin in women with an intact uterus to reduce the risk of endometrial cancer. Estrogen therapy can relieve hypoestrogenic symptoms (eg, hot flashes, vaginal dryness) and minimize bone loss. Estrogen replacement should be continued until the average age of normal menopause, around age 50. Postmenopausal estrogen/progesterone therapy is associated with significant risks (eg, venous thromboembolism, coronary heart disease), but the absolute risks are substantially lower in young patients with POI, and the benefits far outweigh the risks for most patients.
 
 ## Functional amenorrhea
-
-<!-- functional hypothalamic amenorrhea sx, hormone, complications b:753504866047-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200118104129751.png)
 

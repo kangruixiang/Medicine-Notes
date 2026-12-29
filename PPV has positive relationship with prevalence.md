@@ -7,7 +7,6 @@ date: 2024-10-21
 - related: [[Biostats and Study Design]]
 - tags: #literature #pulmonology
 ---
-<!-- PPV and NPV relationship with prevalence b:1716902929534-->
 
 Applying test performance characteristics to a population where the disease prevalence is lower is likely to make the PPV lower and negative predictive value higher.
 

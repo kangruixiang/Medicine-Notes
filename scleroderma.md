@@ -11,8 +11,6 @@ date: 2020-09-07
 
 ## Scleroderma Crisis
 
-<!-- scleroderma crisis symptoms, ddx, treatment b:1434406655517-->
-
 - triggered by steroid use
 - increase BP, renal failure
 - rx: ACE I
@@ -32,8 +30,6 @@ Pheochromocytoma is usually associated with episodes of tachycardia, palpitation
 ACE inhibitors are the agents of choice in the treatment of scleroderma renal crisis since these reverse the angiotensin-induced vasoconstriction. Most patients respond favorably if these drugs are used promptly after the diagnosis, and the goal should be to reduce blood pressure to baseline over 72 hours. The ACE inhibitor of choice in these patients is captopril, given that it has a relatively short time to onset and is the agent with which there is the most clinical experience for scleroderma renal crisis. ACE inhibitors also alleviate renal failure in the majority of patients in the long term, although they may temporarily worsen renal failure in the short term. Since ACE inhibitors result in efferent arteriole vasodilation, there may be a mild drop in GFR and subsequent worsening of creatinine, which is already elevated in this patient as is commonly seen in scleroderma renal crisis. Creatinine should be closely monitored in these patients, but generally any increase in creatinine is mild and does not warrant cessation of the ACE inhibitor. While ACE inhibitors are generally avoided in most patients with acute renal failure, scleroderma renal crisis is an exception to this general rule as long as renal function is closely monitored.
 
 Given that this patient has malignant hypertension with CNS manifestations, a second agent, such as intravenous nitroprusside, is needed to acutely lower the patient's blood pressure. This should be done cautiously as a sudden reduction of blood pressure is not favorable because this can further compromise renal perfusion and result in acute tubular necrosis. Only one dose of nitroprusside is generally necessary to gain control of the patient's blood pressure acutely as the captopril takes effect.
-
-<!-- scleroderma sx b:1542677142266-->
 
 This patient's presentation is most consistent with ==systemic sclerosis==, also known as scleroderma. Many patients with scleroderma develop ==pulmonary fibrosis==, which is likely the cause of this patient's ==shortness of breath==. Pulmonary fibrosis is often associated with dry cough and a ''velcro'' like sound on pulmonary auscultation. Many patients with scleroderma have ==severe gastroesophageal reflux symptoms== due to hypomotility of the esophagus and incompetence of the lower esophageal sphincter. A ==cardiac heave== is sometimes found with heart failure, which can be an additional manifestation of scleroderma. The ==telangiectasias== noted around this patient's lips likely represent skin involvement of scleroderma. It is important to note that some patients may have many of the systemic manifestations of the disease without the characteristic skin sclerosis. Because the telangiectasias are the only skin manifestation, this patient may have the limited cutaneous subcategory of scleroderma. Anti-centromere antibody is the autoantibody seen most commonly with this disorder.
 

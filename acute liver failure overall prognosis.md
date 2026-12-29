@@ -8,8 +8,6 @@ date: 2025-07-31
 - tags: #literature #icu #GI
 ---
 
-<!-- acute liver failure prognosis and scoring system b:1378260373541-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092938.png)
 
 - left side: more likely to spontaneously recover

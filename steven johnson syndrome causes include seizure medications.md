@@ -7,7 +7,6 @@ date: 2025-10-05
 - related: [[steven johnson syndrome]]
 - tags: #literature #dermatology #icu
 ---
-<!-- SJS causes b:257344835665-->
 
 Essentially all cases of TEN are temporally correlated with medications (Table 27), whereas about 25% of SJS cases are caused by infection or vaccination.
 

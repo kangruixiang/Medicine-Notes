@@ -8,8 +8,6 @@ date: 2024-10-10
 - tags: #literature #pulmonology
 ---
 
-<!-- c:1495003174685 -->
-
 - cancer: ==1.mesothelioma==
 - gene mutation: ==2.BAP1==
 

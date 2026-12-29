@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # OB Uworld
 
-<!-- ignore.. b:801541514314-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29819.jpg)
 
 A Pap test is a screening examination for precancerous lesions of the uterine cervix. **High-grade squamous intraepithelial lesions (HSILs)** on Pap testing are concerning for underlying severe neoplasia (eg, CIN2, CIN3) or invasive cervical cancer, and all patients require evaluation with **immediate colposcopy**. Repeat Pap testing is not appropriate.
@@ -13,8 +11,6 @@ A Pap test is a screening examination for precancerous lesions of the uterine ce
 Colposcopy evaluates the cervix and vagina under magnification after application of acetic acid to contrast and identify abnormal (eg, **aceto-white changes**) from normal cells; abnormal vessels (a sign of high-grade lesions) also become more visible. Cervical neoplasia typically occurs at the **transformation zone** or **squamocolumnar junction**. If these areas are not visualized during colposcopy (eg, an "inadequate" colposcopy), an endocervical curettage is performed to evaluate the endocervical canal. Endocervical curettage is an invasive procedure and is deferred during pregnancy due to risk of miscarriage and preterm delivery. Cervical biopsy is performed even in pregnancy if a lesion has high-grade features (eg, abnormal vessels).
 
 # Kleihauer-Betke
-
-<!-- Kleihauer-Betke test uses.. b:1492972861875-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17401.jpg)
 
@@ -24,8 +20,6 @@ A standard dose of 300 µg at 28 weeks gestation can usually prevent alloimmuniz
 
 # Neonatal Thyrotoxicosis
 
-<!-- neonatal thyrotoxicosis symptoms.. b:1026740285028-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L21453.jpg)
 
 This neonate's presentation (maternal history of **Graves' disease**, low birth weight, **tachycardia, warm skin, irritability**) is characteristic of neonatal **thyrotoxicosis** (neonatal Graves' disease). Thyrotoxicosis results from transplacental passage of **anti-TSH receptor antibodies** during the third trimester. Elevated anti-TSH receptor antibody levels can occur despite maternal treatment for Graves' disease and euthyroidism or hypothyroidism during pregnancy. Neonates born to women with anti-TSH receptor antibodies >5 times the upper limit of normal are at greatest risk.
@@ -33,8 +27,6 @@ This neonate's presentation (maternal history of **Graves' disease**, low birth 
 Most infants with thyrotoxicosis are born to mothers known to have Graves' disease. The most severe cases of thyrotoxicosis result in symptomatic fetuses (fetal tachycardia, hydrops, growth restriction.) Symptomatic patients require short-term treatment with **methimazole** plus a **β blocker** as neonatal hyperthyroidism has adverse effects on the developing nervous system (eg, growth retardation, developmental/behavioral problems). The condition generally **self-resolves** over the first few weeks to months of life as maternal antibody disappears from the infant's circulation.
 
 # Placenta Previa
-
-<!-- placenta previa symptoms, diagnosis, treatment, deliver when.. b:1565494389938-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23978.jpg)
 
@@ -57,8 +49,6 @@ Although this patient has stable vital signs and a normal fetal heart rate traci
 
 # Mg toxicity
 
-<!-- Mg toxicity risk, treatment.. b:872016600775-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29052.jpg)
 
 **Magnesium sulfate** is the treatment of choice for the **prevention of eclamptic seizures**. It is also administered to patients for whom preterm delivery is imminent as it **decreases the risk for cerebral palsy** in premature infants. Common adverse effects of magnesium sulfate include headache, nausea, fatigue, and diaphoresis. Signs of magnesium toxicity include **loss of deep tendon reflexes, somnolence, and respiratory depression**.
@@ -68,8 +58,6 @@ Because magnesium is solely **excreted by the kidneys**, a common risk factor fo
 Concomitant use of calcium channel blockers (eg, nifedipine) and magnesium can potentiate hypotension.  This patient is hypertensive.
 
 # AFP
-
-<!-- ignore.. b:243616084753-->
 
 | **Maternal serum alpha-fetoprotein screening**               |                                    |
 | ------------------------------------------------------------ | ---------------------------------- |
@@ -83,8 +71,6 @@ An elevated MSAFP warrants careful **ultrasound** evaluation of the fetal anatom
 
 # Endometriosis
 
-<!-- endometriosis symptoms, management.. b:1488612463238-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16433.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16637.jpg)
@@ -97,15 +83,11 @@ Treatment with **nonsteroidal anti-inflammatory drugs** and/or **oral contracept
 
 # Cervical Mucous
 
-<!-- ignore.. b:619425285286-->
-
 **Cervical mucus** secretion close to ovulation (late follicular phase) increases in quantity and can be perceived by patients as vaginal discharge.  This mucus is clear, elastic, thin in consistency, and described similar in appearance to an uncooked egg white.  It is thought to facilitate sperm transport into the uterus for conception.  After ovulation occurs, the mucus becomes thick and less hospitable to sperm.
 
 A cervical mucus plug serves as barrier to ascending infection during pregnancy.  This brown, red, or yellowish thick mucus is typically shed before or during labor.
 
 # HELLP
-
-<!-- HELLP syndrome pulmonary edema pathophys.. b:628633171999-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17456.jpg)
 
@@ -116,8 +98,6 @@ This patient's sudden-onset dyspnea, hypoxia, and crackles are most likely due t
 Management includes supplemental oxygen, fluid restriction, and diuresis in severe cases. Fluid restriction and diuresis must be used with caution as plasma volume is effectively decreased through third-spacing and placental perfusion can be compromised.
 
 # Second Stage of Labor
-
-<!-- arrested second stage of labor definition, causes, treatment.. b:1124085797972-->
 
 | **Second stage arrest of labor** |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |
@@ -138,8 +118,6 @@ An **arrested second stage** occurs when there is **no fetal descent** after pus
 
 # Breech
 
-<!-- CI to external cephalic version.. b:270991065271-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16562.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16897.jpg)
@@ -154,21 +132,15 @@ Cesarean delivery is indicated for breech presentations when vaginal delivery is
 
 # Internal Podalic Version
 
-<!-- internal podalic version is for.. b:39178997979-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28013.jpg)
 
 Internal podalic version is performed in twin delivery to convert the second twin from a transverse/oblique presentation to a breech presentation for subsequent delivery.
 
 # Vesicovaginal Fistula
 
-<!-- ignore.. b:997956270678-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29721.jpg)
 
 # Lichen Sclerosis
-
-<!-- lichen sclerosis symptoms, diagnosis vs atrophic vaginitis.. b:1526884751297-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16392.jpg)
 
@@ -180,15 +152,11 @@ Physical examination reveals porcelain-white polygonal patches with atrophy (eg,
 
 # Intraductal Papilloma
 
-<!-- intraductal papilloma imaging shows.. b:744237817554-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28466.jpg)
 
 Imaging with breast mammography and ultrasound would reveal normal breast tissue or a **single dilated breast duct**.  Confirmation of the diagnosis is with biopsy or duct excision and subsequent pathologic evaluation.
 
 # Prenatal Test
-
-<!-- prenatal testings, timing.. b:837679595280-->
 
 | **Prenatal testing**                                         |                    |                                                              |                                                              |
 | ------------------------------------------------------------ | ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -209,8 +177,6 @@ If the patient declines invasive testing, an anatomy ultrasound and cell-free fe
 
 # Sexual Disorder Differentiation
 
-<!-- disorders of sexual development breast, reproductive organs, hair, karyotype.. b:707216693190-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19795.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19580.jpg)
@@ -219,19 +185,13 @@ If the patient declines invasive testing, an anatomy ultrasound and cell-free fe
 
 # Gonococcal Pharyngitis
 
-<!-- gonococcal pharyngitis symptoms.. b:734876623101-->
-
 Pharyngitis with fever and lower abdominal pain in a young, sexually active patient is suggestive of **gonococcal pharyngitis** with **pelvic inflammatory disease (PID)**. _Neisseria gonorrhoeae_ is a common sexually transmitted infection that can cause cervicitis (eg, mucopurulent discharge, irregular bleeding) and lead to PID (eg, fever, lower abdominal pain).  Gonococcal pharyngitis occurs due to inoculation of the pharynx during orogenital contact.  Although pharyngeal involvement is typically asymptomatic, it may present with pharyngeal edema and nontender cervical lymphadenopathy, as seen in this patient.  Diagnosis is confirmed by nucleic acid amplification testing for gonorrhea.
 
 # Postpartum vaccine
 
-<!-- postpartum vaccines.. b:466871598102-->
-
 To decrease the risk of CRS, all women are tested for **rubella immunity** at the **initial prenatal visit** by **measuring antirubella IgG antibody** concentration.  The **MMR vaccine**, a live-attenuated vaccine, is contraindicated during pregnancy due to a theoretical risk of CRS; however, it is safe for breastfeeding mothers.  All rubella-nonimmune patients should be vaccinated during the **immediate postpartum period**.
 
 # Vaccines during Pregnancy
-
-<!-- vaccines during pregnancy.. b:1342981182037-->
 
 | **Vaccines during pregnancy**        |                                                              |
 | ------------------------------------ | ------------------------------------------------------------ |
@@ -241,13 +201,9 @@ To decrease the risk of CRS, all women are tested for **rubella immunity** at 
 
 # Electrophoresis
 
-<!-- ignore.. b:426787658697-->
-
 Screening for hemoglobinopathies via hemoglobin electrophoresis during pregnancy is indicated for patients with anemia (hemoglobin <11 g/dL in pregnancy) and a mean corpuscular volume <80 fL.
 
 # CIN 3
-
-<!-- ignore.. b:544350626470-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L31395.png)
 
@@ -273,8 +229,6 @@ Cervical conization carries additional risks, including **cervical incompetence*
 
 # Septic Thrombophlebitis
 
-<!-- septic thrombophlebitis risks, pathophys, symptoms, diagnosis, treatment.. b:1053957563382-->
-
 | **Septic pelvic thrombophlebitis** |                                                              |
 | ---------------------------------- | ------------------------------------------------------------ |
 | **Risk factors**                   | Cesarean delivery<br/>Pelvic surgery<br/>Endometritis<br/>Pelvic inflammatory disease<br/>Pregnancy<br/>Malignancy |
@@ -291,8 +245,6 @@ This patient's presentation is consistent with **septic pelvic thrombophlebitis*
 Because the most common etiology for puerperal fever is endometritis, patients are initially treated empirically with antibiotics. **Persistent fever** unresponsive to broad-spectrum antibiotic therapy and a negative infectious evaluation (eg, blood and urine cultures, urinalysis) suggest SPT, which is a **diagnosis of exclusion**. Risk factors include cesarean delivery and chorioamnionitis/endometritis. Treatment is with **anticoagulation** and **broad-spectrum antibiotics**.
 
 # Postpartum Hemorrhage
-
-<!-- ignore.. b:1147815536115-->
 
 **Postpartum hemorrhage** (PPH) is an **obstetrical emergency** and a major cause of maternal mortality. Hemostasis after placental delivery is achieved by clotting and by compression of the placental site blood vessels by myometrial contraction. Disruption of either of these processes can lead to PPH.
 
@@ -313,8 +265,6 @@ If oxytocin and bimanual massage fail, the next step is to administer other uter
 
 # Epithelial Ovarian Carcinoma
 
-<!-- epithelial ovarian carcinoma symptoms.. b:1508424737028-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29294.jpg)
 
 **Epithelial ovarian carcinoma** refers to a malignancy involving the **ovary**, **fallopian tube**, and **peritoneum**. Histologically, abnormalities can begin at any of these sites and present with the hallmark large ovarian mass and widespread pelvic and abdominal metastasis regardless of primary origin.
@@ -322,8 +272,6 @@ If oxytocin and bimanual massage fail, the next step is to administer other uter
 **Ultrasound** is the first-line imaging modality to investigate pelvic pain and/or an adnexal mass. This patient's findings of a large ovarian mass with **thick septations**, **solid** components, and peritoneal free fluid (**ascites**) are concerning for malignancy rather than a benign or infectious etiology. The presence of peritoneal fluid in a postmenopausal woman is pathologic and is the origin of the typical symptoms of **bloating**, **pain**, early satiety/anorexia, and abdominal distension seen in ovarian cancer.
 
 # Secondary Amenorrhea
-
-<!-- secondary amenorrhea evaluations.. b:474414737856-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22734.jpg)
 
@@ -337,8 +285,6 @@ Patients with a history of uterine procedures or infection may have scarring of 
 
 # Benign breast
 
-<!-- ignore.. b:1485223598327-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28425.jpg)
 
 Palpable breast masses are common in adolescents and women age <30, especially immediately prior to menses due to **estrogen stimulation**. The ideal time to examine the breast is 5-10 days after menses (eg, follicular phase) when hormonal stimulation is minimal. Some masses may be re-evaluated in the next menstrual cycle if not well palpated in the luteal phase.
@@ -347,8 +293,6 @@ Palpable breast masses are common in adolescents and women age <30, especially i
 
 Despite this patient being premenstrual, her breast lesion is easily palpated. As fibroadenoma is most common before age 30 and cyst incidence peaks after age 30, **fibroadenoma** is the most likely diagnosis based on this patient's age.
 
-<!-- palpable breast mass management.. b:361054923526-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L1422.png)
 
 A **palpable breast mass** may be evaluated using the "triple diagnostic" (clinical breast examination, imaging studies, biopsy) approach, based on the patient's age and risk factors for breast cancer. This patient's young age and palpable mass with benign features are most suggestive of fibroadenoma. Reassurance may be appropriate for an adolescent with benign findings that include a decrease in the size of a mass after a menstrual period. However, further evaluation is needed to confirm a diagnosis of a new breast mass in an adult as the incidence of cancer increases with age.
@@ -356,8 +300,6 @@ A **palpable breast mass** may be evaluated using the "triple diagnostic" (clini
 Although imaging tests (eg, ultrasound and/or mammogram) are appropriate next steps in management, only a **biopsy** will confirm the diagnosis. A needle aspiration is performed for small cystic or solid lesions, while core biopsy is preferred for larger solid masses.
 
 # Intrauterine Fetal Demise
-
-<!-- intrauterine fetal demise management, evaluation.. b:984726914438-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29918.png)
 
@@ -373,8 +315,6 @@ Although determination of IUFD etiology can assist with anticipatory guidance in
 
 # Placenta Accreta
 
-<!-- ignore.. b:370811674019-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L25392.jpg)
 
 **Placenta accreta** occurs when uterine **villi attach directly to the myometrium** instead of the decidua. Risk factors for placenta accreta include a prior cesarean delivery, a history of dilation and curettage, and maternal age >35. Placenta accreta is typically diagnosed by antenatal ultrasound findings that include irregularity or absence of the placental-myometrial interface and **intraplacental villous lakes**. Antenatally diagnosed placenta accreta is delivered by planned **cesarean hysterectomy**.
@@ -383,15 +323,11 @@ Undiagnosed placenta accreta presents as difficulty with placental delivery. The
 
 # Vasa Previa
 
-<!-- vasa previa is, symptoms.. b:926146709324-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15009.jpg)
 
 Vasa previa occurs when fetal vessels traverse the amniotic membranes over the internal cervical os.  It presents with painless antepartum bleeding and fetal heart rate abnormalities just after the rupture of membranes. Should these vessels break during membrane rupture, fetal exsanguination can occur in minutes.  Vasa previa presents with painless vaginal bleeding on membrane rupture in addition to fetal bradycardia or a sinusoidal heart rate tracing.
 
 # Lactation Suppression
-
-<!-- lactation suppression.. b:781128976602-->
 
 Lactation suppression is accomplished by wearing a comfortable, supportive bra, avoidance of nipple stimulation and manipulation, application of ice packs to the breasts, and **nonsteroidal anti-inflammatory drugs** to reduce inflammation and pain. Breast binding is not recommended for lactation suppression due to the risk of mastitis, plugged ducts, and increased pain. In addition, a tight bra or binder may lead to inadvertent nipple stimulation.
 
@@ -399,23 +335,17 @@ Engorgement itself creates a chain of events that lead to cessation of the lacta
 
 # Herpes
 
-<!-- herpes delivery, prevention.. b:293008029012-->
-
 **Cesarean delivery** is recommended to all women who are in labor with **active** genital HSV lesions or prodromal symptoms (eg, burning, pain).
 
 Pregnant women with a history of genital HSV infection should receive **prophylactic acyclovir or valacyclovir** beginning at 36 weeks of pregnancy.  This reduces the risk of an outbreak around the time of delivery and therefore reduces the risk for needing a cesarean delivery.  However, neither therapy at the time of delivery nor prophylactic antiviral therapy has been shown to decrease the risk for neonatal HSV infection.
 
 # Preterm Labor Prevention
 
-<!-- preterm labor prevention.. b:1558635312706-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29723.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18691.jpg)
 
 # Uterine Inversion
-
-<!-- ignore.. b:587206879830-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29103.jpg)
 
@@ -438,8 +368,6 @@ Management:
 
 # CA 125
 
-<!-- CA 125 uses.. b:995145053545-->
-
 **Cancer antigen 125 (CA-125)** is a biomarker for **epithelial ovarian cancer**. Elevations are also caused by common gynecologic conditions (eg, leiomyomata, endometriosis) that are more likely present in premenopausal patients; therefore, the specificity of CA-125 levels is much greater in **postmenopausal** women.
 
 CA-125 levels are measured in conjunction with **pelvic ultrasonography** findings to categorize an ovarian mass as likely malignant or benign. This postmenopausal patient has no medical conditions that may cause a false elevation of CA-125, so measurement is the best next step to investigate the risk of malignancy for this ovarian cyst. CA-125 levels can also be used to monitor for recurrence of a proven malignancy after treatment.
@@ -448,15 +376,11 @@ In a **postmenopausal patient, an elevated CA-125 level in the context of any ad
 
 # Theca Lutein Cyst
 
-<!-- theca lutein cysts US.. b:1407875008618-->
-
 Theca lutein cysts typically form due to ovarian stimulation by high β-hCG levels (eg, molar pregnancy) and resolve after these levels decline.  On ultrasound, they appear as multiseptated bilateral cystic masses and do not have calcifications or hyperechoic nodules.  These cysts do not present outside of pregnancy.
 
 Dermoid cysts in particular have a higher likelihood of torsion than other types of ovarian masses.  A mass on the ovary puts weight on the adnexa and makes it vulnerable to twisting around its supporting structures (infundibulopelvic ligament or utero-ovarian ligament), which contain the ovarian blood supply.
 
 # OCP SE
-
-<!-- OCP SE, cancer.. b:1031654696445-->
 
 - Breakthrough bleeding
 - Breast tenderness, nausea, bloating
@@ -473,13 +397,9 @@ Early side effects of OCPs include nausea, bloating, and breast tenderness, whic
 
 # Deceleration
 
-<!-- variable, early, late accelerations.. b:705343741343-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16396.jpg)
 
 # Epidural SE
-
-<!-- epidural block SE.. b:1354319978699-->
 
 Hypotension occurs when the sympathetic nerve fibers responsible for vascular tone are blocked, resulting in vasodilation (venous pooling), decreased venous return to the right side of the heart, and decreased cardiac output.  Persistent, untreated hypotension can result in decreased placental perfusion and can lead to fetal acidosis.  It can be prevented by aggressive intravenous fluid volume expansion prior to epidural placement.  Treatment includes left uterine displacement (positioning patient on the left side) to improve venous return, additional intravenous fluid bolus, or vasopressor administration.
 
@@ -488,8 +408,6 @@ Depression of cervical spinal cord and brainstem activity occurs when local anes
 Leakage of cerebral spinal fluid may occur if the dura is inadvertently punctured during epidural placement.  This results in leakage of spinal fluid and is known as a "wet tap."  Patients may experience **postural headaches** that are worse with sitting up and improved with lying down after delivery.  Hypotension is not characteristic.
 
 # Fetal Growth Restriction
-
-<!-- fetal growth restriction infant appearance.. b:1272688586607-->
 
 | **Definition**             | Weight <10th percentile for gestational age                  |
 | -------------------------- | ------------------------------------------------------------ |
@@ -504,8 +422,6 @@ Although the underlying cause of FGR can be of fetal, maternal, or placental ori
 
 # Intrahepatic Cholestatsis
 
-<!-- intrahepatic cholestasis, HELLP, acute fatty liver of pregnancy symptoms, labs.. b:1370439723803-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17464.jpg)
 
 This patient's presentation is most consistent with **intrahepatic cholestasis of pregnancy** (ICP). ICP is a functional disorder of bile formation that develops in the second and third trimesters. The etiology is unclear, but it is thought that hormonal (eg, higher levels of estrogen or progesterone later in pregnancy), genetic, and environmental factors influence its development.
@@ -515,8 +431,6 @@ Clinical manifestations of ICP include intense, often **intolerable, generalized
 Treatment is based on symptom relief, and pruritus resolves in the weeks following delivery. Ursodeoxycholic acid is commonly prescribed to increase bile flow and relieve itching. Maternal prognosis is generally good. However, early delivery is recommended once fetal maturity is achieved to avoid fetal complications (eg, intrauterine demise, neonatal respiratory distress syndrome).
 
 # Fetal Surveillance
-
-<!-- fetal surveillance tests, done when, normal, abnormal.. b:404525649238-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18832.jpg)
 
@@ -534,8 +448,6 @@ A **nonreactive NST** requires further evaluation with a **biophysical profile**
 
 # Shoulder Dystocia
 
-<!-- shoulder dystocia complications, symptoms.. b:243197654311-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13921.jpg)
 
 This infant has Klumpke palsy due to **shoulder dystocia**. Risk factors include infant large for gestational age (birth weight >4 kg), maternal diabetes, and maternal obesity. Excessive traction of the 8th cervical (C8) and 1st thoracic (T1) nerves during delivery can result in the rare complication of left **hand paralysis**. Sometimes, there is associated damage to the sympathetic fibers that run along **C8 and T1** that manifests as ipsilateral **miosis** and **ptosis** (Horner syndrome).
@@ -550,8 +462,6 @@ The differential diagnosis of abnormal arm movement includes such other potentia
 
 # HIV management
 
-<!-- HIV management.. b:524493540088-->
-
 - start ART asap, avoid any artificial ROM and vaginal operative delivery
 - viral load < 1000, ART + vaginal
 - viral load > 1000, ART + zidovudine + c section
@@ -559,21 +469,15 @@ The differential diagnosis of abnormal arm movement includes such other potentia
 
 # Stop Pap
 
-<!-- stop pap when.. b:616584481974-->
-
 | **When to stop Pap testing**                                 |
 | ------------------------------------------------------------ |
 | Age 65 or hysterectomy<br/>PLUS<br/>No history of cervical intraepithelial neoplasia 2 or higher <br/>AND<br/>3 consecutive negative Pap tests <br/>OR<br/>2 consecutive negative co-testing results |
 
 # Mole
 
-<!-- hydatidiform mole management.. b:1222078057968-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L31167.jpg)
 
 # Pubic Symphysis Diastasis
-
-<!-- pubic symphysis diastasis is, symptoms, management.. b:659150003935-->
 
 | **Pubic symphysis diastasis** |                                                              |
 | ----------------------------- | ------------------------------------------------------------ |
@@ -585,15 +489,11 @@ During pregnancy, increased levels of progesterone and relaxin increase pelvic m
 
 # Femoral Nerve Damage
 
-<!-- femoral nerve damage during delivery symptoms.. b:213357204472-->
-
 Femoral nerve damage can occur during delivery as a result of hyperflexion of the thigh (eg, McRoberts maneuver).  It presents with numbness over the anterior and medial thigh, inability to extend the leg or flex the thigh, and diminished patellar reflexes, none of which are seen in this patient.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17635.jpg)
 
 # Septic Abortion
-
-<!-- septic abortion is, cause, symptoms, management.. b:579817684394-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30917.png)
 
@@ -603,23 +503,17 @@ Although the infection usually remains confined to the placental tissue of the r
 
 # Bartholin gland
 
-<!-- bartholin gland is, symptoms.. b:543896803137-->
-
 Bartholin glands are located bilaterally at the posterior introitus and drain through ducts into the vestibule at the 4 and 8 o'clock positions. These pea-sized glands provide lubrication to the vestibule and are not palpable unless **ductal blockage** occurs, resulting in fluid buildup and cyst formation.
 
 This patient has a **Bartholin gland cyst**, which is common in women age <30. Physical examination shows a mobile, soft, **nontender**, well-circumscribed **mass behind the labium majus**, with vaginal extension. Small cysts may be diagnosed incidentally on routine examination, or a partner may discover it during sexual activity. Larger cysts may cause discomfort during sexual activity, walking, sitting, or exercise. Symptomatic cysts require incision and drainage, followed by Word catheter placement.
 
 # Late term
 
-<!-- late term oligo or poly.. b:1369909724056-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19865.jpg)
 
 Pregnancies at 41 weeks or beyond are defined as **late-term** (41 weeks to 41 weeks and 6 days gestation) or **postterm** (>42 weeks gestation) from the last menstrual period. Risk factors include nulliparity, history of prior postterm pregnancy, maternal obesity, and fetal anomalies (eg, anencephaly). An induction of labor can be considered for late-term pregnancy and is recommended for postterm pregnancies to prevent complications (Table). Antepartum fetal testing may be started at 41 weeks gestation to assess fetal well-being. **Oligohydramnios** (single deepest vertical pocket of amniotic fluid <2 cm or an amniotic fluid index of <5 cm on transabdominal ultrasound) is a common complication of prolonged pregnancies. An aging placenta may have decreased fetal perfusion, resulting in decreased renal perfusion and decreased urinary output from the fetus. The diagnosis of oligohydramnios is an indication for delivery even if antepartum fetal testing is normal.
 
 # Renal
-
-<!-- pregnancy renal changes.. b:1717825404934-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29405.png)
 
@@ -628,8 +522,6 @@ In a normal pregnancy, both the **glomerular filtration rate (GFR)** and **renal
 Due to the increase in renal function during pregnancy, patients on medications that are renally excreted (eg, gabapentin) require close monitoring and dose adjustments as necessary. In addition, a serum creatinine of 1.2 mg/dL may be the upper limit of normal in a nonpregnant woman but is considered renal insufficiency in a pregnant woman.
 
 # Preterm Labor
-
-<!-- preterm labor management at different weeks.. b:875655058232-->
 
 | **Preterm labor**           |                                                              |
 | --------------------------- | ------------------------------------------------------------ |
@@ -648,8 +540,6 @@ Although magnesium sulfate is a weak tocolytic, it is not typically administered
 
 # Routine Prenatal
 
-<!-- initial prenatal visit tests.. b:660224332898-->
-
 | **Routine prenatal**       |                                                              |
 | -------------------------- | ------------------------------------------------------------ |
 | **Initial prenatal visit** | Rh(D) type, antibody screen, Hemoglobin/hematocrit, MCV, HIV, VDRL/RPR, HBsAg, Rubella & varicella immunity, Pap test (if screening indicated), Chlamydia PCR, Urine culture, Dipstick for urine protein |
@@ -658,15 +548,11 @@ Although magnesium sulfate is a weak tocolytic, it is not typically administered
 
 # Emergency contraception
 
-<!-- emergency contraception types, most effective.. b:898852299595-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17432.jpg)
 
 "Emergency" (or postcoital) contraception refers to medications or devices used after intercourse to prevent pregnancy by **delaying ovulation** or **impairing implantation**.  They are not effective after implantation (when pregnancy has started).  The **copper intrauterine device** (IUD), a precoital contraceptive, is the **most effective emergency contraceptive**.  It may be inserted up to 5 days following unprotected intercourse.  Age and parity are not contraindications; therefore, it may be used in nulligravid adolescents.  However, acute cervicitis and pelvic inflammatory disease are contraindications. 
 
 # Postpartum
-
-<!-- postpartum normal symptoms.. b:575759104492-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29461.png)
 
@@ -676,25 +562,17 @@ As this patient's examination is normal, only routine postpartum care is indicat
 
 # Postpartum fever
 
-<!-- postpartum fever.. b:1204170530994-->
-
 Postpartum fever is defined as a temperature >38 C (100.4 F) after the first 24 hours post delivery.  This patient has a temperature of 37.9 C (100.2 F) and no signs of endometritis (eg, uterine tenderness, foul-smelling lochia) or other infection.  Consequently, antibiotics are not indicated.
 
 # Preeclampsia
-
-<!-- preeclampsia fetal complication.. b:438364800517-->
 
 Uteroplacental insufficiency can lead to **fetal growth restriction/low birth weight** (ie, small for gestational age infant) even if the neonate is delivered at term.  Maternal complications from preeclampsia include abruptio placentae, disseminated intravascular coagulation, and eclampsia.
 
 # Atypical Glandular Cells
 
-<!-- atypical glandular cells are, management.. b:768148881730-->
-
 **Atypical glandular cells (AGC)** on Pap testing may be due to either **cervical** or **endometrial adenocarcinoma**.  AGC in women age >35 or women age <35 with risk factors (eg, obesity, anovulation) requires evaluation for endometrial cancer in addition to cervical pathology.  Therefore, AGC on Pap testing is investigated with colposcopy, endocervical curettage, and **endometrial biopsy** to evaluate the ectocervix, endocervix, and endometrium.  As a result, a return to routine Pap screening is not indicated.
 
 # Genito pelvic pain
-
-<!-- genito pelvic pain syndrome risks, symptoms, treatment.. b:812513482821-->
 
 | **Genito-pelvic pain/penetration disorder** |                                                              |
 | ------------------------------------------- | ------------------------------------------------------------ |
@@ -706,8 +584,6 @@ This patient has **genito-pelvic pain/penetration disorder**, previously known a
 
 # Preeclampsia severe features
 
-<!-- severe features for preeclampsia.. b:384807229335-->
-
 - SBP >160 mm Hg or DBP >110 mm Hg (2 times >4 hours apart)
 - Thrombocytopenia
 - ↑ Creatinine
@@ -716,8 +592,6 @@ This patient has **genito-pelvic pain/penetration disorder**, previously known a
 - Visual or cerebral symptoms
 
 # ABO incompatibility
-
-<!-- ABO incompatibility cause, symptoms, management.. b:504666077211-->
 
 | **ABO hemolytic disease** |                                                              |
 | ------------------------- | ------------------------------------------------------------ |
@@ -728,8 +602,6 @@ This patient has **genito-pelvic pain/penetration disorder**, previously known a
 This patient with blood group O, whose husband is blood group AB, will bear a child with either blood group A or B. In these situations of **ABO incompatibility**, signs of hemolytic disease are typically **mild** and apparent only in approximately one-third of infants. Affected infants are usually **asymptomatic** or **mildly anemic** at birth; within the first 24 hours of life they may develop **jaundice** (eg, hyperbilirubinemia), which typically responds to **phototherapy**.
 
 # Active Labor
-
-<!-- active phase of labor protraction vs arrest, treatment.. b:1347365400414-->
 
 | **Disorders of the active phase of labor** |                                                              |                   |
 | ------------------------------------------ | ------------------------------------------------------------ | ----------------- |
@@ -745,13 +617,9 @@ With an intrauterine pressure catheter in place, the peak contraction pressure m
 
 # Amnioinfusion
 
-<!-- amnioinfusion used for.. b:416523485476-->
-
 Amnioinfusion involves the instillation of fluid into the uterine cavity to treat variable decelerations.  This patient's fetal heart rate tracing has no variable decelerations.
 
 # Amnionic fluid embolism
-
-<!-- amnionic fluid embolism risks, symptoms, treatment.. b:1521308763584-->
 
 | **Amniotic fluid embolism** |                                                              |
 | --------------------------- | ------------------------------------------------------------ |
@@ -767,21 +635,15 @@ Early recognition with respiratory and hemodynamic support can reduce maternal a
 
 # Pseudocyesis
 
-<!-- pseudocyesis is, symptoms, treatment.. b:1397201561308-->
-
 This patient presents with amenorrhea, breast fullness, morning sickness, and abdominal distension - **symptoms of early pregnancy** - and **believes she is pregnant**. However, her office examination (thin endometrial stripe, negative urine pregnancy test) **excludes pregnancy**. This presentation is consistent with **pseudocyesis**; risk factors include a history of infertility and prior pregnancy loss.
 
 Pseudocyesis likely occurs when the **somatization of stress** affects the hypothalamic-pituitary-ovarian axis and causes early pregnancy symptoms, or when bodily changes (eg, weight gain, amenorrhea) are misinterpreted. The end result is a nonpsychotic patient who believes she is pregnant. This belief is often strong enough that the patient misinterprets negative home pregnancy tests as being positive. Because pseudocyesis is a form of somatization, management requires psychiatric evaluation and treatment.
 
 # Fetal Anemia
 
-<!-- ignore.. b:852407695457-->
-
 Fetal anemia typically presents with a sinusoidal fetal heart tracing, a smooth, undulating waveform with no variability.  This patient's tracing has moderate variability.
 
 # Chorioamnionitis
-
-<!-- chorioamnionitis risks, criteria.. b:959552250235-->
 
 | **Intra-amniotic infection (chorioamnionitis)** |                                                              |
 | ----------------------------------------------- | ------------------------------------------------------------ |
@@ -796,8 +658,6 @@ Management: abx and induced labor
 
 # Tamoxifen
 
-<!-- tamoxfen risks.. b:750002236423-->
-
 - increased endometrial cancer and polyps
 - decreased risk of ovarian cancer
 - no change on fibroids
@@ -805,8 +665,6 @@ Management: abx and induced labor
 - hot flash most common SE
 
 # HPL
-
-<!-- gestational diabetes patho.. b:1670070225878-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/l9567.jpg)
 
@@ -816,41 +674,29 @@ Gestational diabetes mellitus (GDM) occurs when peripheral insulin resistance ex
 
 # Fibroids vs Endometriosis
 
-<!-- fibroids vs endometriosis.. b:132826066662-->
-
 Fibroids are abnormal proliferations of the uterine myometrium that can cause urinary and bowel symptoms by putting pressure on these structures.  Examination shows an **irregularly enlarged uteru**s, not nodularity in the posterior cul-de-sac.
 
 The classic triad of endometriosis includes dysmenorrhea, dyspareunia, and infertility.  The pain in endometriosis occurs 1-2 weeks prior to menses and peaks just before menstruation.  Endometriosis is unlikely in this patient with pain during menses and no dyspareunia.
 
 # Ectopic
 
-<!-- ectopic pregnancy management.. b:501708880018-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16263.jpg)
 
 # Pregnancy Physiology
-
-<!-- pregnancy acid/base status.. b:1407071549920-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16192.jpg)
 
 # Lupus vs Preeclampsia
 
-<!-- lupus vs preeclampsia.. b:1702322212753-->
-
 However, lupus nephritis presents with the associated signs and symptoms of SLE (eg, joint pain, malar rash) and the presence of red blood cell casts on urinalysis.  Lupus nephritis can be further distinguished from preeclampsia by decreased complement levels and increasing antinuclear antibody titers.
 
 # Uterine Rupture
-
-<!-- uterine rupture presentation.. b:755831485320-->
 
 Uterine rupture typically occurs in patients with prior uterine surgery. This patient has a uterine rupture at the scar of her **prior cesarean delivery**. Uterine rupture often presents with focal, **intense abdominal pain** prior to rupture that is relieved by the rupture but resumes shortly after in a diffuse distribution. Hyperventilation, agitation, and tachycardia are signs of imminent rupture, and bleeding may be vaginal and/or intra-abdominal. As in this patient, the presenting fetal part may retract (**loss of fetal station**), which is pathognomonic of rupture. Fetal limbs may be palpable on abdominal examination and fetal heart tracings are usually abnormal (eg, fetal tachycardia, recurrent decelerations).
 
 To prevent maternal and/or fetal exsanguination, suspected uterine rupture necessitates emergency laparotomy to confirm diagnosis and expedite delivery.
 
 # Adenomyosis
-
-<!-- adenomyosis vs fibroids vs endometriosis vs pelvic congestion.. b:796570710479-->
 
 - Adenomyosis: heavy menstrual bleeding, painful menses (dysmonorrhea)
 - Fibroids: heavy bleeding, nonpainful menses
@@ -860,33 +706,23 @@ To prevent maternal and/or fetal exsanguination, suspected uterine rupture neces
 
 # Primary Dysmenorrhea
 
-<!-- primary dysmenorrhea treatment.. b:935657169562-->
-
 In women with a **normal examination**, the presence of painful menses in the absence of dyspareunia or gastrointestinal symptoms is most consistent with primary dysmenorrhea. This patient did not experience pain with oral hormonal contraception and the onset coincides with discontinuing contraception.
 
 Despite the lack of apparent physical findings, primary dysmenorrhea can be debilitating. The treatment objective is pain relief to minimize disruption in the patient's life. First-line treatment consists of **nonsteroidal anti-inflammatory medication** and/or **hormonal contraception**. Most women respond well to these oral medications within 3 months.
 
 # Anovulation
 
-<!-- anovuation secondary to obesity hormone levels, pathophys.. b:73787367343-->
-
 The most likely diagnosis for this patient is anovulation secondary to morbid obesity.  In anovulation, the FSH and LH levels are normal.  The ovaries are still producing estrogen, but progesterone is not being produced at the normal post ovulation levels.  Therefore, progesterone withdrawal menses at the end of the cycle does not occur.
 
 # Hypothyroidism Amenorrhea
-
-<!-- hypothyroidism amenorrhea patho.. b:1448748873938-->
 
 Hypothyroidism can present with menstrual dysfunction, fatigue, and hair changes, without signs of hypoestrogenism.  Findings include an enlarged thyroid, elevated TSH, and low T3/T4 levels.  In hypothyroidism, low T3/T4 increases thyrotropin-releasing hormone (TRH) secretion from the hypothalamus.  Increased TRH stimulates prolactin secretion, which has inhibitory effects on GnRH production, thereby decreasing FSH and LH levels.
 
 # Premenopausal Uterine Bleed
 
-<!-- premenopausal uterine bleed management.. b:366529492766-->
-
 An **endometrial biopsy** is indicated in all premenopausal patients age >45 with AUB.  In contrast, an endometrial biopsy is performed in patients **age <45** who have AUB and are at risk for endometrial hyperplasia and cancer from unopposed estrogen exposure due to **obesity** and/or **chronic anovulation** (eg, polycystic ovarian syndrome).
 
 # Mastitis
-
-<!-- ignore.. b:600587378064-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28515.jpg)
 
@@ -906,34 +742,24 @@ Physiologic galactorrhea is usually **bilateral** and **guaiac negative** (as in
 
 # Hep C
 
-<!-- hep C management, breastfeeding?.. b:1186076795025-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22170.jpg)
 
 Up to 80% of patients infected with the hepatitis C virus (HCV) develop chronic hepatitis, making hepatitis C the most common cause of chronic hepatitis. HCV infection is acquired most commonly by exposure to infected **blood**. Pregnant women with chronic hepatitis C are generally **asymptomatic** during pregnancy, although they are at increased risk for gestational diabetes, cholestasis, and preterm delivery. Patients with chronic HCV infection are also at risk for **cirrhosis**. **Acute viral hepatitis** can be life threatening, especially in a patient with pre-existing chronic viral hepatitis. Therefore, all patients with chronic HCV should be immunized against hepatitis A and B if they are not already immune. The **inactivated (killed) hepatitis A and B vaccines** are both safe to administer during pregnancy.
 
 # Pessary Fitting
 
-<!-- pessary fitting is.. b:1124284205016-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26478.jpg)
 
 # Lichen sclerosis vs atrophic vaginitis
-
-<!-- ignore.. b:1313549582177-->
 
 - lichen sclerosis: no vaginal involvement
 - atrophic vaginitis: vaginal dryness and thinning
 
 # Hyperemesis
 
-<!-- hyperemesis diagnosis.. b:298585892527-->
-
 Nausea and vomiting are common during the first trimester of pregnancy.  HG can be differentiated from typical nausea and vomiting of pregnancy by the presence of **ketones on urinalysis**, laboratory abnormalities and changes in volume status.  Ketonuria, which occurs due to prolonged hypoglycemia and resultant ketoacidosis, suggests more severe disease.  Serum chemistries can evaluate for a hypochloremic metabolic alkalosis, hypokalemia, and elevated serum aminotransferases, all of which can result from persistent vomiting.  Severe HG (eg, dehydration, ketonuria, laboratory abnormalities) is an indication for **hospital admission** for intravenous antiemetics, rehydration, and electrolyte repletion.
 
 # Rheumatic Heart Disease
-
-<!-- rheumatic heart disease in pregnancy.. b:1082298745524-->
 
 This patient's clinical presentation - cough, progressive dyspnea, and orthopnea - is consistent with pulmonary edema with rapid decompensation due to development of new atrial fibrillation (AF) with rapid ventricular response (RVR). Her history of recurrent sore throat and origin from a country with high incidence of rheumatic heart disease make rheumatic mitral stenosis the most likely diagnosis.
 
@@ -941,13 +767,9 @@ This patient's clinical presentation - cough, progressive dyspnea, and orthopnea
 
 # Perpartum Cardiomyopathy
 
-<!-- peripartum cardiomyopathy symptoms.. b:1020891424850-->
-
 Peripartum cardiomyopathy (PPCM) causes rapid-onset systolic heart failure (fatigue, dyspnea, cough, pedal edema) at >36 weeks gestation or the early puerperium.  This patient's medical and social history and symptom onset before 36 weeks gestation makes mitral stenosis more likely than PPCM.  Also, AF with RVR is relatively rare in PPCM.
 
 # Genital Warts
-
-<!-- genital warts AKA, treatment.. b:1563148135211-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29662.png)
 
@@ -959,8 +781,6 @@ Condylomata lata, caused by secondary syphilis, are flat, velvety lesions.  In 
 
 # PPROM
 
-<!-- PPROM management.. b:1496419941634-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29779.png)
 
 **Preterm premature rupture of membranes** (PPROM) refers to rupture of membranes at <37 weeks gestation prior to the onset of labor. Some patients with membrane rupture have a gush of vaginal fluid. Others experience intermittent leakage (as with this patient) or vaginal wetness, symptoms also seen with urinary incontinence. Although this patient has experienced stress urinary incontinence for the past 6 weeks, her increased leakage frequency, nitrazine-positive vaginal fluid, and decreased amniotic fluid index are consistent with PPROM.
@@ -971,19 +791,13 @@ This patient has PPROM at 35 weeks gestation and her GBS status is unknown. She 
 
 # Mastitis
 
-<!-- mastitis abx.. b:1531021884970-->
-
 Dicloxacillin
 
 # Endometritis
 
-<!-- endometritis abx.. b:1688288815250-->
-
 polymicrobial, clinda+gent
 
 # Postpartum Urinary Retention
-
-<!-- postpartum urinary retention risks, symptoms, management.. b:10941042290-->
 
 | **Postpartum urinary retention** |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |
@@ -999,19 +813,13 @@ If conservative measures (eg, analgesia, ambulation) do not result in voiding, u
 
 # Breast Cancer Contraceptive
 
-<!-- contraceptive to use for people with breast cancer.. b:1587799989498-->
-
 Copper IUD. Combined and progesterone both CI
 
 # BPP
 
-<!-- BPP tests for.. b:349697247398-->
-
 fetal hypoxia
 
 # Oxytocin Toxicity
-
-<!-- oxytocin toxicity.. b:598141094371-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29378.png)
 

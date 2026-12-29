@@ -8,8 +8,6 @@ date: 2025-09-10
 - tags: #literature #icu #pulmonology
 ---
 
-<!-- methemoglobinemia pathophysiology b:1071328180416-->
-
 Methemoglobin is a form of hemoglobin in which 1 of the 4 iron molecules is oxidized to the ferric (Fe3+) rather than the normal ferrous (Fe2+) state. The ferric state has a decreased affinity for oxygen, but the ==remaining 3 ferrous heme sites== have an ==increased oxygen affinity==, which leads to **decreased oxygen delivery to peripheral tissues**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Methemoglobinemia.gif)

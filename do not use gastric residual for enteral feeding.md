@@ -8,8 +8,6 @@ date: 2025-10-08
 - tags: #literature #icu #GI
 ---
 
-<!-- monitor gastric residual in ICU? -->
-
 Fewer than half of patients who are critically ill meet their goal caloric intake during their ICU stay. Factors include ordering nutrition that does not fully meet nutritional goals and delivery that is inadequate due to cessation of enteral feeding. Enteral feeding cessation occurs in >85% of patients, and up to 33% of cessation time is due to patient intolerance.
 
 Many factors, including gastric dysmotility, ileus, and medications, contribute to enteral feeding intolerance in patients who are critically ill. Holding enteral feeding because of gastric intolerance and planned procedures is common in the ICU and can lead to a potentially detrimental calorie deficit. Using gastric residual volume (GRV) as a means to evaluate enteral feeding tolerance is a common tool in nutrition protocols in the ICU. In a survey study, Metheny and colleagues reported that >97% of ICU nurses assessed feeding intolerance by measuring GRV alone. Common thresholds for interrupting enteral feeding were 200 to 250 mL GRV.

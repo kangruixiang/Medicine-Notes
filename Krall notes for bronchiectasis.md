@@ -77,4 +77,3 @@ Treating Bronchiectasis: https://www.bronchiectasisandntminitiative.org/Portals/
 Medicines for Airway Clearance: https://www.bronchiectasisandntminitiative.org/Learn-More/I-am-a-Patient-or-Caregiver/Coping-with-Airway-Mucus/Medicines-for-Airway-Clearance
 
 Inhaler and nebulizer education: https://www.copdfoundation.org/Learn-More/Educational-Materials-Resources/Educational-Video-Series.aspx
-

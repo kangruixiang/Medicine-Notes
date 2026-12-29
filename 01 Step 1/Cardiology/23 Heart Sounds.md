@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 23 Heart Sounds
 
-<!-- S1 and S2 sounds where, EKG b:84758987924-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ykwq1lv.jpg)
 
 - S1: closure of MV, LV > LA
@@ -20,15 +18,11 @@ date: 2020-09-07
 
 ## Physiologic
 
-<!-- physiologic S2 splitting moa b:946826915733-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFEbnqI.jpg)
 
 - inspiration: increased venous return to RV, longer for RV to pump blood, delays PV closure
 
 ## Persistent
-
-<!-- persistent S2 splitting moa, causes b:111694926113-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gLQoSn7.jpg)
 
@@ -41,8 +35,6 @@ date: 2020-09-07
 
 ## Fixed
 
-<!-- fixed S2 splitting moa, causes, case b:435878911205-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KQ2M6Wx.jpg)
 
 - ASD: blood from left to right, always have increased venous return to right, even during exhalation
@@ -52,8 +44,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/mjEMxnD.jpg)
 
 ## Paradoxical
-
-<!-- paradoxical S2 splitting moa, causes b:876824110195-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DvWORtP.jpg)
 
@@ -72,13 +62,9 @@ date: 2020-09-07
 
 ## P2
 
-<!-- loud P2 is, cause b:984146068005-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3lbue18.jpg)
 
 ## S3
-
-<!-- S3 causes, right sided cause, sound b:861368553554-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2iqwfT4.jpg)
 
@@ -95,8 +81,6 @@ date: 2020-09-07
 
 - between s2 and s1 is diastole
 
-<!-- S4 causes, right sided cause, sound b:1669349767305-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E5H6qt0.jpg)
 
 - slams blood hitting stiff wall and making a loud noise, requires atrial kick, can't occur in afib
@@ -109,8 +93,6 @@ date: 2020-09-07
 - between s2 and s1 is diastole
 
 ## Clicks
-
-<!-- types of clicks and causes, pathogenesis, symptoms, association b:1516738635042-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OJNhbSe.jpg)
 

@@ -6,16 +6,12 @@ date: 2020-09-07
 
 ---
 
-<!-- rheumatoid arthritis demographics. HLA b:1230210409204-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3A403FFA-9D8C-4224-A061-16C2FDEF247E.jpg)
 
 - especially synovial joints
 - HLA-DR4
 
 # Pathogenesis
-
-<!-- rheumatoid arthritis pathogenesis b:1470723010643-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5DC16303-EB97-43E6-8E46-77D0961AB320.jpg)
 
@@ -34,8 +30,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/43BDD3E5-EBB9-4DFA-BD09-57DC880B268F.jpg)
 
 # Symptoms
-
-<!-- rheumatoid arthritis symptoms, compare with osteoarthritis b:845954133963-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A7E529C2-492E-4591-8E59-8E0874BDB70F.jpg)
 
@@ -89,8 +83,6 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- rheumatoid arthritis diagnosis b:1059520169086-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ACD19273-6EE6-44C2-98DB-DDF12F0BC0AA.jpg)
 
 - citrullinated peptides: peptides with citrulline added
@@ -103,8 +95,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/48FC22D0-EA9D-45B9-8470-AE7AB43F9BCE.jpg)
 
 # Treatment
-
-<!-- rheumatoid arthritis treatment. Sulfasalazine and leflunomide moa b:1698066019659-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E20D7751-490B-41C1-B9A6-5F50D5C36FB8.jpg)
 
@@ -130,8 +120,6 @@ date: 2020-09-07
 - Etanercept looks just like TNF receptors
 
 # Association
-
-<!-- felty syndrome is, symptoms b:113978252450-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/165616CE-B8CA-429B-B92C-8D05482BBACE.jpg)
 

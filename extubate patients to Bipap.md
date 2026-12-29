@@ -8,8 +8,6 @@ date: 2025-11-01
 - tags: #literature #icu
 ---
 
-<!-- extubate to Bipap when -->
-
 Randomized studies have demonstrated that extubation immediately to NIV (termed "prophylactic NIV") in patients at high risk for reintubation reduces the incidence of failed extubation and need for reintubation, especially in patients with known hypercapnia. Additional randomized trials have also demonstrated that NIV can rescue patients with hypercapnia who experience postextubation respiratory failure, even when prophylactic NIV was not used.[^1][^2][^3][^2][^4][^5]
 
 [^1]: [[SEEK Questionnaires]]

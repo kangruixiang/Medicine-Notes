@@ -6,19 +6,13 @@ date: 2020-09-07
 
 ---
 
-<!-- Blood brain barrier made from.. b:1239797701389-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4E72654A-8B31-4B95-8908-409D9F64CAA4.jpg)
 
 - BBB composed of tight junctions and foot processes
 
-<!-- BBB allows what. Keeps out what.. b:1663225533027-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0A151630-3E42-4A99-9530-B641B499E141.jpg)
 
 # CVO
-
-<!-- name for places of brain with no BBB. Examples, locations, functions.. b:1691730485468-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EEBF3EFC-17F8-4779-9E70-169EA815B0C0.jpg)
 
@@ -45,8 +39,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/763B59EA-7A67-4E5C-82DF-CCFA84774DB1.jpg)
 
 # Cerebral Edema
-
-<!-- vasogenic edema path.. b:116102545418-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/232161EE-57F8-40AE-99DB-62977724563C.jpg)
 

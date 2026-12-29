@@ -8,14 +8,10 @@ date: 2025-08-15
 - tags: #literature #hemeonc
 ---
 
-<!-- acute leukemia presentation b:985469946385-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814091132.png)
 
 - include hyperleukocytosis in presentation
 - schistocytes: DIC
-
-<!-- what is hyperleukocytosis. When does it happen? Typical presentation? Treatment options? b:705037128744-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814091840.png)
 

@@ -8,8 +8,6 @@ date: 2025-11-01
 - tags: #literature #icu
 ---
 
-<!-- what's ADEM, presentation, imaging? Treatment? -->
-
 Patients with ==progressive obtundation== can be challenging to evaluate and treat because of the breadth of disease entities that lead to ==nonfocal encephalopathy==. In this patient, his course, the MRI findings, and findings in the cerebrospinal fluid (CSF) suggest the diagnosis of acute disseminated encephalomyelitis ==(ADEM)==. Specifically, ADEM is a ==postinfectious autoimmune encephalopathy== that causes ==demyelination of the white matter== with typical ==sparing of the cortical gray matter== (Figure 2).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251101162942.png)

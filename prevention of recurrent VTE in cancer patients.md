@@ -9,8 +9,6 @@ date: 2022-05-25
 
 ---
 
-<!-- first line medication to treat and prevent VTE in cancer patients b:1438414120083-->
-
 - low molecular weight heparin is first line treatment
 - edoxaban, apixaban, rivaroxaban are noninferior
 - warfarin is less effective

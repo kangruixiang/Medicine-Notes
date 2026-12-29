@@ -13,8 +13,6 @@ date: 2025-08-15
 - MRI better than contrast CT
 - 4th ventricle disease (cerebellum and brainstem) have different treatment options[^1]
 
-<!-- cerebral mets treatment? b:990792088067-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814100202.png)
 
 - steroids can buy time for a few days while you look for primary cancer[^1]

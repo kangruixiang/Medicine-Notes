@@ -9,7 +9,6 @@ date: 2022-11-20
 - source: [uptodate](https://www.uptodate.com/contents/clinical-manifestations-and-diagnosis-of-allergic-bronchopulmonary-aspergillosis?search=abpa&source=search_result&selectedTitle=1~51&usage_type=default&display_rank=1), Fundamentals of High Resolution Lung CT
 
 ---
-<!-- ABPA diagnostic criteria b:1170314368898-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145503.png)
 

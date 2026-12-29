@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 11 Microcytic Anemia
 
-<!-- RBC count, hemoglobin, hematocrit are. Normal values.. b:258205264570-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CDBTWtf.jpg)
 
 - liquid plasma at top of tube
 - % occupied by red cells compared to whole = hematocrit
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vep3Agz.jpg)
-
-<!-- RBC indices.. b:1370500698921-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GoNUzMA.jpg)
 
@@ -24,16 +20,12 @@ date: 2020-09-07
 - MCV: mean amount of volume in RBC, not total volume
 - MCHC: ratio of MCH/MCV
 
-<!-- anemia classifications.. b:440532977411-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/K5b0kTT.jpg)
 
 - MCV most important
 - iron deficiency/anemia of chronic disease: both microcytic and normocytic
 
 # Microcytic Anemia
-
-<!-- microcytic anemia overall cause, RBC indices, histology, causes.. b:148325982559-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/w4HY50Z.jpg)
 
@@ -54,8 +46,6 @@ date: 2020-09-07
 
 # Iron Deficiency
 
-<!-- iron absorption, transfer, storage.. b:942813930332-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nSbZOfo.jpg)
 
 - absorbed in 2 forms
@@ -74,8 +64,6 @@ date: 2020-09-07
 - % sat: iron/TIBC
 
 ## Cause
-
-<!-- iron deficiency causes.. b:1700381508158-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rvJbt6q.jpg)
 
@@ -105,8 +93,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm0zFry.jpg)
 
 ## Pathogenesis
-
-<!-- iron deficiency pathogenesis and labs.. b:995345325123-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/q8ioMAk.jpg)
 
@@ -138,13 +124,9 @@ date: 2020-09-07
 
 ## Treatment
 
-<!-- iron deficiency treatment.. b:3939285535-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tv829Hs.jpg)
 
 # Anemia of Chronic Diseases
-
-<!-- chronic disease anemia pathogenesis, result. What is hepcidin. Treatment.. b:1492439740412-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Dn9duoO.jpg)
 
@@ -166,8 +148,6 @@ date: 2020-09-07
 
 ## Diagnosis
 
-<!-- chronic disease anemia labs.. b:542033116006-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/I8ItZGY.jpg)
 
 - in real life: ferritin is acute phase reactant, increase not representative. Step 1, ferritin is chronic disease
@@ -178,8 +158,6 @@ date: 2020-09-07
 - hemochromatosis: iron overload
 
 # Lead Poisoning
-
-<!-- lead poisoning causes, pathogenesis, diagnosis, histology.. b:237360300802-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/maO6q7Y.jpg)
 
@@ -199,8 +177,6 @@ date: 2020-09-07
 
 ## Symptoms
 
-<!-- lead poisoning symptoms and treatment.. b:1246148052522-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XBmOfca.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iccuGpS.jpg)
@@ -212,8 +188,6 @@ date: 2020-09-07
 - DMSA aka succimer
 
 # Sideroblastic anemia
-
-<!-- sideroblastic anemia histology, pathogenesis, causes, treatment, labs.. b:50163842595-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GsVLQuV.jpg)
 

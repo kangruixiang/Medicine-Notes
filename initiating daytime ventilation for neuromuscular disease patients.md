@@ -7,7 +7,6 @@ date: 2024-10-13
 - related: [[Sleep and Sleep Disordered Breathing]]
 - tags: #literature #pulmonology
 ---
-<!-- when to initiate day time NIV for neuromuscular patients b:529913580557-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013131101.png)
 

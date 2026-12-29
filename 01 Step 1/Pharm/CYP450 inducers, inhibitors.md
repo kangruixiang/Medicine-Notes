@@ -13,15 +13,11 @@ date: 2020-09-07
 - [[use pirfenidone over nintedanib for less CYP interactions for pulmonary fibrosis]]
 - [[cannabinoids can increase INR with coumadin because of CYP inhibition]]
 
-<!-- ignore b:1217011863900-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aJGCvBB.jpg)
 
 - cyclosporine, macrolides, azoles are all inhibitors
 
 # CYP450 Inducers
-
-<!-- cyp450 inducers b:1148660265217-->
 
 | Inducers        | Inhibitors             | Substrates                                 |
 | --------------- | ---------------------- | ------------------------------------------ |
@@ -53,8 +49,6 @@ date: 2020-09-07
 - Greased up chrome bumper: griseofulvin activates cytochrome P-450
 
 # CYP450 Inhibitors
-
-<!-- cyp450 inhibitors b:1033943942194-->
 
 | Inducers        | Inhibitors             | Substrates                                 |
 | --------------- | ---------------------- | ------------------------------------------ |
@@ -102,8 +96,6 @@ date: 2020-09-07
 - Broken chrome bumper: simeprevir inhibits cytochrome P450
 
 # Substrates
-
-<!-- cyp450 substrates b:1212875946565-->
 
 | Inducers        | Inhibitors             | Substrates                                 |
 | --------------- | ---------------------- | ------------------------------------------ |

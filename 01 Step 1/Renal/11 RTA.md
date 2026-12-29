@@ -6,7 +6,6 @@ date: 2020-09-07
 
 - related: [[step 1 Renal]]
 ---
-<!-- renal tubular acidosis is what type of acidosis b:494085618071-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RmY3lYb.jpg)
 
@@ -17,8 +16,6 @@ date: 2020-09-07
 
 # Type 1
 
-<!-- type 1 RTA location, pathogenesis b:1374016062763-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9ZGVm9H.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Yz66nJr.jpg)
@@ -26,14 +23,10 @@ date: 2020-09-07
 - H channel defect, can't secrete H
 - K held in lumen, no absorption
 
-<!-- type 1 RTA electrolyte disorders, pH b:1285783822366-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Eq5v6gE.jpg)
 
 - in metabolic acidosis, urine should be low to excrete H
 - if high pH, there's defect excreting H
-
-<!-- type 1 RTA symptoms, classic case, treatment b:1291857369353-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Z0RgZ6E.jpg)
 
@@ -46,8 +39,6 @@ Calcium binds to negative albumin, competing with hydrogen ions
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4wT4J5w.jpg)
 
-<!-- type 1 RTA causes b:847986856228-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TfwGhDd.jpg)
 
 - very very high yield: **sjogren or RA**
@@ -59,24 +50,16 @@ Calcium binds to negative albumin, competing with hydrogen ions
 
 # Urine Anion Gap
 
-<!-- what is urine anion gap, calculated how, when is it negative b:521578215147-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/opgrQhq.jpg)
 
 - urinary anion gap equation different from plasma anion gap
 - urine Cl goes up, UAG becomes negative
 
-<!-- metabolic acidosis urine anion gap b:1575224258141-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qROcXL5.jpg)
-
-<!-- type 1 RTA how to differentiate from other metabolic acidosis b:1211533042669-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Og2JlDc.jpg)
 
 # Type 2
-
-<!-- type 2 RTA location, cause, electrolyte disorder, association b:1642642820677-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5DXD8HZ.jpg)
 
@@ -86,13 +69,9 @@ Calcium binds to negative albumin, competing with hydrogen ions
 
 - Fan cone: Fanconi syndrome (type 2 RTA) associated with use of expired tetracyclines
 
-<!-- type 2 RTA symptoms, treatment b:256885722930-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVUbGWQ.jpg)
 
 # Type 4
-
-<!-- type 4 RTA location, pathogenesis, electrolytes b:1514233327943-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zVDmi0L.jpg)
 
@@ -102,8 +81,6 @@ Calcium binds to negative albumin, competing with hydrogen ions
 - hyperkalemia > increased K into cell, increased H out of cell> high pH in PCT cells
 - high pH > unable to excrete H and NH3
 - Inadequate amount of NH3 available for buffering of protons. Even if only a few protons are secreted distally, urinary pH will fall in the absence of buffers.
-
-<!-- type 4 RTA causes b:178175527423-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e577TwD.jpg)
 
@@ -138,12 +115,8 @@ Calcium binds to negative albumin, competing with hydrogen ions
 - Depleted mineral mine: heparin can cause hypoaldosteronism (a mineralocorticoid)
 - Big K: heparin induced hypoaldosteronism (Type 4 RTA) causes hyperkalemia
 
-<!-- type 4 RTA classic case, treatment b:1525809025419-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/mO7ZAnH.jpg)
 
 - fludrocortisone: synthetic aldosterone
-
-<!-- RTA overview key features each, channels, plasma K, urine pH b:1476011615147-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bEXRioq.jpg)

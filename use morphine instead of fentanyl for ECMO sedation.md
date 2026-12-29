@@ -8,8 +8,6 @@ date: 2025-09-20
 - tags: #literature #icu
 ---
 
-<!-- what sedation agents to use for patients on ECMO? Pathophysiology? b:504047962464-->
-
 A common issue in the management of patients receiving ECMO is ==drug sequestration within the ECMO circuit==. This unique pharmacodynamic feature of ECMO leads to an ==increased volume of distribution==, which in turn leads to ==decreased concentration of the administered drugs== within the patient's plasma. This sequestration has the greatest effect on ==lipophilic drugs==, which can adhere to the circuit tubing, and protein-bound drugs, which are retained within the membrane oxygenator.
 
 Observational studies suggest that patients receiving ECMO receive higher doses of analgesic and sedative agents as compared with other critically ill patients. While this observation has multiple causes and explanations, one likely and important contributor is the sequestration of drugs used for analgesia and sedation within the ECMO circuit. Studies that measure drug clearance in ex-vivo ECMO models provide evidence about which drugs are affected by circuit sequestration. In these studies, ==morphine is not meaningfully sequestered==, while fentanyl, midazolam, and dexmedetomidine all demonstrate major reduction in concentration across the ECMO circuit. These experimental findings are compatible with the known properties of the drugs, with fentanyl and midazolam both being highly lipophilic, while morphine is not. Dexmedetomidine is both lipophilic and highly protein bound, which, again, is consistent with findings that it is highly sequestered within ECMO circuits.

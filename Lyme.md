@@ -21,8 +21,6 @@ sr-ease: 290
 
 ## symptoms
 
-<!-- lyme disease stages and sx b:741579690297-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823062139874.png)
 
 - most patient won't recall tick bite
@@ -74,8 +72,6 @@ Approximately 60% of patients with untreated Lyme disease develop Lyme arthritis
 This patient's knee joint effusion, minimal pain, no fever, and recent tick bite raise strong suspicion for **Lyme arthritis**. Although most cases eventually resolve after years, patients are at risk for persistent or recurrent arthritis with joint damage. Therefore, treatment with a **28-day** course of oral **doxycycline** or **amoxicillin** is recommended.
 
 ## Diagnosis
-
-<!-- ignore -->
 
 Diagnosis is confirmed by clinical features and ==positive ELISA== and ==western blot Lyme serologies==.
 

@@ -7,7 +7,6 @@ date: 2025-07-22
 - related: [[tachycardia]]
 - tags: #cardiology #literature
 ---
-<!-- torsades de pointe b:1720516053676-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250720081853.png)
 

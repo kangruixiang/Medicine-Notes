@@ -12,8 +12,6 @@ date: 2020-09-07
 
 ## Dermatomyositis
 
-<!-- dermatomyositis sx, dx, management b:321790753045-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191224103401335.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191224103434068.png)

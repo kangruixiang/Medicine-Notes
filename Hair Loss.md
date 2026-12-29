@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Hair Loss
 
-<!-- hair loss types b:1375887974923-->
-
 Hair loss is a common problem that can have severe psychological effects in younger patients. The patient in the above vignette appears to be suffering from **alopecia areata**. It is a relatively common disease and is characterized by **discrete, smooth and circular areas of hair loss over the scalp**. There is typically no associated scaling or inflammation present in the area of hair loss. The hair loss usually develops over a few weeks and has a recurring pattern. Most of the patients will have regrowth of the hair in the involved areas over time.
 
 The exact etiology of alopecia areata is unknown. An autoimmune process is thought to play at least a partial role in its pathogenesis. This is supported by the finding of T-cell infiltration around the hair follicles and the association of other autoimmune conditions (i.e., pernicious anemia, vitiligo, and thyroid diseases) with alopecia areata. The disease can recur in up to one-third of these patients. Some factors associated with the higher chance of relapse include a longer duration of the disease, a more extensive disease, involvement of peripheral areas, and onset prior to puberty.

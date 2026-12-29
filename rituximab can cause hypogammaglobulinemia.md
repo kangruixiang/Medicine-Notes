@@ -8,8 +8,6 @@ date: 2024-09-03
 - tags: #literature #pulmonology
 ---
 
-<!-- rituximab mechanism of action, what kind of monitoring is needed, what vaccine to give before start b:1352021587332-->
-
 - targets CD20 and depletes peripheral B cells
 - monitor Ig levels at baseline and periodically
 - vaccinate prior to rituximab: particularly polysaccharides

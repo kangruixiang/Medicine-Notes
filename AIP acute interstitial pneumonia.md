@@ -8,8 +8,6 @@ date: 2025-02-06
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- what is AIP? Cause, symptoms, diagnosis? b:1514470518793-->
-
 - acute interstitial pneumonia (**AIP**)
 	- acute/subacute, rapid few months
 	- ARDS mimic without a clear cause

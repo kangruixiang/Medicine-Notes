@@ -8,8 +8,6 @@ date: 2025-10-08
 - tags: #literature #id
 ---
 
-<!-- brucella symptoms, treatment -->
-
 The presentation of recurring fevers, night sweats associated with pulmonary abnormalities, noncaseating granulomas on lung biopsy, and recent travel lead to a broad differential that includes TB, sarcoidosis, lymphoma, and fungal disorders. The severe leukopenia and anemia are suggestive of an intracellular pathogen, the three most common of which are _Brucella_, _Salmonella_, and _Ehrlichia_. The negative acid-fast bacilli smears/cultures, negative fungal stains/cultures, and a recent exposure to unpasteurized dairy in a part of the world endemic with brucellosis point to brucellosis as the most likely etiology over sarcoid, TB, or fungal infection. Treatment is often difficult, and relapse can occur (more common with monotherapy). Treatment should include a minimum of two-drug therapy with doxycycline and an aminoglycoside (streptomycin or gentamicin) (choice A is correct; choices B, C, and D are incorrect).
 
 This case illustrates the uncommon presentation of a common disease entity. Although pulmonary nodules are a rare manifestation of brucellosis (1%-4% of cases), this disease should be suspected in patients with compatible symptoms who have traveled in endemic regions.

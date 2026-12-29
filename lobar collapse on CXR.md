@@ -7,7 +7,6 @@ date: 2024-10-13
 - related: [[chest imaging]]
 - tags: #literature #pulmonology
 ---
-<!-- lobar collapse and CXR b:565462559142-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013111655.png)
 

@@ -4,14 +4,10 @@ date: 2020-09-07
 
 # Uworld2
 
-<!-- recurrent variable deceleration management.. b:899969962068-->
-
 1. maternal repositioning
 2. amnionic fluid infusion
 
 # CVID
-
-<!-- CVID cause, symptoms, labs, treatment.. b:1402693869264-->
 
 | **Common variable immunodeficiency**                         |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -26,8 +22,6 @@ Management of CVID is focused on avoiding infection, so the mainstay of treatmen
 
 # SBP
 
-<!-- SBP symptoms, ascitic fluid labs, treatment.. b:444624658326-->
-
 | **Spontaneous bacterial peritonitis**                        |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Clinical presentation**                                    | Temperature >37.8 C (100 F)<br/>Abdominal pain/tenderness<br/>Altered mental status (abnormal connect-the-numbers test)<br/>Hypotension, hypothermia, paralytic ileus with severe infection |
@@ -40,8 +34,6 @@ This patient has cirrhosis and ascites accompanied by fever and lethargy, a pres
 For making the diagnosis, **paracentesis** is the test of choice with the main diagnostic criteria being a positive ascites fluid culture and neutrophil count of >250/mm3. Paracentesis should be done before antibiotic therapy is initiated as therapy often results in negative ascites cultures. Enteric organisms such as _Escherichia coli_ and _Klebsiella_ are the most commonly cultured organisms followed by the streptococcal species; empiric therapy usually includes a third-generation cephalosporin.
 
 # Scarlet Fever
-
-<!-- scarlet fever symptoms, diagnosis, treatment. Vs kawasaki.. b:1556418749746-->
 
 | **Scarlet fever**     |                                                              |
 | --------------------- | ------------------------------------------------------------ |
@@ -64,21 +56,15 @@ Diagnosis of Kawasaki disease (KD) requires 5 days of fever and ≥4 clinical cr
 
 # Ureteral colic
 
-<!-- 50 yo man present with 2 day hx constipation, can't pass flatus, RLW pain, distended abd, enlarged prostate, blood on U/A.. b:289535237819-->
-
 ureteral colic ileus
 
 This ileus is possibly due to a vagal reaction caused by ureteral colic.  Needle-shaped crystals on urinalysis indicate uric acid stones.  Uric acid stones, which are radiolucent, have to be evaluated by CT of the abdomen or intravenous pyelography.  Abdominal ultrasonography may also detect radiolucent stones.  CT is also useful for diagnosing other pathology, such as appendicular abscess or bowel obstruction, especially in this patient with ileus.  Ileus will resolve when the ureterolithiasis is treated.  Stones <1 cm may pass spontaneously with hydration and analgesia; otherwise, surgical intervention is needed.
 
 # Varenicline
 
-<!-- varenicline SE.. b:1495453578689-->
-
 - **Varenicline**, an alpha-4 beta-2 nicotinic acetylcholine receptor partial agonist, can diminish nicotine cravings. Despite earlier concerns, varenicline does not appear to increase the risk of suicidality or depression compared with placebo. It has been associated with an increased risk of cardiovascular events in patients with preexisting cardiovascular disease.
 
 # ARDS
-
-<!-- ARDS mechanical ventilation goals.. b:856868309537-->
 
 Most patients with ARDS require **mechanical ventilation** with the following goals:
 
@@ -86,8 +72,6 @@ Most patients with ARDS require **mechanical ventilation** with the following go
 - Providing adequate **oxygenation**: Increasing the fraction of inspired oxygen (FiO2) administered by the ventilator improves oxygenation; however, prolonged FiO2 levels >0.6 are associated with oxygen toxicity. Increasing positive end-expiratory pressure (PEEP) also improves oxygenation by preventing alveolar collapse at the end of expiration, thereby decreasing shunting and the work of breathing. Given the severe hypoxemia seen in ARDS, PEEP levels up to 15-20 cm H2O may be necessary to maintain oxygenation. The goal is arterial partial pressure of oxygen (PaO2) at 55-80 mm Hg or peripheral saturation (SpO2) at 88%-95% (ie, **preventing SpO2 <88%**, not <92%) **(Choices A and E)**.
 
 # New lung nodule
-
-<!-- solitary pulmonary nodule management.. b:1571870901985-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U6808.jpg)
 
@@ -99,8 +83,6 @@ For patients in whom the need for tissue diagnosis is unclear, positron emission
 
 # Sclerosis
 
- <!-- limited vs systemic sclerosis.. b:1210859690750-->
-
 | **Systemic sclerosis subtype characteristics**               |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Limited cutaneous**                                        | **Diffuse cutaneous**                                        |
@@ -108,8 +90,6 @@ For patients in whom the need for tissue diagnosis is unclear, positron emission
 | **UE** = upper extremities.                                  |                                                              |
 
 # PHTN
-
-<!-- Pulmonary HTN types, symptoms, PE.. b:1379961591298-->
 
 | **Clinical features of pulmonary hypertension** |                                                              |
 | ----------------------------------------------- | ------------------------------------------------------------ |
@@ -119,49 +99,33 @@ For patients in whom the need for tissue diagnosis is unclear, positron emission
 
 # Brain Abscess
 
-<!-- brain abscess bacteria, symptoms.. b:54575843842-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30672.png)
 
 # Invasive aspergillosis
-
-<!-- invasive aspergillosis imaging b:682204382722-->
 
  CT scan of the chest usually reveals **nodules** with surrounding ground-glass opacities ("**halo sign**").,
 
 # Cholesteatoma
 
-<!-- cholesteatomas is, symptoms.. b:617168382153-->
-
 Cholesteatomas in children can either be congenital or acquired, with congenital lesions typically found in younger patients around the age of five.  Acquired cholesteatomas usually occur secondary to chronic middle ear disease.  The diagnosis should be suspected in any patient with c**ontinued ear drainage for several weeks despite appropriate antibiotic therapy.**  Chronic middle ear disease leads to the formation of a retraction pocket in the tympanic membrane, which can fill with **granulation tissue and skin debris**, as seen in this patient.  Complications of cholesteatomas include **hearing loss** (which this patient appears to already be experiencing), **cranial nerve palsies**, vertigo, and potentially life-threatening **infections** such as brain abscesses or meningitis.  This patient should be referred to an otolaryngologist for a dedicated otologic exam, possibly accompanied by a CT and/or surgical visualization to confirm the diagnosis.
-
-<!-- osteoma is.. b:129756985155-->
 
 An osteoma is a benign, solitary area of bony overgrowth that can form in the outer ear and lead to hearing loss. 
 
 # Ventricular Aneurysm
 
-<!-- ventricular aneurysm EKG.. b:1343543818373-->
-
 Usually, ST-segment elevations resolve within a few weeks of an MI.  VAs present with ECG findings of **persistent ST-segment elevation after a recent MI** and **deep Q waves in the same leads**.  Large VAs can lead to progressive left ventricle (LV) enlargement, causing heart failure, refractory angina, ventricular arrhythmias, mural thrombus with systemic arterial embolization, or mitral annular dilation with mitral regurgitation (MR) (explaining this patient's murmur).  Diagnosis is confirmed by **echocardiography** (thinned, dyskinetic LV portion in the area of prior MI).
 
 # Boeerhave
 
-<!-- Boeerhave pleural fluid analysis.. b:643736068253-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12582.jpg)
 
 # Disseminated gonococcal
-
-<!-- disseminated gonococcal infection symptoms.. b:484955664691-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DisseminatedGonococcemia.gif)
 
 This patient has the classic triad of polyarthralgia, tenosynovitis, and painless vesiculopustular skin lesions for disseminated gonococcal infection.  Her complaints of wrist, elbow and ankle pain are consistent with gonococcal polyarthralgias, and her pain elicited along the tendon sheaths suggests tenosynovitis.  The lesions shown in the photograph are typical vesiculopustular lesions of disseminated gonococcal infection; they tend to number from two to ten and may be dismissed as furuncles or pimples.  Fevers and chills may be present.  A history of recent unprotected sex with a new partner is frequently associated with disseminated gonococcal infection, while symptoms of symptomatic venereal disease are most often absent.
 
 # Metatarsus adductus
-
-<!-- metatarsus adductus vs congenital clubfoot.. b:1721222148341-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30111.jpg)
 
@@ -173,33 +137,23 @@ Congenital clubfoot can be distinguished from MA by rigid medial and upward dev
 
 # Reactive Attachment Disorder
 
-<!-- reactive attachment disorder cause, symptoms.. b:166185127942-->
-
 This child's history of neglect, social withdrawal, lack of positive response to attempts to comfort, and decreased emotional responsiveness is consistent with **reactive attachment disorder (RAD)**. RAD may develop in young children when **abuse**, **neglect**, prolonged institutionalization, or inconsistent care (eg, frequently moving between foster homes) disrupts the development of a healthy, secure attachment to caregivers. These children **seldom seek comfort** and do not respond to attempts to comfort them. Other symptoms include **lack** of **social responsiveness**, lack of positive emotions, and episodes of unexpected irritability or sadness in response to nonthreatening encounters.
 
 Another possible outcome of early neglect is disinhibited social engagement disorder, which is characterized by overfamiliarity and an unhesitant approach to unfamiliar adults **(Choice D)**. Other disturbances commonly seen in children with a history of abuse or neglect include poor emotion regulation, toileting and sleep difficulties, anxiety, aggression, hyperactivity and/or impulsivity.
 
 # Oxytocin
 
-<!-- oxytocin toxicity.. b:1458483829918-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29378.png)
 
 # Whipple
-
-<!-- Whipple's symptoms.. b:1337520253443-->
 
 Whipple's disease is a rare multi-systemic illness.  It is an infectious disease caused by the bacillus _Tropheryma whippelii._  It is most commonly seen in white men in the fourth-to-sixth decades of life, and often presents with weight loss.  Gastrointestinal symptoms include abdominal pain, diarrhea, and malabsorption with distension, flatulence, and steatorrhea.  Extraintestinal manifestations include migratory polyarthropathy, chronic cough, and myocardial or valvular involvement leading to congestive failure or valvular regurgitation.  Later stages of the disease may be characterized by dementia and other central nervous system findings, such as supranuclear ophthalmoplegia and myoclonus.  Intermittent low-grade fever, pigmentation and lymphadenopathy may also be occasionally seen.  PAS-positive material in the lamina propria of the small intestine is a classical biopsy finding.
 
 # Schizophrenia
 
-<!-- schizophrenia symptoms.. b:1158669212843-->
-
 These symptoms include the presence of ≥2 of the following:  Delusions, hallucinations, disorganized speech (eg, frequent derailment, incoherence), grossly disorganized or catatonic behavior, and negative symptoms (eg, flat affect, social withdrawal). 
 
 # Lesch Nyhan
-
-<!-- lesch nyhan pathophysiology, symptoms.. b:781106212352-->
 
 | **Lesch-Nyhan syndrome** |                                                              |
 | ------------------------ | ------------------------------------------------------------ |
@@ -212,8 +166,6 @@ Presentation begins in early infancy with delayed milestones and hypotonia. By a
 
 # Iron Poisoning
 
-<!-- iron poisoning symptoms, labs, treatment.. b:936905539745-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13080.jpg)
 
 This patient's symptoms and x-ray findings are highly suggestive of iron poisoning, one of the most common causes of death by poisoning. When ingested in large amounts, elemental iron is corrosive to the gastrointestinal mucosa, causing abdominal pain, nausea, vomiting, diarrhea, and **hematemesis** within 30 minutes to 6 hours of ingestion. Iron is also a potent vasodilator and toxic to cellular processes. Severely affected patients develop **hypotensive shock** and **anion-gap** **metabolic acidosis** from poor perfusion and accumulation of lactic acid. These patients may become tachypneic and develop respiratory alkalosis to compensate for the acidosis. Other dangerous complications include liver necrosis, coagulopathy, seizures, and death. Patients who survive acute toxicity are at risk of **gastric scarring** and pyloric stenosis within weeks of ingestion.
@@ -222,27 +174,19 @@ The diagnosis is confirmed by measuring serum iron levels. Iron is **radiopaque*
 
 # Acute Mediastinitis
 
-<!-- 72 yo M POD 2 s/p CABG c/o worsening dyspnea, retrosternal pain, purulent drainage, fever, tachycardia, afib, widening of mediastinum, pericardial fluid.. b:1052972289622-->
-
 - acute mediastinitis, surgical debride and abx
 
 # Photosensitivity
 
-<!-- Photosensitivity drugs.. b:670290093174-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22418.jpg)
 
 # Brain Death
-
-<!-- brain death diagnostic steps, management.. b:346414333121-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18965.jpg)
 
 Brain death is a **legally acceptable definition of death**, and artificial life support does not need to be continued.  In this patient's case, no further steps are legally required to remove him from the ventilator. Copyright (c) UWorld, Please do not save, print, cut, copy or paste anything while a test is active.
 
 # Acetaminophen toxicity
-
-<!-- acetaminophen ingestion management.. b:1650994249207-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19496.jpg)
 
@@ -252,13 +196,9 @@ The initial management should be focused on gastric decontamination with activat
 
 # Thalassemia
 
-<!-- alpha vs beta thalassemia diagnosis.. b:1092405178680-->
-
 - beta: A2 on gel electrophoresis
 
 # Sturge Weber
-
-<!-- sturge weber symptoms, management.. b:538803387611-->
 
 | **Sturge-Weber syndrome** |                                                              |
 | ------------------------- | ------------------------------------------------------------ |
@@ -279,15 +219,11 @@ MRI of the brain with contrast detects the intracranial vascular malformation an
 
 # Infantile Hemangioma
 
-<!-- infantile hemangioma symptoms.. b:1584871242191-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U9303.jpg)
 
 Infantile hemangioma is a raised, vascular lesion composed of small capillaries and presents at birth or shortly after with a bright red papule/nodule.  Hemangiomas initially proliferate in infancy before spontaneous involution.  Seizures and neurologic deficits are not associated with hemangiomas.
 
 # NF1
-
-<!-- NF1 symptoms.. b:1596778143542-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/l36987.jpg)
 
@@ -297,8 +233,6 @@ Neurofibromatosis type 1 is an autosomal dominant neurocutaneous disorder that 
 
 # TS
 
-<!-- tuberous sclerosis symptoms.. b:964595952975-->
-
 Tuberous sclerosis is a neurocutaneous disorder that often presents with seizures and intellectual disability.  Ocular abnormalities include retinal hamartomas, and typical skin findings are hypopigmented ash-leaf spots, angiofibromas (malar erythematous papules), and shagreen patches (flesh-colored plaque on the back). 
 
 Tuberous sclerosis is a neurocutaneous genetic (_TSC1_ and _TSC2_genes) syndrome associated with intracranial tumors (eg, cortical tubers or hamartomas, subependymal giant cell astrocytomas, subependymal nodules).  Additional characteristics include hypopigmented macules ("ash leaf spots"), facial angiofibromas, cardiac rhabdomyomas, renal angioleiomyomas, mental retardation, and seizures.
@@ -306,8 +240,6 @@ Tuberous sclerosis is a neurocutaneous genetic (_TSC1_ and _TSC2_genes) syndro
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9306.jpg)
 
 # COPD
-
-<!-- acute COPD exacerbation treatment.. b:1383510033903-->
 
 - Oxygen (target SpO2 of 88%-92%)
 - Inhaled bronchodilators
@@ -319,13 +251,9 @@ Tuberous sclerosis is a neurocutaneous genetic (_TSC1_ and _TSC2_genes) syndro
 
 # Breastfeeding CI
 
-<!-- breastfeeding CI.. b:1723335785017-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15780.jpg)
 
 # Skin
-
-<!-- acrochordon is.. b:431796484275-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U9060.jpg)
 
@@ -333,21 +261,15 @@ An acrochordon (skin tag) is a flesh-colored papule usually seen in regions of
 
 # Hemoptysis
 
-<!-- hemoptysis management.. b:112820376517-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12412.jpg)
 
 # Cerebral Amyloid Angiopathy
-
-<!-- cerebral amyloid angiopathy is, cause.. b:347890547477-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L7277.jpg)
 
 Cerebral amyloid angiopathy is the second most common cause of intracerebral hemorrhage after hypertension and is typically lobar in location.  It most often occurs in patients age >75 and is due to abnormal beta-pleated amyloid protein deposition in cerebral blood vessels, leading to arteriopathy and vessel fragility.
 
 # Ludwig angina
-
-<!-- 54 yo man present with 2 day hx of fever, drooling, dysphagia, muffled voice. Bilateral submandibular area is tender, nonfluctuant, and has palpable crepitus.. b:1682940590005-->
 
 - ludwig angina
 
@@ -359,8 +281,6 @@ CT scan of the neck confirms the diagnosis and rules out an abscess. Most patien
 
 # Transfusions
 
-<!-- pRBC, RBC, FFP, platelet transfusions when.. b:255001485582-->
-
 - packed RBC: stable patients with low Hgb
 - whole RBC: unstable patients need volume expansion
 - FFP: has clotting factors and plasma proteins. Coagulation problems (liver cirrhosis, DIC)
@@ -368,25 +288,17 @@ CT scan of the neck confirms the diagnosis and rules out an abscess. Most patien
 
 # Tourette
 
-<!-- tourette treatment.. b:1288139185137-->
-
 Pharmacotherapy can also be considered when HRT is ineffective or when symptoms interfere with social, academic, or occupational functioning.  **Alpha-2 adrenergic receptor agonists** (eg, clonidine, guanfacine) have been used in mild cases.  Dopamine-blocking agents (tetrabenazine) are the most effective treatment and should be considered in more severe cases.  The first-generation **antipsychotics** haloperidol and pimozide are the only FDA-approved medications for Tourette disorder.  However, due to side effects of high-potency antipsychotics (muscle stiffness, dystonias, parkinsonism) and prolongation of the QTc interval associated with pimozide, second-generation antipsychotics are increasingly being used.  Among these, risperidone is the best studied.
 
 # Dialysis
-
-<!-- indications for urgent dialysis.. b:1520456133254-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22596.jpg)
 
 # Lung
 
-<!-- Lung tumors ddx, location, symptoms.. b:1634604624629-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11398.jpg)
 
 # Ascitic Fluid
-
-<!-- ascitic fluid analysis protein and SAAG.. b:993029607140-->
 
 | **Ascites fluid characteristics** |                                                              |
 | --------------------------------- | ------------------------------------------------------------ |
@@ -401,13 +313,9 @@ Ascites can be due to portal hypertensive (eg, cardiac ascites, cirrhosis) or no
 
 # Brain bleeds
 
-<!-- brain bleeds and neurologic findings.. b:952823281140-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/l8773.jpg)
 
 # Cardiac Stress Test
-
-<!-- cardiac stress test, types, best for, not for.. b:1039384895014-->
 
 | **Type of stress**                                           | **Mechanism**                                                | **Best for**                                             | **Not for**                                                  |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- | ------------------------------------------------------------ |
@@ -417,21 +325,15 @@ Ascites can be due to portal hypertensive (eg, cardiac ascites, cirrhosis) or no
 
 # IO Line
 
-<!-- IO line is, uses, location.. b:1076036484226-->
-
 When intravenous access cannot be obtained in emergency cases, **intraosseous (IO)** access should be attempted immediately. IO access requires less skill and practice than central line placement, and clinical trials have demonstrated IO lines to be safer and faster than central lines. IO catheters provide a cannula large enough to deliver fluids and medications rapidly and to obtain blood samples for laboratory testing.
 
 The most common site for IO access is the **proximal tibia** due to its wide, flat surface and distance from the sternum in case cardiopulmonary resuscitation is performed simultaneously. However, any large bone can be used. IO catheters can be placed manually or with a driver. Contraindications to IO placement include infection (eg, cellulitis) overlying the access site, fracture or previous IO attempts in the chosen extremity, or bone fragility (eg, osteogenesis imperfecta).
 
 # Septic Thrombophlebitis
 
-<!-- septic thrombophlebitis symptoms b:63421621662-->
-
 postpartum fever unresponsive to abx and negative infection evaluation.,
 
 # vesiculourethral Reflux
-
-<!-- vesiculourethral reflux symptoms, diagnosis.. b:1637194568097-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11799.jpg)
 
@@ -441,8 +343,6 @@ The definitive diagnosis of VUR is made by contrast voiding cystourethrogram. Re
 
 # LAD
 
-<!-- leukocyte adhesion deficiency symptoms, labs.. b:1323440547813-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11365.jpg)
 
 This child's presentation of recurrent bacterial infections, severe periodontitis, and marked leukocytosis is consistent with **leukocyte adhesion deficiency** (LAD). LAD is caused by defective integrins on the leukocyte surface, which normally allow neutrophils to adhere to vascular endothelium, exit the vasculature, and migrate to areas of infection or inflammation.
@@ -451,13 +351,9 @@ Lack of neutrophil migration in LAD results in recurrent **skin** (eg, celluliti
 
 # Hypothyroid Myopathy
 
-<!-- 45 yo female presenting with lower extremity muscle weakness and cramping for 1 month with sluggish ankle jerk reflex, nl ESR, elevated CK.. b:52516209027-->
-
 In a relatively young, otherwise healthy woman with fatigue and delayed deep tendon reflexes, this presentation is most consistent with **hypothyroid myopathy**.  Myopathy occurs in over one third of patients with hypothyroidism, and can range from an asymptomatic elevation in CK to myalgias, muscle hypertrophy, proximal myopathy, and rhabdomyolysis.  Serum CK can be elevated for years before a patient develops clinical symptoms of hypothyroidism, and there is no clear correlation between the degree of CK elevation and severity of muscle disease.  Inflammatory markers (eg, erythrocyte sedimentation rate, C-reactive protein) may be normal or mildly elevated
 
 # NF
-
-<!-- NF1 vs NF2.. b:635306495439-->
 
 | **Neurofibromatosis types 1 & 2** |                                                              |                                                           |
 | --------------------------------- | ------------------------------------------------------------ | --------------------------------------------------------- |
@@ -472,21 +368,15 @@ This patient's holocranial headache (pain involving the whole head), vision chan
 
 # Reflex
 
-<!-- primitive reflexes disappear when.. b:389519371399-->
-
 By age 6 months, **primitive reflexes** (eg, Moro, grasp) have typically already **disappeared** as the infant initiates purposeful movement of the extremities.  The tongue protrusion reflex also disappears by age 4-6 months, allowing for coordination to ingest solid foods at this age.  The **Babinski** reflex is the only primitive reflex that may **persist** in healthy children up to age 2 years but can disappear as early as age 12 months.
 
 # Focal Generalized Seizures
-
-<!-- focal vs generalized seizures.. b:1097172067372-->
 
 Seizures can be classified as focal or generalized. Focal seizures arise from a discrete focus in the brain but can spread to the entire brain (ie, focal with secondary generalization); generalized seizures involve both hemispheres of the brain from the beginning of the event.
 
 **Tongue-biting**, **urinary incontinence**, and **perioral cyanosis** may be seen during or after seizures, but these characteristics can also be seen in syncopal or nonepileptiform events. After a **generalized** seizure, the child typically enters a **postictal phase** of sleepiness and confusion for minutes to hours. This phase does not occur in vasovagal syncope **(Choice G)**, the most common cause of syncope in children; rather, these events typically occur after prolonged standing or stressful experiences and are preceded by a prodrome of dizziness and/or visual changes.
 
 # Cervical Adenitis
-
-<!-- cervical adenitis in children unilateral, bilateral, microbes, symptoms.. b:1661287778632-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17293.jpg)
 

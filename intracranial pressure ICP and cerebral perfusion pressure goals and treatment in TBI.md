@@ -8,8 +8,6 @@ date: 2024-02-05
 - tags: #literature #icu
 ---
 
-<!-- what is the cpp goal for trauma patients? -->
-
 The goal in traumatic brain injury is to keep cerebral perfusion pressure, or CPP, ==above 60 mmHg==. CPP is the pressure necessary to maintain cerebral blood flow. It's $MAP - ICP$.
 
 The two ways to improve CPP is to either improve MAP or decrease ICP. Blood pressure should be monitored:

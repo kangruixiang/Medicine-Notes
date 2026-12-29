@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # 17 Infectious Disease
 
-<!-- ignore.. b:394768823090-->
-
 Empiric antibiotics are administered in **disease states which require intervention before culture and sensitivity results are available**.
-
-<!-- MRSA empiric abx.. b:735478713267-->
 
 For suspected MRSA include:
 
@@ -16,15 +12,9 @@ For suspected MRSA include:
 - **Linezolid**
 - **Daptomycin**
 
-<!-- VRE empiric abx.. b:1631510726680-->
-
 For suspected VRE include **linezolid or daptomycin**.
 
-<!-- gram - beta-lactamase empiric abx.. b:1490116688633-->
-
 For extended-spectrum β-lactamase producing gram negative bacteria use a **carbapenem**.
-
-<!-- pseudomonas empiric abx.. b:1081335645793-->
 
 For _Pseudomonas_ consider the use of:
 
@@ -35,15 +25,11 @@ For _Pseudomonas_ consider the use of:
 
 ## Cellulitis
 
-<!-- cellulitis abx.. b:126320705051-->
-
 Cellulitis is most often caused by _Staphylococcus aureus_ or _group A streptococci_. Simple infections can be treated with **1st-generation cephalosporins (e.g. cephalexin) or penicillinase-resistant β-lactams (e.g. dicloxacillin, nafcillin)**.
 
 In diabetics, non-responders, or patients with signs of systemic toxicity/bacteremia, **add vancomycin or linezolid** for MRSA.
 
 ## Cholecystitis
-
-<!-- cholecystitis abx.. b:423570324587-->
 
 For cholecystitis, consider\*\*:\*\*
 
@@ -53,21 +39,15 @@ For cholecystitis, consider\*\*:\*\*
 
 ## Endocarditis
 
-<!-- endocarditis abx.. b:1364940964581-->
-
 For endocarditis, consider a **penicillin OR vancomycin, PLUS gentamicin**. In injection drug users and those with prosthetic valves, always cover for MRSA with vancomycin.
 
 _Gentamicin may hasten clearing of bacteria from the blood, and provides coverage for VRE. Gentamicin should be added for patients with prosthetic valves. However, using both vancomycin and gentamicin for native valves is more recent and some sources may consider vancomycin alone sufficient for the majority of patients._
 
 ## Epiglottitis
 
-<!-- epiglottitis abx.. b:1290906455092-->
-
 For epiglottitis (most often caused by _Haemophilus influenzae or Streptococcus pneumoniae_), use **10 days of ceftriaxone or cefotaxime**.
 
 ## Meningitis
-
-<!-- meningitis abx.. b:215361997577-->
 
 For meningitis (ages 1 month - 50 years, Usually caused by _Neisseria meningitidis_ or _Streptococcus pneumoniae_), use **vancomycin and a third-generation cephalosporin** (e.g\*\*. ceftriaxone or cefotaxime\*\*).
 
@@ -83,8 +63,6 @@ _Group B strep, E coli, L monocytogenes, and Klebsiella species_
 
 ## Cancer
 
-<!-- neutropenic cancer pts empiric abx.. b:1574685904439-->
-
 Neutropenic cancer patients with fever **should be stratified into highand lowrisk**. **High-risk patients have an anticipated prolonged neutropenia >7 days, ANC <100, and/or significant medical comorbidites**. High-risk patients receive empiric IV therapy, low-risk receive oral therapy.
 
 For high-risk patients, start with **monotherapy with either IV:**
@@ -99,15 +77,11 @@ For low-risk patients use **oral ciprofloxacin plus amoxicillin-clavulanate**.
 
 ## Pharyngitis, Tonsilitis
 
-<!-- pharyngitis, tonsilitis abx.. b:1378939543859-->
-
 For bacterial pharyngitis and tonsillitis, use **β-lactams (e.g. amoxicillin)** to reduce infection time and prevent sequelae such as rheumatic fever.
 
 Most often caused by group A hemolytic Streptococcus
 
 ## Pneumonia
-
-<!-- ignore.. b:930084776475-->
 
 If there is confusion about the type of pneumonia (typical vs. atypical), **treat with azithromycin** to cover _Steptococcus pneumoniae_, _Mycoplasma pneumoniae, Legionella_ and _Haemophilus influenza._
 
@@ -128,8 +102,6 @@ If concurrent gastrointestinal symptoms are present, consider _Legionella_, whic
 
 ## Septic Arthritis
 
-<!-- ignore.. b:694352379276-->
-
 For septic arthritis, treat based on gram stain.
 
 For gram-positive cocci,_(Staph aureus),_ use **vancomycin**.
@@ -139,8 +111,6 @@ For gram-negative cocci _(Neisseria)_, use **ceftriaxone (plus doxycycline for l
 For gram-negative rods, use **ceftazidime, cefepime, or piperacillin-tazobactam**.
 
 ## Sepsis
-
-<!-- sepsis abx.. b:1507872983286-->
 
 For adult Sepsis without a Clear Source, the first line antibiotics are **piperacillin-tazobactam PLUS vancomycin**.
 
@@ -153,8 +123,6 @@ For acute bacterial sinusitis, use **amoxicillin-clavulanate**.
 Usually caused by Streptococcus pneumoniae
 
 ## UTI
-
-<!-- UTI abx.. b:180054686284-->
 
 For simple urinary tract infection, use ONE of the following:
 
@@ -171,8 +139,6 @@ Patients with true anaphylactoid penicillin allergies can often be treated with 
 - **Aztreonam plus vancomycin**
 
 # CMV
-
-<!-- ignore.. b:1585176282320-->
 
 Cytomegalovirus (CMV) is a viral infection characterized by a **large intranuclear basophilic inclusion surrounded by a halo** and **small intracytoplasmic basophilic inclusion**, often referred to as an **“owl eye” inclusion**.
 

@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## SSRI
 
-<!-- ignore.. b:1493656106853-->
-
 \*\*Selective Serotonin Reuptake Inhibitors (SSRI's) \*\*include fluoxetine, sertraline, paroxetine, citalopram, escitalopram, and fluvoxamine. They work by inhibiting serotonin reuptake. They are used to treat many conditions, including:
 
 - Major depressive disorder
@@ -27,8 +25,6 @@ The most common side effect of SSRI's is \*\*GI upset. \*\*Other common side eff
 
 ## TCA
 
-<!-- ignore.. b:177363258967-->
-
 **Tricyclic antidepressants (TCAs)** are heterocyclic compounds that inhibit the reuptake of norepinephrine and serotonin. They include the following drugs:
 
 - Imipramine
@@ -45,19 +41,13 @@ TCAs are used as _second-line_ medications to treat major depressive disorder. T
 
 ### Imipramine
 
-<!-- imipramine special uses b:619969276539-->
-
 Can be used as a treatment for bed wetting in children older than 6 years old by causing contraction of the internal sphincter of the bladder secondary to anticholinergic effects and stimulation of ADH secretion.,
 
 ### Amoxapine
 
-<!-- amoxapine special uses b:1190824312951-->
-
 Can be used in MDD with psychotic features because it is metabolized into 2 active metabolites: one that inhibits reuptake of norepinephrine (an antidepressant effect) and another that blocks dopamine receptors in the CNS (an antipsychotic effect).,
 
 ### SE
-
-<!-- ignore.. b:550714479809-->
 
 Side effects of TCA's can be grouped into the following clusters of side effects based on non-therapeutic inhibition of receptors:
 
@@ -93,8 +83,6 @@ The USMLE commonly tests this antidepressant class in questions centering around
 
 ## Bupropion
 
-<!-- ignore.. b:120735019346-->
-
 **Bupropion** is an atypical antidepressant that is also used as an aid for smoking cessation. It primarily acts as a reuptake inhibitor of dopamine and norepinephrine.
 
 Since bupropion is a mild stimulant, it can also help to facilitate weight loss in obese patients.
@@ -125,25 +113,17 @@ Its two most important side effects are \*\*sedation \*\*and **weight gain**. Th
 
 Trazodone and nefazodone are atypical antidepressants that act by **antagonizing serotonin and α1 receptors** (trazodone more than nefazodone) and **weakly inhibit serotonin reuptake**.
 
-<!-- trazodone uses CI.. b:400003005825-->
-
 With the discovery and exploration of antidepressants, trazodone has fallen out of use as an antidepressant. Instead, its side effect of sedation is used advantageously to the extent that it is more frequently used as a **sleeping aid** (particularly in patients with substance abuse or sedative tolerance).
 
 A frequently-tested side effect of **trazodone** is priapism (think _trazoBONE_). For this reason, it is relatively contraindicated in adolescent males.
-
-<!-- priapism treatment.. b:364403934492-->
 
 The treatment for unremitting priapism is **phenylephrine** injection into the corpora cavernosa. Epinephrine and other sympathomimetics may also be used.
 
 ### Nefazodone
 
-<!-- nefazodone SE b:379105445805-->
-
 Carries a black-box warning for rare but serious **hepatotoxicity**.,
 
 ## SNRI
-
-<!-- ignore.. b:1572317535916-->
 
 Venlafaxine and duloxetine are antidepressants of the serotonin-norepinephrine reuptake inhibitor (**SNRI**) class.
 
@@ -153,13 +133,9 @@ In addition to depression, duloxetine can also be used to treat **neuropathies**
 
 ### Venlafaxine
 
-<!-- venlafaxine se b:513933269770-->
-
 Venlafaxine can \*\*increase blood pressure; \*\*avoid using it in patients with elevated or labile blood pressure.,
 
 ## MAOI
-
-<!-- ignore.. b:1617047533518-->
 
 **Nonselective MAO inhibitors** (phenelzine, tranylcypromine, isocarboxazid) perform nonselective MAO inhibition (inhibit both MAOA and MAOB) leading to increased levels of norepinephrine, dopamine, and serotonin.
 
@@ -177,25 +153,17 @@ See the pheochromocytoma topic for more information on the management of hyperte
 
 ## Lithium
 
-<!-- ignore.. b:1244298526436-->
-
 **Lithium** is used in maintenance therapy and prophylaxis of bipolar disorder. It may also be used in cyclothymia and major depression. It is the only mood stabilizer shown to decrease suicidality.
 
 Lithium can lead to the development of **nephrogenic diabetes insipidus.**
-
-<!-- lithium endocrine se.. b:664743742246-->
 
 Lithium can lead to the development of **hypothyroidism.**
 
 Lithium can lead to the development of **hypercalcemia**. The mechanism of this includes development of a parathyroid adenoma, development of parathyroid hyperplasia, or direct effect of lithium on the renal tubules.
 
-<!-- ignore.. b:347216058031-->
-
 When possible, **lithium** should not be used in pregnancy due to an increased risk of Ebstein’s cardiac anomaly. Ebstein's anomaly is the "atrialization" of the right ventricle of the heart, due to a downward displacement of the tricuspid valve.
 
 **Lithium** therapy requires a close monitoring of serum levels due to narrow therapeutic range. Signs of lithium toxicity include GI distress, tremors, acne, and edema.
-
-<!-- lithium toxicity increases when.. b:1137133775240-->
 
 Serum lithium levels are tightly coupled to salt and water balance and renal function. Lithium concentration and the possibility of lithium toxicity increase in the following clinical conditions:
 
@@ -204,8 +172,6 @@ Serum lithium levels are tightly coupled to salt and water balance and renal fun
 - **Impaired renal function** (elderly patient with low GFR)
 
 Important medications that can cause lithium toxicity are **thiazides**, **NSAIDs,** and \*\*ACE inhibitors. \*\*
-
-<!-- ignore.. b:757897965807-->
 
 Prior to initiating therapy, patients should have the following tests to establish baseline functioning and anticipate toxicity:
 
@@ -217,15 +183,11 @@ Prior to initiating therapy, patients should have the following tests to establi
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23871.jpg)
 
-<!-- lithium monitor tests types and when.. b:1576773228642-->
-
 Renal, thyroid, and parathyroid function should monitoring at the following intervals:
 
 - **UA, BUN, and creatinine 2-3x for the first 6 months of therapy, and every 6-12 months thereafter**
 - **Thyroid function tests 1-2x for the first 6 months, and every 6-12 months thereafter**
 - **Serum calcium once a year**
-
-<!-- lithium toxicity treatment.. b:922398970284-->
 
 The preferred treatment of severe lithium toxicity is **hemodialysis,** which is effective due to the small molecular weight and small volume distribution of lithium. While unlikely to be tested, the indications for dialysis are
 
@@ -233,8 +195,6 @@ The preferred treatment of severe lithium toxicity is **hemodialysis,** which is
 - Serum levels of >2.5 mEq/L in the setting of renal insufficiency or heart failure
 
 ## Others
-
-<!-- ignore.. b:386761125637-->
 
 **Carbamazepine**, **valproic acid,** and **lamotrigine** are other important mood stabilizers. See the corresponding topics below for more information on these medications.
 
@@ -246,13 +206,9 @@ The preferred treatment of severe lithium toxicity is **hemodialysis,** which is
 
 ## MOA
 
-<!-- FGA mechanism, treats.. b:1176096326870-->
-
 Traditional/Typical antipsychotics (neuroleptics) are used to treat psychotic disorders and psychotic symptoms by **blocking dopamine D2 receptors**. The therapeutic effect is mediated by blockade of the \*\*mesolimbic \*\*dopaminergic pathway. _Typical blocks all 4 dopamine pathways._
 
 Traditional antipsychotics are used to treat primarily the \*\*positive symptoms \*\*of schizophrenia. They can also be used to treat other psychoses, acute mania, and Tourette’s disorder.
-
-<!-- FGA SE pathogenesis.. b:1023571898801-->
 
 Undesirable blockade of the \*\*tuberoinfundibular \*\*dopaminergic pathway results in increased prolactin and its endocrine side effects. These include gynecomastia, impotence, amenorrhea, and decreased libido.
 
@@ -270,8 +226,6 @@ Increased dopamine activity in the nigrostriatal pathway is thought to be involv
 
 ## High Potency
 
-<!-- ignore.. b:1654636284209-->
-
 Haloperidol, trifluoperazine, and fluphenazine are **high-potency traditional** antipsychotics.
 
 _Mnemonic: An angel with a **halo** will \*\*tri \*\*to **fl**y **high**._
@@ -282,11 +236,7 @@ The most notable side effects of high-potency antipsychotics are **extra-pyramid
 
 Benzodiazepines are _contraindicated in the delirious elderly_ and may result in paradoxical worsening of delirium.
 
-<!-- depot high potency FGA use when.. b:1532674370738-->
-
 Non-compliance is an important indication for the use of \*\*depot versions \*\*(**long-acting**, **injectable** **decanoate compounds**) **of high-potency traditional antipsychotics**.
-
-<!-- ignore.. b:442042526370-->
 
 Patients may be described as repeatedly necessitating hospitalization, but _responding well once hospitalized._
 
@@ -302,15 +252,11 @@ The most notable side effects of low-potency antipsychotics are non-neurological
 - **Antihistaminic** side effects: Sedation, weight gain
 - **Anti-α1 adrenergic**side effects: Orthostatic hypotension, cardiac abnormalities
 
-<!-- chlorpromazine, thioridazine se.. b:1341583339156-->
-
 **C**hlorpromazine may cause _**C**orneal deposits_ and blue-gray _skin dis**C**oloration._
 
 **T**hioridazine can cause irreversible _re**T**inopathy_, resembling retinitis pigmentosa. This side effect may manifest as **night blindness.**
 
 ## SE
-
-<!-- antipsychotic EPS symptoms, time.. b:617454191318-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15562.jpg)
 
@@ -321,8 +267,6 @@ _Hours - days_: **A**cute **D**ystonia: sustained painful contraction of neck, t
 _Days - months_: **A**kathisia (restlessness), **P**arkinsonism (masked facies)
 
 _Months - years_: **T**ardive dyskinesia: choreoathetoid (writhing) involuntary movements of mouth and tongue
-
-<!-- acute dystonia, akathisia, tardive dyskinesia treatment.. b:488577915110-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15562.jpg)
 
@@ -339,21 +283,15 @@ The key step in clinical management of tardive dyskinesia is **discontinuing the
 
 Localized forms of tardive dystonia, such as cervical dystonia, retrocollis, and torticollis, may be treated with **botulinum toxin injections**.
 
-<!-- tardive dyskinesia pathogenesis.. b:337272990947-->
-
 The pathophysiology of TD is thought to involve **D2 receptor upregulation and supersensitivity** resulting from chronic blockade of dopamine receptors. When dopamine D2 receptor blockade is reduced, an exaggerated response of the D2 receptor (even to low concentrations of dopamine) may result in a variety of hyperkinetic movements.
 
 # SGA
-
-<!-- SGA moa, treats.. b:744484206193-->
 
 **Atypical antipsychotics** are used to treat both positive and negative symptoms of schizophrenia.
 
 _Contrast this to typical antipsychotics, which primarily treat the positive symptoms of schizophrenia._
 
 Most atypical antipsychotics are **dopamine(D2) antagonists**. Atypical antipsychotics can also variably modulate α1, H1, and 5-HT2 receptors. _5HT blockade gives SGA selectivity._
-
-<!-- ignore.. b:341085556123-->
 
 Atypical antipsychotics are a class of psychogenic medications which can be remembered by the mnemonic, **"It's Atypical for OLd CLO**sets to **QU**ietly **RISPER** from **A** to **Z."**
 
@@ -368,19 +306,13 @@ The side effect profile of atypical antipsychotics is notable for having **fewer
 
 ## aripiprazole
 
-<!-- aripiprazole moa b:355306391962-->
-
 In contrast to other atypical antipsychotics, which are dopamine (D2) antagonists, **this is a partial agonist at D2 receptors**.,
 
 ## Olanzapine
 
-<!-- olanzapine uses, se.. b:228139804692-->
-
 **O**lanzapine can be used for obsessive compulsive disorder (**O**CD).
 
 A notable side effect of olanzapine is \*\*metabolic syndrome \*\*(hyperlipidemia, glucose intolerance, and weight gain).
-
-<!-- ignore.. b:1396833366401-->
 
 A notable side effect of risperidone is \*\*hyperprolactinemia \*\*manifesting in any of the following:
 
@@ -389,25 +321,17 @@ A notable side effect of risperidone is \*\*hyperprolactinemia \*\*manifesting i
 - Galactorrhea
 - Amenorrhea (in females)
 
-<!-- risperidone hyperprolactinemia vs prolactinoma labs.. b:21442103052-->
-
 In contrast to lactotroph adenomas (prolactinomas), which can increase serum prolactin >200 ng/mL, **serum prolactin levels in drug-induced hyperprolactinemia (e.g. by risperidone) rarely exceed 200 ng/mL**.
 
 ## Ziprasidone
-
-<!-- ziprasidone se b:859696923088-->
 
 Ziprasidone **prolongs the QT interval** (all atypical antipsychotics have the potential to increase QT interval, however ziprasidone is most likely to have this specific side effect).,
 
 ## Clozapine
 
-<!-- clozapine special how b:537246692755-->
-
 Is the only atypical antipsychotic that has actually been shown to be more efficacious than other antipsychotics.
 
 _Is the only antipsychotic shown to reduce suicide attempts in patients with schizophrenia and schizoaffective disorder at high risk for suicide.,_
-
-<!-- ignore.. b:419954752091-->
 
 Clozapine carries a dose-dependent risk of **seizures**.
 
@@ -417,13 +341,9 @@ Mnemonic: _Must watch **CLOZ**apine **CLOZ**ely!_
 
 **Clozapine** is associated with hypersalivation and myocarditis. It is also associated with weight gain.
 
-<!-- when to use clozapine.. b:1346993550975-->
-
 Due to risk of agranulocytosis and seizures, clozapine is reserved for **severe schizophrenic symptoms refractory to traditional therapy**. Use if nonresponsive to **two or more other antipsychotics**.
 
 ## Quetiapine
-
-<!-- quetiapine se b:1246374589495-->
 
 Associated with cataracts; therefore, **periodic slit lamp examination** is recommended.,
 
@@ -431,37 +351,25 @@ Mnemonic: _**Q**uetiapine is associated with **Q**uataracts._
 
 ## Diabetes
 
-<!-- diabetes patient antipsychotics.. b:1491673070237-->
-
 - ziprasidone, aripripazole
 
 # Sedatives
 
 ## Benzos
 
-<!-- ignore.. b:1106104720353-->
-
 Benzodiazepines (e.g. diazepam, lorazepam, midazolam, chlordiazepoxide) **potentiate the effect of GABA by increasing the frequency of chloride channel opening**. Therefore, these drugs are ineffective in the absence of GABA.
-
-<!-- benzodiazepines se, treatment.. b:86694491488-->
 
 Toxicity of benzodiazepines primarily involves **sedation and respiratory depression**.
 
 The treatment of benzodiazepine toxicity is **flumazenil**, a competitive antagonist at GABA receptor. Flumazenil has a short half-life and has no effect in the absence of benzodiazepines.
 
-<!-- benzodiazepine, elderly symptoms.. b:1460979673345-->
-
 As people age, they metabolize benzodiazepines more slowly and are more likely to experience **confusion** and increased risk of **falls**. Another adverse effect of benzodiazepines is **paradoxical agitation**, which is suggested by this patient's recurrent episodes of confusion and agitation shortly after taking his alprazolam dose. Paradoxical agitation is characterized by increased agitation, confusion, aggression, and disinhibition, typically within an hour of administration. Although paradoxical reactions to benzodiazepines are relatively uncommon (<1%), they are important to recognize as increasing the dose of the benzodiazepine will only worsen the patient's condition.
 
 "When he emerged an hour later, he was agitated, irritable, and confused. When asked what was wrong, he became belligerent and seemingly unable to recognize some family members."
 
-<!-- ignore.. b:128003771981-->
-
 Many drugs of abuse cause withdrawal symptoms of varying discomfort or pain, but only **sedative-hypnotics** (alcohol, benzodiazepines, and barbiturates) cause a life-threatening withdrawal syndrome.
 
 **Benzodiazepines** (e.g. diazepam or lorazepam) are first line agents for sedative-hypnotic withdrawal (including withdrawal from benzodiazepines themselves), as well as for status epilepticus.
-
-<!-- benzodiazepines used for patients with liver diseases.. b:521701199437-->
 
 The following benzodiazepines are appropriate for patients with liver disease because they are minimally metabolized in the liver (mnemonic: **_LOT_**):
 
@@ -469,8 +377,6 @@ The following benzodiazepines are appropriate for patients with liver disease be
 - **Oxazepam**
 - **Temazepam**
 - Chlordiazepoxide used for withdrawal but not acutely in hospital and not for pt's with liver disease
-
-<!-- short acting benzos, se.. b:1212254292428-->
 
 Short acting benzodiazepines include (mnemonic: **_ATOM_**):
 
@@ -483,13 +389,9 @@ Short-acting benzodiazepines have a **higher addictive potential** and are **mos
 
 ### Clonazepam
 
-<!-- clonazepam avoid in b:1084377464493-->
-
 Should be avoided in patients with renal dysfunction.,
 
 ## Nonbenzo hypnotics and anxiolytics
-
-<!-- nonbenzo anxiolytics include.. b:549313565198-->
 
 Non-benzodiazepine anxiolytics include:
 
@@ -504,8 +406,6 @@ Barbiturates are not used frequently due to their narrow therapeutic window; **l
 
 ### Buspirone
 
-<!-- buspirone moa, uses, timing.. b:1183284541853-->
-
 Buspirone is an \*\*5HT1a partial agonist. \*\*
 
 **Buspirone** is anxiolytics/sedative useful in alcoholics because it does not potentiate CNS depression.
@@ -513,8 +413,6 @@ Buspirone is an \*\*5HT1a partial agonist. \*\*
 **Buspirone** does not work immediately; it takes **1-2 weeks** to take effect. As such, buspirone can not be used as an as-needed anxiolytic/sedative.
 
 ### Zolpidem
-
-<!-- ignore.. b:1665105137212-->
 
 Zolpidem, zaleplon, and eszopiclone are sleep aids that are **GABAA agonists.** Because they act on the same receptor as benzodiazepines, tolerance and dependence are still possible.
 
@@ -526,16 +424,12 @@ Ramelteon is a selective MT1 and MT2 **(melatonin receptor) agonist** used as a 
 
 ## Schizo
 
-<!-- schizophrenia neurotransmitter changes b:205112408046-->
-
 The neurotransmitter changes include:
 
 - **Mesolimbic** pathway (positive symptoms): **↑ dopamine**
 - **Mesocortical** pathway (negative symptoms): **↓ dopamine**.,
 
 ## Alzheimer
-
-<!-- alzheimer neurotransmitter changes b:1099351658411-->
 
 The neurotransmitter changes include:
 
@@ -545,8 +439,6 @@ Recall that the primary ameliorative treatment for Alzheimer's dementia is acety
 
 ## Parkinson
 
-<!-- Parkinson neurotransmitter changes includes b:577324913887-->
-
 The neurotransmitter changes include:
 
 - **↓ dopamine**
@@ -555,8 +447,6 @@ The neurotransmitter changes include:
 Recall that the pathophysiology of Parkinson's is an increased acetylcholine:dopamine ratio in the basal ganglia, in the pathways in which acetylcholine is inhibitory and dopamine is excitatory.
 
 ## Huntington
-
-<!-- Huntington neurotransmitter changes include b:1560032905754-->
 
 The neurotransmitter changes include:
 
@@ -568,8 +458,6 @@ Consider the neurotransmitter changes of Huntington's disease as "dementia + spa
 
 ## Anxiety
 
-<!-- anxiety neurotransmitter changes b:102310861119-->
-
 The neurotransmitter changes include:
 
 - **↑ norepinephrine**
@@ -579,8 +467,6 @@ The neurotransmitter changes include:
 Anxiety is a state of stress and pathologically heightened sensorium. Elevated norepinephrine and decreased GABA (decreased inhibitory neurotransmission) correlate with this. Serotonin is typically decreased in states of depression and anxiety, contributing to the logical basis for why these disorders' first-line medications are SSRIs.
 
 ## Depression
-
-<!-- depression NT changes b:1546739427137-->
 
 The neurotransmitter changes include:
 
@@ -594,8 +480,6 @@ Depression is associated with decreased energy and anhedonia. Associate decrease
 
 ## Serotonin syndrome
 
-<!-- serotonin syndrome drugs.. b:1162360487263-->
-
 Serotonin syndrome occurs when SSRIs are co-administered with any drug that can increase serotonin levels. The following medications have been implicated in serotonin syndrome:
 
 - **A**ntidepressants: SSRIs, TCAs, and MAOIs
@@ -606,8 +490,6 @@ Serotonin syndrome occurs when SSRIs are co-administered with any drug that can 
 - **M**eperidine
 
 Mnemonic: _**A**ny **O**f **T**hese **T**reatments **L**ove **M**yoclonus_
-
-<!-- ignore.. b:690205673488-->
 
 The manifestations of **serotonin syndrome** include (mnemonic: _HARMED_):
 
@@ -639,11 +521,7 @@ Think _**FEVER**._
 
 The initial treatment of mild neuroleptic malignant syndrome is **discontinuation of the offending agent** and **supportive care**.
 
-<!-- NMS treatment.. b:577556028060-->
-
 Patients who do not respond to supportive care or who present with severe neuroleptic malignant syndrome (e.g. elevated CK, hyperthermia) are candidates for treatment with **dantrolene**, **bromocriptine**, and/or **amantadine**.
-
-<!-- NMS vs serotonin syndrome.. b:1346613485899-->
 
 Serotonin syndrome and neuroleptic malignant syndrome have significant overlap in clinical presentation and can be difficult to distinguish in the setting of polypharmacy.
 
@@ -658,14 +536,9 @@ Findings of GI distress such as nausea, vomiting, and diarrhea are more likely i
 
 # ECT
 
-<!-- ECT treats.. b:66742886709-->
-
 - Unipolar & bipolar depression
 - Catatonia
 - Bipolar mania/psychosis
-
-<!-- When to use ECT.. b:1520697117333-->
-
 - treatment resistance
 - Psychotic features present
 - Emergency conditions
@@ -674,9 +547,6 @@ Findings of GI distress such as nausea, vomiting, and diarrhea are more likely i
 - Pharmacotherapy contraindicated due to comorbid medical illness or poor tolerability
 - Pregnancy when pharmacotherapy is undesirable or ineffective
 - History of ECT response
-
-<!-- ECT CI and SE.. b:1271802811637-->
-
 - No absolute contraindications
 - Increased risk
 	- Severe cardiovascular disease, recent myocardial infarction

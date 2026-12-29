@@ -9,8 +9,6 @@ date: 2022-05-31
 
 ---
 
-<!-- managing supratherapeutic INR b:664408973855-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220531140455.png)
 
 Patients on warfarin therapy are at risk for **elevated INR** due to drug interactions, vitamin K deficiency, and superimposed conditions (eg, **diarrhea**, fever, liver disease, heart failure).  Impaired cognition, depression, or low literacy can also lead to elevated INR due to incorrect warfarin dosing.

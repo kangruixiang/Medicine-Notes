@@ -5,9 +5,6 @@ date: 2020-11-03
 # PrEP
 
 - related: [[Infectious Disease ID]]
-
-<!-- PrEP therapy who to give, drugs, testing, what if person tests positive b:1321483437544-->
-
 - Pre-exposure prophylaxis (PrEP) with antiretroviral medication is recommended in select persons at high risk for exposure to HIV to reduce the risk of infection.
 - A two-drug combination of tenofovir disoproxil fumarate and emtricitabine, taken once daily, is FDA approved for HIV PrEP; it has been shown to be effective in reducing infection in persons at high risk.
 - Effectiveness is greater than 90% in those with proven adherence.

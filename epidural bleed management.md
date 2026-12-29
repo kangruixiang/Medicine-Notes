@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #neuro
 ---
 
-<!-- epidural hematoma management. How is it different from SDH management? -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251029171759.png)
 
 This is a typical case of an ==epidural hematoma==. Unlike the more common subdural hematoma, which is usually due to slow venous bleeding, ==epidural hematomas== are typically due to disruption of the ==middle meningeal artery==, which leads to blood accumulation at arterial pressure. The classic syndrome associated with epidural hematoma includes ==initial loss of consciousness== followed by a ==short lucid period== when patients are often ==confused== and, finally, ==lose consciousness== as the blood exerts enough pressure on the brain to compress ==brainstem== structures.

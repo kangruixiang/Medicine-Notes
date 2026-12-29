@@ -8,8 +8,6 @@ date: 2022-12-20
 - tags: #literature #icu
 ---
 
-<!-- delayed cycling ventilator appearance b:35165598328-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250922173252.png)
 
 Pressure vs time (top) and flow vs time (bottom) ventilator graphics demonstrating delayed cycling asynchrony. Arrows indicate characteristic abrupt increase in airway pressure and expiratory flow near the end of the mandatory breath.

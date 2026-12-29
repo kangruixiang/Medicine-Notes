@@ -6,8 +6,6 @@ date: 2021-02-08
 
 - related: [[hypocalcemia and electrolytes]], [[vitamin D deficiency]]
 
-<!-- hypocalcemia after osteoporosis treatment cause b:1512929748016-->
-
 The most likely diagnosis is vitamin D deficiency. Special populations will have lower levels of vitamin D owing to medical conditions or medication side effects. Obesity has been correlated with lower vitamin D levels possibly related to fat sequestration. Phenobarbital and phenytoin may increase the metabolism of vitamin D to inactive forms. Glucocorticoids can decrease vitamin D metabolism to active forms. Agents that decrease absorption such as orlistat can decrease vitamin D absorption. Malabsorption disorders, including celiac disease and bariatric surgery, can also result in vitamin D deficiency. This patient has multiple risk factors for vitamin D deficiency including age, possible malnutrition, glucocorticoid use, and being home bound. In the face of ongoing vitamin D deficiency, normocalcemia is maintained through increased bone resorption through increased osteoclastic activity.
 
 Antiresorptive drugs, especially the first dose of intravenous bisphosphonates and denosumab, rapidly suppress osteoclastic bone resorption and can precipitate hypocalcemia in these patients. Vitamin D sufficiency should be assessed prior to initiating antiresorptive drugs, especially those administered parenterally.

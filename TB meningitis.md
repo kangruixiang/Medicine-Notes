@@ -6,8 +6,6 @@ date: 2020-11-01
 
 - related: [[TB meningitis]], [[meningitis]]
 
-<!-- TB meningitis sx, dx b:1417458981360-->
-
 This patient likely has **tuberculous meningitis**, a highly fatal form of extrapulmonary tuberculosis (TB). Manifestations typically begin with 2-3 weeks of prodromal symptoms (eg, headache, low-grade fever, lassitude) followed by progressive signs of meningeal irritation (eg, nuchal rigidity, vomiting, confusion). Cranial nerve palsies, coma, and seizures may occur. **Choroidal tubercles** (yellow-white nodules near the optic disc) are often detected via funduscopic examination.
 
 Suspicion for tuberculous meningitis is typically raised when brain imaging reveals **basilar meningeal enhancement** and cerebrospinal fluid (CSF) examination shows the following:

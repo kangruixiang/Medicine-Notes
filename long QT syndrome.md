@@ -8,8 +8,6 @@ date: 2025-11-18
 - tags: #literature #cardiology
 ---
 
-<!-- long QT syndrome mutations, treatment -->
-
 The ECG shows a ==long QT interval==, and this, along with the ==syncopal episode==, allows for the diagnosis of ==long QT syndrome== (LQTS).
 
 Urinary incontinence during loss of consciousness is notoriously unreliable as a diagnostic indication of seizures, and channelopathies are sometimes misdiagnosed for this reason. A ==history of sudden cardiac death== should be sought, with a high index of suspicion; ==automobile accidents== are sometimes caused by ==sudden syncope in a driver==. LQTSs may be ==congenital or acquired==. The most common causes of ==acquired LQTS== are hypokalemia, hypomagnesemia, and QT-prolonging medications (for the definitive list, see crediblemeds.org). Congenital LQTSs are caused by mutations in genes coding for cardiac ion channels. Two clinical phenotypes have been identified: an autosomal dominant form with a purely cardiac phenotype, originally named the _Romano-Ward syndrome_, and an autosomal recessive type with sensorineural deafness and arrhythmias, originally called the _Jervell and Lange-Nielsen syndrome_.

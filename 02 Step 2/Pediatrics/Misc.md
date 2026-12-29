@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## Rifampin
 
-<!-- rifampin CI .. b:599307426659-->
-
 - negates effect of OCP
 - do not use with pregnant mothers
 

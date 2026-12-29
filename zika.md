@@ -8,8 +8,6 @@ date: 2020-10-31
 
 Arboviruses are spread by arthropod vectors. Mosquitoes spread most travel-related arboviral diseases. Some arboviruses, such as yellow fever, are endemic throughout the tropics, and several countries require proof of vaccination before allowing entry by travelers. Other viruses, such as Japanese encephalitis, have more restricted geographic areas. The dengue fever, chikungunya, and Zika arboviruses are all spread by _Aedes_ species mosquitoes and will be discussed here.
 
-<!-- Zika virus where, spread, sx. Pregnancy risks, diagnosis b:1063071127438-->
-
 - More than 5600 infections have been reported in the United States since the epidemic, of which greater than 225 are presumed to be from local transmission (Florida and Texas) and 55 acquired by **sexual or laboratory transmission**.
 - This flavivirus is closely related to dengue, yellow fever, and Japanese encephalitis viruses.
 - **Intrauterine and perinatal maternal-fetal spread and sexual transmission** from an infected male partner are other less common modes of transmission.

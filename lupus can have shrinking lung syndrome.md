@@ -8,8 +8,6 @@ date: 2024-10-19
 - tags: #literature #pulmonology
 ---
 
-<!-- c:60294152201 -->
-
 - disease: ==1.shrinking lung syndrome==
 - pathophysiology: ==2.unclear but myopathy, phrenic neuropathy, pleural inflammation could be cause==
 - image:

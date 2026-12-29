@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- following STEMI, what are signs of acute MR? Treatment? b:1377899682593-->
-
 This patient has ==acute severe mitral regurgitation== (MR) secondary to ==acute papillary muscle rupture==, a complication of her recent ST-elevation myocardial infarction. Because she is in cardiogenic shock, the insertion of an intraaortic balloon pump (IABP) as a bridge to surgical mitral valve replacement (definitive treatment) is the best next step to optimize her hemodynamics preoperatively (choice A is correct).
 
 The clinical presentation of ==acute pulmonary edema== with hypoxemic respiratory failure and ==cardiogenic shock== ==2 to 7 days== after completion of an ST-elevation myocardial infarction is highly suggestive of severe acute MR from acute papillary muscle rupture. Additional clinical findings supportive of this diagnosis include her ==jugular venous distension with V wave==, a ==systolic murmur==, and signs of cardiogenic shock (cool extremities). Transthoracic echocardiography performed at a time of her acute decompensation demonstrated new severe MR (4+ MR) with a severe posterior MR jet. She underwent right-sided heart catheterization; pulmonary capillary wedge pressure of 34 mm Hg with V wave decreased to 22 mm Hg after IABP placement, and she ultimately underwent a surgical mitral valve replacement.

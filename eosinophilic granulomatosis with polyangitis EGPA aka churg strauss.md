@@ -15,8 +15,6 @@ date: 2023-06-09
 
 ## Illness Script
 
-<!-- EGPA demographics, pulmonary, nonpulmonary sx, labs b:432059548576-->
-
 - young adult
 - pulmonary: asthma, greater than 10% peripheral eosinophils, migratory pulmonary infiltrate
 - non-pulmonary: palpable purpura, mononeuritis from involvement of nerves (e.g. wrist drop), skin nodules
@@ -26,8 +24,6 @@ date: 2023-06-09
 ---
 
 ## Source
-
-<!-- ignore -->
 
 Eosinophilic granulomatosis with polyangiitis (EGPA) is a vasculitis that can affect multiple organs. Key to its diagnosis are the following features: ==history of asthma==, ==greater than 10% eosinophils== in the peripheral blood cell count, ==mononeuropathy==, migratory or ==transient pulmonary infiltrates==, ==paranasal sinus involvement==, and ==biopsy== results demonstrating a ==blood vessel with accumulation of eosinophils in extravascular== areas. Peripheral blood eosinophil counts are typically greater than 1,500/μL (1.5 × 109/L), (ie, significantly higher than in this patient). Disease involvement should be shown to include 2 or more organs. Cardiac manifestations, including pericarditis and myocarditis, may occur. Renal involvement is relatively common. This patient shows no evidence of vasculitis, and his IgE levels are lower than expected for EGPA (choice B is incorrect).[^1]
 

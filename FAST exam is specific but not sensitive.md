@@ -8,8 +8,6 @@ date: 2025-09-23
 - tags: #literature #icu
 ---
 
-<!-- FAST exam uses? -->
-
 Blunt abdominal trauma is common in motor vehicle collisions, as shearing forces created by sudden deceleration can cause laceration to both solid and hollow intraabdominal organs and injury to vascular or retroperitoneal structures. ==Although the ultrasonographic videos== (Video 1, Video 2, Video 3, and Video 4) ==do not demonstrate free intraabdominal fluid==, current guidelines would recommend ==abdominal CT scanning== in this clinical setting (choice B is correct; choices A, C, and D are incorrect).
 
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/5bd128de-35d9-4952-9e7d-17c6dfa70188.mp4"></video>

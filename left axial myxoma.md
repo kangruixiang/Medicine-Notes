@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[Cardiology and Hemodynamics]]
 
-<!-- left axial myxoma complications b:656664614857-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220805204103.png)
 
 This patient's presentation with transient vision loss (amaurosis fugax), unintentional weight loss, and diastolic murmur is suggestive of **cardiac myxoma**.  Myxomas are the most common benign primary cardiac tumors, with approximately 80% located in the left atrium.

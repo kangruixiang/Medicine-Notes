@@ -7,7 +7,6 @@ date: 2023-05-23
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- mesothelioma pathophysiology, cause, sx, imaging, prognosis b:846440513551-->
 
 ## Cause
 
@@ -57,8 +56,6 @@ In patients with MPM, several biomarkers are selectively elevated, including sol
 Part A shows a hematoxylin and eosin (H&E) stain intermediate-power field revealing epithelial proliferation that invades the full thickness of the pleura and into fat. Part B is an H&E higher-power field that shows epithelial proliferation forming mostly tubules. The epithelial cells are mildly to moderately atypical. Part C is a Wilms tumor 1 (WT1) immunohistochemistry stain showing a strong and diffuse nuclear staining. WT1 is one of the many mesothelial stains used. This tumor was also positive for calretinin and D2-40. Part D is a BAP1 immunohistochemistry stain that is lost (ie, the nuclei of the tumor cells are not staining in contrast to the lymphocytes, which retain the normal nuclear staining of BAP1).[^1]
 
 ==Pleural plaques== are not necessarily a marker for developing lung cancer, but individuals with pleural or diaphragmatic plaques identified on CT imaging ==who also had lung cancers end up having higher mortality rates== (choice D is correct). A retrospective review of more than 2,300 Italian workers undergoing screening spiral low-dose CT (LDCT) found a higher frequency of lung cancer among subjects confirmed to have pleural plaques (9.7% vs 4.2%), whether they were aware of prior asbestos exposure or not, and a hazard ratio of 5.48 (95% CI, 1.61-18.70) was calculated for mortality from lung cancer for those with pleural plaques.
-
-
 
 According to World Health Organization data, at least 125 million workers have been exposed to asbestos in the workplace across the globe, with more than 100,000 individuals dying each year from asbestos-related diseases due to occupational exposure. Although asbestiform fiber production is banned in 52 countries, significant amounts of the product continue to be used within Africa, Latin America, Eastern Europe, and Asia, with China being the largest consumer of asbestos worldwide. Even in nations where asbestos has been outlawed, exposures continue to be recorded related to mitigation and removal of asbestos-related products.[^2]
 

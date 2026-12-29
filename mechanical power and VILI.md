@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- what is mechanical power in ventilation? -->
-
 Ventilator-induced lung injury ==(VILI)== has been linked to ==excessive stretch of alveolar tissue==. This stretch is driven by ==stress== (the applied ==transpulmonary pressure==) and the resulting tissue strain (volume) both ==statically== (at end inspiration and end expiration) and ==dynamically== (during tidal volume delivery). These drivers can be expressed as work minus the integral of pressure over volume over a breath cycle. However, the actual energy expenditure is better expressed as work/time or power. Conceptually, power may thus be a better parameter with which to understand VILI mechanisms. Mathematically converting work to power simply involves incorporating ==respiratory frequency== (breath cycles/min) to conventional stress and strain measurements of each breath (choice C is correct; choice A is incorrect). The full equation derived from the equation of motion is:
 
 Power (J/min) = 0.098 × RR × (Vt2 × (1/2 × E + RR × (1 + I:E)/(60 × I:E) × Raw) + Vt x PEEP,

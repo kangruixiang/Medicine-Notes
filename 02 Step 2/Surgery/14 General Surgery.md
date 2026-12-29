@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 14 General Surgery
 
-<!-- grafts work how.. b:1679166663474-->
-
 A surgical graft is the **transfer of tissue without its blood supply to a new location, requiring a new blood supply to form.**
 
 Initially, the graft survives by plasmatic imbibition, or the absorption of transudate. **Capillaries begin to form 48 hours following grafting, with full vascular flow developing 7 days postoperatively**.
-
-<!-- when to use surgical grafts.. b:1513487476674-->
 
 Surgical grafts are indicated when the patient experiences:
 
@@ -20,8 +16,6 @@ Surgical grafts are indicated when the patient experiences:
 - **Poor approximation of wound edges**
 - **Chronic ulcers**
 
-<!-- types of skin grafts.. b:208099506922-->
-
 Split thickness skin grafts (STSG) include the **epidermis and some of the dermis, and is usually 10/1000 to 18/1000 of an inch thick**.
 
 Full thickness skin grafts (FTSG) includes the **epidermis and dermis. The donor location requires a surgical flap to repair the extraction site.**
@@ -29,8 +23,6 @@ Full thickness skin grafts (FTSG) includes the **epidermis and dermis. The donor
 **Full thickness** skin grafts are used in locations **where cosmetic appearance is important** (e.g. the face) or in **areas with increased mobility** (e.g. around joints).
 
 Split thickness \*\*skin grafts contract more than full thickness skin grafts, making them undesirable except \*\*when large grafts are required (e.g. large burns). They are used in cases of large grafts because of the simple healing process of the donor site.
-
-<!-- surgical graft failure causes, treatment.. b:1635012545721-->
 
 Failure of a surgical graft may occur secondarily to:
 
@@ -49,19 +41,13 @@ Graft failure may be treated depending on the extent of failure:
 
 ## Flap
 
-<!-- surgical flap is.. b:324001466374-->
-
 A surgical flap is defined as **the transfer of tissue with its original blood supply to a new location.**
-
-<!-- when to use surgical flap.. b:565194637247-->
 
 Surgical flaps are indicated when:
 
 - **The wound area is poorly vascularized**
 - **The wound cannot be closed without high tension**
 - **A large wound occurs in a cosmetically delicate location** (e.g. breast reconstruction)
-
-<!-- types of surgical flap.. b:910186048827-->
 
 Surgical flaps may be categorized by location of original tissue such as:
 
@@ -73,8 +59,6 @@ Surgical flaps may be categorized by route of vascularization:
 
 - **Free flaps have a blood supply that was reconnected microvascularly**
 - **Prefabricated flaps have a blood supply connected from a distal site**
-
-<!-- surgical flap failure cause, treatment.. b:1484866094848-->
 
 Surgical flap failure is most commonly secondary to **poor vascularization of the flap.**
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 31 Congenital Heart Disease
 
-<!-- central vs peripheral cyanosis. 5T's of central cyanosis b:1110469508042-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ofTQQCD.jpg)
 
 - central cyanosis: seen in congenital heart disease in babies
@@ -18,8 +16,6 @@ date: 2020-09-07
 # Tetralogy
 
 ## Pathogenesis
-
-<!-- tetralogy of fallot pathogenesis b:372931633706-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A9n7lVz.jpg)
 
@@ -46,8 +42,6 @@ date: 2020-09-07
 
 ## Symptoms
 
-<!-- tetralogy of fallot murmur, xray, symptoms improve how, exacerbation when b:1418749841885-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xsKPifx.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/algIHtp.jpg)
@@ -63,8 +57,6 @@ date: 2020-09-07
 
 # Truncus Arteriosus
 
-<!-- truncus arteriosus pathogenesis and characteristics b:1481575213554-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O4q1xP3.jpg)
 
 - normally truncus divides into aorta or PA
@@ -74,8 +66,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/8ylnXjz.jpg)
 
 # Transposition of great vessels
-
-<!-- transposition of great vessels 2 types, blood flow, association b:559805424084-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8Evk4y2.jpg)
 
@@ -104,8 +94,6 @@ date: 2020-09-07
 
 # Tricuspid Atresia
 
-<!-- tricuspid atresia pathogenesis and characteristics b:967491887083-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YPxNVpV.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qpPFY2Y.jpg)
@@ -115,8 +103,6 @@ date: 2020-09-07
 
 # TAPVR
 
-<!-- TAPVR is, blood flow, result b:1463582135166-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Dzte6UJ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PIwt2Cs.jpg)
@@ -124,8 +110,6 @@ date: 2020-09-07
 - mixed blood with low O2, cyanosis
 
 # Ebstein's
-
-<!-- Ebstein's is, characteristics, cause, EKG b:1252210407750-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CIFtEgG.jpg)
 
@@ -136,8 +120,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/Vk2kTvI.jpg)
 
 # Pulmonary Atresia
-
-<!-- pulmonary atresia pathogenesis, symptoms, treatment b:626202643491-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MlEADRI.jpg)
 
@@ -152,16 +134,12 @@ date: 2020-09-07
 
 # Conotruncal Heart Defect
 
-<!-- conotruncal heart defect is, disease b:1250907782295-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HDrhI12.jpg)
 
 - arteriosus: form outflow of LV and RV
 - classic: DiGeorge, develop any conotruncal problems
 
 # Coarctation
-
-<!-- coarctation of aorta pathogenesis, 2 types b:566604530377-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XuBj4wJ.jpg)
 
@@ -170,8 +148,6 @@ date: 2020-09-07
 - preductal: before ductus arteriosus insertion
 
 ## Preductal
-
-<!-- preductal coarctation result, symptoms b:408735408630-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oHE5Th6.jpg)
 
@@ -193,8 +169,6 @@ date: 2020-09-07
 - narrowing of aorta usually in thoracic region
 
 ## Postductal
-
-<!-- postductal coarctation result, symptoms, complications b:536017599884-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mW3ieYh.jpg)
 
@@ -225,8 +199,6 @@ date: 2020-09-07
 - endovascular infection: infection inside vascular tree
 - endocarditis: heart valves
 - endarteritis: artery
-
-<!-- coarctation of aorta associations b:101569368233-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2rZHnMP.jpg)
 

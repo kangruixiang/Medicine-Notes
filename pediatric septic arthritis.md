@@ -6,8 +6,6 @@ date: 2020-10-24
 
 - related: [[Pediatric]]
 
-<!-- pediatric septic joint criteria, risks, sx, rx b:932082090546-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200119203514265.png)
 
 **Septic arthritis** is a joint infection that frequently involves the **hip** or knee in young children. Most cases occur in healthy children, but patients with immunodeficiencies, prior joint surgery, hemoglobinopathies, juvenile idiopathic arthritis, and diabetes mellitus are at increased risk.

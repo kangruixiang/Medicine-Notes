@@ -8,8 +8,6 @@ date: 2025-09-23
 - tags: #literature #icu
 ---
 
-<!-- mesenteric ischemia management b:706899804978-->
-
 ==Mesenteric ischemia== often presents with vague and nonspecific symptoms and requires a high index of suspicion to avoid delayed diagnosis. ==The CT angiogram== (Figure 4) demonstrates ==acute thrombosis== within the patient's known ==superior mesenteric artery stent==, with ==complete obstruction to flow== more easily seen on the three-dimensional reconstruction (Figure 5). ==Emergent exploratory laparotomy== is the most appropriate next step to assess bowel viability prior to consideration of revascularization. In this case, extensive small bowel ischemia was present (Figure 6), which progressed to full-thickness necrosis despite successful intraoperative revascularization over the next 24 h. The patient was subsequently transitioned to comfort care.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250923214434.png)

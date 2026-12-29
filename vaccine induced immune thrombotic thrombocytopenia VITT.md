@@ -8,8 +8,6 @@ date: 2025-10-01
 - tags: #literature #icu
 ---
 
-<!-- what is vaccine induced immune thrombotic thrombocytopenia, sx, how to test? -->
-
 The patient described is likely suffering from ==vaccine-induced immune thrombotic thrombocytopenia== (VITT), also termed thrombosis with thrombocytopenia syndrome and vaccine-induced prothrombotic immune thrombocytopenia. This syndrome shares many features with ==heparin-induced thrombocytopenia (HIT)==, including positive testing for ==antibodies recognizing platelet factor 4==.
 
 VITT was first described in individuals receiving the ChAdOx1 nCoV-19 vaccine (AstraZeneca, University of Oxford, and Serum Institute of India) and subsequently in those receiving the Ad26.COV2.S vaccine (Janssen [Johnson & Johnson]). It is an ==extremely rare complication== of vaccination and appears largely, if not entirely, limited to ==adenoviral vector-based vaccines==. Nonetheless, because many millions of individuals have been vaccinated, it is a condition that clinicians may encounter. It is important to note that in all risk-benefit analyses, the risk of clotting or bleeding disorders is many times greater from COVID-19 infection itself than from coagulopathic reactions to these vaccines. VITT is caused by ==IgG antibodies that recognize platelet factor 4==, as in HIT, but the epitope recognized is different from that recognized in HIT. The syndrome typically ==appears 5-10 days after vaccination==.

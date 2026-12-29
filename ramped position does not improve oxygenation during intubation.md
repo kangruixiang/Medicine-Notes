@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- how does ramped position compare to sniffing position for intubation? b:1285246289763-->
-
 - ramped position did not improve oxygenation
 - ramped position had worse glottic view and increased laryngoscopy attempts[^1]
 

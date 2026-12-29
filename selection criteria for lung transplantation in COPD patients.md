@@ -7,7 +7,6 @@ date: 2023-02-12
 - related: [[COPD chronic obstructive pulmonary disease]]
 - tags: #permanent
 ---
-<!-- lung transplant criteria for COPD b:62616226338-->
 
 The decision to refer should depend on the patient's life expectancy, quality of life, and patient preferences. In general, patients at ==high risk of dying in less than 2 years== who have a ==high probability of 90-day postoperative survival== are candidates. Patients with an elevated BODE index (5 or 6), resting hypoxemia, hypercapnia, an ==FEV1 of less than 25% of predicted==, or significant exercise limitation despite medical therapy, smoking cessation, and participation in a pulmonary rehabilitation program may be referred for evaluation for lung transplantation. Transplantation improves quality of life, and the ==median life expectancy is 5.7 years==.
 

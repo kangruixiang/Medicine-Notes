@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # MEN
 
-<!-- MEN types b:585643371719-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200123200131073.png)
-
-<!-- MEN 2 MTC management b:835600030091-->
 
 **Multiple endocrine neoplasia type 2 (MEN 2)** is an autosomal dominant disorder caused by germline mutations involving the _RET_ proto-oncogene located on chromosome 10. MEN 2 can be divided into 3 classifications: MEN 2A, MEN 2B, and familial medullary thyroid cancer (FMTC). **MEN 2A** predisposes to **medullary thyroid cancer (MTC)**, **pheochromocytoma (PCC)**, and **hyperparathyroidism** (due to parathyroid hyperplasia or multiple adenomas). **MEN 2B** is not accompanied by hyperparathyroidism but may be associated with marfanoid habitus, mucosal neuromas, and skeletal deformations (eg, kyphoscoliosis, lordosis). FMTC is a subset of MEN 2A associated with MTC only, without PCC or parathyroid disease.
 

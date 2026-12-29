@@ -10,8 +10,6 @@ date: 2023-04-12
 
 ## Indications
 
-<!-- when to consult surgery for endocarditis b:472168687733-->
-
 Indications for surgery in left-sided native valve endocarditis include valve dysfunction resulting in ==heart failure==, ==heart block==, annular or aortic ==abscess==, destructive penetrating lesions, ==mobile vegetations larger than 10 mm==, infection with ==fungi== or ==highly resistant== organisms, ==persistent infection== despite appropriate antimicrobial therapy as evidenced by persistent bacteremia, ==recurrent septic emboli==, or ==enlarging vegetations==. This patient has developed severe mitral regurgitation with signs of heart failure; thus, surgical consultation is indicated.
 
 For patients with IE and indications for surgical treatment, a ==delay in valve surgery== is sometimes warranted if the patient has severe or unstable ==critical illness== with multiorgan failure or if the patient experiences either a ==major ischemic stroke== or ==intracranial hemorrhage== as an embolic complication of the IE.

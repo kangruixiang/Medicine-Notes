@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- uveitis sx, dx, rx b:606189164447-->
-
 Anterior uveitis (iritis) is characterized by pain, redness, **variable visual loss**, and a **constricted and irregular** pupil.
 
 Most cases are due to an underlying infection (eg, AIDS) or systemic inflammatory disease. Manifestations typically include:
@@ -31,8 +29,6 @@ Treatment for iritis depends on the etiology of the condition, and typically inc
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220814163045.png)
 
-<!-- keratitis sx, dx, rx, complications b:1041322796328-->
-
 Keratitis is an **inflammation** of the **cornea**, the clear tissue covering the pupil and iris and bordered by the bulbar conjunctivae. Infectious keratitis can be due to a variety of organisms, including bacteria (eg, _Pseudomonas aeruginosa_), viruses (eg, herpes simplex virus, varicella-zoster virus), fungi, or parasites (eg, _Acanthamoeba_).
 
 This patient with conjunctivitis has now developed signs of **keratitis**, which presents with **severe photophobia**, blurred or **impaired vision**, and a **foreign body sensation** with **difficulty opening the affected eye**. Penlight examination reveals a corneal opacity or infiltrate. When keratitis is suspected, the patient should be seen **urgently** by an **ophthalmologist** to confirm the diagnosis and begin treatment.
@@ -44,7 +40,5 @@ Bacterial keratitis (BK) is the most common infectious complication of **contact
 The diagnosis of BK is primarily clinical.  Treatment with empiric, broad-spectrum topical antibiotics (with _Pseudomonas_ coverage) such as the fluoroquionolone **gatifloxacin** should be initiated; erythromycin would not provide appropriate coverage **(Choice D)**.  Culture (via corneal scrapings) or impression cytology is helpful in severe infections or those that fail to respond to initial antibiotic treatment **(Choice B)**.  Antibiotics should be applied hourly for the first 24-48 hours, and concomitant corticosteroids should be avoided in the acute phase **(Choice C)**.
 
 ## Endophthalmitis
-
-<!-- endophthalmitis causes b:1641377852461-->
 
 Endophthalmitis is a bacterial infection of the deep eye (vitreous) due to either direct inoculation into the globe (eg, surgery, trauma) or hematogenous spread. It is not a complication of bacterial conjunctivitis.

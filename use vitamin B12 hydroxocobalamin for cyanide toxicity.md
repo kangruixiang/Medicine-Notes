@@ -8,8 +8,6 @@ date: 2025-10-20
 - tags: #literature #icu
 ---
 
-<!-- cyanide toxicity treatment -->
-
 Cyanide poisoning is a true medical emergency and untreated is rapidly lethal. Any patient considered to have cyanide poisoning should be treated with ==hydroxocobalamin==, a precursor of vitamin B12. Hydroxocobalamin contains cobalt, which avidly binds the cyanide to form cyanocobalamin, which is nontoxic, stable, and readily excreted by the kidneys. Because hydroxocobalamin acts rapidly, does not impair tissue oxygenation, and is relatively safe, it is recommended as the ==preferred first-line treatment==.While many patients with cyanide poisoning will need intubation, this patient is breathing adequately, and specific treatment of cyanide poisoning is a more urgent priority. He may need intubation and bronchoscopy for evaluation of smoke and soot exposure at some point but not before treating the cyanide poisoning.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19531.jpg)

@@ -5,9 +5,6 @@ date: 2021-02-16
 # thyroidectomy and calcium
 
 - related: [[Endocrinology]]
-
-<!-- hypocalcemia and thyroidectomy management b:18950223488-->
-
 - post thyroidectomy, pts can have chronic hypoparathyroidism with hypocalcemia
 - at follow up 6 months, obtain 24 hour urine calcium
 - without PTH, urinary calcium excretion increased, leading to nephrolithiasis and renal insufficiency

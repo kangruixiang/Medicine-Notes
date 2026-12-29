@@ -39,8 +39,6 @@ Treatment for depigmented skin can be challenging, prolonged, and suboptimal. To
 
 ## Melasma
 
-<!-- melasma cause, sx, treatment b:700911493753-->
-
 ==Melasma==, also known as chloasma or the ==mask of pregnancy==, is a common acquired condition resulting in ==patchy hyperpigmentation== of the skin on the ==face==. It can also be seen on the ==upper extremities==. In this condition, the ==melanocytes overproduce melanin== due to a multitude of factors including ultraviolet radiation, genetic predisposition, and hormonal influence (pregnancy, oral contraceptives). ==Women and those with darker skin types== are more commonly predisposed. Clinically, it presents as ill-defined, tan to dark brown, ==reticulated patches== mostly on the sun-exposed areas of the ==face== (malar, mandibular, and centrofacial regions) (**[Figure 22](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f22)**). Pigmentation can develop rapidly, often over weeks. It ==worsens with sun exposure==. The main differential diagnoses include postinflammatory hyperpigmentation, freckles, and lentigines. Melasma will ==fade during the postpartum period== with ==sun protection and discontinuation of oral contraceptives==. It will take months to years for pigmentation to normalize.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220407145435.png)

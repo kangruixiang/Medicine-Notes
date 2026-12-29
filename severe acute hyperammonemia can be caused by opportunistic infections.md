@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #id
 ---
 
-<!-- severe acute hyperammonemia in transplant population infection causes, treatment b:1717447311803-->
-
 - [[valproic acid associated hyperammonemia]]
 
 This patient has developed ==severe acute hyperammonemia== (HA), a rare but potentially fatal cause of ==neurologic changes and coma== in the ==posttransplant period==. In recipients of solid organ transplants, and particularly in the lung transplant (LT) population, HA is now well described and can affect 1% to 4% of LT recipients; it can be a cause of mortality in 50% to 75% of cases if not recognized and treated. In addition to the usual causes of HA, such as ==hepatic dysfunction== or possibly an unmasking of partial urea cycle disorders under the high metabolic stress of surgery, ==systemic infection== is a well described unique cause of HA in the LT population. In LT recipients and other immunocompromised hosts, systemic opportunistic infections with ==urease-producing bacteria==, Mollicutes such as ==_Mycoplasma hominis_== or ==_Ureaplasma== urealyticum_ and _parvum_, have been implicated as a major cause of HA, as these ==microbes metabolize urea== as an energy source and ==produce ammonia== as a by-product. This is now so commonly recognized as a cause of HA in LT recipients that antibiotics covering these organisms (eg, ==doxycycline and levofloxacin==) should be added to the regimen empirically while awaiting polymerase chain reaction test results and cultures once any clinically significant elevated ammonia level is found. Treatment of these organisms has resulted in improvement in ammonia levels and clinical findings, and can be lifesaving, although the process may resolve slowly. Long-term cognitive impairment can result.

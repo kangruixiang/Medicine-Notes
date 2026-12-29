@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Legal Psychiatry
 
-<!-- What is decision making ability. Why is it important. Pts with mental disorders have decision making ability?.. b:1405855218728-->
-
 Decision-making ability must be assessed for a patient to be able to give informed consent. Decision-making ability typically requires that a patient understand the information, be aware of the alternatives and consequences, then effectively communicate their decision.
 
 Note: Patients with mental disorders (e.g. schizophrenia, bipolar disorder, etc.) should be **assumed to have decision-making ability** unless actively displaying psychiatric dysfunction! A schizophrenic well-controlled on medication can give informed consent until assessed otherwise.
-
-<!-- competency vs capacity.. b:608427995200-->
 
 Competence is a **legal** term typically assessed by a judge. It refers to a patient's ability to enter legal contracts, and its lack thereof questions the validity of such contracts.
 
@@ -20,8 +16,6 @@ Competence and capacity are **situation-dependent**. Depending on the gravity of
 
 This is exemplified by a suicidal patient being able to sign themselves into a hospital (a low-risk, low-consequence scenario), but not to sign themselves out (high-risk).
 
-<!-- minors can consent when.. b:224192898945-->
-
 Minors follow parental input/consent unless they are emancipated by one of the following scenarios:
 
 - **Financial independence**
@@ -30,8 +24,6 @@ Minors follow parental input/consent unless they are emancipated by one of the f
 - **Have children**
 
 # Legal
-
-<!-- Legal insanity is.. b:1112754257578-->
 
 **Legal insanity** applies to a patient's inability to understand and be responsible of a crime they committed due to mental illness. It absolves the patient, to varying degrees, of criminal responsibility for a crime. It is not usually successful (about a **2.5% success rate**).
 

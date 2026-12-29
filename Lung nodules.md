@@ -65,8 +65,6 @@ Solid nodules and subsolid nodules (pure ground glass and part-solid nodules) ha
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200905112101_1.png)
 
-<!-- features of lung nodules that are malignant vs benign b:1406797422035-->
-
 Certain patterns of calcification within the pulmonary nodule are strongly suggestive of benign lesions, including **popcorn**, concentric or **laminated, central**, and **diffuse homogeneous** calcifications. Popcorn calcification is characteristically seen on radiographic imaging in patients with pulmonary hamartoma. Eccentric calcification (area of asymmetric calcification), as well as reticular or punctate calcification, should raise suspicion for malignancy.
 
 8/2021 notes

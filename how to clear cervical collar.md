@@ -8,8 +8,6 @@ date: 2025-09-27
 - tags: #literature #icu
 ---
 
-<!-- how to clear cervical collar? b:877072508195-->
-
 Therefore, the appropriate next step is to attempt to ==clear his cervical spine clinically and remove the collar==.
 
 Clinical clearance of the cervical spine is predicated on three conditions: (1) the ==mechanism of injury is not one with a high risk== of developing cervical spine injury, (2) the patient was ==not intoxicated or impaired== at the time of the injury, and (3) the patient ==can cooperate with the examination== and report pain.

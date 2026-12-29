@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Pathogenesis
 
-<!-- aortic dissection pathogenesis and spread, 2 types and differences b:1671803586888-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Br99qQ7.jpg)
 
 - intima right next to blood
@@ -29,8 +27,6 @@ date: 2020-09-07
 
 ## Symptoms
 
-<!-- aortic dissection symptoms b:445439648465-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4RHsCec.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/I6jA7A8.jpg)
@@ -47,8 +43,6 @@ date: 2020-09-07
 - mediastinum: 1
 
 ## Diagnosis
-
-<!-- aortic dissection diagnosis and labs b:1082877048092-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Aq2df26.jpg)
 
@@ -71,8 +65,6 @@ date: 2020-09-07
 
 ## Risks
 
-<!-- aortic dissection risks. What is cystic medial necrosis b:154935050743-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QD5mICV.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VMOFgfJ.jpg)
@@ -93,15 +85,11 @@ date: 2020-09-07
 
 # Aortic Aneurysms
 
-<!-- aortic aneurysm pathogenesis, 2 types b:222811192187-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jFohx2n.jpg)
 
 - true aneurysms
 
 ## Thoracic
-
-<!-- thoracic aortic aneurysm location, association, symptoms b:1228729601547-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pDnqB4K.jpg)
 
@@ -110,8 +98,6 @@ date: 2020-09-07
 - often identified by screening
 
 ## Abdominal
-
-<!-- AAA association, location, risks, symptoms b:1008367957820-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZGp9pyL.jpg)
 
@@ -123,8 +109,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/QlmlP7r.jpg)
 
 # Aortic Rupture
-
-<!-- aortic rupture cause, location b:1596995439561-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/W7JCrq8.jpg)
 

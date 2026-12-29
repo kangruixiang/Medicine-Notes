@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Hypospadius and Epispadius
 
-<!-- Hypospadias is, association b:1232722944741-->
-
 Condition caused by **failure of the urethral folds to fuse completely**, which leads to an external urethral orifice open on the **ventral surface** of the penis.
 
 - Associated with **chordee** (poorly developed penis that curves ventrally)
@@ -15,8 +13,6 @@ Condition caused by **failure of the urethral folds to fuse completely**, which 
 - Surgically corrected to prevent UTIs
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vaIjHDA.jpg)
-
-<!-- Epispadias is, association b:1472167015583-->
 
 Epispadias: condition caused by faulty positioning of the **genital tubercle** during development, which leads to an external urethral orifice open on the **dorsal surface** of penis.
 
@@ -31,8 +27,6 @@ Mnemonic: **E**pi, pee in your **E**ye, associated with **E**xstrophy
 ## Condyloma and Squamous Cell Carcinoma
 
 ### Condyloma
-
-<!-- Condyloma Acuminatum of penis causes, risks, locations b:443280418063-->
 
 Condyloma: Due to HPV 6 and 11
 
@@ -49,8 +43,6 @@ Condyloma histology
 ![](https://photos.thisispiggy.com/file/wikiFiles/iggmjTz.jpg) ..
 
 ### SCC
-
-<!-- Squamous cell carcinoma of penis cause, risks, locations b:1009213308256-->
 
 Malignant proliferation of the squamous cells of penile skin. The current risk factors include: 
 
@@ -70,11 +62,7 @@ Malignant proliferation of the squamous cells of penile skin. The current risk f
 
   ![](https://photos.thisispiggy.com/file/wikiFiles/zekoWoa.jpg)
 
-<!-- SCC spread b:232138810603-->
-
 Slow growth and **local metastases to regional lymph node**.
-
-<!-- SCC precursor lesions and their locations b:1556085123055-->
 
 Precursor in situ lesions:
 
@@ -84,8 +72,6 @@ Precursor in situ lesions:
 
 ## Bowen's Disease
 
-<!-- Bowen's Disease of the penis, demographics, symptoms, association b:1264922775744-->
-
 Precursor CIS (carcinoma in situ) that has the potential to invade.
 
 - **Presents as a single plaque (leukoplakia) on shaft of the penis or scrotum**.
@@ -93,8 +79,6 @@ Precursor CIS (carcinoma in situ) that has the potential to invade.
 - Associated with visceral malignancies.
 
 ## Erythroplasia of Queyrat
-
-<!-- Erythroplasia of Queyrat of the penis, demographics, symptoms, association b:1171482085060-->
 
 Precursor CIS (carcinoma in situ) that has the potential to invade.
 
@@ -105,8 +89,6 @@ Precursor CIS (carcinoma in situ) that has the potential to invade.
   ![](https://photos.thisispiggy.com/file/wikiFiles/VoSnLph.jpg)
 
 ## Bowenoid Papulosis
-
-<!-- Bowenoid Papulosis of the penis demographics, symptoms, association b:491742668961-->
 
 Precursor CIS (carcinoma in situ) that _does not_ have the potential to invade, and thus does not progress to squamous cell carcinoma.
 
@@ -119,8 +101,6 @@ Precursor CIS (carcinoma in situ) that _does not_ have the potential to invade
 
 ## Peryonie's Disease
 
-<!-- Peyronie's disease is b:228767635381-->
-
 **Subcutaneous fibrosis of the penis** that leads to curvature in any (lateral) direction. ("Painful erection in wrong direction").
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Jp5tJen.jpg)
@@ -129,8 +109,6 @@ Precursor CIS (carcinoma in situ) that _does not_ have the potential to invade
 
 ## Phimosis
 
-<!-- Phimosis is, cause, and treatment b:269946761335-->
-
 Condition that most commonly occurs in uncircumcised men where the **orifice of the prepuce is too small to retract over head of penis**, leading to an increased risk of infection. Could be congenital or acquired (poor hygiene leads to chronic inflammation and scarring).
 
 - Treatment: circumcision
@@ -138,16 +116,12 @@ Condition that most commonly occurs in uncircumcised men where the **orifice o
 
 ## Balanitis/Balanoposthitis
 
-<!-- Balanitis/Balanoposthitis is, cause b:13568260073-->
-
 Condition that involves **inflammation of the prepuce and glans penis**.
 
 - common in uncircumcised men with poor hygiene
 - causative aent: C. albicans, anaerobic bacteria
 
 ## Priapism
-
-<!-- Priapism is and causes b:992120797792-->
 
 **Persistent abnormal erection of the penis that is not associated with sexual arousal**. Common etiologies include:
 
@@ -161,8 +135,6 @@ Condition that involves **inflammation of the prepuce and glans penis**.
 # Diseases of Scrotum
 
 ## Fournier's Gangrene
-
-<!-- Fournier's Gangrene, cause, symptoms b:1188690115324-->
 
 Bacterial infection caused by Staph/Strep, resulting in necrotizing fasciitis of scrotum.
 

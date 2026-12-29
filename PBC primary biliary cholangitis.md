@@ -9,13 +9,9 @@ date: 2022-08-09
 
 ---
 
-<!-- primary biliary cholangitis demographics, sx, dx b:538641649135-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220809210448.png)
 
 Primary biliary cholangitis (PBC), previously termed primary biliary cirrhosis, is an ==autoimmune disease affecting the small and medium bile ducts== with a ==female to male predominance== of 9 to 1. It is more common in individuals of ==European descent==. PBC can present with ==fatigue and pruritus==, but many patients are ==asymptomatic==, with the diagnosis suggested by ==elevated ALP levels==. Diagnosis does not require liver biopsy when the ALP is at least 1.5 times the upper limit of normal and ==antimitochondrial antibody (AMA) testing== is positive, or when other PBC-specific autoantibodies, including sp100 or gp210, are present if antimitochondrial antibody testing is negative. In patients with negative antibody test results and strong suspicion for PBC, a ==liver biopsy is necessary==. ==Transient or MRI elastography== can be used for fibrosis staging.
-
-<!-- primary biliary cholangitis rx b:1597452335922-->
 
 The initial treatment is ==ursodeoxycholic acid==. Response to treatment is defined by ==improvement of ALP level== to less than 1.67 times the upper limit of normal. Patients whose disease does not respond to ursodeoxycholic acid should receive ==obeticholic acid==. Dose reductions are required for obeticholic acid use in patients with ==decompensated cirrhosis== to avoid worsening liver failure. Ursodeoxycholic acid treatment results in histologic improvement, better survival rates, and diminished need for liver transplantation. Patients who present with normal bilirubin and albumin levels and respond to treatment have a life expectancy similar to that of individuals without PBC.
 

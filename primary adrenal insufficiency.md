@@ -20,8 +20,6 @@ date: 2021-02-03
 
 ## Workup
 
-<!-- primary adrenal insufficiency cause, workup b:1306619093096-->
-
 - low cortisol, high ACTH, can use Cosyntropin stimulation test
 - most common cause: autoimmune adrenalitis
 	- destruction of all layers of adrenal cortex
@@ -34,8 +32,6 @@ date: 2021-02-03
 	- Metastatic disease to the adrenal glands rarely causes adrenal insufficiency if both glands involved.
 
 ## Treatment
-
-<!-- primary adrenal insufficiency treatment b:229637804433-->
 
 Preferred treatment for glucocorticoid:
 

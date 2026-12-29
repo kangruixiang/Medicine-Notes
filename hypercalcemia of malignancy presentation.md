@@ -8,8 +8,6 @@ date: 2025-08-15
 - tags: #literature #hemeonc
 ---
 
-<!-- hypercalcemia of malignancy presentation, EKG findings b:1227766802869-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814093038.png)
 
 - muscle weakness, polydipsia, polyuria, N/V

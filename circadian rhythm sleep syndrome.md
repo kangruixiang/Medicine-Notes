@@ -12,8 +12,6 @@ date: 2024-06-28
 
 The **suprachiasmatic nucleus** in the **hypothalamus** dictates 24-hour sleep rhythmicity.
 
-<!-- types of circadian rhythm sleep disorder and treatment b:826488776217-->
-
 Circadian rhythm sleep disorders are a group of disorders that share a common theme of misalignment of one's circadian rhythm with one's sleep patterns. Subtypes include:
 
 - Delayed sleep phase type
@@ -25,7 +23,9 @@ Circadian rhythm sleep disorders are a group of disorders that share a common th
 **Delayed sleep phase** type is characterized by a circadian rhythm that is displaced later in the night (e.g. 3 am to 11 am). It is commonly observed in puberty. Patients may be thought of as "night owls".
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018151122.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018151152.png)
+
 **Advanced sleep phase** type is characterized by a circadian rhythm that is displaced earlier in the night (e.g. 8 pm to 4 am). It is more common in elderly patients. Patients may be thought of as "early birds".
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018151028.png)
@@ -38,6 +38,7 @@ Circadian rhythm sleep disorders are a group of disorders that share a common th
 **Irregular sleep-wake** type is characterized by an irregular or inconsistent sleep pattern. Patients may not have any single period of significant sleep, such that their sleep is fragmented erratically into naps. Alternatively, their primary sleep period may vary erratically into various extremes of time.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018151301.png)
+
 - dementia patient
 - no consistent rhythm
 - bright light during day, melatonin during night

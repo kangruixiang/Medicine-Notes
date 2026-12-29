@@ -8,8 +8,6 @@ date: 2025-02-02
 - tags: #literature
 ---
 
-<!-- c:1156355992585 -->
-
 - study name: ==1.CONVERT==
 - population: ==2.patients with amikacin-susceptible MAC disease, positive sputum culture after 6 months of guideline based therapy (triple abx)==
 - placebo: ==2.guideline-based therapy==

@@ -7,7 +7,6 @@ date: 2025-08-15
 - related: [[HLH hemaphagocytic lymphohistiocytosis]]
 - tags: #literature #hemeonc
 ---
-<!-- what is HLH? Which type of cancer does it happen in? Labs to check? b:1167091412964-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814094601.png)
 

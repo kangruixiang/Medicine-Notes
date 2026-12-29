@@ -7,7 +7,6 @@ date: 2025-08-15
 - related:[[Oncology]]
 - tags: #literature #hemeonc
 ---
-<!-- hypercalcemia of malignancy management b:321028446176-->
 
 - fluids and lasix
 - bisphosphonates (zoledronic acid, pamidronate): most effective agents. Inhibit bone resorption. Can lower Ca to normal in a few days.

@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Acute Urinary Retention
 
-<!-- ignore.. b:3043998878-->
-
 Acute urinary retention, the inability to pass urine, is the most common urologic emergency, typically occurring in **men over the age of 60 with benign prostatic hyperplasia**.
 
 Risk factors for acute urinary retention include:
@@ -59,16 +57,12 @@ The American Urological Association (AUA) recommends two laboratory studies to e
 - **Urinalysis** to look for infection or blood (associated with bladder cancer or renal calculi)
 - \*\*Serum PSA \*\*to screen for prostate cancer
 
-<!-- BPH complications.. b:1353821249196-->
-
 There are several complications of untreated BPH from urinary obstruction:
 
 - **Bilateral hydronephrosis**
 - **Bladder diverticula and smooth muscle hypertrophy**
 - **Predisposition to infection due to urine stasis**
 - **Prostatic infarct: painful, enlarged, firm gland with increased PSA**
-
-<!-- ignore.. b:272184784146-->
 
 Behavior modifications are advised, which includes avoiding liquids before going out or going to bed, reduced caffeine and alcohol, and double voiding to completely empty bladder. Mild to moderate symptoms are initially treated with an **alpha-blocker** (e.g. tamsulosin, terazosin), which provide immediate benefits. Combination of an **alpha-blocker** and a **5-alpha-reductase inhibitor** (e.g. finasteride) is suggested for patients with severe symptoms, large prostates, and/or failed response to an alpha-blocker.
 
@@ -80,8 +74,6 @@ If refractory to medication but the patient is not a good surgical candidate, th
 
 ## Low implantation
 
-<!-- Low implantation of ureter symptoms, imaging.. b:1163250630969-->
-
 **Low implantation of the ureter** is usually asymptomatic in boys but leads to unusual urinary symptoms in girls. Urine is deposited into the bladder by the normal ureter that allows appropriate voiding intervals. However, the low implanted ureter leads to urine that drips into the vagina, causing constant urinary leakage in females.
 
 Imaging tests used to diagnose low implantation of the ureter include:
@@ -92,8 +84,6 @@ Imaging tests used to diagnose low implantation of the ureter include:
 
 ## Posterior Urethral Valves
 
-<!-- posterior urethral valves cause, diagnosis, treatment.. b:330472839577-->
-
 **Posterior urethra valves** is the most common cause of bladder outlet obstruction in male newborns resulting from an obstructing membrane in the posterior urethra from abnormal in utero development.
 
 Posterior urethra valves is diagnosed with **voiding cystourethrogram (VCUG)**, which is characterized by an abrupt tapering of urethral caliber. It is associated with vesicoureteral reflux in 50% of children. Diagnosis can also be made by **cystoscopy** by direct visualization.
@@ -103,8 +93,6 @@ Posterior urethra valves is diagnosed with **voiding cystourethrogram (VCUG)**, 
 The treatment for posterior urethra valves is **surgical endoscopic valve ablation**. In select cases, fetal surgery is necessary for those with severe oligohydramnios, in an attempt to limit the associated lung underdevelopment that is seen at birth.
 
 ## Reflux
-
-<!-- vesicoureteral reflux pathogenesis, symptoms, diagnosis, treatment.. b:111236690775-->
 
 Vesicoureteral reflux (VUR) is an abnormal retrograde movement of urine from the bladder into the ureters. Children with VUR are predisposed to UTIs that can present as **lethargy and failure to thrive** in newborns, while infants and young children typically present with the following symptoms:
 
@@ -125,8 +113,6 @@ Treatment of VUR is **low-dose antibiotic prophylaxis** (often TMP-SMX) until re
 
 ## Ureteropelvic junction obstruction
 
-<!-- ureteropelvic junction obstruction pathogenesis, symptoms, diagnosis, treatment.. b:355020855304-->
-
 Ureteropelvic junction obstruction is most commonly caused by intrinsic stenosis obstructing the flow of urine from the renal pelvis to the proximal ureter. The obstruction is usually not symptomatic until a **large diuresis (for example, a first big drinking episode)**. **Colicky flank pain** is the most common clinical manifestation.
 
 The work up for ureteropelvic junction obstruction consists of the following imaging studies:
@@ -139,8 +125,6 @@ Most children are treated **conservatively and monitored closely**. Surgical int
 
 ## Hypospadius
 
-<!-- ignore.. b:945136518317-->
-
 Hypospadias, which is more common than epispadias, is caused by **failure of urethral folds to fuse completely** and is characterized by the external urethral orifice opening on ventral surface of the penis.
 
 The treatment for hypospadias is corrective surgery in order to prevent urinary tract infections. Children with hypospadias should never be circumcised since **the skin of the prepuce is needed during surgical correction**.
@@ -151,8 +135,6 @@ Epispadias is associated with **exstrophy of the bladder**.
 
 # Epididymitis
 
-<!-- ignore.. b:1718121956567-->
-
 Epididymitis is inflammation of the epididymis, caused by testicular inflammation (orchitis).
 
 Etiologies of epididymitis include:
@@ -160,8 +142,6 @@ Etiologies of epididymitis include:
 - **_Chlamydia trachomatis_** and _**N. gonorrhoeae**_ (young, sexually active men)
 - **Gram-negative aerobic rods** (older men, > 35 years of age)
 - **Local trauma**
-
-<!-- epididymitis symptoms, diagnosis, treatment.. b:675843311458-->
 
 The classic symptom of epididymitis is **unilateral testicular pain and tenderness that is relieved by supporting the scrotum**, which relieves tension on the spermatic cord and the epididymis. Other symptoms include **dysuria** and **induration**.
 
@@ -178,8 +158,6 @@ If non-infectious, **NSAIDs** and **scrotal support** are the preferred treatmen
 # Hydroceles
 
 ## Spermatocele
-
-<!-- sparmatocele is, symptoms, PE, diagnosis, treatment.. b:1434299938325-->
 
 A spermatocele is **a cystic structure containing sperm, located within the epididymis.**
 
@@ -200,15 +178,11 @@ Spermatoceles are **managed supportively, but surgically excised if symptomatic.
 
 ## Varicocele
 
-<!-- varicocele pathogenesis.. b:675546271109-->
-
 A varicocele is a **dilation of the pampiniform plexus of veins that surrounds the spermatic cord.**
 
 Varicoceles classically occur following **blockage of the left spermatic vein as it enters the left renal vein, but may occur in any instance that increases venous pressure.**
 
 The left spermatic (gonadal) vein drains to the left renal vein, which then passes between the superior mesenteric artery (SMA) and the aorta. The left renal vein is vulnerable to compression beneath the SMA ("**nutcracker effect**"), leading to increased pressure in the spermatic vein, incompetence of the valves, retrograde blood flow, and venous dilation. In contrast, the right spermatic vein drains directly into the inferior vena cava; right-sided varicoceles are relatively rare and can be a sign of malignant compression (eg, renal cell carcinoma) or thrombosis.
-
-<!-- varicocele symptoms.. b:1296038360560-->
 
 Patients with a varicocele may be asymptomatic or present with:
 
@@ -218,8 +192,6 @@ Patients with a varicocele may be asymptomatic or present with:
 - **Testicular atrophy**
 
 Symptoms are typically **exacerbated by standing** and **relieved by lying down** due to the pooling of venous blood.
-
-<!-- ignore.. b:839693496167-->
 
 On physical exam, a varicocele typically:
 
@@ -298,8 +270,6 @@ The treatment of prostate cancer depends on the stage.
 
 ## Management
 
-<!-- prostate cancer management.. b:717041207912-->
-
 **If the cancer has not yet spread**, it can be sucessfully treated with **external beam radiation** or **brachytherapy** (radioactive seed implants).
 
 More extensive tumors can be treated with a radical prostatectomy, through varying approaches:
@@ -320,8 +290,6 @@ Since many prostate cancers are very slow growing, **older men** are often obser
 Once treated, **PSA** is regularly measured to monitor for metastases and recurrence.
 
 ## Screening
-
-<!-- ignore.. b:1033193253263-->
 
 Current guidelines conflict on prostate cancer screening. Due to the controversy in evidence-based recommendations, \*\*PSA and/or digital rectal exam screening should be offered on a case-by-case basis. \*\*Societies that do recommend prostate cancer screening suggest beginning screening around age 40-50.
 
@@ -407,8 +375,6 @@ Serum tumor markers should be measured before and after any treatment modalities
 
 ## Treatment
 
-<!-- testicular cancer treatment.. b:1583867381236-->
-
 Men with suspected testicular cancer undergo a **radical inguinal orchiectomy** for definitive diagnosis and treatment.
 
 Once an orchiectomy is performed, the cancer is staged by radiographic imaging (similar for seminomas and non-seminomas):
@@ -426,8 +392,6 @@ The most common chemotherapy used to treat testicular cancer is **BEP**:
 - Platinum-containing chemotherapy (most commonly **cisplatin**)
 
 # Urethral Strictures
-
-<!-- urethral stricture causes, symptoms, diagnosis, treatment.. b:1472510602598-->
 
 Urethral strictures are narrowings of the urethra which may be secondary to:
 
@@ -459,18 +423,12 @@ Urethral strictures that recur may be managed with:
 
 ## Testicular torsions
 
-<!-- testicular torsions PE.. b:304525193112-->
-
 The presentation of testicular torsion is usually an afebrile adolescent with acute onset of severe pain in a testicle, lower abdomen, or the inguinal canal. The following are the most sensitive and important physical exam findings:
 
 - **Pain not relieved upon elevation of testicle (pain relieved in epididymitis)**
 - **Absence of cremasteric reflex**
 
-<!-- testicular torsion pathogenesis.. b:1543113059833-->
-
 Testicular torsion results from **maldevelopment and ﬁxation between the enveloping tunica vaginalis and the posterior scrotal wall**.
-
-<!-- testicular torsion treatment, complications.. b:570954844497-->
 
 Since testicular torsion is a clinical diagnosis and a medical emergency, **immediate surgical repair** is indicated. **Bilateral orchiopexy** is usually done to prevent future occurrences on either side. There is a salvage rate of 80–100% if pain presented less than 6 hours.
 
@@ -478,19 +436,13 @@ The feared complication of untreated testicular torsion is **venous thrombosis f
 
 ## Priapism
 
-<!-- ignore.. b:939984810661-->
-
 Priapism is a painful condition in which the **erect penis does not return to its flaccid state within 6 hours**, despite the absence of physical and psychological stimulation.
-
-<!-- priapism causes.. b:1054070951638-->
 
 Causes of priapism include:
 
 - Hematological disorders (e.g. **sickle cell disease or trait**, **G6PD**, **leukemia**, **thalassemia**)
 - Neurological disorders (e.g. **spinal cord lesions** or **spinal cord trauma**)
 - Medications (e.g. **intracavernosal injections for treatment of erectile dysfunction** and **trazodone**)
-
-<!-- priapism treatment.. b:1038845266412-->
 
 Since priapism in patients with sickle cell disease is a low flow priapism due to occlusion of venous drainage with stasis and ischemia, the treatment is the following:
 
@@ -501,8 +453,6 @@ Since priapism in patients with sickle cell disease is a low flow priapism due t
 The treatment of priapism not associated with sickle cell disease centers around **intracavernosal phenylephrine**.
 
 ## Pyelonephritis
-
-<!-- acute obstructive pyelonephritis aka, pathogenesis, symptoms, diagnosis, treatment, complications.. b:1319538479759-->
 
 Acute obstructive pyelonephritis (also called febrile renal colic) is an infection of the kidney with co-occurring obstruction which is an urological emergency and can lead to rapid **renal failure** and **potential sepsis**.
 

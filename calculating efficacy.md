@@ -8,8 +8,6 @@ date: 2024-10-19
 - tags: #literature #pulmonology
 ---
 
-<!-- vaccine efficacy vs effectiveness. How to calculate b:1685292119389-->
-
 The 2-month vaccine efficacy seen with this novel COVID-19 vaccine in this hypothetical randomized controlled trial is 93%. Vaccine efficacy measures the proportionate reduction of COVID-19 disease among vaccinated subjects. =="Vaccine efficacy"== is the term used when the vaccine is tested under ideal conditions, as described in this randomized controlled trial. In contrast, =="vaccine effectiveness"== is a term used when a vaccine is tested under real-world circumstances. Vaccine efficacy/effectiveness (VE) is measured by calculating the ==risk of disease among vaccinated== and ==unvaccinated persons== and determining the ==percentage reduction in risk of disease== among vaccinated persons relative to unvaccinated persons as represented in the following formulas:
 
   VE = (Risk of disease in unvaccinated subjects − Risk of disease in vaccinated subjects)/Risk of disease in unvaccinated subjects

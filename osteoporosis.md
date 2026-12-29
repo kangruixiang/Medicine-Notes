@@ -5,9 +5,6 @@ date: 2020-09-07
 # Osteoporosis
 
 - related: [[OBGYN]], [[menopause]]
-
-<!-- osteopenia vs osteoporosis, when to DXA, result, treatment when b:689546933534-->
-
 - screening
 	- women age >65
 	- women postmenopausal, < 65 with following risks
@@ -28,15 +25,11 @@ Most experts recommend periodic (eg, every 3-5 years) reassessment with DXA for 
 
 ## Secondary causes
 
-<!-- osteoporosis secondary causes workup b:189299613035-->
-
 However, patients with a new diagnosis of osteoporosis warrant a basic laboratory evaluation for reversible **secondary causes**.  Typical studies include serum chemistries (eg, calcium, phosphorus, albumin, total protein, and renal and hepatic function markers) and complete blood count.  In addition, vitamin D stores should be assessed with a **25-hydroxyvitamin D** level.  Intake of adequate amounts of vitamin D and calcium helps reduce bone loss.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220525132654.png)
 
 ## Men
-
-<!-- osteoporosis in men causes b:841405940079-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220531142123.png)
 

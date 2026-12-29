@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 11 Restrictive - Boards and Beyond
 
-<!-- restrictive lung disease definition b:1031164436121-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hgEC3Bh.jpg)
 
 # DLCO
-
-<!-- DLCO is, moa, low DLCO causes b:391863249391-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2MIakYL.jpg)
 
@@ -25,8 +21,6 @@ date: 2020-09-07
 - lung resection: healthy alveoli, just less
 - anemia: not enough RBC to pick up CO
 - asthma: high DLCO due to more capillaries
-
-<!-- restrictive lung disease 2 types, symptoms and pathogenesis, imaging shows b:524490372643-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VF8ecu8.jpg)
 
@@ -45,8 +39,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ioSBgq7.jpg)
 
-<!-- interstitial diseases include b:521333400163-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/v0Xx6fk.jpg)
 
 - IPF: fibrous tissues diffusely laid down in lungs, hard to breath
@@ -56,15 +48,11 @@ date: 2020-09-07
 
 ## IPF
 
-<!-- IPF epidemiology, symptoms, age of onset b:1560743050188-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/WZRhgSw.jpg)
 
 - collection of different disorders
 
 ## Pneumoconiosis
-
-<!-- pneumoconiosis includes, lung location, pathogenesis, complication, imaging shows b:490531995713-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s6Bx4Gr.jpg)
 
@@ -112,8 +100,6 @@ date: 2020-09-07
 
 ## Drug
 
-<!-- interstitial lung disease drug causes b:1157111121248-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1pk89uB.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
@@ -136,8 +122,6 @@ date: 2020-09-07
 - Fibrotic lung bonsai: MTX can cause pulmonary fibrosis (restrictive lung disease)
 
 ## Hypersensitivity
-
-<!-- interstitial lung disease hypersensitivity cause, pathogenesis, case, diagnosis, treatment b:934434434193-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gxREM9n.jpg)
 

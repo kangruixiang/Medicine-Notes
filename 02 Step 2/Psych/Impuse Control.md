@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # Impuse Control
 
-<!-- pyromania is, cause b:1007072103181-->
-
 Impulse to start fires for no other reason than to relieve tension; the patient often experiences tension or arousal prior to the act.
 
 Patients have **no secondary intention** by starting the fire (e.g. political motivation, hallucination, etc.).,
 
 # Intermittent explosive disorder
-
-<!-- intermittent explosive disorder is, NT changes b:398332998845-->
 
 **Intermittent explosive disorder** is characterized by recurrent outbursts of aggression/anger that are **out of proportion** to the triggering event.,
 
@@ -24,8 +20,6 @@ Serotonin acts in the **prefrontal cortex** and assists in the s**uppression of 
 
 # Kleptomania
 
-<!-- kleptomania is, association b:1640460394998-->
-
 Characterized by uncontrollable urges to steal objects. Stolen objects are not needed and are often given away or returned. The **act of stealing is preceded by a feeling of tension which is relieved by the act, but then followed by shame or guilt**.,
 
 About 25% of patients with bulimia nervosa have comorbid **kleptomania**.
@@ -33,8 +27,6 @@ About 25% of patients with bulimia nervosa have comorbid **kleptomania**.
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15475.jpg)
 
 # Treatment
-
-<!-- impulse control disorder treatment, association.. b:1629972023161-->
 
 The best treatment for impulse control disorders (pyromania, intermittent explosive, kleptomania) is **CBT**. SSRI's, mood stablizers, and other pharmacological agents can be used to address symptoms or comorbid disorders.
 

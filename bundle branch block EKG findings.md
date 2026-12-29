@@ -13,8 +13,6 @@ sr-ease: 290
 
 ---
 
-<!-- LBBB and RBBB EKG findings b:1698234001065-->
-
 - **W**il**L**iam **M**o**R**row
 
 ## RBBB

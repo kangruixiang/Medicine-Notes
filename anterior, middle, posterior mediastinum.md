@@ -8,8 +8,6 @@ date: 2025-02-02
 - tags: #pulmonology #permanent
 ---
 
-<!-- anterior, middle, posterior mediastinum definitions b:1174884304160-->
-
 Anterior mediastinum is basically everything anterior to the heart and big vessels.
 
 The middle mediastinum contains the heart, major blood vessels, phrenic and upper vagus nerves, trachea and main bronchi, and lymph nodes.

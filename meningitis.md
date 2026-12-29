@@ -6,11 +6,7 @@ date: 2020-09-07
 
 - related: [[neisseria meningitis]], [[cryptococcus]], [[TB meningitis]], [[lumbar puncture CSF analysis]]
 
-<!-- meningismus signs b:1138181580882-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200903213259_3.png)
-
-<!-- meningitis CSF studies b:746725630797-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200203202447704.png)
 

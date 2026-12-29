@@ -12,8 +12,6 @@ date: 2024-06-30
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240630054426.png)
 
-<!-- normal lung volumes and capacities b:678467261049-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GZpAMjl.jpg)
 
 - TLC: average person, 6 L total

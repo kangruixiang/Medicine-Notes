@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #pulmonology #rheumatology
 ---
 
-<!-- GPA granulomatosis with polyangitis symptoms b:1249101874699-->
-
 This patient has a ==chronic multiorgan system disease== characterized by ==cavitary lung disease== ([[GPA granulomatosis with polyangitis CT chest shows cavitary diseases]]), peripheral ==neuropathy==, and ==brain and liver lesions==. He has had an extensive workup for infectious and neoplastic diseases, which has been negative. The combination of chronic cavitary lung disease and peripheral neuropathy should raise the suspicion of ==systemic vasculitis==, especially granulomatosis and polyangiitis (GPA). GPA is a ==necrotizing granulomatous vasculitis== ([[granulomatosis with polyangiitis histology shows necrotizing granulomas]]) that predominantly affects small vessels of the upper respiratory tract, the lower respiratory tract, and the kidneys, although any organ can be involved.
 
 GPA affects the ==upper and lower airways, kidneys==, eyes, and ears. At least 50% of patients have constitutional symptoms. More than 95% of patients are ANCA positive, overwhelmingly (>90%) directed against proteinase 3 ==(anti-PR3 antibodies; c-ANCA)==.

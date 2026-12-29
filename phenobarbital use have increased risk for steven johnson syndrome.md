@@ -8,8 +8,6 @@ date: 2023-06-10
 - tags: #literature #icu
 ---
 
-<!-- phenobarbital well documented side effect -->
-
 This patient is experiencing the early symptoms of a severe, ==adverse drug reaction== due to ==phenobarbital==, and the most important next step is to discontinue the medication causing the reaction.
 
 This patient's presentation is consistent with the onset of a reaction along the ==Stevens-Johnson syndrome== (SJS)/==toxic epidermal necrolysis== (TEN) continuum ([[steven johnson syndrome]]). The early features of SJS/TEN include ==high fever==, malaise, and ==myalgia== with symptoms attributed to early mucous membrane involvement, including ==photophobia==, ==conjunctival dryness== and burning, orodynia, and odynophagia. Another prominent feature of early SJS/TEN is ==diffuse skin pain==. This prodrome is typically present 1 to 3 days prior to the onset of observable cutaneous and/or mucous membrane findings. The onset of SJS/TEN is most often between 5 and 28 days from the initiation of the medication but can be seen as early as 1 to 2 days.

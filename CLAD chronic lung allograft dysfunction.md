@@ -10,16 +10,12 @@ date: 2024-10-12
 
 ## Epidemiology
 
-<!-- what is CLAD. importance of CLAD b:1430022234622-->
-
 - chronic lung allograft dysfunction
 - CLAD is an inescapable component of chronic rejection in lung transplant
 - it's the leading cause of death after transplant year one
 - 50% of patients of CLAD by year 5, and 75% by year 10
 
 ## Subtypes
-
-<!-- CLAD subtypes. How are they different b:72638706585-->
 
 The two main types of CLAD are ==bronchiolitis obliterans syndrome== (BOS) and ==restrictive allograft syndrome== (RAS). BOS is the more common.
 
@@ -29,8 +25,6 @@ RAS is is characterized by ==upper lobe predominance fibrosis== and ==pleural th
 
 ## Symptoms and Diagnosis
 
-<!-- CLAD symptoms, PFT, imaging, bronchoscopy finding b:423427420590-->
-
 - symptoms include persistent dyspnea, cough
 - PFT finding shows ≥20% decline in FEV1 that's persistent
 - CT imaging shows expiratory mosaicism
@@ -38,8 +32,6 @@ RAS is is characterized by ==upper lobe predominance fibrosis== and ==pleural th
 - Transbronch biopsy may be used to exclude acute rejection
 
 ## Treatment
-
-<!-- CLAD treatment b:894751578989-->
 
 - reversal is usually not possible
 - high dose steroid usually not helpful

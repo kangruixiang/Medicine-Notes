@@ -8,8 +8,6 @@ date: 2025-10-31
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- which metric correlates with post ARDS quality of life? -->
-
 As the field of critical care medicine has achieved major advances in survival of patients with many disorders, there has been a parallel recognition of persistent morbidity that follows critical illness. This is particularly true of patients surviving ARDS. Diminished quality of life and high levels of health resource usage in ARDS survivors have been shown to correlate to a simple measure of functional capacity, ==the 6-min walk==.
 
 In early longitudinal series studying outcomes after ARDS, a logical focus on pulmonary function demonstrated that in the months after hospital discharge, ==mild restrictive and obstructive abnormalities== were ==often present== with a reduced diffusing capacity, a prominent finding over the ensuing 6 months. However, ==lung function often improved== and ==did not correlate== well with the very persistent reduced quality of life noted as long as 5 years after the index hospitalization.

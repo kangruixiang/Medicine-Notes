@@ -8,11 +8,7 @@ date: 2025-09-22
 - tags: #literature #neuro
 ---
 
-<!-- status epilepticus definition -->
-
 Status epilepticus is considered a medical emergency, not only for the complications that can arise from the seizure itself (eg, aspiration, rhabdomyolysis, airway compromise, lactic acidosis) but also because of the potential for neurological damage that has been demonstrated in animal models. Thus, an older ==definition of status epilepticus== as seizures lasting beyond 30 min has been superseded by an approach encouraging clinicians to escalate treatments when ==seizures persist beyond 5 min==.
-
-<!-- status epilepticus 1st line, 2nd line, 3rd line medication management b:699039680391-->
 
 The ==appropriate first-line management== for convulsive status epilepticus has been understood for decades. Both ==lorazepam== and ==midazolam IV== and ==diazepam== (Valium) administered rectally have been shown to stop status epilepticus. The best evidence in the hospital setting suggests that ==0.1 mg/kg lorazepam== is effective at stopping approximately 70% of episodes of convulsive status epilepticus.
 

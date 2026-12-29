@@ -8,8 +8,6 @@ date: 2023-11-07
 - tags: #literature #icu #pulmonology
 ---
 
-<!-- stress index and ventilators. Shapes and meanings b:903958114085-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20231107171651.png)
 
 This parameter is the ==slope of the airway pressure== graphic during inflation with a ==volume controlled breath== ==(no patient effort)== using a ==constant inspiratory flow==. For measurement of the stress index, ==inspiratory flow is often set at a very low value== (e.g. 25 L/m) to minimize flow-related pressures. Adjusting the ventilator according to the stress index during ARDS ==has not been shown to improve patient-centered outcomes==.

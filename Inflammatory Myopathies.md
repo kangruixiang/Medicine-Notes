@@ -35,8 +35,6 @@ The symptoms of PM usually progress slowly over months, although a more rapid on
 
 #### Cardiopulmonary Involvement
 
-<!-- polymyositis lung involvement sx, antibody b:189326141981-->
-
 Interstitial lung disease, most commonly nonspecific interstitial pneumonitis, occurs in about 10% of patients with PM. It is particularly prominent in the subset of patients with ==antisynthetase syndrome== (also seen in association with dermatomyositis). In addition to interstitial lung disease and myositis, antisynthetase syndrome is characterized by the presence of ==Raynaud phenomenon, nonerosive arthritis, and mechanic's hands, a dermatologic manifestation== characterized by rough, cracked, scaly skin along the lateral aspects of the digits and palms with ==horizontal lines resembling the weathered hands of a laborer== (See [MKSAP 18 Dermatology](https://mksap18.acponline.org/app/topics/dm/mk18_a_dm_s15/mk18_a_dm_s15_1_2)). It can occasionally present as ==rapidly progressive respiratory failure==. Antisynthetase syndrome is associated with autoantibodies against anti-aminoacyl-tRNA synthetases, most commonly ==anti–Jo-1 antibodies==.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220302095324.png)
@@ -45,13 +43,9 @@ Interstitial lung disease, most commonly nonspecific interstitial pneumonitis, o
 
 Mechanic hands with hyperkeratotic, fissured skin on the palmar and lateral aspects of fingers seen in a patient with antisynthetase syndrome.
 
-<!-- polymyositis heart sx b:1494327587028-->
-
 Cardiac involvement includes conduction system abnormalities that can result in arrhythmias and sudden death. Pericarditis can occur, and pericardial tamponade has been reported. Patients are also at increased risk for myocardial infarction and heart failure, which represent an important cause of morbidity and mortality in PM.
 
 #### Gastrointestinal Involvement
-
-<!-- ignore -->
 
 The striated muscle of the upper two thirds of the esophagus can be affected by PM, leading to dysphagia, dysmotility, and increased risk of aspiration pneumonia.
 
@@ -81,8 +75,6 @@ Gastrointestinal involvement in DM resembles that in PM.
 
 ## Immune-Mediated Necrotizing Myopathy
 
-<!-- immune-mediated necrotizing myopathy cause, lab, sx, dx b:980614970438-->
-
 IMNM occurs in a small subset of patients with inflammatory myopathy who demonstrate prominent ==myonecrosis on biopsy== without the inflammatory changes typical of the other inflammatory myopathies. An immune-mediated mechanism is suggested by the presence of ==antibodies to signal recognition particles (SRPs) or 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase==. Although statin exposure may result in antibodies to HMG-CoA reductase and IMNM, most patients with statin-induced myopathies have processes other than IMNM (see **[Table 25](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t25)**).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220309095145.png)
@@ -103,8 +95,6 @@ Cardiopulmonary involvement in IMNM is rare. Gastrointestinal involvement has no
 
 ## Inclusion Body Myositis
 
-<!-- inclusion body myositis sx, dx b:36298484369-->
-
 IBM is a uniformly insidious condition and is usually easily distinguishable from PM, DM, and IMNM because of its ==very slow onset== and pattern of muscle involvement.
 
 ### Clinical Manifestations
@@ -118,8 +108,6 @@ Sporadic IBM is the most common muscle disease in elderly populations, is ==more
 #### Gastrointestinal Involvement
 
 Up to half of patients with IBM have cricopharyngeal muscle involvement, leading to dysphagia and increased risk of aspiration.
-
-<!-- ignore -->
 
 ## Inflammatory Myopathies and Malignancy
 

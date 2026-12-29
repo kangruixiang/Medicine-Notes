@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu #cardiology
 ---
 
-<!-- WPW afib manifestation b:1009365160436-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250918093939.png)
 
 The rhythm is ==atrial fibrillation==—it is ==irregularly irregular without discernible P waves==. Some of the intervals are very short—the interval between the second and third beat is about 220 milliseconds; if sustained, this would correspond to a heart rate of 273/min. The QRS complex is wide in some beats, narrower in others, and in fact, differs from beat to beat. This combination of features makes the diagnosis of ==Wolff-Parkinson-White (WPW) syndrome with atrial fibrillation==.

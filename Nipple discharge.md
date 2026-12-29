@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Nipple discharge
 
-<!-- nipple discharge management b:1111748795385-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200316201635182.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200601202230419.png)

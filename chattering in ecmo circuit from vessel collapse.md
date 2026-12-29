@@ -8,8 +8,6 @@ date: 2025-10-03
 - tags: #literature #icu #cardiology
 ---
 
-<!-- what is chattering on ecmo. Why does it happen? How to treat? -->
-
 ==Chattering==, or chugging, describes highly ==variable flow rates== and ==rhythmic pulsations== of the ECMO tubing. The pump creates a negative pressure in the large vein through which venous blood is drawn into the ECMO circuit.
 
 Chattering occurs when the ==negative pressure== in the venous system ==causes the vessel to collapse==, temporarily ==interrupting blood flow==.

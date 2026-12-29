@@ -9,8 +9,6 @@ date: 2022-06-15
 
 ---
 
-<!-- indications for cardiac resynchronization therapy b:367461818617-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220615150550.png)
 
 CRT is most effective in heart failure patients in sinus rhythm and with **==QRS duration ≥150 msec==**.  CRT is also ==reasonable== for patients with QRS duration >==120 msec and <150 msec==; the benefit of CRT in this group is clinically significant but less substantial.

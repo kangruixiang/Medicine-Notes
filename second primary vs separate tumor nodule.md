@@ -8,8 +8,6 @@ date: 2024-10-13
 - tags: #literature #pulmonology
 ---
 
-<!-- staging for second primary vs separate tumors of same cancer b:1699107989955-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013104824.png)
 
 Distinguishing second primary lung cancers from a single lung cancer with separate tumor nodules. Bold represents an absolute indication. No bolding represents suggestive indicators.[^1]

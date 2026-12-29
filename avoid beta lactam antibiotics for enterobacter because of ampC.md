@@ -8,8 +8,6 @@ date: 2025-09-10
 - tags: #literature #icu #id
 ---
 
-<!-- what is ampC. Which bacteria have it and most common bacteria? What antibiotics to avoid? b:1353760804478-->
-
 This patient has developed catheter-related urinary tract infection due to ==_E cloacae_==, a gram-negative bacterium with known potential for inducible AmpC production. ==AmpC== is a ==β-lactamase enzyme== able to hydrolyze penicillins, cephamycins, monobactams, and secondand third-generation cephalosporins. In the presence of β-lactam antibiotics that induce AmpC expression, there is increased transcription of the _ampC_ gene.
 
 Multiple pathways lead to AmpC expression. Some organisms ("SPICE" or "ESKAPE" organisms, including _E cloacae, Citrobacter freundii, Serratia marcescens, Providencia stuartii, Pseudomonas aeruginosa, Hafnia alvei_, and _Morganella morganii_) have inducible resistance through chromosomally encoded _ampC_ genes. Other organisms do not have chromosomally encoded _ampC_ but acquire resistance through plasmid-medicated _ampC_ genes. A third pathway leading to resistance is a mutation in the transcriptional regulator of _ampC,_ which allows for overexpression of the _ampC_ gene.

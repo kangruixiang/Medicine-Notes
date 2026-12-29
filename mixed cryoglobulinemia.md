@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- mixed cryoglobulinemia syndrome pathophysiology, association, sx, rx b:1654030153588-->
-
 This patient has renal insufficiency with palpable purpura, elevated rheumatoid factor, and hypocomplementemia, raising suspicion for **mixed cryoglobulinemia syndrome**. The diagnosis can be confirmed by measuring **serum cryoglobulin levels**.
 
 Mixed cryoglobulinemia syndrome is a vasculitis due to the deposition of immune complexes (polyclonal IgG and IgM rheumatoid factor) within the vascular wall of smalland medium-size vessels. Most cases arise in those with **chronic [[HCV]] virus** (as is likely in this patient with a history of intravenous drug use), but patients with lymphoproliferative disorders, autoimmune disease, and other infections are also at risk.

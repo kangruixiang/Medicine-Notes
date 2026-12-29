@@ -27,8 +27,6 @@ Parkinson disease is a slowly progressive neurodegenerative disorder involving t
 
 #### Clinical Features of Parkinson Disease
 
-<!-- parkinson sx b:135508143763-->
-
 Parkinson disease has four cardinal signs: ==tremor at rest==, ==bradykinesia==, ==rigidity==, and ==gait/balance impairment==. ==Resting tremor is characteristically unilateral at onset and remains asymmetric==. The tremor typically emerges after few seconds of ==outstretched posturing of the arms and during ambulation==. Bradykinesia is characterized by slowness and gradual lessening of the ==amplitude of repetitive movements==. This feature often is associated with reductions in facial expression and arm swing. ==Small handwriting (micrographia==) is common, and patients may report difficulty with both ==fine and gross movements==. ==Rigidity==, manifesting as increased resistance to movement, is often asymmetric and may occur on the same side as tremor. It may be “cogwheel” with intermittent release of the rigidity with passive movement, resulting in a jerking or ratcheting quality of movement. As many as 30% of patients with Parkinson disease have a tremor-free akinetic rigid syndrome at presentation. ==Gait disturbance== manifests as a slow, narrow-based, and shuffling gait with associated reduced arm swings, stooped posture, and imbalance when turning. As the disease progresses, severe freezing of gait and postural instability are noted. In contrast, cerebellar ataxic gait is characterized by a wide base, frequent truncal swaying and veering, and impaired tandem walking in a straight line. Additional cerebellar signs, such as nystagmus, scanning speech, and extremity dysmetria, also may be seen in cerebellar disorders. Early prominent postural instability with frequent falls suggests a Parkinson-plus condition.
 
 Parkinson disease also is associated with various nonmotor symptoms, ranging from autonomic dysfunction to problems with sleep, mood, and cognition (**[Table 32](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t32)**). Premotor symptoms, including hyposmia (diminished sense of smell), constipation, and rapid eye movement (REM) sleep behavior disorder, may precede onset of motor symptoms by years.
@@ -39,23 +37,17 @@ Cognitive impairment in Parkinson disease is not uncommon and initially involves
 
 #### Diagnosis of Parkinson Disease
 
-<!-- Parkinson diagnosis b:1401803339771-->
-
 The diagnosis of Parkinson disease requires the presence of ==bradykinesia and at least one other cardinal feature== and the ==absence of red flags== for atypical forms of parkinsonism (**[Table 33](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t33)**). ==Brain imaging== is recommended to ==rule out vascular disease and hydrocephalus==. A ==dopamine transporter scan==, such as a single-photon emission CT scan of the brain using ioflupane-123 ligand, can be used as a ==confirmatory test==. Its use, however, should be limited to select patients in whom the differentiation between Parkinson disease and essential tremor or drug-induced parkinsonism is not possible on clinical grounds. The test cannot distinguish between Parkinson disease and Parkinson-plus conditions. A ==therapeutic trial of levodopa== also can help when the diagnosis is in question; patients with Parkinson disease usually respond well, but other disorders rarely improve with levodopa.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327094306.png)
 
 #### Depression and Fall Screening
 
-<!-- ignore -->
-
 All patients with Parkinson disease should be screened for depression and be assessed for fall risk. Depression and anxiety are common nonmotor symptoms of Parkinson disease and can be detected by using common clinical mood and anxiety scales. Treatments include psychotherapy, antidepressants (excluding antipsychotic agents), and dopaminergic medications (when mood symptoms correlate with motor symptoms). Depression should be distinguished from apathy, a state of reduced motivation and goal-directed behavior that is not associated with emotional distress.
 
 Falls in Parkinson disease may be related to postural imbalance, insufficient control of motor symptoms, or orthostatic hypotension. Detection of risk factors for falling and implementation of a multidisciplinary approach—including medications, therapy, supportive devices, and education—can reduce morbidity and costs related to falls. Postural stability can be best assessed by the pull test, in which an examiner throws the patient off balance by pulling backward on the shoulders. A positive test, characterized by toppling into examiner's arms or taking more than two corrective steps, is the most reliable predictor of a risk of backward falls.
 
 #### Treatment of Parkinson Disease
-
-<!-- parkinson treatment b:186126566300-->
 
 Currently, no medication with established efficacy is available to slow the progression of Parkinson disease. ==Rigorous daily exercise== can improve the quality of gait and balance and also may provide disease-modifying benefits.
 
@@ -93,13 +85,9 @@ Algorithm for evaluation of candidacy for deep brain stimulation in Parkinson di
 
 ### Parkinson-Plus Syndromes
 
-<!-- Parkinson plus sx b:897303773291-->
-
 Parkinson-plus syndromes typically present with a combination of parkinsonism and additional features that are atypical for idiopathic Parkinson disease. These conditions often are ==more rapidly progressive== than Parkinson disease and less responsive to standard therapies, particularly levodopa. The primary syndromes include ==progressive supranuclear palsy==, ==multiple system atrophy== (formerly Shy-Drager syndrome, acquired olivopontocerebellar atrophy, and striatonigral degeneration), and ==corticobasal degeneration==. Patients with progressive supranuclear palsy have parkinsonism, impairment in both ocular range of movement and saccades (very fast jumps from one eye position to another, particularly in the vertical direction), facial dystonia, axial rigidity, and prominent postural instability with early falls. Multiple system atrophy presents with a combination of parkinsonism, ataxia, and severe dysautonomia and also is associated with early falls. Corticobasal degeneration often presents with markedly asymmetric parkinsonism and frequently is associated with dystonia, myoclonus, cortical sensory deficits, cognitive deficits, and apraxia (impaired motor planning).
 
 ### Drug-Induced Parkinsonism
-
-<!-- drug induced parkinson causes b:1505172239715-->
 
 A number of drugs, especially dopamine receptor–blocking antipsychotic agents, can cause parkinsonism (**[Table 35](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t35)**). Drug-induced parkinsonism is symmetric, lacks nonmotor features, and is reversible after removal of the causative agent. Several other extrapyramidal complications of dopamine-receptor blockers have also been described (**[Table 36](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t36)**).
 
@@ -110,8 +98,6 @@ A number of drugs, especially dopamine receptor–blocking antipsychotic agents,
 ## Hyperkinetic Movement Disorders
 
 ### Essential Tremor
-
-<!-- types of tremors overview, sx b:473661077081-->
 
 Tremor is an oscillatory movement of a body part that is classified on the basis of its presence at rest or with action (**[Table 37](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t37)**). Essential tremor is the most common movement disorder and often presents with a bilateral upper extremity postural and action tremor. This type of tremor also can involve the voice, head, or legs. Common features include a positive family history (50% of patients), slow progression, and onset at either adolescence or middle age. The tremor may be alleviated by alcohol and may be aggravated by stress, illness, fatigue, or the use of caffeine or other stimulants. A minority of affected patients experience substantial progression, leading to marked disability.
 
@@ -126,8 +112,6 @@ The differential diagnosis includes enhanced physiologic tremor, which is a low-
 The treatment of essential tremor is symptomatic. Weighted utensils and wrist weights can help reduce tremor amplitude during feeding. The most effective pharmacologic treatments for essential tremor are propranolol, primidone, and topiramate. Additional second-line options include atenolol, sotalol, clonazepam, gabapentin, and nimodipine. Botulinum toxin injection can help with some tremors, especially those involving the neck and voice, but its benefit for limb tremor is limited by local weakness. Medication-refractory tremor can be effectively treated by targeting the ventral intermediate nucleus of the thalamus with DBS or thalamotomy.
 
 ### Dystonia
-
-<!-- ignore -->
 
 Dystonia involves ==sustained or intermittent muscle contractions== leading to ==stereotyped and directional twisting and posturing movements== of various body parts. Dystonias are classified according to age of onset, body distribution, temporal pattern, associated features, and cause (**[Table 39](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t39)**). Generalized dystonias involve multiple body parts, including the trunk, whereas focal and segmental dystonias have a more restricted distribution and usually spare the lower extremities. Hemidystonia is limited to one side of the body. Generalized dystonias often start at a ==young age== (<25 years) and have inherited, metabolic, or vascular causes. The most common type of generalized dystonia involves mutation in the dystonia 1 gene (_DYT1_). Patients with primary generalized dystonia should be challenged by a ==short trial of levodopa== to screen for dopa-responsive dystonia, a rare but treatable cause of generalized dystonia. Young adults with progressive dystonia should be screened for Wilson disease, especially in the presence of other associated findings (such as tremor and parkinsonism).
 

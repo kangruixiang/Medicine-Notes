@@ -74,9 +74,15 @@ command.define {
 ```
 
 event.listen {
+
 name = "editor:pageSaved",
+
 run = function()
+
 formatter.cleanupLLMText()
+
 formatter.formatContext()
+
 end
+
 }

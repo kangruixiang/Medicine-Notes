@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 34 Valvular Disease
 
-<!-- rheumatic heart disease cause, demographics, valves b:613949878943-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/svuOenR.jpg)
 
 - children with strep infection
@@ -14,8 +12,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/5wvCp3M.jpg)
 
 # Aortic Stenosis
-
-<!-- aortic stenosis pathophysiology, causes, symptoms, murmur, treatment b:843284890512-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3YOuGGX.jpg)
 
@@ -37,8 +33,6 @@ date: 2020-09-07
 
 # Mitral Stenosis
 
-<!-- mitral stenosis pathophysiology, causes, symptoms, murmur, treatment b:1281035594285-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/o1bjDKC.jpg)
 
 - ventricle normal but just less blood
@@ -55,8 +49,6 @@ date: 2020-09-07
 - mitral valve in middle can't open
 
 # Aortic Regurge
-
-<!-- aortic regurge pathogenesis, causes, symptoms, treatment b:882189511185-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9Ug5v5Z.jpg)
 
@@ -77,8 +69,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/cWrBC4e.jpg)
 
 # Mitral Regurge
-
-<!-- mitral regurge pathogenesis, causes, symptoms, treatment b:882628099240-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rmDe5hZ.jpg)
 
@@ -103,8 +93,6 @@ date: 2020-09-07
 - choose medication that lowers afterload, increase forward flow
 
 # Tricuspid and Pulmonic
-
-<!-- tricuspid and pulmonic diseases causes, venous tracing b:508681833921-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MgSM3vb.jpg)
 

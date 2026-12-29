@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 14 Pleural Disease - Boards and Beyond
 
-<!-- lung pleura, cells, function b:473665260258-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q2LihxF.jpg)
 
 # Pneumothorax
-
-<!-- pneumothorax is, 2 types, differences, symptoms, imaging, treatment b:180847614648-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EowDZsb.jpg)
 
@@ -43,8 +39,6 @@ date: 2020-09-07
 
 # Pleural Effusion
 
-<!-- pleural effusion is, types, differences b:201121995746-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hof66Mu.jpg)
 
 - meniscus up top
@@ -69,8 +63,6 @@ date: 2020-09-07
 
 ## Lymphatic
 
-<!-- lymphatic effusion is, cause, symptoms b:205027635547-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UqcR2y1.jpg)
 
 - thoracic duct drain lymphoid. If it's obstructed or can't drain, then effusion
@@ -78,12 +70,8 @@ date: 2020-09-07
 
 ## Others
 
-<!-- other types of effusions b:1216537943179-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cE09QXm.jpg)
 
 # Mesothelioma
-
-<!-- mesothelioma is, cause, diagnosis, symptoms b:258723825675-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qRLYYwG.jpg)

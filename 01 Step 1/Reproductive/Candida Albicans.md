@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Candida Albicans
 
-<!-- Candida albicans morphology b:702694081101-->
-
 is an opportunistic **dimorphic fungus** that grows as **budding yeast cells, pseudohyphae, true hyphae, or spores**. Pseudohyphae are distinguished from true hyphae by the lack of cytoplasmic connection between cells and relative frailty.
 
 For most dimorphic fungi, the mnemonic "mold = cold, yeast = heat" applies. _C. albicans_ is unusual because **the mold form grows at 37°C** while the yeast form (pseudohyphae and budding yeasts) predominates at 20°C.
@@ -16,8 +14,6 @@ Butterfly morphs
 
 ## Germ tube test
 
-<!-- A germ tube test is b:844277223494-->
-
 A diagnostic test where a sample of fungal spores are suspended in serum and examined by microscopy for germ tubes, which is an outgrowth produced by spores from fungi during germination. **A positive germ tube test is strongly indicative of C. albicans**.
 
 Germ tube= true hyphae
@@ -25,8 +21,6 @@ Germ tube= true hyphae
 Snow cones at 37, ice balls at 20
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/f4AGhp6.jpg)
-
-<!-- Mold cold, heat yeast and candida, explain b:163917087732-->
 
 Normal
 
@@ -44,8 +38,6 @@ yeast = budding = cold
 
 ## Normal habitat
 
-<!-- C. albicans normally found b:1605153899745-->
-
 Found in the **mucous membranes of respiratory, GI, and female genital tracts**, with tendencies to overgrow in warm, moist areas.
 
 Part of the normal flora
@@ -53,8 +45,6 @@ Part of the normal flora
 may contaminate sputum cultures
 
 ## Overgrowth
-
-<!-- C. albicans overgrowth symptoms b:1662329821294-->
 
 Can lead to:
 
@@ -72,8 +62,6 @@ Can lead to:
 
 ## Oral candidiasis risk
 
-<!-- oral candidiasis risk b:1572230958010-->
-
 Use steroids: Little boy with blue steroid inhaler
 
 Use steroids without rinsing the equipment
@@ -82,15 +70,11 @@ Use steroids without rinsing the equipment
 
 ## Vaginitis risks
 
-<!-- Candida vaginitis risks b:1404022550654-->
-
 - Candies: diabetes
 - Drugs: Antibiotics
 - Birth control pills all risks for candida
   Teacher getting hit:
   ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
-
-<!-- Candida vaginitis pH b:920087163737-->
 
 Vaginitis typically presents with a **normal vaginal pH less than 4.5** versus bacterial vaginosis or trichomonal vaginitis, where vaginal pH may be higher than 4.5.
 
@@ -98,11 +82,7 @@ Open until 4pH
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
-<!-- Candida oral thrus vs leukoplakia b:1257794336000-->
-
 Oral thrush presents as **white plaques that can be removed or scraped away**. Contrast this with hairy leukoplakia, a manifestation of EBV also present in AIDS patients, which presents as **white plaques on the side of the tongue that cannot be scraped off**.
-
-<!-- Candida in immunocompromised symptoms b:689048809769-->
 
 In immunocompromised individuals, persistent infection can spread and lead to **esophagitis** and **disseminated candidiasis**, which may lead to infective endocarditis.
 
@@ -112,8 +92,6 @@ Pink slides with white snow. Pseudomembrane formation
 
 ## Endocarditis
 
-<!-- Candida endocarditis cause and location b:168447937525-->
-
 3 mountains with hearts: tricuspid valve
 
 Commonly seen in IV drug users (in heroine)
@@ -121,8 +99,6 @@ Commonly seen in IV drug users (in heroine)
 First valve drug goes to
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
-
-<!-- AIDS defining candida disease, what CD4 count b:1576949981619-->
 
 _Candida_ esophagitis presents as retrosternal pain upon swallowing is considered an **AIDS-defining illness**. Oral thrush is not considered AIDS-defining.
 
@@ -132,8 +108,6 @@ Max 100 lbs
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
-<!-- superficial candida vs disseminated cause b:1061961660090-->
-
 T-cell deficient patients are more likely to get superficial _Candida_ infections, whereas **neutropenic patients** are more likely to have disseminated candidiasis (hematogenous).
 
 Catalase positive cat. CGD: disseminated
@@ -141,8 +115,6 @@ Catalase positive cat. CGD: disseminated
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
 ## Treatment
-
-<!-- Candida albicans treatment b:1007484187682-->
 
 Treatment include:
 

@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu #cardiology
 ---
 
-<!-- what does right sided STEMI look like on EKG? Clinical significance b:808539420238-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251119094527.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250909084639.png)

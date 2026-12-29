@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[OBGYN]]
 
-<!-- gestational diabetes screening when and how, treatment b:874024953441-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200905112055_3.png)
 
 During the second and third trimesters, the placenta secretes increasing amounts of hormones (eg, human placental lactogen) that induce maternal insulin resistance. This insulin resistance ensures that there is a sufficient supply of glucose for fetal development. However, patients with inadequate pancreatic function are at risk for developing **gestational diabetes mellitus** (GDM). GDM is associated with obstetric (eg, preeclampsia) and neonatal (eg, hypoglycemia, polycythemia) complications. Patients with risk factors for undiagnosed pregestational type 2 DM (eg, obesity, prior macrosomic infant) are screened as early as the initial prenatal visit. Patients without risk factors are screened for GDM at 24-28 weeks gestation.

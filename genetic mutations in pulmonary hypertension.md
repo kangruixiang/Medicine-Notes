@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- PVOD CT findings b:751475051971-->
-
 This patient presents with progressive dyspnea and lower extremity edema and has severe pulmonary hypertension in the absence of either left-sided heart disease or abnormal pulmonary function. Her chest CT scan shows diffuse intralobular and interlobular septal thickening with ground-glass mosaic attenuation; these findings are most compatible with ==pulmonary veno-occlusive disease/pulmonary capillary hemangiomatosis (PVOD/PCH)==. Mutations in the _EIF2AK4_ gene are associated with PVOD/PCH in up to one-third of sporadic cases (choice B is correct).
 
 PVOD/PCH, formerly considered separate entities, is a rare cause of pulmonary hypertension that is distinct from pulmonary arterial hypertension (PAH). Compared with patients with PAH, ==patients with PVOD/PCH have a more fulminant course and a worse prognosis==. Although unequivocal diagnosis may require surgical or autopsy pathologic examination, the diagnosis of PVOD/PCH is strongly suggested by the ==presence of pulmonary hypertension==, ==pulmonary interstitial edema==, ==intralobular and interlobular septal thickening==, and ==ground-glass opacities in the absence of left atrial hypertension==. Mediastinal lymphadenopathy, pleural effusions, and pericardial effusion may also be seen. ==Hemoptysis==, usually nonmassive, may occur, and hemosiderin-laden macrophages are frequently seen in sputum cytology or BAL specimens.

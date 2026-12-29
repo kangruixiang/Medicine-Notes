@@ -11,8 +11,6 @@ date: 2020-09-07
 
 # Hyperparathyroidism
 
-<!-- types of hyperparathyroidism b:625078502937-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6McY196.jpg)
 
 - primary hyperparathyroidism: inappropriate high PTH
@@ -26,8 +24,6 @@ date: 2020-09-07
 	- nl PTH, high Ca, **low urinary Ca**
 
 ## Primary hyperparathyroidism management
-
-<!-- Primary hyperparathyroidism management b:444314232915-->
 
 - regular follow up with serum Ca, creatinine, DXA scanning
 	- Asymptomatic and age >50

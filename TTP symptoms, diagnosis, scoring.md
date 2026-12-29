@@ -8,8 +8,6 @@ date: 2025-10-04
 - tags: #literature #hemeonc
 ---
 
-<!-- TTP symptoms, diagnosis, scoring -->
-
 The diagnosis of TTP should be considered in a ==previously healthy patient== presenting with ==MAHA and thrombocytopenia== without another clear cause.
 
 The ==pentad classically taught== of MAHA, ==thrombocytopenia==, ==fever==, and ==neurologic== and ==renal dysfunction== ==is not always present==. Although neurologic findings are fairly common, clinically significant renal disease is rare, although mild renal disease is often found. The diagnosis of TTP is confirmed when reduced ADAMTS13 activity is documented.

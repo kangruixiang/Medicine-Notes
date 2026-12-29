@@ -666,8 +666,6 @@ Vitamin K deficiency is treated with **oral supplementation**. Parenteral dosing
 
 # Bridging therapy
 
-<!-- heparin and warfarin bridging therapy how.. b:1121690843625-->
-
 Starting anticoagulation in a hemodynamically stable patient 48-72 hours after surgery is generally safe and does not significantly increase the risk of bleeding. Inferior vena cava filters can be used in patients in whom anticoagulation is contraindicated (eg, massive gastrointestinal bleed, hemorrhagic stroke).
 
 Unfractionated heparin would generally not be started alone as it is an intravenous medication and needs to be continued until the INR is therapeutic, which can take several days. The goal is to discharge the patient on oral warfarin quickly.

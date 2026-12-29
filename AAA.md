@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # AAA
 
-<!-- AAA risks, screen, sx, management, imaging b:134741519778-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220806100149.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200127201347545.png)

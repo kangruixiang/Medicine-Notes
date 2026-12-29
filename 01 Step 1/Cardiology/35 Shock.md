@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 35 Shock
 
-<!-- normal cardiac pressures b:356200055534-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iNQmaAf.jpg)
 
 - RV: contracts, generate high systolic
@@ -15,8 +13,6 @@ date: 2020-09-07
 ![](https://www.clicktocurecancer.info/arterial-pressure/images/2045_50_35-heart-chambers-pressures.jpg)
 
 # Swan-Ganz Catheter
-
-<!-- swan ganz catheter is, measures, calculated data from swan-ganz b:1127223117515-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7mxalPB.jpg)
 
@@ -41,8 +37,6 @@ date: 2020-09-07
 
 # Shock
 
-<!-- shock definition, 3 types, differences b:32791722595-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ePEwd0D.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0hs1A2a.jpg)
@@ -61,8 +55,6 @@ date: 2020-09-07
 
 # Equalization of Pressures
 
-<!-- equalization of pressures happen when, pathogenesis b:964572432441-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/zV1nxsb.jpg)
 
 - tamponade: effusion of blood
@@ -74,8 +66,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/cpo6zMj.jpg)
 
 # Valvular Disease
-
-<!-- Swan Ganz and different valvular diseases b:1597740497799-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rJGlQww.jpg)
 
@@ -104,7 +94,5 @@ date: 2020-09-07
 - MR: no aortic regurgitation with low diastolic pressure
 
 # Shunt Run
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EHCRmxh.jpg)

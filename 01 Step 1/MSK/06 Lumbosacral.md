@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ---
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0264C81C-317D-433E-BBFF-706B35D22431.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2FF892B5-003A-496A-87DF-5805747264C4.jpg)
@@ -20,8 +18,6 @@ date: 2020-09-07
 
 # Iliohypogastric
 
-<!-- iliohypogastric levels, motor, sensory, damage b:1255667328349-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0373471C-2E68-47C3-8F14-F68F3293D9F3.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FBEB09EC-DC86-4592-AE25-FD5414E646C0.jpg)
@@ -32,8 +28,6 @@ date: 2020-09-07
 
 # Genitofemoral
 
-<!-- genitofemoral levels, motor, sensory, damage b:181163774762-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/917ED986-AC16-4355-B48A-8D1DB5BAAABC.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/21D65317-D7B8-4867-89E8-E1A45B307848.jpg)
@@ -41,8 +35,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/39753A5C-595F-434D-97F2-3CC1B4F6D130.jpg)
 
 # Lateral
-
-<!-- lateral femoral cutaneous level, motor, sensory, damage b:27582936897-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/638F60DB-F581-4211-8442-E54A0D613F43.jpg)
 
@@ -53,8 +45,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/977C3E86-2A51-4B17-8D9A-233374DBE086.jpg)
 
 # Obturator
-
-<!-- obturator level, motor, sensory, damage b:1047067121334-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/74F1DC99-5EFA-4380-95ED-C4B31CC43D35.jpg)
 
@@ -67,8 +57,6 @@ date: 2020-09-07
 - trocar: hollow tube to insert instruments
 
 # Femoral
-
-<!-- femoral level, muscles, motor, sensory, damage b:1124425482392-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AF348E63-E331-4957-B1C9-02C3DFAF8C17.jpg)
 
@@ -94,8 +82,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/ED65A95D-F643-4E15-B7C0-1B1FA6639B74.jpg)
 
 # Sciatic
-
-<!-- sciatic level, motor, sensory, damage b:1578909450614-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5AA3F5FD-7C53-4C6E-BC4B-F1A6B36B985B.jpg)
 
@@ -127,14 +113,10 @@ date: 2020-09-07
 
 # Pudendal
 
-<!-- pudendal level, motor, sensory, damage b:1484552558044-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C3AA1D65-4DFF-4404-8917-DE37FD825F94.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/651DB6BB-F291-4012-B84A-B17F183F0E87.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1E4AA6BD-F3C0-4BA4-A08A-36E0C90150A5.jpg)
-
-<!-- pudendal nerve block b:1510719380934-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2764793C-35CB-43A9-9183-93F5CCA46152.jpg)

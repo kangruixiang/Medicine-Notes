@@ -11,13 +11,9 @@ date: 2020-09-07
 
 ## Congenital
 
-<!-- congenital syphilis sx b:775498383226-->
-
 _Treponema pallidum_ crosses the placenta; a **syphilis infection during pregnancy** can result in **vertical transmission**, leading to **adverse fetal outcomes** including fetal growth restriction, intrauterine fetal demise, and congenital syphilis (eg, hepatomegaly, jaundice, rash, skeletal abnormalities).
 
 ## Diagnosis
-
-<!-- syphillis testing b:661652953751-->
 
 The diagnosis of primary syphilis can be made on the basis of ==dark-field examination== of material from a suspect lesion. ==Serologic test== results may be ==negative in early primary infection==.
 

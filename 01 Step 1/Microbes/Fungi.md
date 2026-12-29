@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # Fungi
 
-<!-- systemic mysoses examples b:710988008071-->
-
 - histoplasmosis
 - blastomycosis
 - coccidiodomycosis
 - paracoccidioidomycosis
 
 ## Histoplasmosis
-
-<!-- histoplasmosis geography, location, transmission b:1249715772491-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzH1W4.jpg)
 
@@ -23,8 +19,6 @@ date: 2020-09-07
 - coughing: Transmission through respiratory tract
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3GwJb9o.jpg)
-
-<!-- histoplasmosis morphology, histology, and tests b:1685412600932-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzH1W4.jpg)
 
@@ -38,8 +32,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HUrHMI5.jpg)
 
-<!-- histoplasmosis local symptoms b:1437574878426-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzH1W4.jpg)
 
 - wall in the back: lung fibrosis and calcification
@@ -50,14 +42,10 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JVbxKkE.jpg)
 
-<!-- histoplasmosis disseminated demographics and symptoms b:1707945932743-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzH1W4.jpg)
 
 - cane: Disseminated disease occurs in immunocompromised states
 - bull with spots: Hepatosplenomegaly (prevalent with macrophages)
-
-<!-- histoplasmosis treatment b:1390129771164-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzH1W4.jpg)
 
@@ -65,8 +53,6 @@ date: 2020-09-07
 - amphibians frog under cane: Systemic or disseminated infections are treated with amphotericin
 
 ## Blastomycosis
-
-<!-- blastomycosis geography, transmission b:225951253986-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lPBslBT.jpg)
 
@@ -80,8 +66,6 @@ Great lakes
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3GwJb9o.jpg)
 
-<!-- blastomycosis morphology, histology, diagnosis b:1440426006859-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lPBslBT.jpg)
 
 - Dimorphic butterfly: Yeast in heat, mold in cold
@@ -91,8 +75,6 @@ Great lakes
 ![](https://photos.thisispiggy.com/file/wikiFiles/lQL22qc.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q7G8Jc5.jpg)
-
-<!-- blastomycosis local, systemic symptoms and labs b:1556993722845-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lPBslBT.jpg)
 
@@ -107,16 +89,12 @@ Systemic:
 - Bone involvement: osteomyelitis
 - cane: Immunocompromised
 
-<!-- blastomycosis treatment b:152840546664-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lPBslBT.jpg)
 
 - pine cones on side with nonimmunocompromised solder: Itraconazole for local infections
 - frogs around statue: Amphotericin for disseminated infections
 
 ## Coccidioidomycosis
-
-<!-- coccidioidomycosis causes, geography, transmission b:102124781731-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/I2BjK7B.jpg)
 
@@ -128,8 +106,6 @@ Systemic:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3GwJb9o.jpg)
 
-<!-- coccidioidomycosis morphology, histology b:981749441085-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/I2BjK7B.jpg)
 
 - butterfly: Cocci is dimorphic. Mold in cold but spherule in body
@@ -139,8 +115,6 @@ Systemic:
 ![](https://photos.thisispiggy.com/file/wikiFiles/C5jPf3W.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ohrGJjD.jpg)
-
-<!-- coccidioidomycosis local and disseminated symptoms b:938196069422-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/I2BjK7B.jpg)
 
@@ -154,8 +128,6 @@ Systemic:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AuAP5u2.jpg)
 
-<!-- coccidioidomycosis treatment b:144239414386-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/I2BjK7B.jpg)
 
 - pinecones: Local lung infection treatment: conazoles
@@ -163,14 +135,10 @@ Systemic:
 
 ## Paracoccidioidomycosis basiliensis
 
-<!-- Paracoccidioidomycosis geography b:1009107965671-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CGMtrJj.jpg)
 
 - paracocci: pirates
 - map: Geographical distribution: South America
-
-<!-- Paracoccidioidomycosis morphology, histology b:1557963935926-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CGMtrJj.jpg)
 
@@ -179,8 +147,6 @@ Systemic:
 - red center of wheel compared to wheel: Bigger than a red blood cell
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eeG5kVo.jpg)
-
-<!-- Paracoccidioidomycosis symptoms b:944073274454-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CGMtrJj.jpg)
 
@@ -191,8 +157,6 @@ Systemic:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cypnDCB.jpg)
 
-<!-- Paracoccidioidomycosis treatment b:1187698318338-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CGMtrJj.jpg)
 
 - pinecone: Itraconazole for mild infections
@@ -200,23 +164,17 @@ Systemic:
 
 # Cutaneous Mycoses
 
-<!-- cutaneous mycoses includes b:1600574098069-->
-
 - malassezia furfur
 - dermatophytes
 - sporothrix
 
 ## Malassezia furfur
 
-<!-- malassezia furfur causes b:128948522816-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
 - malassezia italian restaurant
 - versi di colore sauce: causes Pityriasis Versicolor
 - woman wearing fur coat: furfur
-
-<!-- malassezia furfur histology b:866899235730-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
@@ -226,13 +184,9 @@ Systemic:
 
 .
 
-<!-- malassezia furfur grows where b:856792498168-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
 - heat lamps to keep food warm: Flourishes with heat, humidity and sweating
-
-<!-- malassezia furfur pathogenesis and symptoms b:62016055531-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
@@ -243,13 +197,9 @@ Systemic:
 - broken bottle of olive oil: Lipid degradation produces acid that **damages melanocytes**
 - corns on top layer of cake: Confined to the stratum **corneum**, the most superficial layer
 
-<!-- malassezia furfur baby association and symptoms b:1463904144899-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
 - baby with spaghetti: Association of Malassezia fungemia in neonates (in NICU) receiving lipid infusions or TPN through catheters, cause sepsis/thrombocytopenia
-
-<!-- malassezia furfur treatment b:383359667077-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/X8cB1Qg.jpg)
 
@@ -257,13 +207,9 @@ Systemic:
 
 ## Dermatophytes
 
-<!-- dermatophytes 3 species b:571840683935-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
 - T, E, M boys: Trichophyton, Epidermophyton and Microsporum
-
-<!-- dermatophytes symptoms b:1604972902740-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
@@ -283,27 +229,19 @@ Systemic:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nYPIgps.jpg)
 
-<!-- dermatophytes transmission and demographics b:552613263267-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
 - athletic headband: athletes, swimmers walking barefoot, wrestlers at risk
 - dog: Animals can be a source of transmission
-
-<!-- dermatophytes diagnosis b:571942533914-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
 - sprinkling salt: Diagnosed with KOH prep of skin scrapings
 - lamps in woods in trees: "Wood's lamp can be used to diagnose Microsporum "
 
-<!-- dermatophytes treatment b:1193963404207-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
 - pine cones: Treat tinea with topical -azoles
-
-<!-- dermatophytes and nails, treatment b:518832131196-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nY415Yw.jpg)
 
@@ -312,8 +250,6 @@ Systemic:
 - can of grease: Griseofulvin treats severe onychomycosis, likes to deposit in keratin tissues. GI SE
 
 ## Sporothrix schenckii
-
-<!-- sporothrix schenckii features and histology b:157087584390-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YauL1A0.jpg)
 
@@ -327,28 +263,20 @@ Systemic:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qCSnV6E.jpg)
 
-<!-- sporothrix schenckii causes b:988023042955-->
-
 - rose buds: causes "rose gardener's disease".
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qCSnV6E.jpg)
-
-<!-- sporothrix schenckii found where and transmission b:1186370586312-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qCSnV6E.jpg)
 
 - green area: Fungus commonly found on tree bark, bushes and other plants
 - Spores introduced into body by cuts and wounds
 
-<!-- sporothrix schenckii symptoms b:1032581009412-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qCSnV6E.jpg)
 
 - vines ascending. Vines travel up arm lymph: Infection spreads in an ascending pattern along the path of draining lymphatics. Looks like red bumps on skin
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mJ4otKu.jpg)
-
-<!-- sporothrix schenckii treatment b:844908356397-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qCSnV6E.jpg)
 
@@ -357,8 +285,6 @@ Systemic:
 
 # Opportunistic
 
-<!-- opportunistic mycoses include b:90694041563-->
-
 - candida
 - aspergillus
 - cryptococcus
@@ -366,8 +292,6 @@ Systemic:
 - PCP
 
 ## Candida Albicans
-
-<!-- Candida albicans morphology b:1383464181733-->
 
 is an opportunistic **dimorphic fungus** that grows as **budding yeast cells, pseudohyphae, true hyphae, or spores**. Pseudohyphae are distinguished from true hyphae by the lack of cytoplasmic connection between cells and relative frailty..
 
@@ -379,8 +303,6 @@ Butterfly morphs
 
 ### Germ tube test
 
-<!-- A germ tube test is b:352333134568-->
-
 A diagnostic test where a sample of fungal spores are suspended in serum and examined by microscopy for germ tubes, which is an outgrowth produced by spores from fungi during germination. **A positive germ tube test is strongly indicative of C. albicans**..
 
 Germ tube= true hyphae
@@ -388,8 +310,6 @@ Germ tube= true hyphae
 Snow cones at 37, ice balls at 20
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/f4AGhp6.jpg)
-
-<!-- Mold cold, heat yeast and candida, explain b:1063396730847-->
 
 Normal
 
@@ -407,8 +327,6 @@ yeast = budding = cold
 
 ### Normal habitat
 
-<!-- C. albicans normally found b:1633693576262-->
-
 Found in the **mucous membranes of respiratory, GI, and female genital tracts**, with tendencies to overgrow in warm, moist areas..
 
 Part of the normal flora
@@ -416,8 +334,6 @@ Part of the normal flora
 may contaminate sputum cultures
 
 ### Overgrowth
-
-<!-- C. albicans overgrowth symptoms b:410128927103-->
 
 Can lead to:
 
@@ -438,8 +354,6 @@ Can lead to:
 
 ### Oral candidiasis risk
 
-<!-- oral candidiasis risk b:780766573466-->
-
 Use steroids: Little boy with blue steroid inhaler
 
 Use steroids without rinsing the equipment..
@@ -447,8 +361,6 @@ Use steroids without rinsing the equipment..
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
 ### Vaginitis risks
-
-<!-- Candida vaginitis risks b:851942650994-->
 
 - Candies: diabetes
 - Drugs: Antibiotics
@@ -458,19 +370,13 @@ Use steroids without rinsing the equipment..
 
   ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
-<!-- Candida vaginitis pH b:691504527105-->
-
 Vaginitis typically presents with a **normal vaginal pH less than 4.5** versus bacterial vaginosis or trichomonal vaginitis, where vaginal pH may be higher than 4.5..
 
 Open until 4pH
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
-<!-- Candida oral thrus vs leukoplakia b:1323985904889-->
-
 Oral thrush presents as **white plaques that can be removed or scraped away**. Contrast this with hairy leukoplakia, a manifestation of EBV also present in AIDS patients, which presents as **white plaques on the side of the tongue that cannot be scraped off**..
-
-<!-- Candida in immunocompromised symptoms b:697408766200-->
 
 In immunocompromised individuals, persistent infection can spread and lead to **esophagitis** and **disseminated candidiasis**, which may lead to infective endocarditis..
 
@@ -480,8 +386,6 @@ Pink slides with white snow. Pseudomembrane formation
 
 ### Endocarditis
 
-<!-- Candida endocarditis cause and location b:963329159077-->
-
 3 mountains with hearts: tricuspid valve
 
 Commonly seen in IV drug users (in heroine)
@@ -489,8 +393,6 @@ Commonly seen in IV drug users (in heroine)
 First valve drug goes to
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
-
-<!-- AIDS defining candida disease, what CD4 count b:37055945935-->
 
 Candida esophagitis presents as retrosternal pain upon swallowing is considered an **AIDS-defining illness**. Oral thrush is not considered AIDS-defining.
 
@@ -500,8 +402,6 @@ Max 100 lbs..
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
-<!-- superficial candida vs disseminated cause b:1339428515846-->
-
 T-cell deficient patients are more likely to get superficial _Candida_ infections, whereas **neutropenic patients** are more likely to have disseminated candidiasis (hematogenous).
 
 Catalase positive cat. CGD: disseminated..
@@ -509,8 +409,6 @@ Catalase positive cat. CGD: disseminated..
 ![](https://photos.thisispiggy.com/file/wikiFiles/fRqO7W5.jpg)
 
 ### Treatment
-
-<!-- Candida albicans treatment b:1188074816835-->
 
 Treatment include:
 
@@ -526,13 +424,9 @@ Treatment include:
 
 ## Aspergillus fumigatus
 
-<!-- aspergillus fumigatus sketchy picture b:1479606219455-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
 - asparagus farm with plane spraying fumes: aspergillus fumigatus
-
-<!-- aspergillus fumigatus morphology and histology, transmission b:294271753848-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
@@ -545,15 +439,11 @@ Treatment include:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/22bK7TQ.jpg)
 
-<!-- aspergillus flavus toxin, found where, causes what b:1449759086817-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
 - peanut plant, wheat field: Aflatoxins, toxins produced by Aspergillus flavus, are associated with peanuts and grain crops
 - cow with liver spot in front of crab : Aflatoxins may cause hepatocellular carcinoma
 - corn, soybean
-
-<!-- aspergillus 4 diseases b:335725873969-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
@@ -562,14 +452,10 @@ Treatment include:
 - aspergilloma
 - disseminated aspergillosis
 
-<!-- aspergillus, ABPA is, association, symptoms, lab b:62260591646-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
 - plane with letters. Farmer running/migrating, sweating, inhaler in hand: ABPA (allergic bronchopulmonary aspergillosis) is a **type I HSR** that causes wheezing, fever and migratory pulmonary infiltrates. Also association with **CF** patients
 - IgE on inhaler: ABPA is associated with asthma and may show increased IgE levels in the serum
-
-<!-- aspergilloma is, demographics, Xray shows b:227807018871-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
@@ -579,8 +465,6 @@ Treatment include:
 ![](https://photos.thisispiggy.com/file/wikiFiles/49E0ZjU.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/epEJexN.jpg)
-
-<!-- invasive aspergillosis is, demographics, symptoms, imaging b:1140949884622-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
@@ -594,16 +478,12 @@ Treatment include:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DWfDLmH.jpg)
 
-<!-- aspergillus treatment b:859997460987-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cuL69ah.jpg)
 
 - pinecones and vortex: Use voriconazole for aspergillus infections, also surgery removal
 - frogs: Use amphotericin for serious infections
 
 ## Cryptococcus neoformans
-
-<!-- cryptococcus neoformans morphology, virulence factor, feature b:1303417109186-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U3kgE8S.jpg)
 
@@ -612,22 +492,16 @@ Treatment include:
 - repeating pattern on coffin: Cryptococcus capsule has a repeating polysaccharide capsular antigen. Main virulence factor for antiphagocytes
 - NH3 spray bottle: Urease positive
 
-<!-- cryptococcus neoformans transmission, demographics b:588186137660-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U3kgE8S.jpg)
 
 - pigeons with droppings. Archaeologists coughing: Cryptococcus is inhaled from soil and/or pigeon droppings. Settles in lungs
 - cane: Immunocompromised (HIV)
-
-<!-- cryptococcus neoformans symptoms b:691761721642-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U3kgE8S.jpg)
 
 - archaeologists coughing: Pulmonary Crypto causes cough and dyspnea
 - Neck brace: Can cause cryptococcosis, a fungal meningitis. Most common cause of fungal meningitis
 - sweating: fever
-
-<!-- cryptococcus neoformans lung and brain diagnosis, stain b:1494708817873-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U3kgE8S.jpg)
 
@@ -646,21 +520,15 @@ Treatment include:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QNmC1EX.jpg)
 
-<!-- cryptococcus neoformans treatment b:749571195078-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U3kgE8S.jpg)
 
 - frogs, pinecone, with flute: flucytosine/amphoterecin B joint treatment with maintenaince fluconazole
 
 ## Mucormycosis
 
-<!-- mucormycosis 2 species b:127223429116-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bhf795o.jpg)
 
 - Mu Car Rides: Mucor and Rhizopus
-
-<!-- mucormycosis demographics, found where, transmission. Why this demographics b:1358902044079-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bhf795o.jpg)
 
@@ -670,15 +538,11 @@ Treatment include:
 - mechanic coughing, fumes: Transmission is through inhalation, proliferate in blood vessel walls where high glucose/ketones are
 - Ketone autoparts: Patients in DKA with a high ketone load are at risk of developing Mucor infections
 
-<!-- mucormycosis histology b:417346619951-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bhf795o.jpg)
 
 - tire arm at 90 angles without sepate: Hyphae have wide-angle branching and are non-septate
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0jjqriA.jpg)
-
-<!-- mucormycosis pathogenesis b:255234690872-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bhf795o.jpg)
 
@@ -688,15 +552,11 @@ Treatment include:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D9r3Nls.jpg)
 
-<!-- mucormycosis treatment b:1199220319159-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bhf795o.jpg)
 
 - car is a frog: Treat with surgery and amphotericin
 
 ## Pneumocystis pneumonia
-
-<!-- pneumocystis pneumonia demographics and transmission b:1045116658336-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6UozpzS.jpg)
 
@@ -705,15 +565,11 @@ Treatment include:
 - 20 to 0: Increased risk of infection when CD4 count < 200
 - respiratory transmission
 
-<!-- PCP symptoms b:167265835027-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6UozpzS.jpg)
 
 - cane and coughing: Causes symptoms in immunocompromised people
 - no cane, no symptoms: Asymptomatic in healthy individuals
 - Causes cough, dyspnea and fever. Not productive like bacteria
-
-<!-- PCP imaging, diagnosis, stain b:985934728710-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6UozpzS.jpg)
 
@@ -725,8 +581,6 @@ Treatment include:
 ![](https://photos.thisispiggy.com/file/wikiFiles/t4yZDAx.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ePRk3Sv.jpg)
-
-<!-- PCP treatment b:1144515508186-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6UozpzS.jpg)
 

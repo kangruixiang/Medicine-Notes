@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # hand fractures
 
-<!-- Colle's fracture b:1397330300012-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200204195309323.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200824080937120.png)
@@ -15,8 +13,6 @@ A Colles fracture is another common fracture caused by falling onto an outstretc
 Patients with Colles' fracture are also at risk for **acute carpal tunnel syndrome**. Acute management of Colles' fracture is dependent on the displacement and angulation of the fracture as well as any additional injuries. Most can be managed with conservative measures such as sugar tong splinting, with or without closed reduction. More severe injuries, especially those with significant displacement or angulation >15-20 degrees may require urgent orthopedic consultation for possible surgical intervention.
 
 ## Scaphoid fracture
-
-<!-- scaphoid fracture sx, management b:1365422857975-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200204195806594.png)
 

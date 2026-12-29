@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #icu #neuro
 ---
 
-<!-- IPH therapeutic management -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251029144831.png)
 
 The treatment of ==intraparenchymal hemorrhage== has been limited for decades to ==management of acute hypertension==, ==reversal of anticoagulation== (not an issue in this patient), and ==supportive care==. Previous studies investigating ==hemorrhage evacuation== have failed to show benefit, partly because of the destructive nature of open intracranial surgery and the methodological problems in the studies. Subset analysis of a large multinational randomized trial in the 1990s showed a trend toward benefit by using ==minimally invasive== techniques of ==hemorrhage evacuation==. A trial of catheter placement into the hemorrhage followed by instillation of tissue plasminogen activator ==(MISTIE III)== failed to meet the prespecified end points but showed that patients with the most complete evacuations improved more than did those with less evacuation. The ==ENRICH trial== showed that minimally invasive evacuation of ==lobar hemorrhages== (between the basal ganglia and cortex in the subcortical white matter) and ==intraparenchymal hemorrhages== ==improves outcome== in patients (choice D is correct). Of note, ==cerebellar hemorrhages are often treated surgically== with either decompressive suboccipital craniotomy or hemorrhage evacuation, and these were excluded from this trial.

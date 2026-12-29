@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ---
 
-<!-- urinary incontinence types, sx, rx b:139115152382-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200316201302122.png)
 
 - pathogenesis
@@ -40,8 +38,6 @@ Patients with overflow incontinence, due to either detrusor underactivity (eg, T
 Urodynamic testing evaluates urethral and bladder function and pressure and is indicated in the evaluation of mixed or complicated urinary incontinence.
 
 Patients who have no improvement in their urgency incontinence symptoms despite **lifestyle modifications** (eg, bladder training) may benefit from the addition of an **antimuscarinic medication** such as **tolterodine**, **solifenacin**, or **oxybutynin**. Antimuscarinic medications improve bladder capacity and inhibit detrusor muscle contraction during bladder filling by blocking acetylcholine release in the bladder. The anticholinergic properties of these medications frequently result in side effects (eg, dry mouth, constipation, drowsiness, blurry vision) that may limit their usefulness. To minimize these side effects, antimuscarinics are initiated at the lowest dose and titrated up as tolerated. Patients with persistent incontinence symptoms despite the use of antimuscarinic medication can be considered for botulinum toxin injections or percutaneous tibial nerve stimulation.
-
-<!-- pessary vs sling b:721809336627-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200721211742677.png)
 

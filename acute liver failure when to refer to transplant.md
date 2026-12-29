@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #icu
 ---
 
-<!-- when do you refer patients with acute liver failure for transplant? b:140277708337-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093124.png)
 
 - refer when synthetic function looks bad or complications of ALF

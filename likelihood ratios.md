@@ -10,8 +10,6 @@ date: 2023-02-12
 
 ## Likelihood ratio
 
-<!-- likelihood ratio definition, equation, uses b:142930980370-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013125356.png)
 
 The **likelihood ratio (LR)** is defined as the probability of a given test result occurring in a patient with a disorder compared to the probability of the same result occurring in a patient without the disorder.

@@ -9,8 +9,6 @@ date: 2022-08-03
 
 ---
 
-<!-- severe triglyceride induced pancreatitis treatment. What is severe pancreatitis in this case indicated by? -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220803094509.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251003165801.png)

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 06 PV loop
 
-<!-- Time and volume pressure loop. PV loop normal b:1097924069440-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/btBwLmG.jpg)
 
 - volume on bottom, pressure on top
@@ -49,20 +47,14 @@ date: 2020-09-07
 
 # Changes
 
-<!-- preload change and PV b:679632358319-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ajiJ8m0.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lwzKsoY.jpg)
-
-<!-- afterload changes and PV b:525923398011-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TUDtdyu.jpg)
 
 - hit left line sooner, at higher volume and pressure
 - harder to eject blood, eject less blood
-
-<!-- contractility changes and PV b:846466102603-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VdNGpwW.jpg)
 
@@ -71,22 +63,16 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/osPzLSd.jpg)
 
-<!-- compliance changes and PV b:1576835888394-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wVp3dBM.jpg)
 
 - compliance determines preload
 - ventricle cannot fill and stiffer, higher pressure, lower volume
-
-<!-- work of heart and PV b:1566643016935-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/SehoKn1.jpg)
 
 - area: how much volume pumping x how much pressure generating
 
 # Pathology
-
-<!-- PV loop aortic and mitral stenosis, regurg b:643857376899-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rWHJoaI.jpg)
 

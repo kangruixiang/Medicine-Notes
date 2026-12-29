@@ -8,8 +8,6 @@ date: 2025-10-06
 - tags: #literature #icu #oncology
 ---
 
-<!-- why does high WBC cause factitious hypoxemia? What to do? -->
-
 - [[acute leukemia and hyperkeukocytosis]]
 
 The patient's findings are of spurious or ==factitious hypoxemia==, sometimes referred to as “==leukocyte larceny==.” In this circumstance, ==oxygen consumption== by actively metabolizing ==WBCs== results in ==depletion of dissolved plasma oxygen== during transport of the arterial specimen to the laboratory. The degree of reduction in plasma dissolved oxygen is associated with the number of WBCs present, duration of time between obtaining the specimen and performance of the analysis, and temperature of the specimen. ==WBC counts >100,000/µL== (>100 × 109/L) are commonly associated with factitious hypoxemia and counts >200,000/µL (>200 × 109/L) invariably demonstrate the finding.

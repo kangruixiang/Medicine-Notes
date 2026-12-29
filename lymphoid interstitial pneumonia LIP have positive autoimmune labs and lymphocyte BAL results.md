@@ -7,7 +7,6 @@ date: 2024-09-02
 - related: [[LIP lymphoid interstitial pneumonia]]
 - tags: #literature #pulmonology
 ---
-<!-- LIP labs and BAL findings b:1308605148600-->
 
 - look for positive autoimmune labs include SS-A, SS-B for sjogren
 - other labs: ANA, RF, CCP

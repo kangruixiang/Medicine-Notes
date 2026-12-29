@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 03 Hemoglobin - Boards and Beyond
 
-<!-- hemoglobin structures b:1070038832647-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/edZ80KK.jpg)
 
 - component of RBC, carries O2
@@ -21,8 +19,6 @@ date: 2020-09-07
 
 # Globin
 
-<!-- Hemoglobin and globin types. Fetal Hb made when, special how. Hemoglobin diseases are b:1520034304340-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/NVZ4Eey.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1K8QC9K.jpg)
@@ -37,15 +33,11 @@ date: 2020-09-07
 
 # Heme
 
-<!-- heme is. Porphyrin is. O2 binds where b:1354030343250-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Dx48UZ0.jpg)
 
 - porphyria: defects in enzymes making the porphyrin
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DckMu8y.jpg)
-
-<!-- 2, 3 BPG made how, function, when is it high b:263875961443-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3zcS9F2.jpg)
 
@@ -56,16 +48,12 @@ date: 2020-09-07
 
 # Hemoglobin Binding
 
-<!-- taut vs relaxed hemoglobin forms. Tissue vs lung b:1384804819732-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kArGeiE.jpg)
 
 - favored in tissues to release O2. T for tissues
 - relaxed form favored in lungs to pick up more O2
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ieZ9woi.jpg)
-
-<!-- hemoglobin vs myoglobin binding. Term for hemoglobin binding b:1608973699211-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1aUbYSS.jpg)
 
@@ -77,8 +65,6 @@ date: 2020-09-07
 - example of allosteric effect
 
 ## Allosteric Effects
-
-<!-- allosteric effect is, examples with hemoglobin binding, shift of curve. HbF curve shift b:572961740673-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/SvFq3OX.jpg)
 
@@ -92,15 +78,11 @@ date: 2020-09-07
 
 # CO
 
-<!-- CO binding result, curve b:687308953192-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/B2YUEQb.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9NfYNEY.jpg)
 
 - loses cooperativity
-
-<!-- CO symptoms and treatment b:131497150019-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lOjpA6V.jpg)
 
@@ -108,13 +90,9 @@ date: 2020-09-07
 
 # MetHB
 
-<!-- MetHb pathogenesis, binding result, curve b:1285550088306-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b33dnM8.jpg)
 
 - rest of Fe2 binds O2 with higher affinity, left shift curve
-
-<!-- MetHB causes and treatment. Classic case and symptoms b:1059766142332-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/imePscE.jpg)
 
@@ -128,8 +106,6 @@ date: 2020-09-07
 - normal amount of O2 in blood
 
 # CN
-
-<!-- cyanide binding pathogenesis and result, treatment b:251805187571-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mQMJpHG.jpg)
 

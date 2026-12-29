@@ -8,8 +8,6 @@ date: 2025-08-15
 - tags: #literature #hemeonc
 ---
 
-<!-- what is aphresis. Indications? What are some key points with using aphresis? b:283665342415-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814093442.png)
 
 - aphresis is AKA total plasma exchange

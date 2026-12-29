@@ -8,8 +8,6 @@ date: 2023-08-24
 - tags: #literature #icu #hemeonc
 ---
 
-<!-- factor 10a reversal [[airway management]] b:93670422872-->
-
 - andexanet alfa (Andexxa) is first line treatment for factor 10a related bleeding
 	- works by specific reversal agent for factor 10a inhibitors
 	- it's costly and has potential rebound thrombophilia with clotting

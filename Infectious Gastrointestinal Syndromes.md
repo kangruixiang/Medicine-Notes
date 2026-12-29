@@ -63,19 +63,13 @@ In all infected patients, the antibiotic agent associated with the infection sho
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220518095411.png)
 
-<!-- fulminant C Diff treatment b:292748905685-->
-
 ==Fulminant disease== is defined as severe _C. difficile_ infection with associated shock, ileus, toxic megacolon, ICU admission, elevated serum lactate level, hypotension, altered mental status, or organ failure. ==Higher-dose oral or nasogastric vancomycin==, ==intravenous metronidazole==, and (possibly) ==vancomycin enema== (when ileus is present) are recommended. Patients with fulminant disease warrant surgical evaluation.
-
-<!-- recurrent C. Diff treatment b:834268602791-->
 
 Recurrent infection is reported in as many as 25% of patients, and treatment recommendations are found in **[Table 51](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t51)**. Studies have shown that fecal microbiota transplantation is effective in the management of patients with multiple recurrences. Retesting stool for _C. difficile_ after treatment for evidence of cure in patients who have no symptoms is not recommended.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220513215301.png)
 
 ## Viral Gastroenteritis
-
-<!-- ignore -->
 
 Viruses are responsible for acute gastroenteritis in most patients. Rotavirus infects young children, and noroviruses, which are estimated to cause more than 50% of foodborne gastroenteritis in the United States, affect all ages. Norovirus outbreaks on cruise ships and in schools and other institutionalized settings are well documented. Transmission from person to person is primarily fecal-oral. Highly contagious infection can develop after ingestion of fewer than 100 viral particles. The incubation period is typically less than 2 days, and infected patients typically have watery diarrhea, nausea, vomiting, and fever at presentation. Infection is usually self-limited and requires supportive care because of the lack of effective antiviral agents. Diagnostic molecular testing is available. Viral shedding persists for as long as 2 weeks after symptom resolution, which contributes to its high infectivity.
 

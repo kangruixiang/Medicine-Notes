@@ -8,8 +8,6 @@ date: 2020-09-07
 - tags: #literature
 ---
 
-<!-- tpa contraindications b:1454532807751-->
-
 Contraindications to fibrinolysis with tPA for stroke include:
 
 - Presence of active internal bleeding

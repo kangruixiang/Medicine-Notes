@@ -8,8 +8,6 @@ date: 2025-09-23
 - tags: #literature #id
 ---
 
-<!-- what is hypervirulent klebsiella pneumoniae? Symptoms? b:1533391666950-->
-
 ==Hypervirulent== (hypermucoviscous) ==_Klebsiella pneumoniae_== (hvKp) was discovered in the 1980s but has been increasing in reports over the past 30 years. It most commonly occurs in Asia and the Pacific Islands but can be seen anywhere. Hypermucoviscous hvKp differs from the more common phenotype, classical _K pneumoniae_, in that it is ==more virulent== and ==often metastasizes to other organs== (including eyes, brain, spleen, lungs, and skin), and it can be difficult to achieve source control. hvKp can be challenging to diagnose but has one distinguishing feature; when grown on an agar plate, the ==colonies appear hypermucoviscous==, and on a string test the inoculation loop or needle can generate a viscous string >5 mm in length (Figure 2). Treatment requires adequate source control, which rarely can be managed with large-bore drains alone and ==usually requires surgery== owing to the viscous and metastatic nature of the organism. As with this case, despite multiple drains, the liver abscess returned and continued to grow, taking up the entire right upper pole of the liver. In addition, this patient developed evidence of ==metastatic infection in the lungs==, with a pattern of a ==hematogenous spread== of the infection in the lower lobes. This patient required a right upper pole partial hepatectomy and 6 weeks of IV antibiotics to obtain source control.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250923210919.png)

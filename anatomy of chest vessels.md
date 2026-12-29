@@ -19,8 +19,6 @@ Branches of aorta, ABC’S:
 
 ## Brachiocephalic Artery
 
-<!-- Brachiocephalic artery is, branches, supplies b:1218417822043-->
-
 The first branch of the **aortic arch**, which immediately branches into the **right common carotid** and **right subclavian arteries** to supply the right arm, neck and head.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/miVkJso.jpg)

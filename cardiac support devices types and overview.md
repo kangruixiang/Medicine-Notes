@@ -8,8 +8,6 @@ date: 2025-08-07
 - tags: #literature #icu #cardiology
 ---
 
-<!-- what are the overall different types of cardiac support devices? b:1422896071777-->
-
 In general, cardiac support devices are categorized into short term vs long term, left vs right heart, with or without oxygenation support, and ECMO.
 
 - short term LV devices, AKA percutaneous LV assist device

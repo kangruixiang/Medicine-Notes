@@ -8,8 +8,6 @@ date: 2024-10-03
 - tags: #literature #cardiology #pulmonology
 ---
 
-<!-- LVOT VTI calculate SV b:1256167071781-->
-
 - Cardiac output = SV x HR
 - SV = CSA (cross sectional area) of LVOT x LVOT VTI
 - CSA of LVOT = πr2 = π(d/2)2

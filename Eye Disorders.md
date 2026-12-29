@@ -18,8 +18,6 @@ Eye disorders
 
 ## Hordeolum
 
-<!-- hordeolum is b:1519324461738-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200208092024378.png)
 
 Hordeolum (stye) is a bacterial infection of the sebaceous glands in the eyelid. Patients have tenderness, redness, and swelling at the eyelid margins. Hordeolum is not a complication of bacterial conjunctivitis.
@@ -99,8 +97,6 @@ MLF (medial longitudinal fasciculus) syndrome is a **condition affecting lateral
 The cause of MLF syndrome is **damage to the medial longitudinal fasciculus**, which is commonly seen in MS and intracranial lesions.
 
 ## Renal artery
-
-<!-- central retinal artery occlusion cause, sx, rx, vs vein b:863004473359-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200303155944592.png)
 

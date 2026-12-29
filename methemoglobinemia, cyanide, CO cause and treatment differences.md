@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #permanent #icu
 ---
 
-<!-- cloze -->
-
 Cause
 
 - ==1.methemoglobinemia:== ==2.oxidizing agents (antibiotics, nitrates, anesthetics)==

@@ -8,8 +8,6 @@ date: 2025-07-19
 - tags: #literature #cardiology
 ---
 
-<!-- how to distinguish between atrial tachycardia and AV block b:1345072973971-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719075008.png)
 
 - normal AV node

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Sexual Disorders
 
-<!-- gender dysphoria is, aka, vs transvestism.. b:1226126116769-->
-
 **Gender dysphoria** (transsexuality) is characterized by **subjective feelings of gender discomfort**, in which patients feel that they were born the wrong sex. Distinguish it from transvestism, which is a paraphilia of dressing up as the other gender for sexual gratification.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30074.png)
@@ -16,31 +14,21 @@ Hormone-suppression therapy can be offered **by Tanner stage 2 of development** 
 
 The most appropriate response is to provide nonjudgmental support, offer education about his options going forward (such as hormonal therapy), and encourage him to develop potentially supportive relationships (eg, parents, friends, mentors).
 
-<!-- gender dysphoria vs exploring sexuality in adolescent.. b:1014610515201-->
-
 Exploring sexuality in adolescence is developmentally appropriate. However, **gender dysphoria** is diagnosed when there is an **intense and persistent desire** to be **another gender**, which causes significant **distress**. Gender dysphoria in early childhood does not always persist; **when experienced through adolescence and especially into puberty, gender dysphoria is more likely to be enduring and should be addressed**; discussions should not be delayed.
 
 # Paraphilia
-
-<!-- paraphilia is b:736334477377-->
 
 Are characterized by preoccupation with unusual sexual urges and activities., Except when illegal, they are assumed **not to be pathological.** Paraphilias are pathological if they are severe enough to interfere with social or occupational functioning.
 
 ## Pedophilia
 
-<!-- ignore.. b:590495691931-->
-
 Pedophilia is sexual gratification from fantasies/acts with children age 13 or younger.
 
 ## Frotteurism
 
-<!-- frotteurism is b:1614831756853-->
-
 Sexual gratification from rubbing against non-consenting people.,
 
 ## Voyeurism
-
-<!-- ignore.. b:1439877525930-->
 
 Voyeurism is sexual gratification from watching unsuspecting people nude (e.g. in shower).
 
@@ -54,13 +42,9 @@ Exhibitionism is sexual gratification from exposing oneself in public.
 
 ## Masochism
 
-<!-- masochism is b:675956693286-->
-
 Sexual excitement derived from being humiliated or hurt.,
 
 ## Fetishism
-
-<!-- ignore.. b:310086407830-->
 
 Fetishism is sexual excitement elicited from an inanimate object (e.g. shoes).
 
@@ -86,8 +70,6 @@ Women experience **vaginal dryness** and thinning after menopause. Changes in th
 
 # Sexual Disorders
 
-<!-- stages of sex. Disorders of each. Timing required for diagnosis.. b:782955827541-->
-
 Sexual disorders include disorders of **desire, arousal, orgasm, and pain**. As of DSM-5, sexual disorders are male and female-specific.
 
 - Disorders of desire: Hypoactive sexual desire disorder and female sexual interest/arousal disorder
@@ -99,13 +81,9 @@ As of DSM-5, all sexual disorders except those caused by medication or substance
 
 ## Genitopelvic pain
 
-<!-- Genito-pelvic pain/penetration disorder is.. b:1670654244102-->
-
 **Genito-pelvic pain/penetration disorder** is a new diagnosis in DSM-5, and is a combination of dyspareunia (painful intercourse) and vaginismus (involuntary muscle contraction of vagina during penetration).
 
 ## Impotence
-
-<!-- impotence types of causes and examples.. b:1108777894100-->
 
 Impotence (erectile dysfunction) is the inability to attain an erection. When considering an etiology of impotence, one should consider:
 
@@ -133,14 +111,8 @@ _Step 2 questions on erectile dysfunction often contain multiple risk factors (e
 - SSRIs
 - Antipsychotics
 
-<!-- ignore.. b:1209209339262-->
-
 Phosphodiesterase-5 inhibitors are commonly used for **erectile dysfunction.**
 
-<!-- premature ejaculation treatment.. b:39736471822-->
-
 **SSRIs** are a classically tested treatment for premature ejaculation. SNRIs may be used as well.
-
-<!-- ignore.. b:1607160168886-->
 
 Other sexual disorders can be treated with psychotherapy, pharmacotherapy, and/or mechanical devices.

@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #icu
 ---
 
-<!-- how to calculate pulmonary vascular resistance? -->
-
 The pulmonary vascular bed is normally a low-resistance, high-capacitance circuit. Elevations in pulmonary vascular resistance (PVR) are characteristic of many vascular diseases, such as pulmonary arterial hypertension, hypoxic pulmonary vasoconstriction, and venous thromboembolism. The learner is asked to calculate the PVR by using the provided hemodynamic data and a pulmonary artery occlusion waveform.
 
 PVR is a calculated parameter derived from modification of Ohm's law: PVR = ==(mPAP - PAWP) / CO==, where mPAP is the mean pulmonary artery pressure; PAWP is the pulmonary artery wedge pressure; and CO is the cardiac output.

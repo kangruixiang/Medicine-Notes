@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Psychotic Disorders
 
-<!-- postpartum blues, depression, psychosis onset, symptoms, management.. b:489614114439-->
-
 ![](https://i.imgur.com/fTP5MeZ.png)
 
 # Schizophrenia
-
-<!-- ignore.. b:474861836433-->
 
 ## Overview
 
@@ -20,8 +16,6 @@ Schizophrenia is a disorder of thought process, characterized by both "positive"
 - Negative symptoms include social withdrawal, blunted affect, anhedonia, apathy, and alogia
 
 ## Diagnosis
-
-<!-- schizophrenia diagnosis requirements.. b:916047568059-->
 
 Diagnosis of schizophrenia requires **at least 2** of the following, which must be present for most of a 1-month "active" period within the diagnostic 6 month timeframe. At least one of these must be 1-3:
 
@@ -37,19 +31,13 @@ Note: Schizophrenia subtypes have been removed from the DSM-5.
 
 ## Imaging
 
-<!-- schizophrenia imaging shows b:1663422383093-->
-
 Neuroimaging classically reveals **enlarged cerebral ventricles** secondary to **decreased hippocampus (decreased GABA), amygdala** volume.,
 
 ## Demographics
 
-<!-- schizophrenia demographics b:826201178653-->
-
 **More common in people born during months of cold weather** (Northern hemisphere: January-April; Southern hemisphere: July-September).,
 
 ## Treatment
-
-<!-- ignore.. b:678051963963-->
 
 In addition to treatment with an antipsychotic agent, **family psychoeducational intervention** is recommended for patients and family members following an acute psychotic episode.
 
@@ -57,13 +45,9 @@ _Family psychoeducational intervention reduces the level of stress between the p
 
 ## vs bipolar
 
-<!-- schizophrenia vs bipolar.. b:911980663955-->
-
 The manic phase of bipolar disorder may resemble schizophrenia. It is characterized by an elated mood, rapid onset, hyperactivity, rapid speech. It can sometimes include psychotic symptoms, but usually there is **little or no social or occupational impairment between episodes** and possible **psychotic symptoms are not bizarre** (i.e. “I’m friends with the president” instead of “I’m the leader of the dolphins”).
 
 ## Schizoid
-
-<!-- ignore.. b:863588133697-->
 
 **Schizoid** personality disorder is characterized by social withdrawal **without psychosis**. These people often have very few friends and they are content with this.
 
@@ -73,15 +57,11 @@ The manic phase of bipolar disorder may resemble schizophrenia. It is characteri
 
 ## Delirium
 
-<!-- delirium vs psychosis.. b:702376859341-->
-
 **Delirium** may resemble schizophrenia. Patients exhibit clouding of consciousness, visual hallucinations, and illusions. This state is secondary to an organic medical cause (e.g. sepsis, CNS injury, thyrotoxicosis), which must be searched for and treated.
 
 An EEG can be of use in differentiating between psychosis and delirium. The EEG is **normal in psychosis**, but abnormal in delirium.
 
 ## Brief psychotic disorder and schizophreniform
-
-<!-- brief psychotic disorder vs schizhophreniform.. b:167315554547-->
 
 **Brief psychotic disorder** is characterized by the sudden onset of psychotic symptoms lasting ≥1 day and ≤1 month. It is a rare disorder that requires ruling out psychotic disorders as a result of substance use or medical conditions. **_No negative symptoms._**
 
@@ -93,15 +73,11 @@ An EEG can be of use in differentiating between psychosis and delirium. The EEG 
 
 ## Acute Psychosis
 
-<!-- acute psychosis management.. b:1248418235384-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15794.jpg)
 
 **Initial treatment** with an **oral antipsychotic medication** is appropriate. Second-generation antipsychotics, such as quetiapine, are often chosen due to their lower risk of extrapyramidal side effects and tardive dyskinesia compared with first-generation antipsychotics. With the exception of clozapine, there is no evidence that one antipsychotic is more effective than another.
 
 ## Schizoaffective
-
-<!-- schizoaffective diagnosis criteria.. b:164975603493-->
 
 **Schizoaffective disorder** is a disorder characterized by psychosis associated with a **mood disorder**, such as mania or depression.
 
@@ -109,15 +85,11 @@ An EEG can be of use in differentiating between psychosis and delirium. The EEG 
 
 # Delusional
 
-<!-- delusional disorder vs schizophrenic delusions.. b:1005787457118-->
-
 **Delusional disorder** can appear similar to schizophrenic delusions. It is characterized by a fixed, non-bizarre delusional system and few if any other thought disorders. An important difference for diagnosis is that individuals with delusional disorder have relatively **normal social and occupational functioning**.
 
 Key in distinguishing it from schizophrenia, delusions in delusional disorder are **classically not bizarre** (i.e. not on the USMLE). Non-bizarre delusions involve beliefs that are within the realm of reality; they could actually occur in a person's life. Patients with delusional disorder may persistently believe that someone is in love with them, or that someone is conspiring against them.
 
 Additionally, delusional disorder often presents later in adulthood (some sources report a mean age of 40 years), as opposed to the late adolescent presentation of schizophrenia.
-
-<!-- delusional disorder time, types.. b:794219284782-->
 
 Delusional disorder occurs when a patient experiences non-bizarre, fixed delusions that continue for **>1 month**. Descriptions of selected types of delusions are given below:
 
@@ -126,8 +98,6 @@ Delusional disorder occurs when a patient experiences non-bizarre, fixed delusio
 - _Jealous type:_ The central theme is that the patient's love interest is unfaithful.
 - _Persecutory type:_ The central theme is that the patient is being conspired against, cheated, spied on, etc.
 - _Somatic type:_ The central theme involves bodily feelings or functions.
-
-<!-- delusional disorder ddx, rule outs.. b:737483094002-->
 
 In order to diagnose delusional disorder, the following pathologies must be ruled out:
 
@@ -139,8 +109,6 @@ In order to diagnose delusional disorder, the following pathologies must be rule
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16349.png)
 
 ## Treatment
-
-<!-- delusional disorder treatment.. b:651021292571-->
 
 The first-line treatment of delusional disorder is with **antipsychotic agents** (e.g. aripiprazole or ziprasidone).
 

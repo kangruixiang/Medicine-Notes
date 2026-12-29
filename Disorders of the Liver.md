@@ -45,13 +45,9 @@ Hepatitis B virus (HBV) is a DNA virus affecting 240 million persons worldwide a
 
 HBV infection presents as ==acute hepatitis== in a minority of patients. Approximately 30% of adults may develop ==jaundice== as a result of acute infection with aminotransferase levels as high as 3000 U/L and nonspecific symptoms including malaise, nausea, and right-upper-quadrant pain. ==Acute liver failure== (ALF) develops in approximately 0.5% of patients. Typically, adult patients recover within 1 to 4 months. Chronic HBV infection is diagnosed after 6 months in patients with ==persistent hepatitis B surface antigen== (HBsAg) detected in serum.
 
-<!-- HBV serology interpretation b:891230423433-->
-
 Interpretation of HBV screening serologies is shown in **[Table 28](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t28)**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220501100043.png)
-
-<!-- HBV 4 phases b:1010299599319-->
 
 There are four phases of chronic HBV infection: ==immune tolerant==, ==immune active==, ==immune control== (inactive chronic HBV infection), and ==reactivation== (**[Figure 30](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f30)**).
 
@@ -66,8 +62,6 @@ Patients transition to ==immune-active hepatitis== later in life. Hallmarks of t
 Spontaneous seroconversion to the ==immune-control (inactive) phase== with a ==loss of HBeAg== and development of ==antibody to hepatitis B e antigen (anti-HBe==) occurs at a rate of 10% per year. To be considered inactive, the ==ALT level must be normal== and the ==HBV DNA level must be 2000 IU/mL or lower== when measured every 3 to 4 months for 1 year.
 
 ==Reactivation== of chronic HBV infection results from ==loss of immune control== in patients with hepatitis B surface antigen (HBsAg)-positive and antibody to hepatitis B core antigen (anti-HBc)-positive disease or in those with HBsAg-negative, anti-HBc–positive disease. This occurs in patients receiving ==immunosuppressive therapy== for another medical condition. Reactivation is characterized by a rise in HBV DNA compared to baseline and seroconversion from HBsAg-negative to HBsAg-positive in HBsAg-negative and anti-HBc–positive patients. Reactivation predisposes to a hepatitis flare evidenced by a rise in the ALT more than 3-fold over baseline level and greater than 100 U/L.
-
-<!-- ignore -->
 
 HBsAg-positive patients are at high risk for HBV reactivation, and anti-HBV prophylaxis is recommended before the initiation of immunosuppressive or cytotoxic therapy. HBsAg-negative, anti-HBc–positive patients are at lower risk for reactivation and can be managed with either anti-HBV prophylaxis before initiation of immunosuppressive or cytotoxic therapy or monitoring and treatment with anti-HBV therapy at the time of reactivation. Prophylactic oral antiviral therapy should be given to patients who are HBsAg-positive or isolated core antibody–positive and receiving B-cell depleting therapy (for example, rituximab, or ofatumumab), prednisone (≥10 mg/d for at least 4 weeks), or anthracycline derivatives. Patients undergoing therapy with tumor necrosis factor-α or tyrosine kinase inhibitors should be considered for prophylaxis.
 
@@ -99,8 +93,6 @@ All patients infected with HCV should be tested for HBV and HIV because of the p
 
 Patients with chronic HCV infection require a fibrosis assessment with a transient or MRI elastography or liver biopsy, unless they have a documented short duration of disease, decompensated cirrhosis, or a radiologic diagnosis of cirrhosis.
 
-<!-- hepatitis C treatment b:846701250972-->
-
 All patients infected with HCV should be considered for treatment unless there are significant life-limiting comorbidities or major barriers to adherence to treatment.
 
 Treatment regimens include a combination of direct-acting antivirals, using different mechanisms to prevent viral reproduction (**[Table 31](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t31)**). Regimens are chosen based on genotype, previous treatment experience and response, and fibrosis status. Patients whose infection does not respond to newer regimens are generally managed by a hepatologist or infectious disease specialist because resistance-associated substitution–guided retreatment may be necessary. Patients with decompensated cirrhosis should see a hepatologist before treatment and be considered for liver transplantation. Post–liver transplantation recurrence of HCV infection is universal in treatment-naïve patients. Success rates of HCV treatment after liver transplantation are excellent.
@@ -114,8 +106,6 @@ Cure is defined by the absence of HCV RNA in blood 12 weeks after completion of 
 Most of the data pertaining to the treatment of HCV infection in patients with mixed cryoglobulinemia involve treatment with pegylated interferon and ribavirin. However, pegylated interferon and ribavirin are no longer recommended for treatment of HCV infection due to adverse effects and lower efficacy compared to interferon-free, direct-acting antiviral therapy."
 
 ### Hepatitis D
-
-<!-- ignore -->
 
 Hepatitis D virus (HDV) is a defective RNA virus that requires HBV for human infection. HDV is endemic in the Mediterranean basin and Pacific islands and uncommon in Western countries. The diagnosis of HDV infection is made through detection of HDV IgG. The clinical course can range from inactive disease to progressive liver disease (in the case of simultaneous HBV-HDV coinfection) to fulminant hepatitis in HDV superinfection. Patients infected with HDV with evidence of progressive liver disease should receive treatment with pegylated interferon for 12 months; cure rates are 25% to 45%.
 
@@ -139,15 +129,11 @@ Other viruses associated with elevated liver chemistries include human herpes vi
 
 ## Autoimmune Hepatitis
 
-<!-- autoimmune hepatitis is, sx, dx, rx b:154450796719-->
-
 Autoimmune hepatitis is a ==chronic inflammatory hepatitis== that is four times more common in ==women== than in men and can be associated with other autoimmune diseases (most commonly autoimmune thyroiditis, synovitis, or ulcerative colitis). It can affect individuals at any age but most commonly occurs in ==middle-aged adults==. The presentation of autoimmune hepatitis can vary from ==asymptomatic elevation of transaminase levels== to extrahepatic symptoms such as ==myalgia and malaise to acute liver failure==. Diagnosis is made based on laboratory results (including ==positive antinuclear and smooth-muscle antibodies and elevated IgG levels==), exclusion of other diagnoses (such as Wilson disease, viral hepatitis, and drug-induced liver injury), and histologic findings on liver biopsy.
 
 Treatment includes ==prednisone and azathioprine== for most patients. For uncomplicated autoimmune hepatitis without cirrhosis, ==budesonide== can be considered in place of prednisone, but its role is not established. ==Prednisone monotherapy is less preferable== due to adverse effects. ==Azathioprine requires monitoring for cytopenia==. Typically, biochemical response occurs within 3 to 8 months for the 85% of patients whose disease responds to standard treatment. Histologic response can lag by many months. Duration of treatment should be 2 to 3 years before consideration of withdrawal. A liver biopsy is recommended to determine histologic response before consideration of drug withdrawal. High rates of relapse after discontinuation of treatment underscore the need for serial monitoring of liver tests. Patients with a severe acute form of autoimmune hepatitis presenting with jaundice should be managed by a hepatologist, and patients with features of acute liver failure require urgent transfer to a transplant center.
 
 ## Alcohol-Induced Liver Disease
-
-<!-- ignore -->
 
 Alcohol-induced liver disease is the second most common reason for liver transplantation in the United States. Alcohol injury to the liver may take the form of steatosis, steatohepatitis, or severe steatohepatitis, also known as alcoholic hepatitis. Approximately 25% of heavy drinkers develop cirrhosis. History of alcohol use is the most important component in making the diagnosis, although not all patients are forthcoming about alcohol use. See [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s3/mk18_b_gm_s3_2_3_3) for more information about screening for alcohol abuse. Most patients with alcoholic liver disease have consumed more than 100 g of alcohol daily for 20 years. The Alcoholic Liver Disease/Nonalcoholic Fatty Liver Disease Index score ([www.mayoclinic.org/medical-professionals/model-end-stage-liver-disease/alcoholic-liver-disease-nonalcoholic-fatty-liver-disease-index](http://www.mayoclinic.org/medical-professionals/model-end-stage-liver-disease/alcoholic-liver-disease-nonalcoholic-fatty-liver-disease-index)) can be helpful in distinguishing alcoholic liver disease from nonalcoholic fatty liver disease. It includes the following variables: AST, ALT, mean corpuscular volume, age, height, weight, and sex. Physical examination may show evidence of hepatomegaly in patients with steatosis or steatohepatitis. In patients with alcoholic hepatitis or cirrhosis, findings of advanced liver disease may be present, including muscle wasting, scleral icterus, jaundice, spider angiomata, gynecomastia, left hepatic lobe hypertrophy, testicular atrophy, or palmar erythema. Laboratory evaluation of alcohol-related liver disease may show an elevated mean corpuscular volume, AST:ALT ratio greater than 2, elevated γ-glutamyl transferase level, and in advanced cases, elevated INR and thrombocytopenia.
 
@@ -165,8 +151,6 @@ Alcoholic cirrhosis can be diagnosed on clinical and radiologic grounds in patie
 
 ## Drug-Induced Liver Injury
 
-<!-- drug induced liver injury causes, sx, labs, dx b:1038809852803-->
-
 ==Drug-induced liver injury== encompasses a spectrum of liver injury and can be induced by many medications. Prescription, over-the-counter, and herbal medications have been implicated. Acetaminophen is the most recognized medication to have intrinsic hepatotoxicity, and its pattern of liver injury is easily recognizable. People who chronically drink alcohol can develop acetaminophen hepatotoxicity even when taking therapeutic doses of acetaminophen. The early recognition of ==acetaminophen-induced liver injury== is critical so that _N_-acetylcysteine can be administered promptly to prevent liver failure.
 
 ==Antibiotic== (particularly ==amoxicillin-clavulanate==) and antiepileptic medications ==(phenytoin and valproate)== are among the most common medications associated with drug-induced liver injury, representing 60% of cases. The most common antimicrobials that cause acute liver failure in the United States are ==antituberculosis== drugs, sulfa-containing antimicrobial agents, and ==antifungal agents==. The pattern of liver test abnormalities and histological injury can be unpredictable. Some medications, such as amoxicillin-clavulanate, can cause a ==cholestatic hepatitis==, whereas others, such as erythromycin, can cause ==differing patterns of liver pathology==. Patients should be asked about exposure within the past 6 months to medications, both prescription and nonprescription as well as herbal and dietary supplements. Withdrawal of the potentially offending drug with resolution of liver injury supports the diagnosis. Re-exposure to the drug to demonstrate recurrence is not advisable, due to the risk of severe hepatitis upon rechallenge.
@@ -175,13 +159,9 @@ Alcoholic cirrhosis can be diagnosed on clinical and radiologic grounds in patie
 
 ## Acute Liver Failure
 
-<!-- acute liver failure definition, causes b:179741185185-->
-
 Acute liver failure is defined as the onset of ==hepatic encephalopathy== and a ==prolonged prothrombin time within 26 weeks== of occurrence of ==jaundice== or other symptoms of liver inflammation in the absence of chronic liver disease. The most common cause of acute liver failure in the United States is ==acetaminophen overdose==. Other widely recognized causes are presented in **[Table 32](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t32)**. The diagnosis requires immediate referral to a liver transplant center.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220508150729.png)
-
-<!-- acute liver failure management b:516051220528-->
 
 Patients with acute liver failure require careful monitoring of mental status because progressive hepatic encephalopathy can result in ==cerebral edema== (see [Hepatic Encephalopathy](https://mksap18.acponline.org/app/topics/gi/mk18_a_gi_s6/mk18_a_gi_s6_10_4)). ==Kidney injury is common==, and ==continuous renal replacement therapy== is better tolerated than intermittent hemodialysis. Patients with acute liver failure are at risk for ==hypoglycemia and infection==.
 
@@ -190,8 +170,6 @@ Patients with acute liver failure require careful monitoring of mental status be
 ## Metabolic Liver Diseases
 
 ### Nonalcoholic Fatty Liver Disease
-
-<!-- ignore -->
 
 Nonalcoholic fatty liver disease (NAFLD) is the most common cause of liver disease in the world. Some 30% of the U.S. population may be affected by this condition. Most patients with NAFLD do not have liver inflammation. In these patients, the presence of fat in the liver without inflammation or fibrosis is considered a benign condition. Patients who have fatty liver with inflammation (nonalcoholic steatohepatitis [NASH]) have progressive disease that can lead to fibrosis and cirrhosis. NAFLD usually develops due to the metabolic syndrome, leading to triglyceride accumulation within the liver. Consequently, the American Diabetes Association recommends that patients with type 2 diabetes or prediabetes and elevated ALT or fatty liver on ultrasound should be evaluated for NASH and liver fibrosis. The mechanisms by which patients with NAFLD develop NASH are not fully understood. Metabolic, genetic, and environmental factors likely play a role. Patients with NAFLD are often diagnosed by abdominal imaging. Ultrasound, CT, and MRI can detect the presence of hepatic fat. Symptoms of NAFLD are nonspecific and include fatigue and vague right-upper-quadrant abdominal pain. NASH is characterized by inflammation, risk for progressive fibrosis, and development of cirrhosis. NASH may affect 5% of the U.S. population. Mildly elevated hepatic transaminases are common in NASH. Unrecognized NASH is likely a major cause of cryptogenic cirrhosis.
 
@@ -217,8 +195,6 @@ Hemochromatosis is discussed further in [MKSAP 18 Hematology and Oncology](http
 
 ### Wilson Disease
 
-<!-- Wilson demographics, sx, dx, rx b:99648421171-->
-
 Wilson disease is a rare autosomal recessive disorder that causes ==accumulation of copper== in the liver. The accumulation of copper can result in ==sudden liver failure== and the need for emergent liver transplantation, especially in ==younger patients==. Unexplained liver disease or liver failure in any patient younger than age 40 years should prompt an investigation for Wilson disease, although older patients with Wilson disease have also been described.
 
 Decompensated Wilson disease presents with ==Coombs-negative hemolytic anemia== due to the sudden ==release of copper== from hepatocytes. Laboratory findings include ==high levels of urinary copper and low levels of ceruloplasmin== and ==ALP==. ==Neurological changes== can be seen in patients with Wilson disease (==tremor==, early-onset Parkinson disease, dystonia). ==Kayser-Fleischer rings== can be seen on slit-lamp examination of patients with Wilson disease and neurologic findings. Histological changes on liver biopsy can be nonspecific, although levels of hepatic copper are typically high. Genetic testing for mutations in the _ATP7B_ gene confirms Wilson disease.
@@ -235,8 +211,6 @@ Treatment is lifelong and involves administration of copper chelators. Trientine
 
 ## Determining Prognosis
 
-<!-- ignore -->
-
 The Child-Turcotte-Pugh (CTP) score (**[Table 33](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t33)**) and Model for End-Stage Liver Disease (MELD) score are prognostic in patients with cirrhosis. The 1-year survival rates for patients with CTP class A, B, and C cirrhosis are 100%, 80%, and 45%, respectively.
 
 The MELD formula includes bilirubin level, INR, and creatinine level, and is accurate in predicting 3-month mortality. Another version of the MELD score, the MELD-Na (<https://optn.transplant.hrsa.gov/resources/allocation-calculators/meld-calculator/>), adds sodium to the formula. The MELD score has been the basis for liver transplant allocation since 2002. In 2016, the allocation system was changed to include the MELD-Na score, which was found to be a better predictive model for 3-month mortality.
@@ -247,19 +221,13 @@ The MELD score can estimate postoperative mortality in patients with cirrhosis (
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220808201753.png)
 
-<!-- uncomplicated vs complicated cirrhosis b:651873727420-->
-
 Patients with chronic liver disease from any cause are at risk for the development of cirrhosis. ==Uncomplicated cirrhosis== is referred to as “==compensated cirrhosis==” and may be asymptomatic or associated with nonspecific symptoms. ==Decompensated cirrhosis== includes patients with complications such as ==ascites, jaundice, hepatocellular carcinoma, hepatorenal syndrome, variceal hemorrhage, spontaneous bacterial peritonitis, and hepatic encephalopathy==.
 
 ### Portal Hypertension
 
-<!-- portal HTN cause and result b:1585561866506-->
-
 Portal venous hypertension develops in the setting of advanced cirrhosis due to ==obstruction of blood flow== caused by ==intrahepatic fibrosis==, the development of regenerating ==liver nodules==, and ==increased== intrahepatic vascular ==resistance==. Prehepatic causes, including portal vein thrombosis, and posthepatic causes, such as Budd-Chiari syndrome, can also result in portal hypertension in the absence of cirrhosis. ==Hypersplenism==, often also associated with thrombocytopenia, further increases flow within the portal vein, exacerbating portal hypertension. Complications of portal hypertension include ==gastroesophageal varices==, ==ascites==, and ==hepatic encephalopathy== due to poor hepatic clearance of absorbed nitrogenous compounds from the intestines. These complications of portal hypertension herald a high rate of further complications and mortality, leading to consideration for liver transplantation.
 
 ### Esophageal Varices
-
-<!-- ignore -->
 
 Esophageal varices are enlarged vessels within the lumen of the lower esophagus that provide extrahepatic pathways of blood flow from the portal circulation to the systemic circulation. Over time, esophageal varices enlarge and may spontaneously rupture, leading to bleeding and possible death. The mortality rate for acute variceal hemorrhage has been significantly reduced with treatment. Upper endoscopy should be performed on all patients with cirrhosis to assess for the presence of varices. Management of varices in patients with cirrhosis depends on size of the varix and whether the cirrhosis is compensated (**[Table 34](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t34)**).
 
@@ -271,21 +239,15 @@ Gastric varices are seen in as many as 20% of patients with cirrhosis and are re
 
 ### Hepatic Encephalopathy
 
-<!-- hepatic encephalopathy pathogenesis, sx b:541574945940-->
-
 Hepatic encephalopathy is characterized by ==brain dysfunction== ranging from minimal abnormalities to frank coma. It occurs due to ==insufficient hepatic function== and porto-systemic ==shunting of blood== caused by ==portal hypertension or vascular shunting==. The development of hepatic encephalopathy can be spontaneous or precipitated by other conditions such as infection, sedating medications, volume depletion, or gastrointestinal bleeding, and heralds worsening of liver function.
 
 Minimal manifestations of hepatic encephalopathy can be detected on neuropsychiatric testing, although overt changes of hepatic encephalopathy, ranging from ==personality changes to frank coma==, are common in the setting of advanced cirrhosis (**[Table 35](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t35)**). ==Asterixis==, a flapping hand tremor, is typically present in middle stages of hepatic encephalopathy. Asterixis is typically ==absent in subclinical stages== of hepatic encephalopathy and is lost as patients progress to later stages of hepatic encephalopathy, including coma.
-
-<!-- hepatic encephalopathy treatment b:474230563777-->
 
 Patients with hepatic encephalopathy should be ==monitored in an ICU==. Diminishing consciousness should prompt consideration of ==intubation== because airway-protective reflexes can be lost in the advanced stage of hepatic encephalopathy. Measures to ==reduce intracranial hypertension== include ==elevation of the head of the bed== and ==increasing serum osmolality with mannitol== infusions.
 
 The treatment of hepatic encephalopathy is multifaceted. Precipitating causes, such as ==infection== or ==gastrointestinal bleeding==, should be promptly treated. The nonabsorbed disaccharide ==lactulose== is typically administered to decrease absorption of nitrogenous substances. If a suboptimal response is seen with lactulose therapy, ==rifaximin== can be administered to alter bacterial flora in the intestinal lumen. While rifaximin is better tolerated than lactulose, it is more expensive. Initial treatment with lactulose is preferred.
 
 ### Ascites
-
-<!-- ascites ddx b:187889156902-->
 
 Ascites occurs in 50% of patients within 10 years of diagnosis of cirrhosis and is the most common complication of cirrhosis. The finding of a fluid wave on physical examination can detect ascites; other findings are less reliable. Ultrasound is useful for identifying the presence of ascites. When ascites is first detected, ==diagnostic paracentesis should be performed==. The serum-ascites albumin gradient is measured by subtracting the level of albumin in the ascitic fluid from a concurrent serum albumin measurement:
 
@@ -305,8 +267,6 @@ Blood pressure falls with worsening cirrhosis, resulting in reduced renal blood 
 
 ### Hepatorenal Syndrome
 
-<!-- ignore -->
-
 Hepatorenal syndrome (HRS) occurs in the setting of portal hypertension and results from a reduction in renal blood flow during simultaneous dilatation of the splanchnic vasculature. Most patients who develop HRS have cirrhosis, although alcoholic hepatitis and acute liver failure are also associated with this syndrome. Type 1 HRS is characterized by a rise in serum creatinine of at least 0.3 mg/dL (26.5 µmol/L) and/or ≥50% from baseline within 48 hours, bland urinalysis, normal kidney ultrasound, and exclusion of other causes of acute kidney injury. Often patients also have low fractional excretion of sodium and oliguria. Type 2 HRS is characterized by a more gradual decline in kidney function associated with refractory ascites.
 
 Serum creatinine level is one of the most important predictors of death in patients with cirrhosis, and a rapid rise should prompt evaluation for infections and causes of hypovolemia.
@@ -315,19 +275,13 @@ Treatment of HRS involves withdrawal of diuretics, volume expansion, with intrav
 
 ### Hepatopulmonary Syndrome
 
-<!-- hepatopulmonary syndrome pathogenesis, sx, dx, rx b:1068262223211-->
-
 ==Hepatopulmonary syndrome== is characterized by ==dilation of intrapulmonary vessels== in patients with ==portal hypertension==, resulting in ==right-to-left shunting of blood and hypoxemia==. A high alveolar-arterial oxygen gradient results from functional shunting. Dilation of pulmonary vasculature occurs at the base of the lungs, so hypoxemia is most noted when patients are upright or sitting, when shunting is maximal. Features of hepatopulmonary syndrome include ==orthodeoxia== (worsening oxygen saturation while upright) and ==platypnea== (worsening sense of dyspnea when upright). The diagnosis should be suspected in patients with ==portal hypertension== who have symptoms of ==dyspnea and evidence of hypoxia==. ==Pulse oximetry== is often used to screen for changes in the arterial oxygen saturation level with changes of position. The diagnosis is made by demonstrating an ==arterial oxygen tension less than 80 mm Hg== (10.7 kPa) breathing ambient air, or an ==alveolar-arterial gradient of 15 mm Hg (2 kPa) or greater==, along with evidence of intrapulmonary shunting on echocardiography with agitated saline or macroaggregated albumin study. The detection of ==intrapulmonary shunting of blood== is best confirmed by echocardiography with agitated saline (also known as a bubble study), during which ==bubbles are identified in the left side of the heart after 5 beats==, demonstrating that the shunting of blood is not intracardiac. Hepatopulmonary syndrome is initially treated with supplemental oxygen, but it is uniformly fatal without liver transplantation.
 
 ### Portopulmonary Hypertension
 
-<!-- portopulmonary HTN is, sx, dx, rx b:696478673558-->
-
 Patients with ==cirrhosis and portal hypertension== who present with ==dyspnea on exertion== should be suspected of having portopulmonary hypertension. While less common than hepatopulmonary syndrome, portopulmonary hypertension is a complication of advanced cirrhosis with a high mortality rate. ==Echocardiography== demonstrates ==right ventricular systolic pressures greater than 50 mm Hg==, which should prompt ==right-heart catheterization to confirm the diagnosis==. Although portopulmonary hypertension was formerly considered a contraindication to liver transplantation, patients with preserved right ventricular function who can attain a mean pulmonary artery pressure of less than 35 mm Hg with the use of vasodilator therapies ==can benefit from liver transplantation==. ==Prostacyclin analogues, phosphodiesterase inhibitors, and endothelin receptor antagonists== have been used to successfully treat portopulmonary hypertension.
 
 ## Health Care Maintenance in Patients with Chronic Liver Disease
-
-<!-- ignore -->
 
 Patients with chronic liver disease are at risk for severe complications if they develop acute hepatitis and should be vaccinated against HAV and HBV if they are not immune. Nonresponse to vaccinations is more common in patients with cirrhosis, and postvaccination immunity should be assessed. Patients with chronic liver disease should receive annual influenza vaccination and recommended pneumococcal vaccinations. Other vaccinations should be given based on current recommendations (see [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s3/mk18_b_gm_s3_4)).
 
@@ -373,8 +327,6 @@ Amebic abscesses of the liver are found in developing areas of the world or in m
 
 ## Liver Transplantation
 
-<!-- when to refer for liver transplant b:675843112215-->
-
 Referral for liver transplantation is indicated in patients whose ==MELD score is 15 or greater== because liver transplantation provides a survival advantage in these patients. Patients with ==decompensated cirrhosis==, including ascites, esophageal variceal bleeding, hepatic encephalopathy, jaundice, or ==hepatocellular carcinoma==, should also be considered for referral. Patients should generally ==abstain from alcohol== for at least 6 months, although transplant centers may differ in their requirements for sobriety duration and chemical-dependency treatment. Other factors important in candidate selection are adequate social support, adherence to treatment, and absence of significant cardiopulmonary, psychiatric, and active infectious diseases.
 
 Appropriate candidates are placed on the national waiting list, with the highest priority given to patients with acute liver failure and high MELD-Na scores. In some conditions, the most common being ==hepatocellular carcinoma==, exception points are added to the MELD score, resulting in increased scores every 3 months. Other conditions eligible for MELD exception points include portopulmonary hypertension, hepatopulmonary syndrome, familial amyloidotic polyneuropathy, primary hyperoxaluria, cystic fibrosis, and cholangiocarcinoma.
@@ -383,43 +335,27 @@ The average 1and 5-year survival rates after liver transplantation are 92% and 7
 
 ## Pregnancy-Related Liver Diseases
 
-<!-- ignore -->
-
 During pregnancy, physiological changes occur that mimic chronic liver disease. Altered hormonal states and increasing circulatory volume can lead to lower-extremity edema, palmar erythema, and spider angiomata.
-
-<!-- hepatitis and pregnancy, prevention how. Breastfeeding ok? b:1458279186464-->
 
 In pregnant women with preexisting chronic liver disease, ==HBV and HCV can be transmitted== to the newborn. There are no specific steps that can be taken to eliminate the risk for vertical transmission of HCV; however, vertical transmission is relatively rare, with less than 5% of women with HCV viremia transmitting the virus to their children.
 
 ==HBV== carries a higher risk for vertical transmission. Among women with replicating HBV infection, the ==vertical transmission rate can be as high as 90%==. Pregnant women with an HBV ==DNA level greater than 200,000 IU/mL between gestational weeks 24 and 28== should ==start oral antiviral== treatment to prevent vertical transmission. Oral antiviral agents approved in pregnancy include ==lamivudine, telbivudine, and tenofovir==. ==Breastfeeding is not contraindicated== during treatment. ==Passive immunization with HBV immune globulin== and active ==HBV vaccination== should be administered to ==newborns within 12 hours== of delivery. These measures can reduce vertical transmission rates by 95%. Administration of antiviral medications in the third trimester to pregnant women with high HBV viremia can further reduce the risk for vertical transmission.
 
-<!-- autoimmune hepatitis pregnancy management b:66200944728-->
-
 Women with autoimmune hepatitis who become pregnant typically continue the use of prednisone and/or azathioprine, which are generally felt to be safe during pregnancy.
 
-<!-- ignore -->
-
 Several diseases of the liver are unique to pregnancy and can affect the health of both the mother and fetus. During the first trimester, hyperemesis gravidarum occurs when prolonged, intractable vomiting results in fluid and electrolyte abnormalities. Elevated hepatic transaminase levels are seen in up to 50% of cases of hyperemesis gravidarum, but jaundice is rare. Laboratory abnormalities typically resolve when vomiting abates. Pyridoxine and antiemetic medications can resolve symptoms of hyperemesis gravidarum.
-
-<!-- intrahepatic cholestasis is of pregnancy is, rx, prognosis b:1363117242886-->
 
 ==Intrahepatic cholestasis of pregnancy== is presumed to result from cholestatic effects of increased levels of pregnancy-related hormones. Increased risk for this condition can be seen in women of South American descent, twin pregnancies, and in women with a history of liver disease. Intrahepatic cholestasis of pregnancy typically presents in the ==second to third trimesters== of pregnancy. Symptoms include ==pruritus== in most patients and jaundice in 10% to 25% of patients. ==Serum bile acid levels are elevated== and help to establish the diagnosis. ==Fetal complications==, including placental insufficiency, premature labor, and sudden fetal death, are more common in intrahepatic cholestasis of pregnancy. ==Ursodeoxycholic acid== produces relief of pruritus and results in biochemical improvement, but it ==does not improve fetal outcomes==. ==Increased fetal mortality== is noted to occur late in gestation. ==Delivery is typically induced at 36 to 38 weeks== of gestation in women with proven
 
 disease.
 
-<!-- ignore -->
-
 The most serious pregnancy-related liver diseases occur in the third trimester of pregnancy and are associated with high rates of maternal and fetal mortality. In these conditions, the only ==definitive therapy is delivery== of the fetus. ==HELLP (Hemolysis, Elevated Liver enzymes, and Low Platelets==) syndrome is a severe complication of ==preeclampsia==. HELLP typically presents with nonspecific symptoms such as abdominal pain, nausea with vomiting, pruritus, and jaundice. Rates of maternal and fetal morbidity and mortality are high. Patients with HELLP syndrome should, therefore, be managed in high-risk obstetrical units. Blood pressure, fluid and electrolytes, kidney function, and coagulopathy may require careful management in the perinatal state. Although delivery is the definitive therapy for HELLP syndrome, the maternal condition may continue to worsen in the immediate postpartum period. Resolution is typically seen within days after delivery. Rarely, liver transplantation may be required if liver recovery is not seen. HELLP can reoccur in as many as 25% of subsequent pregnancies.
-
-<!-- acute fatty liver of pregnancy is, sx, rx b:653188674744-->
 
 ==Acute fatty liver of pregnancy== is a rare but serious condition that also occurs ==late in pregnancy==. It presents with symptoms similar to those of HELLP syndrome. Women with this condition typically present with a 1to 2-week history of nausea and vomiting, right-upper-quadrant or epigastric pain, headache, jaundice, anorexia, and/or polyuria and polydipsia (due to associated transient diabetes insipidus). Indicators of liver failure, including ==hypoglycemia== and ==coagulopathy==, are often worse in acute fatty liver of pregnancy than in HELLP syndrome; both conditions require close monitoring to prevent adverse maternal and fetal outcomes. Acute fatty liver of pregnancy is a ==potential cause of acute liver failure==. Affected patients may require transfer to a liver transplant center. ==Prompt delivery== of the fetus once the diagnosis is recognized typically ==results in improvement== of the mother's medical condition within 48 to 72 hours. Acute fatty liver of pregnancy can reoccur in subsequent pregnancies. It is also associated with long-chain 3-hydroxyacyl CoA dehydrogenase deficiency, and affected women and their offspring should be screened for this deficiency.
 
 ## Vascular Diseases of the Liver
 
 ### Portal Vein Thrombosis
-
-<!-- ignore -->
 
 Portal vein thrombosis is common in patients with decompensated cirrhosis and is a consequence of poor flow through the portal veins rather than hypercoagulability; it may occasionally occur in patients without cirrhosis. The diagnosis is typically established by abdominal Doppler ultrasonography; contrast-enhanced CT or MRI should be completed to delineate the extent of thrombosis and to assess for tumor thrombosis. Chronic portal vein thrombosis is typically asymptomatic and does not usually require anticoagulation therapy unless thrombophilia, bowel ischemia, or progression of thrombus is present. Patients with acute portal vein thrombosis should receive anticoagulation unless the risk of bleeding is very prohibitive. Non–vitamin K antagonist oral anticoagulants or low-molecular-weight heparin are the anticoagulants of choice. Systemic thrombolytic therapy and catheter-directed thrombolysis are rarely indicated.
 

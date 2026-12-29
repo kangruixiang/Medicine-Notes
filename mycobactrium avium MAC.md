@@ -96,8 +96,6 @@ Bilateral diffuse ground glass opacities with centrilobular nodular appearances
 
 ## Treatment
 
-<!-- MAC infection treatment b:1198729633592-->
-
 - treatment: rifampin, ethambutol, azithromycin.
 - INH is not used
 - Treat for 1 year after sputum cultures are negative[^8]

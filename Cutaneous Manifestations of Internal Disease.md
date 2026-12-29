@@ -13,8 +13,6 @@ date: 2022-04-06
 
 ### Dermatomyositis
 
-<!-- dermatomyositis rash features. What's amyopathic dermatomyositis b:924114578481-->
-
 Dermatomyositis is an autoimmune disease that affects skin and proximal muscles in varying degrees of combination. ==Heliotrope rash== (with ==pink-violet macules to edematous plaques== on the ==eyelids==) and ==Gottron papules== (with ==lichenoid pink-violet papules== on the knuckles, elbows, or knees) are pathognomonic signs of dermatomyositis. Patients commonly exhibit pink scaly plaques or macules on the scalp that extend onto the superior forehead, with varying degrees of nonscarring ==hair loss==. The “==shawl sign==” refers to the pink-violet or poikilodermatous photodistributed macules with spotty hyperand hypopigmentation (“salt and pepper”) with telangiectasia and atrophy ==on the upper back==, whereas the anterior V-sign references similar findings on the upper chest in a V shape (**[Figure 105](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f105)**). The Gottron sign manifests as pink macules over the knuckles, elbows, or knees without papules (**[Figure 106](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f106)**). The nailfold capillary beds of patients with dermatomyositis often demonstrate alternating areas of dilatation and dropout with periungual erythema. Cuticular overgrowth and hemorrhagic infarcts are also characteristic.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220407090705.png)
@@ -29,8 +27,6 @@ Dermatomyositis and cutaneous lupus erythematosus can appear clinically similar.
 
 ==Amyopathic dermatomyositis== refers to characteristic skin findings without clinical or laboratory evidence of muscle disease for 6 months without treatment. This variant of dermatomyositis is about as common as classical disease. Amyopathic dermatomyositis is important to recognize because it carries similar risks for malignancy and interstitial lung disease (see [MKSAP 18 Rheumatology](https://mksap18.acponline.org/app/topics/rm/mk18_a_rm_s9/mk18_a_rm_s9_5)).
 
-<!-- ignore -->
-
 The antisynthetase syndrome is a constellation of findings including ==dermatomyositis==, hyperkeratotic, fissured skin on the palmar and lateral aspects of fingers ==(mechanic's hands)==, fevers, Raynaud phenomenon, elevated titers of ==anti-synthetase antibodies==, and often ==interstitial lung disease==. Anti-Jo1 is the prototypical antisynthetase antibody (**[Figure 107](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f107)**).
 
 The cutaneous manifestations of dermatomyositis typically improve with the treatment of the associated myositis. It is a ==photosensitive disease==, so aggressive photoprotection is foundational. ==Topical glucocorticoids== are recommended as initial therapy but are often inadequate to control the skin lesions. ==Antimalarial agents== can be helpful but can also flare the disease or cause drug-induced myopathy. Methotrexate, azathioprine, mycophenolate mofetil, and cyclosporine can be helpful. There are several reports supporting the use of JAK/STAT inhibitors in resistant cases. Intravenous immunoglobulin is a valuable tool in cases of severe recalcitrant skin disease.
@@ -41,8 +37,6 @@ The scleroderma family of disorders is discussed in the [MKSAP 18 Rheumatology]
 
 Treatment with disease-modifying anti-inflammatory drugs such as methotrexate and mycophenolate are recommended to slow the progression of cutaneous sclerosis but result in only modest benefit. Patients with progressive sclerosis will progress to sclerodactyly or thick, hide-like skin of the fingers. This skin sclerosis will progress from distal to proximal (**[Figure 109](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f109)**). Both diffuse and limited sclerosis can affect the face resulting in restriction of the oral aperture, atrophied lips, and perioral creases radiating around the mouth (**[Figure 110](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f110)**). Sclerosis can result in acroosteolysis (resorption of the finger tips) and fixed contractures of the fingers, wrists, elbows, or feet.
 
-<!-- localized scleroderma findings b:228709259771-->
-
 ==Localized scleroderma (morphea)== begins as red-violet plaques that progress to ==isolated sclerotic circumscribed plaques== (**[Figure 111](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f111)**). The scarring sclerosis is ==permanent==, and active lesions will have a ==violet-pink border== that fades as disease activity burns out. Most commonly, patients will have one to a few plaques, but the disease can generalize. Morphea is ==not associated== with sclerodactyly or systemic disease (esophageal dysmotility, interstitial lung disease, or kidney involvement). ==Raynaud phenomenon is uncommon== in these patients. Treatment is best accomplished with topical and systemic glucocorticoids or calcineurin inhibitors, methotrexate, or UVA therapy.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220411090644.png)
@@ -51,13 +45,9 @@ Treatment with disease-modifying anti-inflammatory drugs such as methotrexate an
 
 Plaque morphea with red-violet inflammation at the border that indicates continued inflammatory activity.
 
-<!-- ignore -->
-
 Eosinophilic fasciitis is sclerosis of the deep dermis and subcutis. Patients report tightening of the skin, mostly on the arms, and the appearance of the “dry river bed sign.” This sign alludes to the collapsed appearance veins in the arms. The condition has been described to appear after periods of intense physical activity. Treatment includes systemic glucocorticoids or methotrexate.
 
 ### Rheumatoid Arthritis
-
-<!-- rheumatoid arthritis skin findings b:61496465475-->
 
 Rheumatoid arthritis may feature several cutaneous features, most notably ==rheumatoid nodules== and ==rheumatoid vasculitis==.
 
@@ -75,11 +65,7 @@ Rheumatoid vasculitis commonly affects small to medium-sized vessels of the skin
 
 ### Vasculitis
 
-<!-- ignore -->
-
 Vasculitis is discussed in detail in [MKSAP 18 Rheumatology](https://mksap18.acponline.org/app/topics/rm/mk18_a_rm_s14). This section focuses only on the cutaneous findings of vasculitis.
-
-<!-- small vs medium vs large vessel vasculitis b:1014498561017-->
 
 Small-vessel vasculitis affects the capillaries and venules. Patients develop palpable purpura, and/or petechiae, which are nonblanching hemorrhages, on dependent areas such as the shins, feet, hips, and buttocks, as well as pressure areas such as under the elastic band of clothing (**[Figure 113](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f113)**). Lesions may coalesce to form purpuric plaques or ulcerate.
 
@@ -98,8 +84,6 @@ Large-vessel vasculitis does not typically involve skin findings, except for a p
 Cryoglobulinemia is a condition characterized by soluble antibodies that precipitate from serum when cooled below body temperature. The disease may manifest as a combination of smalland medium-vessel vasculitis (cryoglobulinemic vasculitis) and may exhibit symptoms from both or either category. Palpable purpura, subcutaneous nodules, reticulate purpura, or stellate ulceration may occur starting on the lower legs. Cryoglobulinemic vasculitis is usually secondary to another condition. Treatment is best directed at the underlying disease, but systemic glucocorticoids or rituximab can be helpful, particularly in cases associated with viral hepatitis.
 
 ## Nephrology
-
-<!-- ignore -->
 
 Persons with end-stage kidney disease often have cutaneous findings. These findings have an insidious onset and can be quite subtle in the early stages. Xerosis and pruritus are most frequently seen. Pruritus may lead to chronic excoriations, lichenification, and prurigo-like changes. The exact mechanism of how end-stage kidney disease causes pruritus is still unknown. It is likely caused by diminished excretion of metabolites.
 
@@ -120,8 +104,6 @@ The initial presentation may start as tender dusky red macules or a ==livedo ret
 In those patients with hyperparathyroidism, ==parathyroidectomy may be helpful==. Surgical debridement of dead tissue and prompt treatment of infection is important. Using a ==low-calcium dialysate== during dialysis may help reduce the calcium-phosphorous product and slow down the deposition of calcium in the small vessels. The use of ==intravenous sodium thiosulfate== has been reported to be beneficial because it works by increasing the solubility of the calcium deposits, thus clearing the blockages. ==Bisphosphonates== may be beneficial in patients who have failed other forms of therapy.
 
 ### Kyrle Disease
-
-<!-- ignore -->
 
 Kyrle disease, a type of perforating dermatosis, is seen in patients with end-stage kidney disease and diabetes mellitus. Patients develop pruritic hyperkeratotic umbilicated papules or nodules with overlying hyperpigmentation. Within the umbilicated region is a firm central keratin plug or core (**[Figure 116](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f116)**). This plug contains collagen bundles that are being extruded through the epidermis. Treatment is directed at the pruritus with the use of oatmeal baths, synthetic detergent cleansers, and liberal use of emollients and topical antipruritic agents. If only a few nodules are present, surgical removal is a treatment consideration.
 
@@ -147,15 +129,11 @@ Management of pyoderma gangrenosum is multidimensional. The underlying disease s
 
 ### Dermatitis Herpetiformis
 
-<!-- dermatitis herpetiformis is, locations, biopsy shows, rx b:596974723123-->
-
 Dermatitis herpetiformis is a neutrophilic dermatoses caused by ==IgA antibodies against tissue and epidermal transglutaminase==. Dermatitis herpetiformis typically presents with intensely ==pruritic papules== and ==fragile vesicles== that rapidly break leaving tiny erosions (see [Autoimmune Bullous Diseases](https://mksap18.acponline.org/app/topics/dm/mk18_a_dm_s14) and [MKSAP 18 Gastroenterology and Hepatology](https://mksap18.acponline.org/app/topics/gi/mk18_a_gi_s4/mk18_a_gi_s4_2)). The ==elbows, knees, scalp, and lower back== are the most common sites of involvement. A skin biopsy will show numerous ==neutrophils stuffing the dermal papillae==, and a granular pattern of ==IgA deposition== will be seen on direct immunofluorescence.
 
 Most patients with dermatitis herpetiformis will have an underlying gluten-sensitive enteropathy; however, they are usually free of gastrointestinal symptoms. Interestingly, only 20% of patients with celiac disease will go on to develop dermatitis herpetiformis; however, all patients with dermatitis herpetiformis should be evaluated for underlying bowel involvement. Treatment is usually initiated with ==dapsone and a gluten-free diet==. ==Dapsone== is quickly effective in inducing a clinical remission, but a gluten-free diet is the preferred long-term management of both the skin and bowel disease.
 
 ### Porphyria Cutanea Tarda
-
-<!-- porphyria cutanea tarda sx, cause, rx b:1316333681337-->
 
 Porphyria cutanea tarda presents with ==increased skin fragility== noted on ==sun-exposed areas==, most frequently on the ==dorsal hands==. ==Small vesicles rupture leaving erosions== (**[Figure 119](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f119)**). On close examination, milia are often seen in the healed areas that were once vesicles. Milia represent small epidermal inclusion cysts that develop after subepidermal blister formation. As the disease progresses, ==hyperpigmentation of skin and hypertrichosis== of the forehead/temples is commonly seen. Jaundice may be present.
 
@@ -171,8 +149,6 @@ The treatment is aimed at ==decreasing iron overload==. In addition to treating 
 
 ## Hematology/Oncology
 
-<!-- ignore -->
-
 Cutaneous manifestations of malignancy include both malignancy-related cutaneous paraneoplastic syndromes and skin disorders (**[Table 23](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t23)**) and hereditary syndromes with an associated risk of malignancy with cutaneous findings as part of the syndrome (**[Table 24](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t24)**).
 
 ### Sweet Syndrome
@@ -180,8 +156,6 @@ Cutaneous manifestations of malignancy include both malignancy-related cutaneous
 Sweet syndrome, or acute febrile neutrophilic dermatosis, is characterized by fever, neutrophilia, a dense dermal infiltrate on histology, and characteristic skin lesions. Skin lesions are painful, edematous, red-to-violaceous “juicy” papules and plaques, most common on the face, neck, and extremities (**[Figure 120](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f120)**). Additional diagnostic criteria include responsiveness to oral glucocorticoids and absence of infection. Most cases of Sweet syndrome typically develop after an upper respiratory or gastrointestinal infection or in the setting of hematologic abnormalities, particularly myelodysplastic syndrome and myelodysplastic syndrome evolving into acute myeloid leukemia (**[Table 25](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t25)**). Sweet syndrome has also been associated with solid malignancies and medications (particularly neutrophil-stimulating medications such as granulocyte-colony stimulating factor and all-trans retinoic acid. In addition to the skin eruption, patients typically have high fevers, leukocytosis with a left shift, elevated inflammatory markers, and often muscle or joint pain.
 
 ### Amyloidosis
-
-<!-- amyloidosis cutanous sx b:1530516390270-->
 
 The hallmark of systemic amyloidosis with cutaneous involvement and cutaneous amyloidosis is ==extracellular deposition of altered amyloid protein== in the skin. In primary (systemic) immunoglobulin light-chain amyloidosis (AL), ==AL amyloid deposits in multiple organs== including the skin. ==Skin manifestations are present in 30% to 40%== of patients and include generalized ==waxy appearance==, ==easy bruising== with minor pressure (pinch ==purpura==) (**[Figure 121](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f121)**), ==violaceous discoloration== around the eyes (“raccoon eyes”), yellow waxy papules and plaques especially in a periorbital location (**[Figure 122](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f122)**), dystrophic nails, and macroglossia (**[Figure 123](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f123)**). When the diagnosis is suspected, patients should be screened with immunofixation of serum and urine and serum free light chain assay. Skin biopsies for the diagnosis of AL are controversial, as even when amyloid protein is seen in the dermis, the biochemical composition must be established with immunofixation studies (see [MKSAP 18 Hematology and Oncology](https://mksap18.acponline.org/app/topics/ho/mk18_a_ho_s2/mk18_a_ho_s2_5)).
 
@@ -201,8 +175,6 @@ Extensive purpura in a 66-year-old man with amyloidosis. Only minor pressure wil
 
 ## Endocrinology
 
-<!-- ignore -->
-
 Many patients with endocrine disorders have associated dermatologic conditions. This section will focus on some conditions associated with thyroid disease and diabetes mellitus, since a high proportion of these patients have at least one dermatologic complication.
 
 ### Eruptive Xanthomas
@@ -219,8 +191,6 @@ Acanthosis nigricans presents as velvety-to-verrucous, gray-to-brown thickening 
 
 ### Necrobiosis Lipoidica
 
-<!-- ncrobiosis lipoidica is b:671136225971-->
-
 ==Necrobiosis lipoidica== is a chronic condition that is seen mainly in patients with ==diabetes mellitus==, both type 1 (more commonly) and type 2. Necrobiosis lipoidica presents as ==well-demarcated, indurated, yellow-brown oval plaques== with central atrophy and telangiectasias. Lesions are typically seen on the bilateral pretibial areas but can occur anywhere on the body.
 
 The diagnosis is usually made on clinical findings, but a punch biopsy of skin to include subcutaneous tissue can be performed to confirm the diagnosis. Histology shows a necrobiotic granulomatous dermatitis. Only a small portion of patients with diabetes (0.3% to 1.6%) develop necrobiosis lipoidica, and in most patients the diabetes precedes necrobiosis lipoidica. Patients with necrobiosis lipoidica without diabetes should be monitored closely for diabetes. Glycemic control does not usually lead to resolution of necrobiosis lipoidica. Treatment is challenging, and relapses are common.
@@ -229,13 +199,9 @@ The diagnosis is usually made on clinical findings, but a punch biopsy of skin t
 
 ### Pretibial Myxedema
 
-<!-- ignore -->
-
 Autoimmune thyroid disease, particularly Graves disease, may uncommonly be associated with pretibial myxedema, an accumulation of glycosaminoglycans in the dermis, usually over the lower legs. Pretibial myxedema presents with firm nodules and plaques with a “peau d’ orange” appearance on the pretibial area (**[Figure 125](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f125)**). Diagnosis is based on clinical findings, elevated thyroid-stimulating immunoglobins, and skin biopsy showing characteristic accumulation of mucin in the dermis. Control of the hyperthyroidism does not usually lead to resolution of pretibial myxedema.
 
 ## Infectious Disease
-
-<!-- HIV skin findings b:117572311306-->
 
 Dermatologic conditions are very common in patients with HIV and AIDS, and in some this may be the first clue of infection. ==Cutaneous manifestations can be divided into three categories==: immunologic (decreasing CD4 count), related to antiretroviral therapy, and increased prevalence or severity of endemic infections. Many of these conditions are also found in the general population; however, in patients with HIV, they tend to have increased severity, prevalence, atypical presentations, and be recalcitrant to treatment. Because of atypical presentations and the increased risk of infections, if the diagnosis cannot be made on clinical grounds, two skin biopsies should be performed: one for histologic evaluation and the second for bacterial, mycobacterial, and fungal culture.
 

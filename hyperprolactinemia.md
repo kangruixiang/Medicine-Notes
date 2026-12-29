@@ -9,8 +9,6 @@ date: 2021-02-08
 
 ---
 
-<!-- hyperprolactinemia causes, sx, b:349200908997-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813093101.png)
 
 Causes of high prolactin:
@@ -32,8 +30,6 @@ Symptoms:
 
 - amenorrhea, galactorrhea in premenopausal women
 - men: mass effect, hypogonadism, gynecomastia
-
-<!-- prolactinoma management b:1514153474399-->
 
 Management
 

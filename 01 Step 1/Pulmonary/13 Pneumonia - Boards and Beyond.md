@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 13 Pneumonia - Boards and Beyond
 
-<!-- pneumonia is, 3 types b:1415493887116-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wn74fQw.jpg)
 
 # Lobar
-
-<!-- lobar pneumonia cause, acquired how, pathogenesis, stages b:199611900075-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8XTaDh5.jpg)
 
@@ -35,8 +31,6 @@ date: 2020-09-07
 
 # Bronchopneumonia
 
-<!-- bronchopneumonia is, cause, symptoms b:1061781940255-->
-
 .
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0zNvm1D.jpg)
@@ -45,8 +39,6 @@ date: 2020-09-07
 - staph aureus, H. influenza, pseudomonas, moraxella, legionella
 
 ## Legionella
-
-<!-- legionella transmission, causes, diagnosis, and symptoms b:223836258971-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tuqAH7h.jpg)
 
@@ -61,8 +53,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/0fm3xvw.jpg)
 
 # Interstitial Pneumonia
-
-<!-- interstitial pneumonia aka, pathogenesis, symptoms, causes b:1582312155727-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSIz45Q.jpg)
 
@@ -81,8 +71,6 @@ date: 2020-09-07
 
 ## Influenza
 
-<!-- influenza symptoms, complication b:169030932679-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3PvwOjP.jpg)
 
 - nonspecific symptoms
@@ -90,21 +78,15 @@ date: 2020-09-07
 
 ## Mycoplasma
 
-<!-- mycoplasma transmission, diagnosis, symptoms b:1684187888204-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SDklNg2.jpg)
 
 ## CMV
-
-<!-- cmv pneumonia demographics b:355281798409-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/he3Foug.jpg)
 
 - clearing around dark material
 
 ## RSV
-
-<!-- RSV demographics, time, case, symptoms, treatment b:1212877178782-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RwYOA36.jpg)
 
@@ -118,8 +100,6 @@ date: 2020-09-07
 
 ## PCP
 
-<!-- PCP causes, diagnosis, treatment b:1608673708007-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ck3nlov.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PJBrx6U.jpg)
@@ -132,13 +112,9 @@ date: 2020-09-07
 
 ## Age
 
-<!-- neonates and children pneumonia causes b:1560146365683-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/An1Brby.jpg)
 
 - neonates: same bug that causes meningitis, come from mother and passed to baby
-
-<!-- adult pneumonia causes b:608788178867-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/W9G3tgs.jpg)
 
@@ -146,14 +122,10 @@ date: 2020-09-07
 
 ## Community vs Hospital
 
-<!-- community vs nosocomial pneumonia causes b:322569739132-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OtgcNMf.jpg)
 
 - clinically, don't isolate bug, treat based on symptoms
 - VAP: get while on ventilator
-
-<!-- community, uncomplicated vs complicated, treatment b:981854406778-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6C705Q5.jpg)
 
@@ -163,13 +135,9 @@ date: 2020-09-07
 
 - levo usually just given because can treat all kinds of pneumonia
 
-<!-- nosocomial pneumonia causes and treatment b:508249652102-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LcFFsLd.jpg)
 
 ## Aspiration
-
-<!-- aspiration pneumonia causes, demographics b:590695647994-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pD87E5a.jpg)
 
@@ -178,8 +146,6 @@ date: 2020-09-07
 - anaerobic bacteria normally present in oral cavity
 
 # Symptoms
-
-<!-- pneumonia symptoms, diagnosis, complications b:399191777036-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vl4yzHU.jpg)
 
@@ -192,8 +158,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/FZakhjB.jpg)
 
 ## ARDS
-
-<!-- ARDS pathogenesis, causes, treatment b:1676247006222-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yZCSbna.jpg)
 
@@ -208,8 +172,6 @@ date: 2020-09-07
 - set low TV and higher RR to compensate: less injury to lungs
 
 ## Lung Abscesses
-
-<!-- lung abscess causes, microbes, imaging, treatment b:855335905895-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tZ1sgYG.jpg)
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 28 Pathogenesis
 
-<!-- ignore -->
-
 [_]()
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NMFRPbN.jpg)
@@ -118,8 +116,6 @@ date: 2020-09-07
 
 # Nephrotic
 
-<!-- sketchy nephrotic kidney pathogenesis and symptoms b:1406130488315-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
 - Endothelial shields: glomerular capillary (ENDOTHELIUM)
@@ -145,8 +141,6 @@ date: 2020-09-07
 
 ## MCD
 
-<!-- sketchy MCD b:1146123222978-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
 - “MINIMUM”: minimal change disease primarily affects children and causes “minimal” changes on histology (normal light microscopy, no immune complexes on immunofluorescence)
@@ -156,8 +150,6 @@ date: 2020-09-07
 - Moon face: minimal change disease responds glucocorticoids
 
 ## FSGS
-
-<!-- sketchy FSGS b:590832135411-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
@@ -171,8 +163,6 @@ date: 2020-09-07
 
 ## Diabetic
 
-<!-- sketchy diabetic nephropathy b:380482316709-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
 - Glycosylated kidney lollipops: diabetic nephropathy generally causes a nephrotic syndrome
@@ -181,8 +171,6 @@ date: 2020-09-07
 - SCALY sclerotic snake: nodular glomerulosclerosis (diabetic nephropathy) causes sclerosis (light microscopy shows: obliterated capillaries with hyalin deposition)
 
 ## Membranous
-
-<!-- sketchy membranous b:306359182695-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
@@ -198,8 +186,6 @@ date: 2020-09-07
 
 ## Amyloid
 
-<!-- sketchy amyloid nephropathy b:646531893385-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/apXguZJ.jpg)
 
 - Armored lady: amyloidosis (a systemic disorder that involves deposition of misfolded proteins in tissues) can cause nephrotic syndrome
@@ -209,8 +195,6 @@ date: 2020-09-07
 - Green perfume bottle: amyloid displays apple green birefringence in polarized light
 
 # Nephritic
-
-<!-- sketchy nephritic syndrome pathogenesis and symptoms b:1701777631538-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
@@ -234,8 +218,6 @@ date: 2020-09-07
 
 ## IgA
 
-<!-- sketchy IgA nephropathy b:556893465522-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
 - IgA dummy soldiers in the field: IgA nephropathy (Berger disease) is caused by deposition of IgA and IgA immune complexes in the mesangium)
@@ -249,8 +231,6 @@ date: 2020-09-07
 - Moon-face shield: IgA nephropathy can be treated with glucocorticoids
 
 ## PSGN
-
-<!-- sketchy PSGN b:1487439933947-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
@@ -268,8 +248,6 @@ date: 2020-09-07
 
 ## DPGN
 
-<!-- sketchy DPGN b:1500765055339-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
 - Diffusely proliferating lupus wolves: diffuse proliferative glomerulonephritis is the most common presentation of lupus nephritis
@@ -280,8 +258,6 @@ date: 2020-09-07
 - Moon-face shield: treatment of diffuse proliferative glomerulonephritis with glucocorticoids and cyclophosphamide may slow progression to chronic kidney disease
 
 ## MPGN
-
-<!-- sketchy MPGN b:494328541368-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
@@ -299,8 +275,6 @@ date: 2020-09-07
 - 3 friendship bracelets: dense deposit disease is associated with the formation of the autoantibody, C3 nephritic factor → stabilized C3 convertase → overactive alternative pathway (low C3 with normal C4)
 
 ## RPGN
-
-<!-- sketchy RPGN b:168632174851-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Cdl0KG9.jpg)
 
@@ -426,8 +400,6 @@ date: 2020-09-07
 
 # Calcium Oxalate Stones
 
-<!-- renal stones overview cause and treatment. Ca ox stones treatment b:1595249698876-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
 - Dried up river deposits: all renal stones form due to supersaturation (adequate hydration is cornerstone of treatment)
@@ -437,15 +409,11 @@ date: 2020-09-07
 
 - Removing tube slide stones: thiazide diuretics can be used to prevent calcium stones (increased calcium reabsorption causes hypocalciuria)
 
-<!-- 2 causes of Ca ox renal stones b:1028903979542-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
 - Milk dripping into river bed: high concentration of calcium in the renal tubule → calcium stones (calcium oxalate most common)
 - Ox in river bed: too much oxalate in the renal tubule → calcium oxalate stones
 - Milk dripping from udders: hypercalciuria (e.g. idiopathic, or due to hypercalcemia, chronic acidosis) can cause calcium stones
-
-<!-- hypercalciuria calcium ox stone causes b:576174236285-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
@@ -456,16 +424,12 @@ date: 2020-09-07
 - Bone cow spot: resorptive hypercalciuria (excess resorption of calcium from the bone) can cause hypercalciuria with normocalcemia
 - Elevated milk buckets: hypercalcemia (e.g. due to PHPT, cancer) can cause hypercalciuria and calcium stones
 
-<!-- pH, citrate, and calcium ox stones b:1281797778141-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
 - Acid on bones: acidosis can cause hypercalciuria and calcium stones (calcium-phosphate buffer system)
 - Citrus crate with milk: citrate binds calcium in the renal tubules (soluble complex prevents stone formation
 - Acid miners: acidosis can cause calcium stones (due to hypocitraturia)
 - Acid miner grabbing citrus crate: acidemia promotes resorption of citrate from tubule → less citrate bound to calcium in tubule → calcium stones
-
-<!-- other causes of calcium ox stones b:615134609944-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
@@ -475,15 +439,11 @@ date: 2020-09-07
 - Cow eating salty peanuts: increased dietary sodium intake can cause calcium stones (reduced Na+ and Ca2+ reabsorption in the nephron through their symporter)
 - Milk collecting in damaged GI path: fat malabsorption (e.g. Crohn's, short gut) binds calcium in the gut → GI absorption of unbound oxalate → calcium oxalate stones
 
-<!-- oxalate and calcium ox stones b:195161006726-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
 - Spilling milk: decreased dietary calcium promotes calcium oxalate stone formation (due to increased GI absorption of unbound oxalate)
 - Oxen stampede: increased oxalate GI absorption (e.g. due to decreased dietary Ca2+, vegan diet, malabsorption) promotes calcium oxalate stone formation
 - Ox eating plants: pure vegan diets (without calcium supplementation) can cause calcium oxalate stones
-
-<!-- calcium phosphate stones causes b:1536095718793-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
@@ -495,8 +455,6 @@ date: 2020-09-07
 
 - Rocks on the inside track: CA inhibitors promote the formation of calcium phosphate stones (insoluble at high pH)
 
-<!-- ca stone shapes b:228223042262-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070613953.png)
 
 - Envelopes from ox cart: calcium oxalate crystals have an “envelope” shape on microscopy
@@ -507,8 +465,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/TMT2Ikn.jpg)
 
 # Mg stones
-
-<!-- MAP stone is, epidemiology, gross appearance, form when b:1437396872258-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070527650.png)
 
@@ -528,8 +484,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F4Os57X.jpg)
 
-<!-- uric acid stones cause, treatment b:940597350427-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070535014.png)
 
 - Needles in uric acid yarn: uric acid (urate) stones
@@ -542,8 +496,6 @@ date: 2020-09-07
 - Dumping alkaline fluid: alkalinization of the urine (e.g. with potassium citrate, potassium bicarb) can effectively treat and prevent uric acid stones (acetazolamide)
 - Pure nun: allopurinol can prevent uric acid stones (with high cell turnover, or high purine metabolism)
 
-<!-- cystine stones cause, demographics, gross appearance b:1562803620329-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070538170.png)
 
 - “Cistern”: cystine stones (occur in cystinuria)
@@ -553,8 +505,6 @@ date: 2020-09-07
 - Kids carrying coal: cystinuria usually presents in childhood with recurrent, non-calcium, renal stones
 - Stag antler: cystine stones can also present as “stag-horn” calculi
 
-<!-- uric acid, MAP, cystine stones shapes on microscopy b:1092660088202-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070542431.png)
 
 - Diamond windows: uric acid stones have characteristic diamond-shaped, yellow-brown crystals on microscopy
@@ -563,21 +513,15 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DuBpz0j.jpg)
 
-<!-- cystine stone diagnosis b:513895307949-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070546841.png)
 
 - Blue “Nitro-pressure” smoke: the diagnostic test for cystinuria is the sodium cyanide-nitroprusside urine test
 - Pink stream in the smoke: urine of a patient with cystinuria will turn red-purple in a positive sodium cyanide-nitroprusside test
 
-<!-- cysteine stone treatment b:37170297554-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070550949.png)
 
 - Pencil MINE: in severe cases, penicillamine can be used to chelate and lower cystine levels (prevent cystine stones)
 - Grasping crane: chelating agent (penicillamine)
-
-<!-- radiolucent vs radiopaque stones b:26956599346-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200825070554088.png)
 

@@ -254,7 +254,6 @@ Other medications besides TCAs can be used to treat fibromyalgia including:
 
 ##
 
-
 ## Psoriatic Arthritis
 
 Psoriatic arthritis is an arthropathy associated with psoriasis that **shares features of rheumatoid arthritis and seronegative spondyloarthropathies.**The cause is unknown**.**

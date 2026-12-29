@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 01 Newborn Management
 
-<!-- ignore.. b:588882860054-->
-
 Key to newborn management:
 
 - make sure good breathing and circulation
 
 # Timeline
-
-<!-- newborn timeline overview.. b:523084211155-->
 
 Timeline includes expected milestones for baby after delivery. However, if there is a problem, stay in that window until problem is fixed and then move on.
 
@@ -23,8 +19,6 @@ Timeline includes expected milestones for baby after delivery. However, if there
 - after 10: TTN/RDS. Begin standard of care
 
 ## Preparation
-
-<!-- newborn preparations phase.. b:165364995200-->
 
 Equipment
 
@@ -39,8 +33,6 @@ Knowledge
 - gestational age
 
 ## Min 0 to 1
-
-<!-- newborn min 0 to 1.. b:1663769846684-->
 
 Goal: overcome apnea and ensure airway patency.
 
@@ -71,8 +63,6 @@ If baby starts secondary apnea (apnea after first few min), bagging may not be e
 
 ## Min 1 to 5
 
-<!-- newborn min 1 to 5.. b:15335350394-->
-
 Move from airway to oxygenation. O2 more important than hr.
 
 ### Apgar
@@ -96,8 +86,6 @@ Move from airway to oxygenation. O2 more important than hr.
 
 ## Min 5 to 10
 
-<!-- newborn min 5 to 10.. b:729163548882-->
-
 O2 should be stabilized. Worry about HR and apgar.
 
 ### Apgar 2
@@ -115,16 +103,12 @@ O2 should be stabilized. Worry about HR and apgar.
 
 ## After min 10
 
-<!-- newborn after min 10.. b:330612419956-->
-
 Watchout for TTN and RDS
 
 - Standard care
 - Continue Apgar if resuscitation not improving
 
 ## Standard of Care
-
-<!-- standard of care includes.. b:641580948214-->
 
 1. Measure baby
    1. weight, length, height, head circumference
@@ -151,8 +135,6 @@ Watchout for TTN and RDS
 
 # Apgar
 
-<!-- apgar scores.. b:447040065196-->
-
 |             | 0           | 1                             | 2                                |
 | ----------- | ----------- | ----------------------------- | -------------------------------- |
 | Appearance  | Blue/pale   | **Acrocyanosis**              | Pink baby                        |
@@ -162,8 +144,6 @@ Watchout for TTN and RDS
 | Respiratory | Absent      | Present, **irregular**        | Strong and regular               |
 
 # TTN and RNDS
-
-<!-- TTN vs RDS.. b:712023811402-->
 
 TTN:
 
@@ -181,8 +161,6 @@ RDS:
 - treatment: intubation, surfactant
 
 # Hypoglycemia
-
-<!-- hypoglycemia patho, symptoms, diagnosis, treatment.. b:968114781616-->
 
 - patho: LGA, SGA, diabetic moms, IUGR. Any baby abnormally size or has glucose problems in uterus. Can be potentially from **sepsis**
 - symptoms: can be asymptomatic. Symptoms include jittery, tremors, lethargy (baby coma), progress to seizures

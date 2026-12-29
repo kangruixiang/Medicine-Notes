@@ -8,29 +8,19 @@ date: 2020-09-07
 
 ## Alarming symptoms
 
-<!-- back pain alarming symptoms b:572234228220-->
-
 - alarming symptoms:
 	- bowel, bladder incontinence
 	- saddle anesthesia
 	- any FND that's new or rapidly progressing
-
-<!-- ignore -->
-
 - path: muscle spasm
 - pt: young, male, heavy lifting
 - symptoms: back hurts, no alarming symptoms, "delt like," asymmetric/unilateral
 - diagnosis: clinical
 - treatment: exercise, NSAIDS.,
-
-<!-- spinal cord compression vs infarction.. b:1502029374253-->
-
 - infarction: rapid onset
 - compression: slow progressive onset
 
 ## Workup
-
-<!-- someone comes in with lower back pain, workup b:592756887040-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220731153426.png)
 
@@ -57,8 +47,6 @@ Someone comes in with lower back pain:
 
 # Cord Compression
 
-<!-- spinal cord compression causes, symptoms, management.. b:1322297856195-->
-
 - causes
 	- Spinal injury (eg, motor vehicle crash)
 	- Malignancy (eg, lung, breast, prostate cancers; myeloma)
@@ -78,15 +66,10 @@ In the acute phase of spinal cord injury, patients can develop spinal shock and 
 - Emergency MRI
 - Intravenous glucocorticoids
 - Radiation-oncology & neurosurgery consultation
-
-<!-- spinal cord compression vs infarction.. b:381973402287-->
-
 - infarction: rapid onset
 - compression: slow progressive onset
 
 # MSK Pain
-
-<!-- msk pain path, pt, symptoms, diagnosis, treatment b:1102053972096-->
 
 - path: muscle spasm
 - pt: young, male, heavy lifting
@@ -95,8 +78,6 @@ In the acute phase of spinal cord injury, patients can develop spinal shock and 
 - treatment: exercise, NSAIDS.,
 
 ## Disc Herniation
-
-<!-- disc herniation path, pt, symptoms, diagnosis, treatment b:839512929764-->
 
 - path: nucleus pulposus pinching nerve
 - pt: 30-50 yo male, heavy lifting
@@ -116,8 +97,6 @@ Patients with ALSR should usually be advised to maintain **light-normal activity
 
 ## Osteophyte
 
-<!-- osteophyte path, pt, symptoms, diagnosis, treatment.. b:1688459802410-->
-
 - path: bony spur growing into canal and pinches nerve
 - pt: older male, no heavy lifting
 - symptoms: asymmetric, unilateral, sciatica, + SLR
@@ -125,8 +104,6 @@ Patients with ALSR should usually be advised to maintain **light-normal activity
 - treatment: surgery. Not going to get better with conservative
 
 ## Compression Fracture
-
-<!-- compression fracture path, pt, symptoms, diagnosis, treatment b:1288836166482-->
 
 - path: osteoporosis
 - pt: >50, female, falls
@@ -136,8 +113,6 @@ Patients with ALSR should usually be advised to maintain **light-normal activity
 
 ## Spinal Stenosis
 
-<!-- spinal stenosis path, pt, symptoms, diagnosis, treatment b:534689101589-->
-
 - path: narrowing of canal, pinching of nerve
 - pt: old, male or female
 - symptoms: pseudoclaudication in butt/thighs, positional (claudication when walking around upright)
@@ -146,19 +121,13 @@ Patients with ALSR should usually be advised to maintain **light-normal activity
 
 ## Others
 
-<!-- ignore.. b:25612099553-->
-
 - women in menstrual cycle with lower back pain, treatment with NSAIDS
 - back pain with abdominal pulsating mass: aortic aneurysm
 
 ## Back Pain
 
-<!-- spinal stenosis vs nerve root irritation b:1594092576055-->
-
 The characteristics of the back pain described in this scenario are typical for nerve root irritation. The pain is frequently brief and shooting, and radiates along the corresponding nerve distribution. It can be provoked by forward bending, coughing, or straining, and it diminishes on lying down. A positive straight-leg raising test at a 60 degree angle or less is characteristic.
 
 Spinal stenosis is responsible for neurogenic claudication. In contrast to radiculopathy, the pain in spinal stenosis increases with extension of the spine and decreases with flexion of the spine.
-
-<!-- spinal stenosis dx b:150388926604-->
 
 The diagnosis of spinal stenosis in a patient with symptoms is best confirmed by using MRI of the spine. The encroaching of osteophytes at the facet joints, hypertrophy of the ligamentum flavum, and protrusion of intervertebral disks results in a narrowing of the spinal canal. In some patients, gait disturbance is so prominent that they complain of having "spaghetti legs" or walking "like a drunken sailor." The preservation of pedal pulses helps distinguish this disease from vascular claudication.

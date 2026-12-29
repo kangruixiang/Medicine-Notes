@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Temporal Arteritis
 
-<!-- ignore.. b:1393932796528-->
-
 Temporal (giant cell) arteritis is a **chronic vasculitis** that affects \*\*mediumand large-sized arteries \*\*with a proclivity for the **cranial branches of the arteries that originate from the aortic arch**.
 
 It is characterized pathologically by the presence of **subacute granulomatous inflammation**.

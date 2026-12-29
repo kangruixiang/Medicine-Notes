@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # lysosomal storage disorders
 
-<!-- Gaucher disease cause, sx, rx b:544818872089-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718090443159.png)
 
 This patient had a significant transverse tibial shaft fracture following relatively minor trauma (eg, tripping), consistent with a pathologic fracture. Given his "growing pains," splenomegaly, anemia, and thrombocytopenia, this presentation raises suspicion for **Gaucher disease** (GD).

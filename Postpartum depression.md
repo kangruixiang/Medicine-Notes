@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- postpartum blues vs depression vs psychosis b:573555031717-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220530150151.png)
 
 This patient's symptoms are concerning for **major depressive disorder** (depressed mood, anhedonia, sleep disturbance, poor appetite, impaired concentration, tearfulness, guilt). All patients should be screened for postpartum depression at the postpartum visit. **==Postpartum depression==** is diagnosed using the **same diagnostic criteria** used to diagnose a **major depressive episode** (>2 weeks of at least 5 of 9 symptoms that include depressed mood plus SIGECAPS: **S**leep disturbance, loss of **I**nterest, **G**uilt, low **E**nergy, impaired **C**oncentration, change in **A**ppetite, **P**sychomotor retardation or agitation, and **S**uicidal thoughts). A screening instrument such as Edinburgh Postnatal Depression Scale can also be used to assess which women require a more thorough evaluation.

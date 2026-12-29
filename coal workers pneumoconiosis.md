@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology
 ---
 
-<!-- coal worker's pneumoconiosis presentation b:147538813538-->
-
 - usually not symptomatic until severe
 - CXR similar to silicosis
 - not associated with lung cancer

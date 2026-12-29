@@ -8,8 +8,6 @@ date: 2024-09-15
 - tags: #literature #pulmonology
 ---
 
-<!-- PBML patient, etiology, sx, CT, histology b:1122349231382-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240915102828.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240915102841.png)

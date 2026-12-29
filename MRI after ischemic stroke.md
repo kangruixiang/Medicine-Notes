@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #neuro
 ---
 
-<!-- timing of tpa for stroke -->
-
 The treatment of acute ischemic stroke continues to change dramatically. The newest frontier in stroke treatment is treatment of patients who are outside of previously accepted time windows. In cases in which patients with stroke symptoms are recognized on waking when the time last known well is not clear (wake-up stroke) or when the patient cannot describe the time of onset, advanced imaging is used to assess the extent of core infarct, the viability of poorly perfused tissue remaining at risk, and the presence of a large vessel occlusion to determine whether thrombolysis is indicated. MRI is one such technique (choice B is correct). Using proprietary software, MRI helps evaluate the relationship between the infarcted or stunned tissue (diffusion-weighted image) and the part of the brain that has impaired perfusion (gadolinium perfusion scan). The software produces a ratio of core infarct to tissue at risk (less core and more tissue at risk is favorable for therapy). Core infarct and tissue at risk can also be evaluated with perfusion CT scanning.
 
 Supportive medical care alone, without evaluating the patient for potential beneficial thrombolysis, harkens to days before therapies were available (choice A is incorrect). Likewise, administering tissue plasminogen activator (tPA) outside of the accepted time window or attempting thrombectomy without an understanding of the core infarct exposes the patient to the potential of risk without clear benefit (choices C and D are incorrect). The ==2018 WAKE-UP trial== showed evidence that ==tPA== could be administered safely in patients ==with unknown time== of onset, but only after screening with MRI.

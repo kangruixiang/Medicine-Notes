@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Benign Ovarian Tumor
 
-<!-- benign ovarian tumors include.. b:84010560617-->
-
 - follicular cysts
 - corpus luteum cysts
 - cystadnenomas
@@ -18,8 +16,6 @@ date: 2020-09-07
 - stromal cell tumors
 
 ## Follicular
-
-<!-- follicular cysts path, occur when in menstrual cycle, symptoms, treatment.. b:541919611284-->
 
 **Follicular cysts** arise from ovarian follicles in which fluid accumulates in a Graafian (mature) or previously ruptured follicle. They are composed of granulosa cells, are cystic (3 cm in diameter), occur in the **first 2 weeks of the menstrual cycle** and may regress over the menstrual period. This is the most common ovarian mass in a reproductive-age woman.
 
@@ -33,8 +29,6 @@ Patients typically require no treatment besides a follow-up ultrasound to ensure
 
 ## Corpus Luteum Cysts
 
-<!-- corpus luteum cysts cause, types, when in cycle, symptoms, treatment.. b:1591087545785-->
-
 Corpus luteum cysts occur when **fluid accumulates in corpus luteum**. They are composed of theca cells, are cystic or hemorrhagic, usually **larger and firmer than follicular cysts**, and are more common in **later weeks of the cycle, and in early pregnancy**.
 
 The clinical presentation of corpus luteum cysts includes:
@@ -47,8 +41,6 @@ Like with follicular cysts, patients **typically do not require treatment**. If 
 
 ## Cystadenomas
 
-<!-- cystadenomas types, cause, symptoms, treatment.. b:24461917685-->
-
 **Mucinous or serous cystadenomas** are the most common ovarian tumors. Originating in epithelial tissue, they may resemble endometrial or tubal histology, contain cystic or mucinous contents, and may form calcifications (**psammoma bodies**), which may become extremely large.
 
 These tumors are frequently asymptomatic until they become significantly large, at which point they will present as a palpable mass on bimanual exam.
@@ -56,8 +48,6 @@ These tumors are frequently asymptomatic until they become significantly large, 
 Treatment of mucinous and serous cystadenomas includes **unilateral salpingo-oophorectomy or total abdominal hysterectomy-bilateral salpingo-oophorectomy if postmenopausal**.
 
 ## Endometrioma
-
-<!-- ovarian endometrioma cause, symptoms, treatment.. b:1425712381693-->
 
 An ovarian endometrioma is a \*\*mass consisting of endometrial tissue and the blood which results from the cyclic shedding of that tissue. \*\*Ovarian endometriomas result from the growth of ectopic endometrial tissue on the ovary, and their behavior is similar to that of other sites of endometriosis.
 
@@ -75,8 +65,6 @@ Because of high recurrence rates, cystectomy or oophorectomy is often required. 
 
 ## Benign Teratomas
 
-<!-- benign teratomas aka, cause, symptoms, treatment.. b:1105182845344-->
-
 Benign cystic teratomas (i.e. dermoid cyst) **originate from germ cells and are composed of multiple dermal tissue layers (such as hair, teeth, and sebaceous gland)**.
 
 These masses are often asymptomatic, but if they rupture the oily contents that are released can cause peritonitis.
@@ -84,8 +72,6 @@ These masses are often asymptomatic, but if they rupture the oily contents that 
 Treatment of dermoid cysts involves cystectomy with attempted preservation of the ovary if benign.
 
 ## Stromal Cell Tumors
-
-<!-- stromal cell tumors types, symptoms, treatment.. b:174717917796-->
 
 **Stromal cell tumors** originate from granulosa theca (estrogens), or Sertoli-Leydig cells (testosterone and other androgens) and secrete hormones based on the cells of origin. They have malignant potential.
 
@@ -97,8 +83,6 @@ Clinical findings associated with stromal cell tumors include:
 Treatment of stromal cell tumors is similar to mucinous or serous cystadenomas and consists of unilateral salpingo-oophorectomy for premenopausal women, or total abdominal hysterectomy-bilateral salpingo-oophorectomy if postmenopausal.
 
 ## Diagnosis
-
-<!-- ovarian tumors dx. Benign vs malignant.. b:1510404400238-->
 
 Testing for tumor markers **may be helpful** in differentiating malignant masses from benign masses, however it is worth remembering that CA-125 and other **tumor markers may be elevated in several benign conditions,** as well. For more information on tumor markers in ovarian cancer, see our topic on malignant ovarian tumors. A \*\*definitive diagnosis requires pathologic examination, \*\*such as a frozen section.
 
@@ -115,19 +99,13 @@ Ultrasound can be used to evaluate the mass. Findings associated with benign ova
 
 ## Complications
 
-<!-- benign ovarian tumors complications.. b:1491500412183-->
-
 Complications associated with benign ovarian tumors include ovarian **torsion**, and **tumor rupture with hemorrhage.**
 
 ## Meigs
 
-<!-- Meig's syndrome symptoms b:1700537893582-->
-
 Triad of **benign ovarian tumor** (usually ovarian fibroma), **ascites**, and **pleural effusion**.,
 
 # Malignant Ovarian Tumor
-
-<!-- malignant ovarian tumor most common type, risks.. b:925502033680-->
 
 **Ovarian cancer** typically originates from either epithelial cells (90% of cases) or germ cells. Serous cystadenocarcinoma is the most common malignant ovarian tumor.
 
@@ -139,8 +117,6 @@ Risk factors for developing ovarian cancer include:
 Risk can be decreased by oral contraceptives or pregnancy, as this shortens the total time ovaries spend developing mature follicles.
 
 ## Symptoms and PE
-
-<!-- malignant ovarian tumors early and late symptoms, PE.. b:1541485694957-->
 
 Malignant ovarian tumors are usually asymptomatic, or have minimal symptoms until it is late in the course of the disease.
 
@@ -164,8 +140,6 @@ Late symptoms of ovarian cancer include:
 Physical exam findings of malignant tumors include fixed, solid, irregular, and bilateral adnexal masses.
 
 ## Markers
-
-<!-- ovarian cancer markers. Purpose. Increase in which tumors.. b:1720563525321-->
 
 Tumor markers associated with ovarian cancer include elevated:
 
@@ -197,8 +171,6 @@ LDH is elevated in **ovarian dysgerminomas** (the female analog of the testicula
 
 ## Diagnosis
 
-<!-- ignore.. b:212904776595-->
-
 Ultrasound can be used to detect malignant ovarian tumors. Findings associated with a malignant mass include:
 
 - Size > 8 cm
@@ -210,8 +182,6 @@ Ultrasound can be used to detect malignant ovarian tumors. Findings associated w
 
 ## Treatment
 
-<!-- ovarian cancer treatment.. b:1283113019857-->
-
 Treatment for malignant epithelial ovarian cancer is based on surgery plus chemotherapy and radiation as needed.
 
 Surgical removal is a **total abdominal hysterectomy plus bilateral salpingo-oophrectomy** (TAH/BSO).
@@ -222,41 +192,25 @@ Another treatment for malignant ovarian germ cell tumors is a **unilateral salpi
 
 ## Complications
 
-<!-- what is pseudomyxoma peritonei.. b:70864737805-->
-
 Pseudomyxoma peritonei is a **complication of ovarian mucinous cystadenocarcinoma** in which rupture of the tumor produces copious **mucinous ascites** and peritoneal mucinous tumors.
-
-<!-- ovarian cancer prognosis.. b:496518863240-->
 
 Ovarian cancer has a poor 5-year survival rates because tumors are frequently in advanced stages when they are detected.
 
 # Breast Cancer Overview
 
-<!-- breast cancer types, differences.. b:802190687467-->
-
 Breast cancer refers to malignant neoplasms of the breast that can arise from ductal or lobular tissue. **Ductal carcinomas account for 80% of cases and are more aggressive**, whereas **lobular carcinomas account for 20% and are less aggressive, but more difficult to detect.**
 
 Remember that a breast mass in women over the age of 50 is carcinoma until proven otherwise.
 
-<!-- most common meds from breasts.. b:1663167057634-->
-
 In decreasing frequency, mets occur in lungs > bone >> liver, brain, ovaries.
-
-<!-- ignore.. b:1195007484529-->
 
 Breast cancer is the most common cancer in women in the US and is responsible for the second highest number of cancer deaths.
 
-<!-- most important prognostic factor for breast cancer.. b:1383889466136-->
-
 \*\*Axillary node involvement \*\*is the most important prognostic factor in breast cancer.
-
-<!-- ignore.. b:203560239050-->
 
 It occurs most often in the **upper outer quadrant** of the breast, which metastasize to the axillary nodes.
 
 ## Risks
-
-<!-- breast cancer risks.. b:1060215143329-->
 
 Genetic risk factors associated with breast cancer include:
 
@@ -274,8 +228,6 @@ Non-genetic risk factors associated with breast cancer include:
 
 ## Symptoms
 
-<!-- breast cancer symptoms.. b:1000042661202-->
-
 The clinical presentation of breast cancer can vary as it advances, but it can be:
 
 - Asymptomatic and undetected
@@ -286,8 +238,6 @@ The clinical presentation of breast cancer can vary as it advances, but it can b
 
 ## Treatment
 
-<!-- breast cancer treatment.. b:1616415589226-->
-
 Neoadjuvant therapy, such as chemotherapy, hormone therapy, and radiation therapy should be used for local lesions that extend beyond the breast.
 
 If neoadjuvant therapy has reduced the tumor size, surgical resection and radiation therapy can be performed.
@@ -297,8 +247,6 @@ Metastases can be treated with systemic therapy, but surgical resection and radi
 In inflammatory breast cancer, mastectomy, radiation therapy, and chemotherapy should all be utilized.
 
 ## Complications
-
-<!-- breast cancer complications. Surgical complications.. b:1337287903690-->
 
 Complications associated with untreated breast cancer include metastases to bone, thoracic cavity, brain, and liver.
 
@@ -311,8 +259,6 @@ Treatment of the various types of breast cancer can be found in the topic, Breas
 
 ## Intraductal Papillomas
 
-<!-- intraductal papilloma symptoms, diagnosis, treatment.. b:810188185973-->
-
 **Intraductal papillomas** are benign lesions of breast ductal tissue that may have malignant potential.
 
 The classic finding in intraductal papilloma is \*\*bloody nipple discharge, \*\*though it is worth remembering that the discharge may also be non-bloody. Other associated findings include **breast pain** and a palpable **mass behind the areola.**
@@ -324,8 +270,6 @@ A biopsy should be performed in order to rule out breast cancer. In the case of 
 Treatment of intraductal papillomas is surgical removal.
 
 # Breast Cancer Wkup
-
-<!-- breat cancer workup.. b:794402911796-->
 
 The approach to the patient with suspected breast cancer (with or without a palpable mass) **begins with a mammogram**. Most are detected through an abnormal screening mammogram, but 20% of breast cancers are not detected with mammography.
 
@@ -358,8 +302,6 @@ Fine needle aspiration is quick, has high sensitivity and specificity, but canno
 
 # Cervical Cancer
 
-<!-- ignore.. b:1678498140738-->
-
 **Cervical cancer** is typically squamous cell carcinoma (80% of cases), but can be adenocarcinoma (15% of cases) or a mixed adenosquamous (5% of cases).
 
 ## Risks
@@ -383,16 +325,12 @@ It is usually detected by pap smear that will show koilocytes, which are **cells
 
 Dysplasia may progress to carcinoma in situ and invasive carcinoma, or it may regress spontaneously.
 
-<!-- cervical cancer symptoms.. b:807189654740-->
-
 Although typically asymptomatic in early stages, cervical cancer can present with the following symptoms:
 
 - Vaginal bleeding (postcoital or spontaneous)
 - Pelvic pain
 - Cervical discharge
 - A palpable cervical mass
-
-<!-- ignore.. b:1110430659825-->
 
 Cervical dysplasia is detected by pap smear and diagnosed by biopsies (colposcopy, or cold-knife cone). Pap smear and colposcopy can discover cervical dysplasia before it progresses to invasive carcinoma. However, cancer can arise rapidly, so a recent normal pap smear does not rule out cervical cancer!
 
@@ -406,8 +344,6 @@ Imaging that can be useful in determining the extent of disease includes CT, MRI
 
 ## Cancer Spread
 
-<!-- cervical cancer spread, prognosis, death cause.. b:1272300143075-->
-
 Cervical cancer spreads by local extension, and the 5-year survival rate based on extent of invasion is as follows:
 
 - Over 90% for microscopic lesions
@@ -420,8 +356,6 @@ Renal failure is the most common cause of death in patients with invasive cervic
 - Invasion of bladder and ureters causes ureteral obstruction which leads to hydronephrosis and postrenal failure.
 
 ## Treatment
-
-<!-- cervical cancer treatment. By stage. Recurrent.. b:375859764547-->
 
 **Surgery** is the first-line treatment for invasive cervical carcinoma, with **chemotherapy and radiation required in certain cases**. Chemotherapy is used to prevent distant recurrence, while radiation reduces local recurrence. Treatment is determined by stage, as outlined below.
 
@@ -439,8 +373,6 @@ The Gardasil vaccine (tetravalent against HPV types 6, 11, 16, 18) is now FDA ap
 
 # Endometrial Cancer
 
-<!-- endometrial cancer cause, types.. b:217228503735-->
-
 **Endometrial cancer** is an adenocarcinoma of uterine tissue that is commonly related to exposure to high levels of estrogen. It is the most common of the gynecologic cancers. (Note: According to the CDC, the 4 gynecologic cancers are: endometrial, ovarian, cervical, and vulvar. Breast cancer is NOT classified as a gynecologic cancer.)
 
 According to the endometrial intraepithelial neoplasia schema, which has largely replaced the simple/complex hyperplasia with/without atypia classification, the following three diagnostic categories are:
@@ -450,8 +382,6 @@ According to the endometrial intraepithelial neoplasia schema, which has largely
 - **Endometrial adenocarcinoma, endometrioid type, well differentiated** (malignant)
 
 ## Risks
-
-<!-- endometrial cancer age, risks.. b:215053207579-->
 
 Risk factors include:
 
@@ -466,8 +396,6 @@ The average age of diagnosis is 61, but the age range of 50-59 is the largest af
 
 ## Symptoms
 
-<!-- endometrial cancer symptoms.. b:1425551483622-->
-
 Endometrial cancer manifests clinically with **postmenopausal vaginal bleeding**. Note that the most common cause of vaginal bleeding in postmenopausal women is atrophic vaginitis, but endometrial cancer must be ruled out.
 
 In addition to postmenopausal vaginal bleeding, symptoms associated with endometrial cancer include:
@@ -479,8 +407,6 @@ In addition to postmenopausal vaginal bleeding, symptoms associated with endomet
 
 ## Diagnosis
 
-<!-- endometrial cancer diagnosis.. b:1457561776643-->
-
 **Endometrial biopsy** is the gold standard for diagnosis of endometrial cancer. Findings associated with endometrial cancer include hyperplastic, abnormal glands with vascular invasion.
 
 Serum studies may show an elevation of the CA-125 tumor marker. Remember that tumor markers are not diagnostic, but are useful for monitoring response to therapy.
@@ -490,8 +416,6 @@ In a patient where the suspicion for endometrial cancer is very high but the end
 A chest X-ray and CT can be used to detect the presence of metastases and ultrasound can be used to detect cervical masses and measure endometrial wall thickness.
 
 ## Treatment
-
-<!-- endometrial cancer treatment.. b:1400596079925-->
 
 Regardless of stage, endometrial cancer can be treated with total abdominal hysterectomy and bilateral salpingo-oophorectomy (TAH-BSO).
 
@@ -509,8 +433,6 @@ Patients who cannot be cured by surgery and radiation may show benefit from the 
 
 ## Complications
 
-<!-- endometrial cancer mets location, prognosis.. b:188522408111-->
-
 Complications of endometrial cancer include:
 
 - Local extension to fallopian tubes, ovaries, and cervix
@@ -518,8 +440,6 @@ Complications of endometrial cancer include:
 - 96% 5-year survival rate if local, but 25% 5-year survival rate if metastases are present
 
 ## Lynch
-
-<!-- lynch syndrome is, pathogenesis, risk criteria.. b:1505617986540-->
 
 3-5% of endometrial cancers are due to Lynch syndrome. _Remember from Step 1 that Lynch syndrome is associated with defects in mismatch repair genes, and patients have a 40-60% lifetime risk of endometrial and colon cancer._ According to the Society for Gynecologic Oncology (SGO), all patients with endometrial cancer should be screened for **Lynch syndrome** through either a systematic family history or universal tissue genetics from all endometrial cancers.
 

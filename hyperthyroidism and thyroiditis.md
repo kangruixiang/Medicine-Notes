@@ -62,8 +62,6 @@ sr-ease: 290
 
 ## Workup for exogenous thyrotoxicosis
 
-<!-- hyperthyroidism workup b:525280198679-->
-
 This patient has hyperthyroidism with tachycardia, tremor, and elevated free T4. She has no goiter or extrathyroidal manifestations (eg, proptosis) of Graves disease and no palpable nodules to suggest toxic nodular disease. In light of the association between the over-the-counter "energy" pills and the onset of symptoms, it is likely this patient has **exogenous thyrotoxicosis** due to desiccated thyroid extracts. Bovine and porcine thyroid supplements can be obtained without a prescription and have been promoted for weight loss and increased energy. Exogenous thyrotoxicosis can also be caused by excessive or surreptitious dosing of prescription thyroid medication.
 
 In the evaluation of exogenous thyrotoxicosis, 2 tests are helpful:

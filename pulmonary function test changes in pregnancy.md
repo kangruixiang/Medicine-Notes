@@ -8,8 +8,6 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- pregnancy PFT and cardiac changes b:1437874508992-->
-
 PFT changes:
 
 - decrease ERV, RV, FRC, TLC, IC

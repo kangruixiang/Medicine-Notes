@@ -8,6 +8,4 @@ date: 2024-10-10
 - tags: #literature #pulmonology
 ---
 
-<!-- flu vaccine contraindications b:1552597007395-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010103655.png)

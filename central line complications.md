@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # central line complications
 
-<!-- central line hematoma management b:852823302252-->
-
 This coagulopathic patient with an enlarging fluid collection after difficult intravenous cannulation has an **expanding neck hematoma**. An expanding neck hematoma is life-threatening due to the potential for **airway obstruction** from:
 
 - Direct mechanical airway compression collapsing the structural support of the airway and causing narrowing of the lumen

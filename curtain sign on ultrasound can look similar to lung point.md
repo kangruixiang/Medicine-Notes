@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- how is curtain sign different from lung piont b:1522479423678-->
-
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/31f55142-ed29-4065-9a12-971fac0fcc96.mp4"></video>
 
 There is a small pleural effusion just above the diaphragm and a consolidation in the patient's lung parenchyma, with pockets of hyperechoic trapped air (Figure 1). As the patient inspires, there is ==movement of the aerated (with scattered B lines) upper lobe down toward the lower lobe==, and this finding has been called a ==_curtain sign_==. When the upper lobe moves downward, it obscures the consolidated lower lobe.

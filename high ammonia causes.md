@@ -7,7 +7,6 @@ date: 2025-09-30
 - related: [[GI gastroenterology]]
 - tags: #literature #GI
 ---
-<!-- what are causes for high ammonia levels? -->
 
 - liver disease
 	- [[hepatic encephalopathy]]

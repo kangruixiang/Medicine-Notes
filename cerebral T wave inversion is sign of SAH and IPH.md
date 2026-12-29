@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #icu #neuro
 ---
 
-<!-- what is cerebral T waves? -->
-
 The patient's ECG demonstrates ==giant T-wave inversions== and ==QT prolongation==. Sometimes known as "==cerebral T waves==," these findings correlate with central nervous system (CNS) catastrophes such as ==subarachnoid hemorrhage== (SAH; seen in up to 72% of cases) and ==intraparenchymal hemorrhage== (seen in 57% of cases). Cerebral T waves can also be seen in ==large ischemic strokes== and ==severe traumatic brain injury==. Similar ECG findings can be seen in stress cardiomyopathy and also in profound anterior myocardial ischemia ([[Wellens syndrome has deep T wave inversion]]).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251029163812.png)

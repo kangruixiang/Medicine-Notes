@@ -8,11 +8,7 @@ date: 2025-07-19
 - tags: #literature #cardiology
 ---
 
-<!-- when to treat bradycardia b:585547869903-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719075606.png)
-
-<!-- treatment for sinus bradycardia b:779648449447-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719074052.png)
 
@@ -26,8 +22,6 @@ date: 2025-07-19
 	- 2-10 mcg/min
 - transcutaneous pacing or temporary pacing wire (preferred) placement if unstable or asystole
 - transplant patients can be very sensitive or not sensitive at all [^1][^2]
-
-<!-- role of glucagon in bradycardia? b:40937731174-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719074319.png)
 

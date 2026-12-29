@@ -8,13 +8,9 @@ date: 2020-09-07
 
 ## Types of twins
 
-<!-- types of twins b:1381955522198-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200224201033592.png)
 
 ## Pemphigoid gestionis
-
-<!-- herpes gestionis is, sx b:548623007488-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200128200535369.png)
 
@@ -25,7 +21,5 @@ date: 2020-09-07
 The goal of treatment of **pemphigoid gestationis** during pregnancy is **symptom control**: relieving pruritus and limiting bullae formation. Pemphigoid gestationis typically responds to **high-potency topical corticosteroids** (eg, triamcinolone). **Antihistamines** (eg, loratadine, cetirizine) can also be added for pruritus relief. Disease that is unresponsive to topical corticosteroids may need systemic corticosteroids (eg, prednisone) or, rarely, immunosuppressants (eg, cyclosporine, azathioprine). Intractable disease may be an indication for early-term delivery. Obstetric complications include prematurity, fetal growth restriction, and neonatal pemphigoid gestationis. Symptoms typically resolve spontaneously after delivery, but women are at risk of recurrence with subsequent pregnancies.
 
 ## Biophysical profile
-
-<!-- biophysical profile is, uses b:1330658758724-->
 
 A biophysical profile, an ultrasound examination of fetal movement, tone, breathing, and amniotic fluid volume, evaluates for fetal hypoxia after an abnormal nonstress test (eg, decelerations, no accelerations). Because this patient has a normal fetal heart rate tracing, a biophysical profile is not indicated.

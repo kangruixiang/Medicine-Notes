@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 21 Amyloidosis
 
-<!-- amyloid localized vs amyloidosis.. b:521391936305-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0Bi3wfR.jpg)
 
 - clump of proteins in extracellular space of tissues
 - lots and lots of different amyloid proteins that can accumulate
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NxF4Dpv.jpg)
-
-<!-- amyloid histology, structure.. b:782352657701-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/avLcqjo.jpg)
 
@@ -26,8 +22,6 @@ date: 2020-09-07
 
 # Systemic
 
-<!-- systemic amyloidosis types.. b:201650907074-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SsZTLY8.jpg)
 
 - age related: senile
@@ -35,8 +29,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/mYfyj8r.jpg)
 
 ## Transthyretin
-
-<!-- transthyretin function, amyloidosis problem.. b:321363423429-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/j3Yds85.jpg)
 
@@ -53,15 +45,11 @@ date: 2020-09-07
 
 ## AL
 
-<!-- AL amyloidosis aka, cause, diagnosis, treatment.. b:553669266922-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CAFHsEW.jpg)
 
 - primary amyloidosis
 
 ## AA
-
-<!-- AA amyloidosis aka, cause.. b:252195409468-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TubtgX3.jpg)
 
@@ -69,8 +57,6 @@ date: 2020-09-07
 - Acute phase reactants: levels elevated in inflammation
 
 ## Familial Mediterranean Fever
-
-<!-- familial mediterranean fever is, pathogenesis, symptoms, cause of death, treatment.. b:1486371524415-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EyDuw3O.jpg)
 
@@ -80,13 +66,9 @@ date: 2020-09-07
 
 ## Dialysis
 
-<!-- dialysis related amyloidosis pathogenesis, symptoms.. b:996550864294-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L3ZzgBy.jpg)
 
 # Symptoms by organs
-
-<!-- amyloidosis symptoms by organs.. b:1039037008995-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jhPqeQj.jpg)
 

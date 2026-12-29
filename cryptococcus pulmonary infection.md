@@ -8,8 +8,6 @@ date: 2024-10-02
 - tags: #literature #pulmonology
 ---
 
-<!-- cryptococcus pulmonary infection location, sx, histology, CT, treatment b:932002409677-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010151049.png)
 
 - west coast
@@ -38,8 +36,6 @@ Treatment for cryptococcal pneumonia depends on whether there is infection prese
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241002200611.png)
 
 This patient is immunocompromised following lung transplantation and has developed disseminated cryptococcosis, with pneumonia and meningitis. HIV negative immunocompromised patients with this type of infection generally have a poorer prognosis than HIV positive patients. The lungs are the usual portal of entry for cryptococcal infection, and a pneumonia is seen on her chest radiographs and better appreciated on her chest CT (Figure 3, Figure 4, Figure 5, Figure 6).
-
-<!-- cryptococcus meningitis infection treatment b:30369330683-->
 
 The treatment of meningoencephalitis or disseminated disease due to _Cryptococcus_ _neoformans_ typically involves three distinct phases:
 

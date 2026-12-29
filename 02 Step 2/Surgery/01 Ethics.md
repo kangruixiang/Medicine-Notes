@@ -10,15 +10,11 @@ date: 2020-09-07
 
 ## Living will
 
-<!-- A living will is, purpose.. b:1158352987616-->
-
 A living will is a _document_ **that describes the medical decisions a patient would like to have done** in the event that a patient becomes incapable to make decisions due to their medical condition and/or level of consciousness.
 
 A living will typically overrides contrary decision making preferences of the next of kin _unless_ **the patient discussed his/her desired treatment options that were contrary to his/her living will with his/her durable power of attorney prior to becoming incapacitated**.
 
 ## Power of Attorney
-
-<!-- durable power of attorney is, vs living will.. b:1325301981839-->
 
 A durable power of attorney is a **legally appointed surrogate who is entitled to make health care decisions** for a third party.
 
@@ -26,13 +22,9 @@ An important distinction between the decision that can be guided by a living wil
 
 ## Advanced Planning
 
-<!-- advanced planning is.. b:587943304611-->
-
 Advanced planning is the clinical process in which physicians **discuss goals, possible outcomes, wishes and beliefs** with patients and their families in order to inform medical decision making.
 
 ## DNR, DNI
-
-<!-- DNR, DNI are. Withholding vs withdrawing.. b:942187096118-->
 
 Hospitals must provide patients with the capability of making documentable advanced directives, which include:
 
@@ -41,23 +33,17 @@ Hospitals must provide patients with the capability of making documentable advan
 
 _Withholding_ of life-sustaining care occurs when physicians **do not** _initiate_ treatment, such as mechanical ventilation, for a patient who is likely to die according to patient and family wishes; whereas, _withdrawal_ of life-sustaining care occurs when physicians _terminate_ treatment according to decisions made by patients or their families.
 
-<!-- futile treatment is.. b:1072853551654-->
-
 Physicians reserve the right to not provide futile treatment, which is defined as a treatment with a **less than 1% survival benefit or will likely prolong life by less than 6 weeks**.
 
 # Medical Errors
 
 ## Safety culture
 
-<!-- safety culture is, purpose.. b:1364511107662-->
-
 The goal of a safety culture is to **minimize adverse events and patient harm by creating an environment in which safety concerns can be discussed and brought up by all individuals**. This allows for **anticipation of errors identification and prevention of poor outcomes**.
 
 Healthcare organizations use safety culture assessments to measure organizational conditions that lead to adverse events. Safety culture assessments **raise awareness, help track change over time, and create internal and external benchmarks**.
 
 ## Human Factors Design
-
-<!-- human factors design is, achieved how. Examples.. b:1422511394545-->
 
 The goal of the human factors design is to construct healthcare systems that improve the performance of healthcare professionals and reduce hazards. This can be achieved by implementing:
 
@@ -84,8 +70,6 @@ Examples of simplification in human factors design include:
 
 ## PSDA
 
-<!-- PSDA cycle is, used for.. b:1216858780402-->
-
 The **PDSA cycle** is used to test quality improvement changes in a healthcare setting. The steps are:
 
 - **P**lan: Establish the area of desired improvement and potential processes that may deliver results with an expected goal or target.
@@ -97,8 +81,6 @@ The **PDSA cycle** is used to test quality improvement changes in a healthcare s
 
 ## Charts
 
-<!-- quality measurements are plotted how.. b:1676605291709-->
-
 In a health system, quality measurements are typically plotted on **control charts** and **run charts**.
 
 - run charts: trends
@@ -108,8 +90,6 @@ In a health system, quality measurements are typically plotted on **control char
 - control charts: run charts + mean, upper and lower limits
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/59D6F729-5D90-4CB8-B9AD-1D25C43BDCCC.jpg)
-
-<!-- 3 types of quality measures. What are they. Examples.. b:263309004162-->
 
 The three types of healthcare system quality measures are **balancing measures**, **outcome measures** and **process measures.**
 
@@ -121,13 +101,9 @@ Balancing measures determine **how changes in one part of the system may cause p
 
 ## Swiss Cheese Model
 
-<!-- swiss cheese model is.. b:1359161472257-->
-
 In the Swiss Cheese model of system failures, **hazards are stopped from causing harm by a series of barriers**. **Each barrier has weaknesses**, or “holes,” that open and close at random. When **all of the holes in a series of barriers align, then the hazard is able to cause patient harm**.
 
 # Medical Errors
-
-<!-- different types of errors. Examples.. b:355907656832-->
 
 **All errors resulting in harmful outcomes** must be disclosed to patients.
 
@@ -145,8 +121,6 @@ In the Swiss Cheese model of system failures, **hazards are stopped from causing
 
 ## Root Cause Analysis
 
-<!-- root cause analysis is, diagram, errors uncovered are fixed how.. b:65405700011-->
-
 **Root cause analysis** identifies errors **retrospectively** by using all records and interviews with participants involved in the error. For example, after a patient in the intensive care unit dies from an unrecognized and untreated heart attack, all participants are interviewed, records of the surrounding events are analyzed, processes and protocols are evaluated, and environmental factors (room design, etc.) are studied.
 
 The results from **root cause analyses** are plotted on **fishbone diagrams**, which are also called Ishikawa and cause-effect diagrams.
@@ -156,7 +130,5 @@ The results from **root cause analyses** are plotted on **fishbone diagrams**, w
 Errors uncovered by root cause analysis should be fixed **with a corrective action plan**.
 
 ## Failure Mode
-
-<!-- failure mode is, purpose. Example.. b:1634172128644-->
 
 **Failure mode** identifies errors **prospectively** by applying inductive reasoning to predict all of the ways a system might fail and cause an error. For example, to avoid unrecognized pulmonary emboli in postoperative patients, nursing staff is instructed to check vitals and ask about symptoms frequently, patients are instructed to get out of bed periodically, and compression devices are placed on the patient's legs.

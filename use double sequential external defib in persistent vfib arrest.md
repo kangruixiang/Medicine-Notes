@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #icu #cardiology
 ---
 
-<!-- what to do with refractory vfib? -->
-
 The stem describes a patient with ischemic cardiomyopathy who has a V-fib arrest in the ICU. CPR is initiated, and the patient receives advanced cardiac life support according to the American Heart Association guidelines. However, his V-fib has been refractory to standard defibrillation attempts. Are there alternative strategies that we can use?
 
 In a cluster randomized trial ==(DOSE VF)==, Cheskes and coworkers compared two novel defibrillation strategies, one called =="double sequential external defibrillation"== (DSED) and the other =="vector-change"== (VC) defibrillation, to standard defibrillation in adult patients experiencing out-of-hospital V-fib ==refractory to three external shocks==. Survival to hospital discharge was 30.4% in the DSED group, 21.7% in the VC group, and 13.3% in the standard defibrillation group. ==DSED== but not VC was associated with a significantly ==higher likelihood of a patient having a good neurological outcome== compared with outcomes with standard defibrillation.

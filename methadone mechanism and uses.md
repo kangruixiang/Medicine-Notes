@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu
 ---
 
-<!-- methadone mechanisms and uses b:1255524857822-->
-
 Methadone is a unique ==full mu opioid receptor agonist== with an inherently ==long and variable plasma half-life== (average, 24 hours) and a ==shorter analgesic half-life== (4—8 hours) during which it has pain-relieving effects. It can be used clinically to treat both opioid use disorder (OUD) and chronic pain, but the regulations and dosing differ for the two indications.
 
 When methadone is used to ==treat OUD== in the United States, it is highly regulated and can be dispensed only through certified methadone-treatment programs; it is typically ==dosed once daily== in this setting because its long plasma half-life can ==help curb cravings and prevent opioid withdrawal==.

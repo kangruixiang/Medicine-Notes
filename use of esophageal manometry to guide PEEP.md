@@ -14,8 +14,6 @@ date: 2025-10-07
 - At end inspiration: $P_L$ reflects stress from lung distension and should be less than 20-25
 - At end expiration, $P_L$ should be right above 0. $P_L$ less than 0 means atelectasis
 
-<!-- using esophageal manometry for PEEP guidance in ARDS. What pressure to calculate? -->
-
 The ==distending pressure== or ==transmural pressure== across the lung is known as $P_L$. $P_L$ can be calculated using the simple formula that represents all ==transmural pressures==, which is the pressure inside the system minus the pressure outside the system. For the lung under static conditions, this translates to PL = Paw − Ppl, where Paw is the airway pressure and Ppl is the pleural pressure.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251007203809.png)

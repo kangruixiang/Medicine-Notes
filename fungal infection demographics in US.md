@@ -8,8 +8,6 @@ date: 2024-11-08
 - tags: #literature #pulmonology
 ---
 
-<!-- fungal infection US map b:669353575000-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3GwJb9o.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220802213519.png)

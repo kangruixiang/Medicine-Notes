@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Mitral regurgitation surgical indications
 
-<!-- Mitral valve regurgitation surgical indication b:1578111499804-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813141422.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718091106068.png)

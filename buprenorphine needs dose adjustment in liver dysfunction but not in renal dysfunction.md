@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu
 ---
 
-<!-- buprenorphine when to adjust dosing b:1253099725658-->
-
 Buprenorphine (and buprenorphine-naloxone formulations) are primarily ==metabolized in the liver by CYP3A4== and ==excreted by the gastrointestinal system==. For patients with moderate to severe hepatic dysfunction, dose reduction and/or avoiding buprenorphine should be considered. Because the kidneys have little role in the metabolism and excretion of buprenorphine, the medication ==dose does not need to be adjusted for either acute or chronic kidney dysfunction==. The medication is also not significantly dialyzed because it has a large volume of distribution and is highly protein bound, so doses ==do not need to be adjusted for patients receiving renal replacement therapy==.[^1][^2][^3][^4][^5]
 
 [^1]: [[SEEK Questionnaires]]

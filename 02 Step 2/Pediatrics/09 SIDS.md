@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 09 SIDS
 
-<!-- ALTE is. Most common ALTE .. b:544165331203-->
-
 - ALTE: Apparent life threatening events. Used to replace near SIDS. Episode of symptoms that's concerning for parent because change in color (cyanosis), tone (hypotonia), breathing (apnea) of infant.
 
 Most of time just parents freaking out. Use hx to figure out
@@ -13,17 +11,12 @@ Most of time just parents freaking out. Use hx to figure out
 - GERD
 - lower airway infection
 - Seizure: abnormal eye movements, limb jerking
-
-<!-- ALTE, watch out for.. b:728570102971-->
-
 - **watch out for**:
 	- sepsis: infected, fevers (change in temp)
 	- heart problems: FTT, dysphagia, murmur
 	- Abuse: multiple injuries
 
 # BRUE
-
-<!-- BRUE is. Overall criteria. Low vs high risk BRUE criterias and management.. b:252931245168-->
 
 - brief resolved unexplained event. Replaces ALTE
 - criteria, must be **unexplained** change in color/tone/breathing/responsiveness:
@@ -42,8 +35,6 @@ Most of time just parents freaking out. Use hx to figure out
 - choking/gagging with spitting up: not BRUE because can be investigated and explained via GERD, infection
 
 # SIDS
-
-<!-- SIDS is, preventions.. b:407772593710-->
 
 - child dies for no reason
 - prevention

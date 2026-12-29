@@ -11,8 +11,6 @@ date: 2024-10-17
 
 ## Cause
 
-<!-- carbon monoxide poisoning cause, dx, treatment b:1229545950238-->
-
 CO is a ==tasteless, odorless, and colorless gas== that may cause a ==headache, weakness, dizziness, and nausea==, along with tachycardia and tachypnea. Toxicity occurs owing to its effect on oxygen binding to the hemoglobin molecule; the gas binds to hemoglobin, forming ==COHb==, with a much greater affinity to hemoglobin than oxygen. This reduces the oxygen-carrying capacity of hemoglobin and leads to cellular hypoxia. COHb increases the affinity of unbound hemoglobin for oxygen, thus causing a ==leftward shift== in the oxyhemoglobin dissociation curve. Additionally, CO binds to the heme moiety of the cytochrome C oxidase in the electron transport chain and ==inhibits mitochondrial respiration==. These effects cause a lower tissue and intracellular PO2 than would otherwise be expected for a given blood oxygen concentration. The ==hemoglobin concentration== and the ==PO2 of blood may be normal==, but the ==oxygen content of the blood is reduced significantly==.
 
 Carbon monoxide, a colorless and odorless gas, can be potentially fatal after exposure if not properly diagnosed and treated. Carbon monoxide poisoning is associated with:

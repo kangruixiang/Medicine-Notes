@@ -8,8 +8,6 @@ date: 2025-10-16
 - tags: #literature #cardiology
 ---
 
-<!-- how to distinguish between constrictive and restrictive cardiomyopathy -->
-
 Distinction between ==constrictive pericarditis== and ==restrictive cardiomyopathy== can be important because ==constriction is a potentially curable== cause of heart failure and options for restrictive cardiomyopathy are limited.
 
 In patients such as this one, who have had ==mediastinal radiation==, both are possibilities. A ==Kussmaul's sign== is a ==rise in jugular venous pressure with inspiration== ([[Kussmaul sign in pericarditis]]). Ordinarily jugular venous and right atrial pressure decrease as intrathoracic pressure decreases, augmenting venous return to the right heart, but in ==constrictive pericarditis==, the ==heart has a fixed volume== due to ==encasement by the pericardium==, and negative intrathoracic pressure with inspiration is not transmitted to the heart. Because the ==pulmonary veins== are intrathoracic but not intracardiac, negative inspiratory pressure decreases left-sided filling and ==allows for increased right ventricular (RV) volume== at the expense of left ventricular (LV) volume. In constriction, this increased right-sided volume with inspiration causes an ==increase in right atrial pressure==. The Kussmaul's sign was originally identified in a patient with constrictive pericarditis, but ==occurs in only one-third of cases==, and can be seen in other conditions that cause right-sided failure, including ==restrictive cardiomyopathy== if the right ventricle is involved. Significant pericardial constriction limits the total volume of blood that can be accommodated by the heart and increases the venous pressure required for right-sided filling.

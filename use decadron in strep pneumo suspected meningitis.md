@@ -8,8 +8,6 @@ date: 2025-11-01
 - tags: #literature #id
 ---
 
-<!-- steroids use in meningitis -->
-
 This patient presents with high fever, altered mental status, and a stiff neck, which, taken together, are highly suggestive of bacterial meningitis. _Streptococcus pneumoniae_ is the most common cause of bacterial meningitis in older adults in developed countries. Initial therapy for _S pneumoniae_ meningitis is a third-generation cephalosporin, but, due to the recent increase in penicillin resistance to _Pneumococcus_, empiric monotherapy with a penicillin or cephalosporin is no longer recommended. Instead, vancomycin should be added to the regimen until cultures show that there is no penicillin resistance. This patient's age and steroid therapy put him at risk for infection with _Listeria_, so he should be empirically treated with ampicillin until cultures are negative. Total duration of antibiotic therapy for culture-proven _S pneumoniae_ meningitis is 10 to 14 days.
 
 Bacterial meningitis has a high mortality and is associated with complications. Neurological complications are common and include altered mental status, increased intracranial pressure, seizures, and hearing loss. The ==early administration of dexamethasone== (0.15 mg/kg every 6 h for 4 days) in patients with suspected bacterial meningitis has been shown to ==reduce the rate of hearing loss== and other ==neurological complications==. If cerebrospinal fluid or blood cultures do not grow ==_S pneumoniae_==, then dexamethasone should be ==stopped prior to completing 4 days of therapy==.[^1][^2][^3][^4][^5][^6]

@@ -8,8 +8,6 @@ date: 2023-03-29
 - tags: #permanent #icu
 ---
 
-<!-- where should balloon pump sit location wise and what are complications of misplacement? b:488612605352-->
-
 Balloon should be located just below left subclavian artery, at the level of AP window on CXR
 
 - too high: occlude CNS vessels

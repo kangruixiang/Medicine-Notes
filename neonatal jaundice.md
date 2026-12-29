@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Overview
 
-<!-- prehepatic, posthepatic, intrahepatic type of bilirubin and causes b:962701782047-->
-
 ![](https://i.imgur.com/q4QxE0B.png)
 
 - Prehepatic: mostly unconjugated
@@ -32,8 +30,6 @@ date: 2020-09-07
 
 ## D. Bilirubin
 
-<!-- direct vs indirect bilirubin. Urine color, solubility, BBB. Which one is worse.. b:938361701621-->
-
 Direct bilirubin aka conjugated:
 
 - has **charge**, water soluble, cannot cross cell membrane
@@ -49,8 +45,6 @@ Indirect bilirubin aka unconjugated:
 - **Can cross BBB**: kernicterus
 
 # Jaundice
-
-<!-- physiologic vs pathologic onset, resolution, bili, rise b:221647625398-->
 
 ## Physiologic jaundice
 
@@ -72,8 +66,6 @@ Pathological jaundice: atresia, sepsis, metabolic problems. Something is wrong
 
 ## Treatment
 
-<!-- ignore -->
-
 Only works for unconjugated bilirubin. For physiologic jaundice, help baby move bilirubin along. Pathologic jaundice requires surgery.
 
 - High bili: convert unconjugated to conjugated via blue box
@@ -81,13 +73,9 @@ Only works for unconjugated bilirubin. For physiologic jaundice, help baby move 
 
 # Work up
 
-<!-- jaundice baby workup.. b:1144504309559-->
-
 ![](https://i.imgur.com/dObZeXo.png)
 
 ## Breast Feeding
-
-<!-- breast feeding vs breast milk jaundice. Management b:67352703008-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200822091656157.png)
 

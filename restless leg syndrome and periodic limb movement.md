@@ -8,8 +8,6 @@ date: 2024-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- restless leg syndrome patient population and symptoms b:422575972776-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153303.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153308.png)
@@ -18,17 +16,15 @@ date: 2024-10-18
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153318.png)
 
-<!-- Restless leg syndrome treatment. What is augmentation b:253316996260-->
-
 - augmentation risks:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153413.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153358.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153457.png)
 
 ## Periodic Limb Movement
-
-<!-- what is periodic limb movement disorder, treatment b:539597480436-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153520.png)
 

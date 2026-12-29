@@ -12,8 +12,6 @@ date: 2025-09-27
 
 - [[DRESS syndrome causes]]
 
-<!-- dress syndrome symptoms, how it differs from SJS? scoring system? b:745293151330-->
-
 Unlike other medication reactions, the ==onset of symptoms is delayed==, often by ==2 to 6 weeks==, from the time of exposure. Patients begin with ==fever and flulike symptoms==, which are quickly followed by ==burning skin pain and rash==.
 
 Patients typically develop a morbilliform exanthem that starts on the ==face and upper trunk and spreads distally==. Eventually the patients develop striking ==facial edema and redness== (SJS/TEN does not have facial edema), a hallmark of this condition. Oral mucosal involvement is common but is less severe than SJS/TEN or EM major.
@@ -31,8 +29,6 @@ Discontinuation of the likely offending agent is the first step in managing DRES
 ---
 
 ## Drug Hypersensitivity Syndrome (or DRESS Syndrome)
-
-<!-- DRESS medications, symptoms, diagnosis b:454104912487-->
 
 Unlike other medication reactions, the ==onset of symptoms is delayed==, often by ==2 to 6 weeks==, from the time of exposure. Patients begin with ==fever and flulike symptoms==, which are quickly followed by ==burning skin pain and rash==. Patients typically develop a morbilliform exanthem that starts on the ==face and upper trunk and spreads distally== (**[Figure 131](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f131)**). Eventually the patients develop striking ==facial edema and redness== (SJS/TEN does not have facial edema), a hallmark of this condition. Oral mucosal involvement is common but is less severe than SJS/TEN or EM major.
 

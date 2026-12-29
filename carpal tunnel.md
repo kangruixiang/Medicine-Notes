@@ -17,13 +17,9 @@ Symptoms of CTS are frequently worse at night and can be exacerbated by repetiti
 
 CTS is primarily a **clinical diagnosis**.  Nerve conduction studies (NCS) are usually performed during atypical presentations, to evaluate disease severity, and prior to considering surgery (sensitivity 56%-85%, specificity 94%).  Electromyography is often done with NCS to differentiate neurogenic versus myopathic weakness.  Neither of these studies is necessary in this patient as her symptoms are mild and her presentation is typical of CTS **(Choice C)**.
 
-<!-- carpal tunnel diagnosing study b:423683388180-->
-
 Compression of the median nerve in **carpal tunnel syndrome** (CTS) results in loss of myelination. Axonal loss may also occur if the compression is severe. **==Nerve conduction studies==** (NCS) can confirm the diagnosis and assess the severity of CTS by demonstrating slowed conduction along the nerve at the level of the carpal tunnel. Reduced amplitudes indicate axonal loss. ==Electromyography== (EMG) is frequently combined with NCS and may show denervation of muscles innervated by the median nerve with relative sparing of those that are not.
 
 NCS and EMG are indicated for patients with chronic or refractory CTS who are being considered for surgery. They are not usually needed in the initial diagnosis (which is typically based on clinical features) but can be considered if the diagnosis is uncertain.
-
-<!-- carpal tunnel treatment b:1502272901023-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220614145150.png)
 

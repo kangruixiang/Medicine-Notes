@@ -8,8 +8,6 @@ date: 2024-10-22
 - tags: #literature #pulmonology
 ---
 
-<!-- double trigger on ventilator strategy b:940837632369-->
-
 This patient has severe ARDS from COVID-19, requiring a very low tidal volume to ensure lung protection. His breathing pattern on the ventilator waveforms shows that he double triggers with many breaths. Despite the fact that the tidal volume on assist control is set at 350 mL, his tidal volumes are much higher with each double-triggered breath. Adding an inspiratory hold time is the measure most likely to decrease this phenomenon (choice B is correct).
 
 Results from the seminal ARMA trial in 2000 showed that low tidal volume ventilation (6 mL/kg ideal body weight, along with a plateau airway pressure <30 cm H2O) in ARDS, compared with a high tidal volume (12 mL/kg ideal body weight), was associated with a 25% relative improvement in survival. This trial did not address the approach to double triggering, during which patients may receive much larger tidal volumes than what is set on the ventilator. However, this covert delivery of large tidal volumes has become increasingly apparent.

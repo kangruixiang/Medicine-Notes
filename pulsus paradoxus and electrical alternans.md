@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #cardiology
 ---
 
-<!-- what are pulsus paradoxus and electrical alternans? -->
-
 ==Pulsus paradoxus== represents exaggerated ventricular interdependence and is a key clinical feature of cardiac tamponade. Because both the right and left ventricles are encased in a pericardium with ==fixed volume== owing to a pericardial effusion, ==increased right ventricular== (RV) filling with ==inspiration== causes the ==right ventricle to fill at the expense of the left ventricle==, decreasing left ventricular (LV) stroke volume and BP.[^1]
 
 It is characterized by a ==fall in systolic pressure of greater than 10 mm Hg during inspiration==. Pulsus paradoxus is not specific for tamponade and must be interpreted in conjunction with other clinical and echocardiographic features.

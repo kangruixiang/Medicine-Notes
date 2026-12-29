@@ -25,8 +25,6 @@ Rashes in persons with skin of color may be harder to detect since the pink-red 
 
 ## Diagnostic Tests for Skin Disorders
 
-<!-- skin disorder diagnostic tests b:1056656663461-->
-
 Diagnostic tools and tests that may augment the physical examination include preparation of specimens using ==potassium hydroxide== (KOH), ==wet mounting==, or ==Tzanck== preparations; and use of a ==Wood lamp== or a dermatoscope to visualize lesions. These techniques and tools are easy to use and have minimal equipment requirements; however, skill and experience are necessary for accurate and reliable interpretation.
 
 If ==tinea or candida== is suspected, a ==scraping of the skin== at the leading edge of the rash is done. The scale is placed on a microscope slide, and ==KOH== is applied to the specimen. The presence of branching hyphae indicates tinea, whereas the presence of pseudohyphae indicates candida. Similarly, a ==wet mount== is done when evaluating for ==scabies==. In this case, ==mineral oil== is used in place of KOH. Mineral oil will allow the scabies mite to stay alive and will aid in detection.

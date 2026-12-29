@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Prostate Cancer
 
-<!-- prostate cancer prognosis, management b:1472117845493-->
-
 **Prostate cancer** is widely prevalent in men age >65. Most cases are slow-growing and do not result in death. Risk stratification using digital rectal examination, PSA level, and biopsy with Gleason score can help to determine the optimal treatment approach and prevent unnecessary treatment-related morbidity.
 
 Patients with prostate cancer are generally stratified as **very low-risk** when the following features are present:

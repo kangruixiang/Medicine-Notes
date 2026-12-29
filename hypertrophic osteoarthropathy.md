@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology #oncology
 ---
 
-<!-- hypertrophic osteoarthropathy sx, dx b:450345496584-->
-
 The chest radiograph shows a mass in the right lower lobe (Figure 3). In a smoker, this suggests the diagnosis of ==lung cancer==. Pain and swelling over the long bones would most likely be due to ==hypertrophic osteoarthropathy== (HOA). The ==99mTc bone scan== is the most sensitive diagnostic test, the isotope concentrating in areas of the increased ==osteoblastic activity== and ==subperiosteal new bone formation== that characterizes the condition (Figure 2). The diagnosis may also be established when radiography shows new bone proliferation in the long bones, especially the radius, ulna, tibia, and fibula (Figure 4). Although the 18FDG-PET scan will show hypermetabolic activity in the same areas, this test is neither as sensitive nor specific in the diagnosis of HOA as the radionuclide scan.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241011110503.png)

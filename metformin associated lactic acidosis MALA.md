@@ -8,8 +8,6 @@ date: 2025-09-12
 - tags: #literature #nephrology
 ---
 
-<!-- metformin associated lactic acidosis signs and diagnosis b:492071192585-->
-
 This patient's history is most consistent with ==metformin-associated lactic acidosis== (MALA). The patient has ==severe metabolic acidosis== with ==very large anion gap==, ==no osmolar gap== ([[plasma osmolar gap calculation]]), and very increased serum lactate—that is, she has severe lactic acidosis. However, aside from the lactate level itself, there is ==no evidence of shock of any type==, ==nor is there evidence of infection==. Osmolar gap is normal, ruling out concomitant methanol or ethylene glycol ingestion. Ketones are not measured, but the delta anion gap:delta bicarbonate ratio is 1.95, most consistent with pure lactic acidosis.
 
 MALA is an uncommon but potentially life-threatening complication of both chronic metformin use and acute overdose. The associated mortality is 30% to 50%. MALA is a form of ==type B lactic acidosis, not associated with tissue hypoxia== ([[lactic acidosis types]]). The mechanism of lactic acidosis appears to be via its ==interaction with cytochrome complexes I and IV==, resulting in impaired oxidative phosphorylation. Metformin toxicity tends to result in very high serum lactate levels, in comparison with type A lactic acidoses; one study demonstrated median lactate levels of 53.15 mg/dL (5.9 mmol/L) in septic shock, compared with median levels of 132.43 mg/dL (14.7 mmol/L) in MALA.

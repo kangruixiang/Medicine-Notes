@@ -6,8 +6,6 @@ date: 2020-10-26
 
 - related: [[Infectious Disease ID]], [[fulminant clostridium difficile]]
 
-<!-- C diff rx, abx restriction b:884982597864-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220731150538.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200206203514691.png)

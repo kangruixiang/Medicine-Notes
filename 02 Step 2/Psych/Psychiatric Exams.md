@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Psychiatric Exams
 
-<!-- MMSE is, assesses, grading.. b:1460823784754-->
-
 The Mini-Mental Status Exam (MMSE) is a frequently-used test to assess gross cognitive functioning. The areas of cognitive function it evaluates include:
 
 - Orientation (person, place, time)
@@ -21,8 +19,6 @@ The MMSE is graded out of 30 points, with **>25** indicating intact cognition.
 
 ## Personality
 
-<!-- personality testings.. b:1251865147953-->
-
 Personality testing can be objective or projective:
 
 - _Objective:_ **Minnesota Multiphasic Personality Inventory** (MMPI-2)
@@ -34,8 +30,6 @@ The **Rorschach Test** involves interpretation of inkblots to identify themes in
 
 ## Intelligence
 
-<!-- intelligence tests scoring, adults, kids. Mental retardation score.. b:788177137362-->
-
 Intelligence testing results in an IQ score, which has a mean of **100** and a standard deviation of **15**.
 
 The Wechsler Adult Intelligence Scale (WAIS) is the most commonly used IQ test for **adults**.
@@ -46,19 +40,13 @@ Mental retardation is typically diagnosed at **IQ < 70.** As of DSM-V, mental re
 
 ## Depression
 
-<!-- depression test.. b:1052880339160-->
-
 **Beck's Inventory** is used to measure the severity of a patient's depression. For patients 13 and above.
 
 ## Brain lesions
 
-<!-- brain lesion psychic test.. b:1640829725669-->
-
 The Halstead-Reitan battery is used **to identify and localize brain lesions**.
 
 # Others
-
-<!-- ignore.. b:477171529161-->
 
 **Mood** refers to how the patient is _feeling_.
 
@@ -68,8 +56,6 @@ The Halstead-Reitan battery is used **to identify and localize brain lesions**.
 
 - Example: A patient recalls tragic events without emotion (a flat affect).
 
-<!-- tangentiality vs circumstantiality.. b:1170233905688-->
-
 _Tangentiality_ refers to a thought process that escapes onto a tangent, and **never returns to the intended end point**.
 
 - Example: "I was feeling suicidal because last time I went to my friend's house, which is back by this really cool place I used to hang out by as a kid, where I used to."
@@ -78,19 +64,13 @@ _Circumstantiality_ refers to a thought process that includes numerous unnecessa
 
 - Example: "The voices are worse when I either use cocaine, which I get from my dealer, who is really good at chess and random things like, or when I use heroin."
 
-<!-- ideas of reference is.. b:660522639822-->
-
 **Ideas of reference**: Belief that some general event is uniquely related to the patient.
 
 - Example: The patient believes the radio is talking to him/her.
 
-<!-- thought broadcasting is.. b:316109346520-->
-
 **​Thought broadcasting**: Belief that one's thoughts can be heard by others.
 
 - Example: The patient is paranoid that someone will not like them because of negative thoughts they had about that person.
-
-<!-- ignore.. b:446279508299-->
 
 **Illusions** are inaccurate perceptions of _real_ stimuli.
 
@@ -100,11 +80,7 @@ _Circumstantiality_ refers to a thought process that includes numerous unnecessa
 
 - Example: Hearing a man's voice in an empty room.
 
-<!-- narcolepsy hallucinations.. b:1660328981500-->
-
 Hypnagogic (immediately before falling sleep) and hypnopompic (before waking up) hallucinations can occur with **narcolepsy**, though they may also occur in patients without the disorder.
-
-<!-- visual, auditory, olfactory, tactile hallucinations ddx.. b:1595055876823-->
 
 Visual hallucinations are common in **delirium**, **alcohol withdrawal**, and **drug intoxication**. Many other miscellaneous causes may be responsible as well, including **Lewy body dementia**.
 

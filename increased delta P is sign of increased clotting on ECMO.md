@@ -11,8 +11,6 @@ sr-ease: 330
 - tags: #literature #icu
 ---
 
-<!-- in ECMO what does increase in transmembrane pressure indicate? b:1376766640488-->
-
 Delta P is membrane pressure drop, also AKA transmembrane pressure, defined by difference in pressure of blood pre-membrane (ecmo) lung and post-membrane lung.
 
 $$\blacktriangle P=P_{Pre}-P_{Post}$$

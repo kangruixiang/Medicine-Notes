@@ -10,10 +10,6 @@ date: 2024-09-17
 
 ## Questions 1
 
-<!--
-A 64-year-old man is complaining of progressive dyspnea without a clear explanation. At the peak of a symptom limited exercise test, his Vo2 is 1350 mL/min (62% predicted), his minute ventilation is 55 L/min, the arterial pH is 7.27, the Pco2 is 47 mm Hg, and the Po2 is 80 mm Hg on room air. His pretest spirometry shows an FEV1 of 3.0 L (81% predicted) and a measured maximum voluntary ventilation (MVV) is 49 L/min. His heart rate at peak exercise is 71% predicted. His BP at rest is 124/70 mm Hg and goes to 178/78 mm Hg at end exercise. Which of the following patterns does this most likely represent?
--->
-
 ### Answer
 
 These exercise data are a focused report addressing key elements. This patient has a significant limitation in exercise capacity as evidenced by a maximum Vo2 of only 62% predicted. A common approach to determining the cause of the exercise limitation is to evaluate ventilatory, gas exchange, and cardiovascular factors. The most obvious limiting factor in this patient involves the ventilatory system where we see that his exercise ventilation exceeds his measured MVV. Moreover, this limitation appears to limit his ability to lower his Pco2 to buffer the developing metabolic acidosis from exercise induced lactate production.

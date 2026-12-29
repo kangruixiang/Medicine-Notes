@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # perforated peptic ulcer
 
-<!-- suspected perforated peptic ulcer management b:574360434410-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823062609508.png)
 
 This patient's acute abdominal pain with significant tenderness and guarding is highly suggestive of bowel perforation with peritonitis. A perforated peptic ulcer is the most common etiology, and is especially likely in this patient who has a history of "burning" abdominal sensations. In contrast to patients with renal colic, who tend to writhe in pain, patients with peritonitis tend to lie flat and motionless to limit peritoneum irritation. Rupture of a hollow organ allows air into the abdomen (pneumoperitoneum); this air can often be detected by an **upright** chest x-ray. It is important to keep the patient in an upright position so that air within the peritoneal cavity can be visualized beneath the diaphragm. Pneumoperitoneum identification in a supine patient can be much more difficult. Given this patient's presentation, the presence of pneumoperitoneum on the chest x-ray would likely be diagnostic. If the findings of the chest x-ray are unclear, an abdominal CT scan may be useful **(Choice C)**.

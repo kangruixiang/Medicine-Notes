@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #hemeonc
 ---
 
-<!-- TXA uses in pregnancy bleed -->
-
 In the WOMAN trial, >20,000 patients with postpartum hemorrhage after a vaginal birth or cesarean section were randomized to receive either tranexamic acid or placebo. Death due to bleeding was significantly reduced without a significant increase in complications.[^1][^2]
 
 [^1]: [[SEEK Questionnaires]]

@@ -8,8 +8,6 @@ date: 2025-09-30
 - tags: #literature #pulmonology
 ---
 
-<!-- what does air bronchogram look like on US? How does it help with diagnosis? -->
-
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/4967c7fa-3509-40fb-a4db-efdbcd15a1a8.mp4"></video>
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250930215840.png)

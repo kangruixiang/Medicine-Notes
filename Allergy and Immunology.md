@@ -66,10 +66,6 @@ date: 2020-09-07
 
 ## Antibodies
 
-<!-- anti-smith antibodies b:567123829214-->
-
 Anti-smith antibodies are also fairly specific for systemic lupus erythematosus.
-
-<!-- anti mitochondrial antibodies b:365454901450-->
 
 Anti-mitochondrial antibodies are classically associated with primary biliary cirrhosis.

@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- mucor pulmonary pseudoaneurysm CT and treatment b:1372777935325-->
-
 The cytology from the BAL demonstrates broad, thin-walled, nonseptate hyphae with irregular branching at right angles, which is consistent with pulmonary mucormycosis (PM). Mucormycosis is an invasive fungal disease seen most commonly in patients with an underlying immunodeficiency. Patients with hematologic malignancies are at risk, particularly when they are neutropenic. In these patients, the lungs are the most frequent site of infection, with sinuses being the second most common. PM is a highly lethal invasive mycotic infection that is characterized by angioinvasion, infarction, and tissue necrosis. The CT pulmonary angiogram demonstrates a 1.9 × 1.5-cm saccular contrast-enhancing lesion in the left lower lobe posterior basal segment, medial to the left lower lobe cavitary lesion (Figure 3). This constellation of findings is consistent with the diagnosis of pulmonary artery pseudoaneurysm (PAP) due to PM, which is best treated with embolization (choice A is correct).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241025163613.png)

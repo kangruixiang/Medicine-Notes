@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #nephrology
 ---
 
-<!-- common medication causes for hyponatremia -->
-
 The patient presented with decompensated heart failure causing both cardiogenic shock and pulmonary edema. Over the course of the patient's ICU stay, she improved with diuresis; however, she has developed ==hyponatremia== and ==hyperkalemia==. Although a number of conditions can cause these electrolyte abnormalities, it is prudent to review the patient's medications to ensure medications are not causing or contributing to the problem.
 
 All of the medications listed are associated with the development of hyponatremia. ==Unfractionated heparin== is a known ==inhibitor of aldosterone production== by the zona glomerulosa of the adrenal glands. Heparin has been associated with the development of both ==hyponatremia and hyperkalemia==, most commonly seen within ==1 to 3 days of initiation==. Of note, the patient has also developed nonanion gap acidosis, which should raise suspicion for a ==renal tubular acidosis== ([[11 RTA]]) that can be seen in the setting of aldosterone deficiency.

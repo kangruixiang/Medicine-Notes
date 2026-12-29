@@ -11,8 +11,6 @@ date: 2022-04-28
 
 ## Asymptomatic Gallstones
 
-<!-- different types of gallstones b:433382016987-->
-
 Gallstones can be characterized as either ==cholesterol stones or pigment stones==, which are black or brown. Cholesterol stones are the result of ==supersaturation of the bile with cholesterol==; they account for approximately 75% of cases in the United States. Risk factors for cholesterol cholelithiasis include ==older age, female sex== (twice as likely as in men), American ==Indian== ethnicity, ==Western diet, pregnancy, rapid weight loss, obesity, total parenteral nutrition, and drugs== such as estrogen and somatostatin analogues. ==Black pigment== stones, usually composed of ==calcium bilirubinate==, can form in patients with chronic ==hemolytic disease states==, ineffective erythropoiesis, ileal disease such as ==Crohn disease==, and ==cirrhosis==. ==Brown pigment== stones are composed of ==unconjugated bilirubin== and varying amounts of other substances, such as cholesterol, but also contain bacteria. These are typically found in patients with biliary stasis and bacterial biliary infection, as can be seen in chronic biliary obstruction.
 
 Gallstones are commonly discovered when patients undergo abdominal imaging for unrelated reasons. Ultrasound and CT can identify gallstones, whereas plain radiography identifies gallstones uncommonly.
@@ -48,8 +46,6 @@ Stones in the common bile duct are a leading cause of obstructive jaundice. Comp
 The presence of cholangitis is heralded by the onset of the Charcot triad (fever, jaundice, and right-upper-quadrant abdominal pain) or Reynold pentad (Charcot triad plus hypotension and altered mental status). Cholangitis is potentially life-threatening, and antibiotic therapy targeting gram-negative _Enterobacteriaceae_ should be administered. Identified common bile duct stones should be removed urgently with ERCP in patients with cholangitis, after which elective cholecystectomy should be performed during the initial hospitalization or within 2 weeks to reduce the risk for complications. In patients who are not surgical candidates, endoscopic sphincterotomy can be performed to facilitate the passage of additional common bile duct stones.
 
 ## Gallbladder Polyps
-
-<!-- gallbladder polyps management b:296320369116-->
 
 Gallbladder polyps, usually incidental findings, can be seen on 1% to 5% of gallbladder ultrasounds. ==They can be neoplastic==, such as an adenoma, or ==nonneoplastic==, such as cholesterol polyps or adenomyomas. The best predictor of a malignant or premalignant lesion is size of the gallbladder polyp, ==with polyps greater than 1 cm in size being more likely to be neoplastic==. ==Gallbladder polyps associated with gallbladder stones or primary sclerosing cholangitis are also more likely to be neoplastic==. Management of gallbladder polyps is outlined in **[Figure 32](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f32)**.
 

@@ -8,11 +8,7 @@ date: 2020-09-07
 
 # Basal Cell Carcinoma
 
-<!-- ignore.. b:1686151602740-->
-
 Basal cell carcinoma (BCC) is the **most common skin cancer in the United States**. BCC typically occurs on sun-exposed areas and arises from mutated basal cells within the epidermal layer.
-
-<!-- BCC risks.. b:1201007597634-->
 
 Predisposing factors thought to play a role in the development of BCC include:
 
@@ -24,8 +20,6 @@ Predisposing factors thought to play a role in the development of BCC include:
 - **Regions near equator**
 - **Male gender**
 - **Fair skin**
-
-<!-- ignore.. b:1474361038767-->
 
 Basal cell carcinoma typically develops on **sun exposed areas such as the face, scalp, ears, and hands**. Basal cell carcinoma is more likely to develop on the upper lip, whereas squamous cell carcinoma is more likely to develop on the lower lip.
 
@@ -44,8 +38,6 @@ Complications associated with BCC include the following:
 - **Scarring**
 - **Nerve damage**
 
-<!-- BCC treatment.. b:274943393254-->
-
 Treatment options for basal cell carcinoma consist of:
 
 - **Electrodessication and curettage**
@@ -62,13 +54,9 @@ Radiation therapy is only used **when disease is extensive or the patient cannot
 
 # Squamous Cell Carcinoma
 
-<!-- ignore.. b:642964216150-->
-
 **Squamous cell carcinoma (SCC)** is the second most common skin cancer in the United States. It results in **scaly, ulcerated skin lesions.**
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9E20D290-98EB-4689-9A3C-28884D943B80.jpg)
-
-<!-- SCC risks.. b:567143682895-->
 
 Risk factors for the development of SCC include:
 
@@ -84,8 +72,6 @@ Risk factors for the development of SCC include:
 - marjolin's:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/97CF8EA8-2A43-4A14-944D-6BDFD7194657.jpg)
-
-<!-- ignore.. b:215749839868-->
 
 SCC can occur on any cutaneous area, but most commonly presents on sun exposed areas, with the head (i.e. lower lip, face, and scalp) and neck areas being most common.
 
@@ -103,8 +89,6 @@ SCC may result in complications such as:
 - Nerve damage
 - Death
 
-<!-- SCC Treatment.. b:1695049346406-->
-
 Treatment of SCC is dependent on the location and depth of the cancerous cells. Treatment options consist of:
 
 - **Cryotherapy**
@@ -118,8 +102,6 @@ Topical chemotherapy agents such as **5-Fluorouracil (5-FU) and epidermal growth
 For SCC of the face and other cosmetically sensitive areas, Mohs surgery is the preferred treatment.
 
 # Cellulitis
-
-<!-- cellulitis vs erysipelas cause, location, symptoms.. b:924338078782-->
 
 Cellulitis and erysipelas are a cutaneous infection that develops due to **bacteria penetrating broken skin**.
 
@@ -149,11 +131,7 @@ Unlike in cellulitis, the lesions associated with erysipelas are **raised relati
 
 Patients with erysipelas also tend to have a more **acute onset of symptoms** and **systemic symptoms, such as fever and chills**, are usually present. Cellulitis has a more indolent course.
 
-<!-- surgery and development of cellulitis/erysipelas.. b:356105392402-->
-
 Impaired **lymphatic drainage** from surgery can predispose to the development of cellulitis and erysipelas. Likewise, **lymphatic damage** sustained during the course of infection can increase the risk of local recurrence.
-
-<!-- gnore.. b:549893485212-->
 
 The typical presentation of a patient with cellulitis or erysipelas includes the following cutaneous findings:
 
@@ -173,8 +151,6 @@ Cellulitis and erysipelas are both **clinical diagnoses based on clinical manife
 
 Cultures are more useful in **cases where there is systemic toxicity**.
 
-<!-- cellulitis, erysipelas treatment.. b:740729075647-->
-
 Patients with either purulent or nonpurulent cellulitis can be treated empirically with oral antibiotics that include:
 
 - **Clindamycin**
@@ -187,8 +163,6 @@ Treatment of erysipelas in patients without systemic manifestations is **oral pe
 
 # Necrotizing Fascitis
 
-<!-- necrotizing fasciitis is, symptoms, cause.. b:190767516906-->
-
 Deep-tissue infection (necrotizing fasciitis, clostridial gas gangrene) is also characterized by **severe pain that is out of proportion** to obvious clinical signs. These syndromes are commonly due to **group A _Streptococcus_** or mixed anaerobic infection. Symptoms generally evolve over **several hours to days** and are usually associated with skin **necrosis, bullae, and crepitus or signs of significant systemic toxicity (high fever, hypotension)**. Abscess/cellulitis/hematoma does not have systemic signs. Pyomyositis is abscess of muscles and presents with systemic signs but the pain does not spread quickly to other places.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13670.jpg)
@@ -200,8 +174,6 @@ This patient has fever, hypotension, **erythema**, and **swelling**. Notably, sh
 Patients with necrotizing fasciitis have pain and swelling of the affected site. The pain is frequently more severe than expected based on the degree of swelling and erythema and usually precedes systemic signs such as fever or hypotension. Untreated necrotizing fasciitis progresses to rapid discoloration of the affected site, purulent discharge, bullae, and necrosis. Imaging can reveal the extent of the infection and identify air in the tissue bed. However, if necrotizing fasciitis is strongly suspected, therapy should not be delayed to pursue additional imaging. Broad-spectrum **antibiotic** therapy and **resection** of necrotic tissue are necessary for treatment. Because of its rapid progression, necrotizing fasciitis causes significant morbidity and mortality even with aggressive treatment.
 
 # Decubitus Ulcers
-
-<!-- decubitus ulcers is, pathogenesis, risks.. b:705301827665-->
 
 Decubitus ulcer (also known as **a pressure ulcer)** describes a **localized ulceration**, which typically develops over a bony prominence (e.g. sacrum, heel) **from unrelieved pressure** (i.e. hospital bed or wheelchair confinement).
 
@@ -221,8 +193,6 @@ Other risks include:
 - Increased moisture (e.g. perspiration, feces)
 - Shearing forces (e.g. patients positioned at an incline).
 
-<!-- decubitus ulcers stages.. b:307763514979-->
-
 Clinical presentation will vary depending on the **stage (I – IV)** and can range **from mild erythema to extensive muscular necrosis**.
 
 Stage I represents **intact skin with nonblanchable redness**.
@@ -233,13 +203,9 @@ Stage III represents **full thickness loss** of skin that extends **into the sub
 
 Stage IV represents **full thickness loss of skin and subcutaneous tissue that extends into the muscle, tendons, and bone**.
 
-<!-- decubitus ulcer diagnosis.. b:916318276079-->
-
 The best way to diagnose a decubitus ulcer is by **determining its location**, completing a **thorough examination of the wound and tissue**, and taking a **tissue sample for wound cultures**.
 
 If there is bone involvement, a **bone biopsy or MRI** may be required to determine if the patient has osteomyelitis.
-
-<!-- decubitus ulcers complications.. b:957030304081-->
 
 Decubitus ulcers may result in:
 
@@ -248,8 +214,6 @@ Decubitus ulcers may result in:
 - Sepsis
 - Osteomyelitis
 - Squamous cell carcinoma \*\*(Marjolin ulcer). \*\*
-
-<!-- decubitus ulcers management.. b:1042707546688-->
 
 The **first step** in management focuses on **patient positioning** to help minimize tissue pressure and further damage. Patients should be repositioned **every 2 hours** regardless of the stage.
 
@@ -262,8 +226,6 @@ Stage II decubiti are treated with **occlusive dressings**.
 Stage III and IV decubiti require **surgical debridement of the necrotic tissue** and appropriate dressing changes. Some patients may benefit from hyperbaric and negative pressure therapy.
 
 # Melanoma
-
-<!-- ignore.. b:1001768933260-->
 
 Melanoma is **the most dangerous form of skin cancer** that **arises from mutated melanocytes** (pigment producing cells within the skin). Melanoma is predominantly a malignancy of the skin, but can occur anywhere in the body.
 
@@ -308,15 +270,11 @@ Melanoma may result in the following complications:
 
 The most important prognostic factors in melanoma are tumor thickness and presence of ulceration.
 
-<!-- melanoma treatment.. b:1359662420893-->
-
 The mainstay of melanoma treatment is **surgical excision with negative margins**. Adjuvant medications are used when distant sites are involved.
 
 Mohs surgery is one of the best forms of **excisional surgery** types in treating melanoma. This form of surgery **allows the surgeon to map the tissue removed and inspect the sample for tumor cells while the patient is still in the operating room**. As a result, the surgeon is able to remove minimal tissue to achieve clear margins, with the option to remove more as required.
 
 # Skin Abscess
-
-<!-- skin abscess cause. Carbuncle is. Hidradenitis suppurativa is.. b:1527318982021-->
 
 Skin abscesses are most often caused by **_S. aureus_**.
 
@@ -329,8 +287,6 @@ Hidradenitis suppurativa is the term for **recurrent abscesses in the axilla, gr
 ![](https://photos.thisispiggy.com/file/wikiFiles/34525DAE-E9DC-4BE7-B6B8-027F56B6E79E.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EFFB9558-5C75-4108-BEFF-E502B7FFC769.jpg)
-
-<!-- ignore.. b:112965692563-->
 
 Skin abscesses are generally:
 

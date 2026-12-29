@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #id
 ---
 
-<!-- rationale for using combination therapy for pseudomonas in ICU? b:420514525471-->
-
 - combination therapy for pseudomonas can cover different resistance mechanism
 - it does not improve synergy and does not prevent resistance development
 

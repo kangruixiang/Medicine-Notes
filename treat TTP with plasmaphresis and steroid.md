@@ -8,8 +8,6 @@ date: 2025-10-04
 - tags: #literature #hemeonc
 ---
 
-<!-- TTP treatment -->
-
 It is rare for a patient with TTP to have the full classic pentad (fever, MAHA, thrombocytopenia, renal failure, and neurologic symptoms).  The presence of MAHA and thrombocytopenia (not due to other causes) is enough to diagnose suspected TTP and initiate treatment with **==plasma exchange==** (even without fever, as in this patient).  Measurement of ADAMTS13 activity is not required to make the diagnosis.  Replacement of ADAMTS13 via plasma exchange stabilizes and improves most cases of idiopathic TTP.  Failure to institute timely therapy can lead to devastating end-organ consequences.  Initiating plasma exchange therapy while waiting for additional test results is the most appropriate next step in management.  Patients refractory to plasma exchange therapy may respond to rituximab or cyclosporine. Contrast this with ITP ([[ITP immune thrombocytopenia]])
 
 ==Corticosteroids== and other immunosuppressive drugs may reduce antibody formation in ==idiopathic TTP or prevent bleeding== when the platelet count is very low.  These are usually ==given as an adjunct to plasma exchange== or later in the course of the disease pending initial response to plasma exchange.

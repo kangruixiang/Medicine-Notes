@@ -8,8 +8,6 @@ date: 2025-09-30
 - tags: #literature #pharm
 ---
 
-<!-- what is time dependent killing, concentration dependent killing, and concentration dependent with time depent killing? -->
-
 Time-dependent killing (a.k.a. time above MIC)
 
 - **Key idea:** The antibiotic works best when its level stays **above the bacteria’s MIC** (minimum inhibitory concentration) for as long as possible.

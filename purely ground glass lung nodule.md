@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- pure ground glass nodule likely cause, what to do, current guideline based on size b:1665901889125-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017100132.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017100139.png)

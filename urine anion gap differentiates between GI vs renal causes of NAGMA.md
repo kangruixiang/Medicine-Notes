@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #nephrology
 ---
 
-<!-- How's urine anion gap calculated? Why is it useful b:83384622435-->
-
 $$
 UAG = Na + K - Cl
 $$

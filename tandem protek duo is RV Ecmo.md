@@ -16,6 +16,7 @@ date: 2025-07-21
 - VV ecmo if use with oxygenator and RVAD if no oxygenator
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250807134901.png)
+
 - probably best for RV support
 - IJ, RA blood out, blood to PA
 - offloads RV

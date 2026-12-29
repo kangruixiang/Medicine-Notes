@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 09 Starling
 
-<!-- frank starling curve nl, left and right shifts, causes b:717295372209-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Y6LgK8U.jpg)
 
 - preload can be either pressure or volume
@@ -23,8 +21,6 @@ date: 2020-09-07
 - TPR = SVR = peripheral resistance
 
 # Venous Return
-
-<!-- venous return curve normal b:1116436464809-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NquyyQn.jpg)
 
@@ -46,8 +42,6 @@ date: 2020-09-07
 - MSFP defined by volume in venous system and tone of veins in body
 - MSFP = pressure when CO is 0
 
-<!-- venous return curve shifts b:343697472866-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/w64fBsZ.jpg)
 
 - green: right shift
@@ -60,13 +54,9 @@ date: 2020-09-07
 
 # Combined Curves
 
-<!-- combined starling, venous return curves b:969422113166-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/512qf2D.jpg)
 
 ## HF
-
-<!-- HF combined starling and venous return b:446643703148-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ceU5yqe.jpg)
 
@@ -82,8 +72,6 @@ date: 2020-09-07
 
 ## Hemorrhage
 
-<!-- hemorrhage combined curve b:1677184373146-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/h4Wi2tn.jpg)
 
 - blood loss: shift venous return left
@@ -96,8 +84,6 @@ date: 2020-09-07
 
 ## Exercise
 
-<!-- exercise combined curve b:1005769354395-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9cnbSDY.jpg)
 
 - venous contraction from sympathetic activation
@@ -106,8 +92,6 @@ date: 2020-09-07
 - higher CO in exercise
 
 ## Fistula
-
-<!-- AV fistula combined curve b:920146232410-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R5nuLXQ.jpg)
 
@@ -122,11 +106,7 @@ date: 2020-09-07
 
 ## Vasopressors
 
-<!-- vasopressors combined curve b:1513124721846-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2NA7cPX.jpg)
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5gbg6xk.jpg)
 

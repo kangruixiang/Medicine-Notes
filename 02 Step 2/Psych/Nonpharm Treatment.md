@@ -4,23 +4,17 @@ date: 2020-09-07
 
 # Nonpharm Treatment
 
-<!-- motivational therapy is, use.. b:499442245366-->
-
 Motivational therapy is a form of therapy that attempts to motivate change in patients, attempting to make them care about their problem by **addressing their denial or ambivalence**.
 
 Motivational therapy has particular utility in **patients suffering from substance abuse**.
 
 # Family Therapy
 
-<!-- family therapy is, use.. b:1071628634872-->
-
 \*\*Family therapy \*\*focuses on reducing conflict between family members, by helping them understand and accomodate one another.
 
 Patients with anorexia nervosa may benefit from family therapy, as their feelings of inadequacy tied to their weight may be rooted in maladaptive parental dynamics (e.g. unreasonable expectations, excessive criticism).
 
 # Psychoanalysis
-
-<!-- psychoanalysis is, different parts, uses.. b:462954062456-->
 
 **Psychoanalysis** seeks to resolve conflicts of the unconscious mind by providing an environment in which unconscious conflicts can be reconciled by the conscious mind. It is a subset of psychotherapy. There are three important types of psychoanalysis:
 
@@ -36,8 +30,6 @@ Supportive psychoanalysis helps patients **feel safe and cope** during an acute 
 
 ## Transference and Counter
 
-<!-- ignore.. b:247717492011-->
-
 Transference occurs when **subconscious feelings regarding close, influential people in a patient's life are experienced in the present relationship with the therapist and are analyzed**. Essentially, the therapist emulates such figures in the person's life.
 
 Countertransference occurs when **the therapist unconsciously re-experiences feelings about important persons in his/her life with the patient**. It is essentially the transference in the opposite direction.
@@ -45,8 +37,6 @@ Countertransference occurs when **the therapist unconsciously re-experiences fee
 # Behavioral Therapy
 
 ## Operant Conditioning
-
-<!-- ignore.. b:46201362470-->
 
 Reinforcement theory (operant conditioning) includes:
 
@@ -75,8 +65,6 @@ _Don't confuse punishment with negative reinforcement!_ Punishment is the additi
 - Example: Pavlov's classic experiment, where dogs were conditioned to salivate when hearing a bell. The existing stimulus-behavior pair was that of food with salivation; the dogs began to associate the bell with food after the bell always rang when food arrived.
 
 ## Deconditioning
-
-<!-- deconditioning examples.. b:163794338903-->
 
 Behavioral therapy utilizes various strategies to decondition a patient, allowing them to unpair a pathological response for a given stimulus. There are multiple strategies that can be used in this type of therapy:
 
@@ -110,8 +98,6 @@ Biofeedback is the **process of mentally controlling physiologic parameters**. I
 
 ## CBT
 
-<!-- CBT is, use.. b:172059760545-->
-
 Cognitive-behavioral therapy (CBT) is a combination of behavioral therapy and cognitive therapy (focused on correcting maladaptive thought patterns). The patient learns how one's behavior is influenced by one's thoughts:
 
 - learn what emotions feeling right now
@@ -123,8 +109,6 @@ CBT has particular utility in correcting **destructive thought patterns**, such 
 **CBT** may be one of the most common answer choices for non-pharmacological therapy on the Psych shelf and Step 2, due to its widespread applicability. When in doubt, choose it over other types.
 
 ## DBT
-
-<!-- DBT is, use.. b:709989726115-->
 
 Dialectical behavioral therapy (DBT) is a form of therapy used to **prevent self-injury** and to encourage patients to be more adaptive to stressors and change.
 

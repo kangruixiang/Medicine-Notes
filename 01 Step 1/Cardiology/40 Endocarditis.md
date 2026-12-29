@@ -8,13 +8,9 @@ date: 2020-09-07
 
 # Types and Causes
 
-<!-- 2 types of endocarditis, different symptoms, causes b:877572953628-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QqrqIYT.jpg)
 
 - different microbiology for acute and subacute
-
-<!-- endocarditis acute and subacute causes b:109879589551-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VJNWUtM.jpg)
 
@@ -28,8 +24,6 @@ date: 2020-09-07
 - **MVP** risk
 
 # Symptoms
-
-<!-- endocarditis symptoms, special symptoms b:248374343272-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/msYDEbn.jpg)
 
@@ -60,8 +54,6 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- endocarditis diagnosis b:339414404433-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1RXbWOM.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bAIJSGD.jpg)
@@ -71,28 +63,20 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- endocarditis treatment, prophylaxis, when b:679442197517-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tep4hNI.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AbN9XgH.jpg)
 
 # Others
 
-<!-- culture negative endocarditis is, causes b:341548716197-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1Uk66rN.jpg)
 
 - usually because poor microbiology technique
-
-<!-- lupus endocarditis is, symptoms, also seen when b:1367230833940-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tPJ7Urr.jpg)
 
 - **lupus** with new murmur
 - mucinous adenocarcinoma
-
-<!-- other types of endocarditis b:251919300944-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8p1EyMr.jpg)
 

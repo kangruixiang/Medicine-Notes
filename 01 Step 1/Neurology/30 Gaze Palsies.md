@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 30 Gaze Palsies
 
-<!-- what is conjugate gaze, pathway.. b:682347858967-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wf3VnDq.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QORNgNa.jpg)
@@ -20,8 +18,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/PRLNIyE.jpg)
 
 # INO
-
-<!-- internuclear ophthalmoplegia is, aka, common cause, symptoms, pathogenesis.. b:1276405100464-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HkZLb0r.jpg)
 
@@ -53,15 +49,11 @@ date: 2020-09-07
 
 # CN 6 Palsy
 
-<!-- CN 6 nerve palsy symptoms and pathogenesis.. b:1012617364757-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C83Mbf3.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2DI9bQd.jpg)
 
 # PPRF
-
-<!-- PPRF lesion symptoms and pathogenesis.. b:196513952099-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8KopwbJ.jpg)
 
@@ -78,15 +70,11 @@ date: 2020-09-07
 
 # One and Half
 
-<!-- one and half syndrome symptoms and pathogenesis.. b:1409433426193-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U2ZmFHV.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2DI9bQd.jpg)
 
 # Frontal Eye Field
-
-<!-- frontal eye field damage symptoms and pathogenesis.. b:1683563432138-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XDIAIkO.jpg)
 

@@ -8,11 +8,7 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- diagnostic criteria for idiopathic hypersomnia b:1038894846487-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018152953.png)
-
-<!-- idiopathic hypersomnia compared with narcolepsy, diagnosis b:887716417383-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018153003.png)
 

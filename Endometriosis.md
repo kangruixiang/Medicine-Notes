@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Endometriosis
 
-<!-- endometriosis sx, management b:1162186158458-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200217204256577.png)
 
 - Population: women 25-35, 5% to 10% of all women

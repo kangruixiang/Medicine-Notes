@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- how to initiate feeding in ARDS intubated patients? b:864629465407-->
-
 This patient presented after an overdose of amitriptyline, but she aspirated during intubation and ==developed ARDS and shock==. The clinical course suggests that she will need intubation and mechanical ventilation for at least a few days, being unable to feed herself or provide for her own nutrition. She has no signs of malnutrition. Numerous randomized controlled trials have helped delineate the risks and benefits of different nutritional strategies in critically ill patients. While observational studies hinted that earlier and more complete nutrition could improve outcomes, well-designed prospective trials have failed to demonstrate this. The ==ARDS Network EDEN== trial demonstrated that ==trophic enteral feeds of 10 to 20 mL/h for the first 6 days== (about 400 kcal/d) compared with goal enteral feedings (about 1,200 kcal/d) resulted in ==fewer GI intolerances== (vomiting, regurgitation, abdominal distension, abdominal cramping) and ==similar short-term and long-term clinical outcomes==.
 
 Similarly, the randomized, ==blinded TARGET trial== compared energy-dense enteral formula containing 1.5 kcal/mL with standard enteral formula containing 1 kcal/mL. Despite receiving 50% more calories (1,800 vs 1,200 kcal/d), the energy-dense group had similar 90-day mortality and other short-term clinical outcomes, including organ failure support, infectious complications, and lengths of stay as the group receiving fewer daily calories. Like the EDEN trial, patients ==fed with the energy-dense enteral formula experienced more vomiting== and ==regurgitation== despite receiving more promotility agents.

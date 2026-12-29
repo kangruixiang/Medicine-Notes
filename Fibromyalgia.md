@@ -21,11 +21,7 @@ The underlying changes seen in the neurologic system are complex. Ascending fibe
 
 ## Diagnosis
 
-<!-- fibromyalgia sx b:15082775613-->
-
 The characteristic clinical features of fibromyalgia are widespread ==chronic pain== (including hypersensitivity to painful stimuli), ==fatigue, and sleep disorders== (both disrupted and nonrestorative sleep). These are frequently accompanied by impaired cognitive function, mood disorders, and symptoms such as headache, gastrointestinal symptoms, and paresthesia. Although the diagnosis of fibromyalgia traditionally centered on the presence of specific tender points elicited on physical examination, tender point examination is subject to physician expertise (such as appropriate application of force). In addition, male patients report tender point pain less frequently than female patients, leading to possible underdiagnosis. Two instruments are now available to aid in the diagnosis of fibromyalgia: one from the American Pain Society (APS) and the FDA, called Analgesic, Anesthetic, and Addiction Clinical Trial Translations Innovations Opportunities and Networks (ACTTION)-APS Pain Taxonomy (AAPT) (**[Figure 32](https://mksap18.acponline.org/app/topics/rm/figures/mk18_a_rm_f32)**), and one based on the 2010 American College of Rheumatology Preliminary Diagnostic Criteria (**[Table 16](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t16)**). A diagnosis of fibromyalgia obtained by using these tools is valid irrespective of other diagnoses. A diagnosis of fibromyalgia does not exclude the presence of other clinically important illnesses.
-
-<!-- ignore -->
 
 Treatable alternative diagnoses that may provoke or be mistaken for fibromyalgia include hypothyroidism, hypoadrenalism, and depression.
 

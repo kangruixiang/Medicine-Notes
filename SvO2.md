@@ -9,9 +9,6 @@ sr-ease: 290
 
 - related: [[Cardiology and Hemodynamics]], [[Pulmonary Diseases]]
 - tags: #note
-
-<!-- SvO2 use, high vs low b:729216832969-->
-
 - mixed venous O2 saturation
 - measures end O2 consumption and delivery
 - must be obtained from pulmonary artery catheter or another central line device

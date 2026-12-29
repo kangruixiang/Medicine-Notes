@@ -8,8 +8,6 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- primary graft dysfunction timing, pathophysiology, symptoms, diagnosis, treatment -->
-
 Primary graft dysfunction (PGD) is a form of ==noncardiogenic pulmonary edema== that usually occurs within the ==first 72 hours post-transplantation==. is likely caused by ==ischemia-reperfusion injury to the lung==. It is a diagnosis of exclusion made clinically in the appropriate postoperative setting and is characterized by ==decreased gas exchange==, a ==reduction in lung compliance==, and the appearance of ==new alveolar infiltrates==, often ==increased pulmonary vascular resistance==, and ==intrapulmonary shunting==..
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251018091357.png)

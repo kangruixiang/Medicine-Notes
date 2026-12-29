@@ -25,19 +25,13 @@ Antimicrobial stewardship programs use various interventions to optimize antimic
 
 ## Newer Antibacterial Drugs
 
-<!-- abx for ESBL carbapenem resistance bacteria b:841307584193-->
-
 Two newer cephalosporin antibiotics, ==ceftazidime-avibactam== and ==ceftolozane-tazobactam==, have enhanced activity against β-lactamase–producing organisms, particularly ==ESBLs==, and against some carbapenemase-producing CRE.
 
 Colistin is an older antimicrobial agent that has made a resurgence because of its bactericidal activity against pan-resistant gram-negative organisms (including carbapenem-resistant, gram-negative organisms). Half of patients who are administered colistin develop nephrotoxicity, which limits the drug's usefulness in many cases. Kidney function should be closely monitored during administration, and colistin should be dose adjusted for patients with kidney disease. Paresthesias are a commonly reported neurotoxicity. Unfortunately, colistin resistance has been reported and appears to be increasing.
 
-<!-- ignore -->
-
 Three agents are available in the lipoglycopeptide class of antibiotics with activity against aerobic gram-positive organisms, such as _S. aureus_ (including methicillin-resistant _S. aureus_), streptococci, and vancomycin-susceptible _Enterococcus faecalis._ Ceftaroline is a fifth-generation cephalosporin with a unique spectrum of activity that covers methicillin-resistant _S. aureus_. Delafloxacin is a new anionic fluoroquinolone with gram-positive (including methicillin-resistant _S. aureus_) and gram-negative activity (**[Table 69](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t69)**).
 
 ## Antibiotics for Antibiotic-Resistant Organisms
-
-<!-- ignore -->
 
 _Enterococcus faecium_, _S. aureus_, _Klebsiella pneumoniae_, _Acinetobacter_ species, _Pseudomonas aeruginosa_, and _Enterobacter_ species are particularly problematic antibiotic-resistant organisms. This group includes ESBL and carbapenemase-producing CRE (_Klebsiella pneumoniae_ carbapenemases and New Delhi metallo-β-lactamase) that destroy carbapenems. Few effective antibiotics are available to treat infections with these pathogens. However, several older, less commonly used antibiotics retain their activity. Infectious disease consultation should be considered for infections with organisms in this group.
 

@@ -7,7 +7,6 @@ date: 2025-07-31
 - related: [[GI gastroenterology]]
 - tags: #literature #icu #GI
 ---
-<!-- hyponatremia in cirrhosis treatment in ICU b:123706933470-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731094108.png)
 

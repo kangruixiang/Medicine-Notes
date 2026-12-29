@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology
 ---
 
-<!-- metal fume fever cause, presentation, treatment b:1114561664177-->
-
 - cause: exposure to zinc oxide from working with metal
 - sx: flu like illness, starts several hours after exposure and resolves in 1-2 days
 - more likely to happen after period away from job

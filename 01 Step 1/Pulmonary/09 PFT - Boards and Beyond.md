@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 09 PFT - Boards and Beyond
 
-<!-- dyspnea causes. Obstructive and restrictive pathogenesis for dyspnea b:1158471705986-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iKzZWzF.jpg)
 
 - PFT in context
@@ -21,13 +19,9 @@ date: 2020-09-07
 
 # PFT
 
-<!-- PFT uses, instrument b:540384000003-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bYp2Jkc.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YMAcsQC.jpg)
-
-<!-- spirometry normal, obstructive, restrictive b:1628678527555-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TDkXDEu.jpg)
 
@@ -58,8 +52,6 @@ date: 2020-09-07
 
 - restrictive: normal or may even rise
 
-<!-- spirometry with volumes normal, obstructive, restrictive b:1152372285826-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/AkdEaIt.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/M1HVrYp.jpg)
@@ -69,11 +61,7 @@ date: 2020-09-07
 - Obstructive: volume higher because air trapping, starts at higher point at 0
 - Restrictive: can't get air in. Starts at lower point
 
-<!-- RV and TLV in obstructive vs restrictive b:639749460738-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TuZwddK.jpg)
-
-<!-- flow volume loop normal, obstructive, restrictive b:1374464993506-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E4iUFmw.jpg)
 
@@ -87,8 +75,6 @@ date: 2020-09-07
 - Restrictive: looks like normal curve just smaller
 
 # Work of breathing
-
-<!-- work of breathing, normal, obstructive, restrictive b:943265223422-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e5sL3d3.jpg)
 

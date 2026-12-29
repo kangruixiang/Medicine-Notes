@@ -69,8 +69,6 @@ Additional testing may be warranted in immunocompromised patients (including ==H
 
 #### Management
 
-<!-- chronic diarrhea management b:274265277607-->
-
 The management of chronic diarrhea is determined by its underlying cause. ==IBS-D and chronic diarrhea== with a functional cause are treated with various medications aimed at ==slowing motility== (loperamide), ==binding bile acids== (cholestyramine), ==altering the gut microbiome== (rifaximin), ==decreasing bowel contractions== (eluxadoline), and ==modulating neurotransmitters== (antidepressants).
 
 Treatment of osmotic diarrhea requires ==avoiding offending agents==, such as following a low–Fermentable Oligosaccharides, Disaccharides, Monosaccharides, And Polyols ==(FODMAP)== (**[Table 19](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t19)**) and ==lactose-free diet==.
@@ -85,21 +83,15 @@ Diarrhea induced by medications necessitates changing medications unless the ben
 
 ## Celiac Disease and Nonceliac Gluten Sensitivity
 
-<!-- Celiac disease pathogenesis b:277169898925-->
-
 Celiac disease is an ==immune-mediated disease== that primarily affects the ==small intestine== in response to dietary ==gluten==. It is one of the most common causes of malabsorption, and only affects individuals who are genetically predisposed. The immune reaction leads to ==destruction of the small intestinal villi== starting in the proximal duodenum. Although antibodies are produced as part of the immune reaction, they are not thought to be involved in the pathogenesis of celiac disease.
 
 ### Testing
-
-<!-- celiac sx b:1550640371338-->
 
 Testing should be pursued in patients with ==typical gastrointestinal symptoms or extraintestinal manifestations==, and in those with increased risk (patients with ==type 1 diabetes mellitus==, ==autoimmune== thyroid disease, or a first-degree family member with celiac disease). Gastrointestinal symptoms of celiac disease typically include ==chronic diarrhea, bloating, and weight loss==, but may also include ==atypical symptoms==, such as constipation and dyspepsia. Other manifestations include ==iron deficiency anemia==, ==bone loss, abnormal liver aminotransferase levels, neurologic symptoms, and dermatitis herpetiformis== (**[Figure 15](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f15)**). Patients may also be asymptomatic.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220507102132.png)
 
 Dermatitis herpetiformis, a manifestation of celiac disease, is characterized by pruritic papules and transient, almost immediately excoriated blisters on the elbows, knees, and buttocks.
-
-<!-- celiac disease testing b:1371034450169-->
 
 Ideally, testing for celiac disease should be done ==while the patient is on a gluten-containing diet==. The best initial step is to test for ==IgA tissue transglutaminase antibodies==. Because IgA deficiency is more common in patients with celiac disease, ==total IgA levels may also need to be measured==. Testing for ==anti-deamidated gliadin peptide IgG antibodies== and ==tissue transglutaminase IgG== may also be used. ==Anti-endomysial antibodies== are highly specific and can be helpful in making the diagnosis of celiac disease, but measurement with immunofluorescent microscopy is not reliable. ==The combination of tissue transglutaminase IgA antibodies and anti-endomysial antibodies== has a positive predictive value for celiac disease approaching 100%. ==Testing for anti-gliadin antibodies (IgA and IgG) should not be used== because of low sensitivity and specificity. If clinical suspicion is high and initial testing is negative, additional testing should be pursued. Antibody testing is ==less reliable if the patient is on a gluten-free diet==. In such patients, genetic testing for ==_HLA-DQ2_ or _HLA-DQ8_== should be considered; if those results are positive, a gluten challenge should be considered.
 
@@ -111,13 +103,9 @@ A positive serologic test for celiac disease requires ==upper endoscopy with bio
 
 ### Management and Monitoring
 
-<!-- celiac disease management b:897266234380-->
-
 Patients with a diagnosis of celiac disease should be educated about the ==gluten-free diet== by a knowledgeable registered dietician. The treatment of celiac disease is lifelong avoidance of wheat, rye, and barley. Patients should be aware of gluten in medications and over-the-counter products. Dietary oats are generally safe in patients with celiac disease. Monitoring includes clinical assessment of symptoms and signs of celiac disease, assessment of dietary adherence, and confirmation of normalization of antibody levels. ==Antibody testing should be completed at 6 and 12 months after diagnosis== and then annually to ensure response to therapy. ==Repeat upper endoscopy== with biopsies should be considered for individuals with ongoing symptoms while adhering to a gluten-free diet, even if results of transglutaminase IgA testing are negative. ==Assessment of bone density and assessment for possible nutritional deficiencies== (vitamin B12, vitamin D, iron, folate) at the time of diagnosis should be considered to ensure adequate bone health.
 
 ### Nonresponsive Celiac Disease
-
-<!-- refractory celiac disease causes b:1264306216818-->
 
 The most common cause of ==refractory celiac disease== symptoms is ==gluten exposure==. When a patient's symptoms do not resolve completely with adherence to a gluten-free diet, the accuracy of the original diagnosis of celiac disease should be reassessed. Other conditions that may account for ongoing symptoms include ==IBS, lactose or fructose intolerance, bacterial overgrowth, microscopic colitis, or IBD==. Additional evaluation to exclude these as causes is critical before considering the patient to have refractory celiac disease.
 
@@ -126,8 +114,6 @@ A very small number of patients develop refractory celiac disease, in which smal
 In 2013, the FDA issued a warning that ==olmesartan medoxomil== can cause intestinal symptoms known as ==sprue-like enteropathy== and approved labeling changes to include this concern. The enteropathy may develop ==months to years after starting olmesartan==. Drug-associated enteropathy can ==mimic refractory celiac disease== with findings of villous atrophy and increased intraepithelial lymphocytes in the first part of the duodenum. The clinical presentation can include severe diarrhea, weight loss, and dehydration requiring hospitalization. Most of the reported cases of drug-associated enteropathy are caused by olmesartan, although other angiotensin-receptor blocking drugs have been implicated. In addition to adequate fluid resuscitation, the offending medication should be discontinued. In most cases of drug-associated enteropathy, symptoms and pathological changes resolve when the drug is stopped.
 
 ### Nonceliac Gluten Sensitivity
-
-<!-- ignore -->
 
 ==Nonceliac gluten sensitivity== is defined by gastrointestinal and extraintestinal symptoms that ==occur with gluten ingestion and subside with avoidance of gluten==. By definition, celiac disease must be excluded. Because gluten-containing foods can also contain nonabsorbable carbohydrates, such as fructans, they can cause gastrointestinal symptoms due to osmotic mechanisms, as well as fermentation by colonic bacteria. Other than assessing symptom response after withdrawal of gluten, there is no diagnostic test for nonceliac gluten sensitivity.
 
@@ -187,13 +173,9 @@ Ocular extraintestinal manifestations of IBD include ==episcleritis and uveitis=
 
 The diagnosis of IBD relies on the integration of the clinical presentation, exclusion of infectious enteropathogens, endoscopic appearance, histologic assessment of mucosal biopsies, and radiologic features. IBD should be considered in any patient with chronic or bloody diarrhea. It is paramount to ==exclude infection==, particularly with _C. difficile_ and Shiga toxin–producing _E. coli_, by stool tests, especially in patients with acute onset of symptoms. ==Fecal calprotectin== should be considered to help differentiate IBD from irritable bowel syndrome. Laboratory testing helps to assess disease activity. Common findings include anemia and hypoalbuminemia. Many patients develop ==iron deficiency anemia== from chronic blood loss. Hematologic changes, such as ==thrombocytosis and leukocytosis==, reflect active inflammatory disease. Persistently abnormal serum ==alkaline phosphatase levels== should prompt further investigation for primary sclerosing cholangitis.
 
-<!-- enteroscopic findings UC vs Crohn b:565212369090-->
-
 ==Endoscopy== (either sigmoidoscopy or colonoscopy) with biopsy is needed to help make the diagnosis of IBD. Colonoscopy is most commonly used to assess the extent and severity of disease. At presentation, ==50% of patients with ulcerative colitis have disease limited to the rectum and sigmoid (proctosigmoiditis), 20% have left-sided disease (to the splenic flexure), and 30% present with pancolitis (to the cecum==). Endoscopic findings range from decreased vascular pattern with erythema and edema in mild disease to large and deep ulcerations in severe disease. Histopathology characteristically shows features of chronic colitis with ==distorted and branching colonic crypts along with crypt abscesses==.
 
 ==Crohn== disease has a different pattern of distribution from ulcerative colitis: ==50% of patients have ileocolonic disease, 30% have isolated small bowel disease, and 20% have colonic disease==. A minority of patients have isolated upper gastrointestinal tract or perianal disease in the absence of inflammation in the small bowel or colon. The earliest endoscopic findings of Crohn disease include ==aphthous ulcers==, which can coalesce to form stellate ulcers, and a “==cobblestone==” mucosal appearance. A characteristic mucosal feature of Crohn disease is the so-called “==skip lesion==,” consisting of affected areas separated by normal mucosa. ==Granulomatous inflammation== is characteristic of Crohn disease but uncommonly found on mucosal biopsies. Histopathology in small-intestinal Crohn disease will show ==chronic jejunitis or ileitis==, and Crohn colitis will have histology similar to that in ulcerative colitis, with exception of granulomas.
-
-<!-- ignore -->
 
 Radiographic studies establish the location, extent, and severity of IBD. Patients with a severe attack of IBD require a plain abdominal radiograph to assess for a dilated colon (indicative of evolving ==toxic megacolon==) or small-bowel obstruction (**[Figure 18](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f18)**). CT or MR enterography provides information about the location and severity of small bowel disease and the presence of complicating fistula, abscess, or stricture. Video capsule endoscopy is a highly sensitive modality for detection of small inflammatory lesions of the intestine, although it is not commonly required.
 
@@ -265,8 +247,6 @@ Patients with IBD are at increased risk for both melanoma and nonmelanoma skin c
 
 ### Microscopic Colitis
 
-<!-- microscopic colitis is, demographics, sx, dx, rx b:586187462081-->
-
 ==Microscopic== colitis is a distinct type of IBD characterized by ==macroscopically normal mucosa== with ==inflammatory changes seen only on histopathology of colon biopsies==. It is subclassified into ==lymphocytic colitis== and ==collagenous colitis== (**[Figure 20](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f20)**) based on predominating histologic features. It predominantly affects ==middle-aged women== and is associated with other ==autoimmune conditions==, particularly celiac disease. It presents with ==abrupt or gradual onset of watery diarrhea== that has a relapsing and remitting course over ==months to years==, sometimes accompanied by ==mild weight loss==. Diagnostic evaluation includes colonoscopy with ==random biopsies== of the right and left colon.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220504211114.png)
@@ -276,8 +256,6 @@ Collagenous colitis: colon mucosal biopsy showing a pink, abnormal ==subepitheli
 Several classes of medications, including ==NSAIDs==, ==selective serotonin reuptake inhibitors==, and ==proton pump inhibitors== have been associated with development of microscopic colitis. The first step in management is to ==discontinue== any potentially causative medication. First-line treatments include supportive treatment with ==antidiarrheal agents such loperamide or bismuth subsalicylate==. The next step is oral ==budesonide==, which is efficacious but has a high rate of recurrent symptoms when discontinued. Unlike Crohn disease and ulcerative colitis, there is no long-term increased risk for colorectal cancer in patients with microscopic colitis.
 
 ## Constipation
-
-<!-- ignore -->
 
 Constipation is one of the most common gastrointestinal symptoms, affecting 20% of the general population. Constipation can present with symptoms including infrequent, difficult, or incomplete defecation. It can be acute or chronic, and either secondary or idiopathic in nature. Medications are the most common cause of secondary constipation; other causes include mechanical obstruction, systemic illnesses, altered physiologic states, and psychosocial conditions (**[Table 21](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t21)**).
 
@@ -293,8 +271,6 @@ Functional (idiopathic) constipation is diagnosed once secondary causes have bee
 
 ### Management
 
-<!-- constipation management b:824539753340-->
-
 Various treatment strategies may benefit patients with constipation when lifestyle and dietary interventions have been ineffective. Treatment options include bulking agents, stimulant laxatives, osmotic laxatives, stool softeners, secretagogues, and/or biofeedback (**[Table 22](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t22)**). The evidence for treatment efficacy is strongest for polyethylene glycol, lubiprostone, and linaclotide. Fiber supplements, polyethylene glycol, magnesium, senna, docusate, and bisacodyl have the advantage of being available without a prescription. For refractory cases of constipation, combination therapy should include agents with different mechanisms of action, such as an osmotic plus a stimulant laxative.
 
 Initial treatment of ==opioid-induced constipation== should be the ==same as for other forms of constipation==. For ==laxative-refractory== opioid-induced constipation, the American Gastroenterological Association (AGA) Institute recommends ==two peripherally acting µ-opioid receptor antagonists==, ==oral naldemedine== or subcutaneous ==methylnaltrexone==, and ==naloxegol==, a pegylated form of naloxone. The AGA Institute concluded evidence was insufficient to recommend either lubiprostone or prucalopride.
@@ -304,8 +280,6 @@ Initial treatment of ==opioid-induced constipation== should be the ==same as for
 ==Linaclotide== is a peripherally acting ==guanylate cyclase-C receptor agonist== that is FDA approved for the treatment of ==chronic idiopathic constipation== in adults. Linaclotide increases intracellular and extracellular cyclic guanosine monophosphate, which results in chloride and bicarbonate secretion into intestinal lumen, ==increasing intestinal fluid content and accelerated transit time==. Its superiority to placebo in the treatment of constipation was demonstrated in two 12-week, high-quality randomized controlled trials. Diarrhea occurred in 16% of patients receiving linaclotide (compared to 4.7% in those receiving placebo) in the 12-week clinical trials. The potential for diarrhea can be minimized by ==taking linaclotide on an empty stomach==, ideally 30 minutes before the first meal of the day. ==Plecanatide== is the second guanylate cyclase-C receptor agonist to receive FDA approval for the treatment of chronic idiopathic constipation. Diarrhea was also the most commonly reported side effect of plecanatide therapy in the 12-week clinical trials (5% versus 1% in the placebo group). ==Lubiprostone==, a chloride channel agonist, is a third agent with FDA approval for the treatment of chronic idiopathic constipation. The most common side effects reported in clinical trials were ==nausea==, reported by 29% of patients taking lubiprostone, and ==diarrhea==, reported by 12%. The efficacy and safety of linaclotide, plecanatide, and lubiprostone have not been established in patients aged younger than 18 years nor in pregnant patients. Because of cost effectiveness, over-the-counter laxatives, such as fiber supplements, polyethylene glycol, and bisacodyl, should be pursued first in patients with constipation, but they were ineffective in this patient.
 
 ## Irritable Bowel Syndrome
-
-<!-- ignore -->
 
 IBS represents a heterogeneous group of functional bowel disorders defined by the presence of abdominal pain in association with defecation and/or a change in bowel habits. Abdominal pain may worsen or subside with defecation. The altered bowel habits may include constipation, diarrhea, or a mix of both types. Other commonly reported symptoms include abdominal bloating and abdominal distention. The exact cause of IBS remains unknown, and there are no all-encompassing pathophysiologic mechanisms to explain the symptoms. IBS is more common in women and adults younger than age 50 years, and is frequently seen in association with psychosocial disturbance. There are no specific anatomic or physiologic abnormalities, nor are there any reliable biomarkers to define IBS. The diagnosis of IBS requires symptoms of recurrent abdominal pain at least 1 day a week for a period of 3 months, along with at least two of the following three additional criteria: pain related to defecation, change in stool frequency, or change in stool consistency. IBS can then be further subtyped into IBS with predominant constipation (IBS-C), IBS with predominant diarrhea (IBS-D), IBS with mixed bowel habits, or IBS unclassified.
 
@@ -335,13 +309,9 @@ Other medications with clinical evidence for the treatment of IBS-D include lope
 
 ## Management of Patients with Indeterminate Abdominal Pain
 
-<!-- centrally mediated abdominal pain syndrome is, sx, rx b:570173299053-->
-
 When ==abdominal pain== is the primary symptom and is ==unrelated to food intake and defecation==, ==centrally mediated abdominal pain syndrome== (CAPS) should be considered. Abdominal pain is described as ==constant==, nearly constant, or frequently recurring. The pain is ==not localized== and may include ==extraintestinal symptoms== such as musculoskeletal pain. It can be associated with impairment in activities of daily living and psychosocial issues. CAPS is a result of central sensitization with disinhibition of pain signals. Limited evaluation is needed in the setting of chronic pain meeting the diagnostic criteria for CAPS. Initial evaluation should include a detailed medical and psychosocial history, physical examination, and limited laboratory studies to exclude gastrointestinal bleeding and inflammation.
 
 Successful treatment depends on the patient-physician relationship, and should focus on setting appropriate goals and expectations. A combination of pharmacologic and/or psychological therapies may be needed, including ==tricyclic antidepressants==, ==selective serotonin reuptake inhibitors==, or serotonin-norepinephrine reuptake inhibitors. Four classes of psychotherapy have shown benefits in CAPS when combined with medical therapy: cognitive-behavioral therapy, psychodynamic-interpersonal therapy, mindfulnessand acceptance-based therapy, and hypnotherapy.
-
-<!-- narcotic bowel syndrome is, sx b:133098723939-->
 
 ==Narcotic bowel syndrome==, also known as opiate-induced gastrointestinal hyperalgesia, is characterized by the ==paradoxical increase in abdominal pain== with increasing doses of narcotics despite clinical evidence showing improvement or stability of the underlying condition. Often these patients fear tapering off narcotics and believe the narcotics are “the only thing that helps.” The ==only treatment is complete detoxification and cessation of narcotic use==, which requires a trusting patient-physician relationship and understanding of the pathophysiology of the pain. Enrollment in a supervised detoxification program is recommended.
 
@@ -441,8 +411,6 @@ Thrombosed external hemorrhoids are best treated with surgical excision within 7
 
 #### Anal Fissure
 
-<!-- anal fissures are, cause, management b:1483111022146-->
-
 Anal fissures are ==longitudinal mucosal tears== in the anal canal characterized by ==anorectal pain worsened by bowel movements and sitting== (**[Figure 23](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f23)**). ==Rectal bleeding== with bowel movements or wiping is frequently reported. Anal fissures are either ==idiopathic== or the result of ==trauma== due to the passage of hard stool, receptive ==anal intercourse==, or the ==insertion of a foreign body== such as an enema or endoscope. Anal fissures ==occurring laterally== should raise concern for other entities including Crohn disease, ulcerative colitis, tuberculosis, syphilis, HIV, psoriasis, or anal cancer. Anal fissures ==lasting more than 8 to 12 weeks== are considered chronic and may be characterized by edema and fibrosis as well as the presence of a sentinel pile (appearing as a skin tag) or hypertrophied anal papilla within the anal canal.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220508103428.png)
@@ -459,8 +427,6 @@ Acute anal fissures generally resolve within a few weeks with the use of ==sitz 
   In patients with ==Crohn disease==, anal fissures most frequently (80%) present as ==posterior midline fissures== but can present atypically (eg, eccentric location) in 20% of cases.  Complications include fistula and abscess formation.  Therefore, patients such as this one with with **==nonhealing==** or atypical anal fissures require a **==colonoscopy==** and ==small-bowel imaging== to rule out Crohn disease.
 
 ### Fecal Incontinence
-
-<!-- ignore -->
 
 Fecal incontinence, also called accidental bowel leakage, is defined as the recurrent, uncontrolled passage of fecal material of at least 3 months' duration. Fecal incontinence does not include the passage of clear mucus or flatus incontinence. Fecal incontinence is grossly underreported due to associated embarrassment, and health care providers should inquire about it during clinic visits, particularly in patients at risk. Fecal incontinence is more common in multiparous women and in patients with advanced age, obesity, diarrhea or urinary incontinence, or history of obstetric complications, anorectal surgery or anorectal disease. Various factors can contribute to fecal incontinence, including loose stool, impairment of rectal storage capacity, altered rectal sensation, and reduced anal sphincter tone. Constipation with resultant fecal loading and overflow diarrhea can also cause fecal incontinence.
 

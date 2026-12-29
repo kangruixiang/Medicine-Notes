@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 22 Ophthalmology
 
-<!-- ambylopia is b:747162823423-->
-
 - path: cortical blindness. Brain turns off one eye
 	- cause: strabismus or cataracts
 - treatment: no treatment
 - prevention: prevent from happening.,
 
 # Strabismus
-
-<!-- strabismus treatment for congenital and acquired.. b:1440536281724-->
 
 - path: "lazy eye"
 - diagnosis: light not shining on middle of eye
@@ -23,8 +19,6 @@ date: 2020-09-07
 
 # Cataracts
 
-<!-- ignore.. b:1222923652292-->
-
 - path
 	- congenital: TORCH
 	- acquired: inborn error (galactosemia)
@@ -33,8 +27,6 @@ date: 2020-09-07
 - treatment: remove
 
 # Retinoblastoma
-
-<!-- retinoblastoma treatment.. b:239498976397-->
 
 - path: rb gene
 - symptoms: no red reflex. All white retina
@@ -46,8 +38,6 @@ date: 2020-09-07
 
 # Retinopathy of Prematurity
 
-<!-- ignore.. b:1626933903926-->
-
 - pt: premature with no surfactant, FiO2
 - symptoms: angiogenesis on retina
 - diagnosis: clinical
@@ -55,8 +45,6 @@ date: 2020-09-07
 - f/u: worry about bronchopulmonary dysplasia, IVH (US, doppler), necrotizing enterocolitis
 
 # Neonatal Conjunctivitis
-
-<!-- neonatal conjunctivitis onset, discharge, treatment.. b:1524267342479-->
 
 |           | Onset         | Discharge                                | Treatment                                |
 | --------- | ------------- | ---------------------------------------- | ---------------------------------------- |

@@ -7,8 +7,6 @@ date: 2020-09-07
 - related: [[step 1 Renal]]
 ---
 
-<!-- hypo, hypernatremia general cause, symptoms b:646686241383-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EQNbm1G.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jGiagsd.jpg)
@@ -17,17 +15,11 @@ date: 2020-09-07
 
 # Hyponatremia
 
-<!-- hyponatremia symptoms b:707790965022-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EKPD9ln.jpg)
-
-<!-- hyponatremia diagnosis tests b:369899411995-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HCOKrqd.jpg)
 
 ## Plasma osmolality
-
-<!-- plasma osmolality is, significance, calculation b:1084603830792-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/dT9xJS0.jpg)
 
@@ -35,15 +27,11 @@ date: 2020-09-07
 
 - albumin minor contributor, not in equation, more important for oncotic pressure
 
-<!-- hyponatremia with high osmoality causes, pathogenesis b:84110278506-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SYcpruJ.jpg)
 
 - 1.6 meq/L decrease in Na for every 100mg/dL increase in glucose
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FhchlVz.jpg)
-
-<!-- hyponatremia with normal osmoality causes, aka b:654516310365-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BsGG3Sm.jpg)
 
@@ -52,8 +40,6 @@ date: 2020-09-07
 - post-TURP
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FhchlVz.jpg)
-
-<!-- hyponatremia with low plasma osmolality causes b:1620726212246-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FhchlVz.jpg)
 
@@ -71,8 +57,6 @@ date: 2020-09-07
 
 ## Urinary Sodium
 
-<!-- urinary Na normal value, low value indication b:1101549016691-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oRhYfaA.jpg)
 
 - in reality, no normal levels because varies
@@ -83,8 +67,6 @@ date: 2020-09-07
 
 ## Urinary Osmolality
 
-<!-- urine osmolality is, low and high Uosm significance. Controlled by b:1467442872424-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7hjpD7U.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yRg9q0S.jpg)
@@ -93,11 +75,7 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DVUeuaJ.jpg)
 
-<!-- ADH and hyponatremia b:4760123079-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/P6mWLFw.jpg)
-
-<!-- hyponatremia normal body response, indicates. Abnormal response, indicates b:353338021931-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H5i25Tk.jpg)
 
@@ -108,15 +86,11 @@ date: 2020-09-07
 
 ## Causes
 
-<!-- causes of hyponatremia b:811909598205-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kUSDqvG.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oQ05t49.jpg)
 
 ### HF
-
-<!-- HF and hyponatremia, pathogenesis b:1609692231165-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Akr6yrz.jpg)
 
@@ -124,15 +98,11 @@ date: 2020-09-07
 
 ### Renal Failure
 
-<!-- Renal failure and hyponatremia b:1344636904248-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LIiygLm.jpg)
 
 - renal failure: concentrated urine even at baseline. Can't excrete water
 
 ### Diuretics
-
-<!-- diuretics and hyponatremia. Which type, MOA b:708829715748-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ysYs6OV.jpg)
 
@@ -156,8 +126,6 @@ thiazide:
 
 ### ADH and SIADH
 
-<!-- ADH and hyponatremia. Causes for high ADH b:553525629174-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sLFDEwd.jpg)
 
 - reason why athletes drink Gatorade and not water
@@ -166,15 +134,11 @@ thiazide:
 
 - hypothyroidism: high ADH with low thyroid
 
-<!-- SIADH pathogenesis for hyponatremia, urinary Na and osmolality, volume status b:1052453643603-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZCV145Z.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9qgOXI1.jpg)
 
 - no crackles, ankle edema
-
-<!-- SIADH causes b:1112594360034-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qpR2aqE.jpg)
 
@@ -185,27 +149,19 @@ thiazide:
 
 - Inappropriately wet head: cyclophosphamide can cause hyponatremia due to SIADH
 
-<!-- SIADH diagnosis criteria b:645512615756-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GT1zADj.jpg)
 
 - clinical euvolemia: absence of signs
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20190821080325489.png)
 
-<!-- SIADH treatment b:636952888597-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0owQPYj.jpg)
 
 ### Psychogenic
 
-<!-- psychogenic polydipsia pathogenesis and hyponatremia, treatment b:481495145508-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kV0jTLc.jpg)
 
 ### Diets
-
-<!-- diets and hyponatremia, pathogenesis b:885785515623-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KSQcDxB.jpg)
 
@@ -218,28 +174,20 @@ thiazide:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TRAmf1B.jpg)
 
-<!-- special diet hyponatremia urine osmolality b:1442492957255-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GTGuQfX.jpg)
 
 ## Summary
 
 ### Volume and Osm
 
-<!-- hypervolemic, euvolemic, hypovolemic hyponatremia b:589560032378-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sV6xPHh.jpg)
 
 - hypervolemic: physical exam signs. Use loop diuretics and not thiazide
-
-<!-- euvolemic hyponatremia distinguish how b:1250589171045-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oTmIvJa.jpg)
 
 - Mostly hormone derangements
 - low Uosm: kidney response normal
-
-<!-- hypovolemic hyponatremia distinguish how b:1023736943672-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WmSWYmw.jpg)
 
@@ -250,23 +198,15 @@ thiazide:
 
 ### ADH and Osm
 
-<!-- high ADH, high Uosm hyponatremia b:490428238996-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aDg8sqd.jpg)
 
 - red
 
-<!-- low ADH, low Uosm hyponatremia b:458127409864-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/81tDIMR.jpg)
-
-<!-- low ADH, high Uosm hyponatremia b:1276976105799-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XPDRTSL.jpg)
 
 ## Treatment
-
-<!-- hyponatremia treatment b:598457239455-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iWQbVe1.jpg)
 
@@ -279,11 +219,7 @@ thiazide:
 
 # Hypernatremia
 
-<!-- hypernatremia symptoms b:1428478843482-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oKc0dqj.jpg)
-
-<!-- hypernatremia causes b:408407344678-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Fd8V6wb.jpg)
 
@@ -291,21 +227,13 @@ thiazide:
 
 ## DI
 
-<!-- diabetes insipidus symptoms b:1617047474297-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7CxnCR8.jpg)
-
-<!-- diabetes insipidus plasma Na and Uosm b:1366982279780-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xHZioBo.jpg)
 
 - hypernatremia happen in central lesion
 
-<!-- DI central and nephrogenic diagnosis b:1444618531324-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ceuoq8t.jpg)
-
-<!-- diabetes insipidus central and nephrogenic treatment b:551774209005-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NrR1UHJ.jpg)
 

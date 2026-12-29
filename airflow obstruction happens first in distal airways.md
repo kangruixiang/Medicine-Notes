@@ -13,6 +13,7 @@ date: 2024-06-30
 - this is why obstructive PFTs have characteristic appearance
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240630061334.png)
+
 - end of expiration tapers much slower while the first part (FEV1) is less affected
 - $FEF_{25-75\%}$ are sometimes used to describe this decrease in small airway flow between 25% and 75% of exhaled FVC ([[lung volumes, capcities, normal flow volume loops definitions]]). However the measurements are widely variable and thus not used.[^1]
 

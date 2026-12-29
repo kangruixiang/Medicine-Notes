@@ -8,8 +8,6 @@ date: 2020-09-11
 - tags: #literature #biostat
 ---
 
-<!-- what is area under curve for ROC? -->
-
 The sensitivity (true-positive rate) and specificity (true-negative rate) of a diagnostic test depend on the ==threshold== at which the test is considered positive. Setting the threshold at a low test value can result in a test that is very sensitive but lacks specificity; in other words, one may falsely classify too many patients without the disease as having the disease and therefore treat people who do not need treatment. By contrast, setting the threshold at a high test value can result in a test that is very specific but lacks sensitivity; in other words, one may falsely classify too many patients with the disease as not having the disease and therefore not treat patients who should be treated. The ==receiver-operating characteristic== (ROC) curve provides both a mechanism for ==comparing one diagnostic test with another and a mechanism for choosing the most appropriate threshold== or cutoff level for the test (Figure 1).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251118095034.png)

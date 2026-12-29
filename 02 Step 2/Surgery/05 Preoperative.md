@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 05 Preoperative
 
-<!-- ignore.. b:1570463168075-->
-
 An initial estimate of perioperative cardiac risk is calculated with the **revised Goldman cardiac risk index (RCRI)**, which is based on the following 6 independent predictors:
 
 - **High risk surgery** (intraperitoneal, intrathoracic, vascular)

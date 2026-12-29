@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 15 Blood Groups
 
-<!-- blood groups are, 2 types. Other types.. b:44729958242-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kHPnblD.jpg)
 
 - ABO: natural antibodies
@@ -16,8 +14,6 @@ date: 2020-09-07
 - not naturally occuring
 
 # ABO
-
-<!-- ABO system.. b:1200064899663-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/axAIAFG.jpg)
 
@@ -34,8 +30,6 @@ date: 2020-09-07
 
 # Rh
 
-<!-- RH system.. b:864911376359-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/RUOpUXi.jpg)
 
 - in contrast with sugar on surface
@@ -47,8 +41,6 @@ date: 2020-09-07
 - antibody does not occur naturally like ABO
 
 # Newborn Hemolytic Disease
-
-<!-- newborn hemolytic disease is, pathogenesis, symptoms, screening, treatment.. b:1379317311646-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4yCyfEd.jpg)
 
@@ -70,8 +62,6 @@ date: 2020-09-07
 - clearance before immune response
 
 # Transfusion
-
-<!-- common blood tests for transfusion.. b:736370538945-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yw70Gh0.jpg)
 
@@ -102,8 +92,6 @@ date: 2020-09-07
 
 # Blood products
 
-<!-- different types of blood products.. b:663378824851-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XcQPLKL.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3BSZjRm.jpg)
@@ -111,8 +99,6 @@ date: 2020-09-07
 - FFP: for clotting factors
 
 # Transfusion reactions
-
-<!-- different types of transfusion reactions, treatment.. b:776009581268-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XmgxyKH.jpg)
 

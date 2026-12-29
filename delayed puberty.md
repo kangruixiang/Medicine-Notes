@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Delayed puberty in boys
 
-<!-- delayed puberty in boys causes, sx, management b:1584661312578-->
-
 **Causes**
 
 - Primary hypogonadism
@@ -37,8 +35,6 @@ This adolescent is showing signs of hypogonadism, including prepubertal testes a
 Initial evaluation includes **FSH**, **LH**, and **testosterone** levels to differentiate between primary (elevated FSH/LH) and secondary (low to normal FSH/LH) hypogonadism. Prolactin and TSH tests should also be ordered, as increased levels interfere with GnRH secretion.
 
 ## Delayed Puberty in girls
-
-<!-- girls normal puberty development ages b:1397972967183-->
 
 Normal:
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Class Notes
 
-<!-- ignore.. b:592618224286-->
-
 tachypnea, poor feeding, recurrent URI
 
 notes: chadsvasc

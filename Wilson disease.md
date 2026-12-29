@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #GI
 ---
 
-<!-- Wilson disease pattern -->
-
 The absence of information pointing to other diagnoses and the pattern of liver function abnormalities seen in this patient make a diagnosis of Wilson disease likely, and abnormalities in copper metabolism would be expected, including a low serum ceruloplasmin (choice A is correct).
 
 Wilson disease is an inherited disorder resulting from mutations in the gene encoding ATPase copper transporting beta (ATP7B), which plays a prominent role in copper metabolism. This enzyme participates in transport of extracellular copper into cells and intracellular transport of copper into the Golgi apparatus, where combination into ceruloplasmin occurs. Diminished ATP7B function causes copper accumulation, particularly in the liver but also in the eye (producing the characteristic Kaiser-Fleischer ring) and the brain (often producing pseudobulbar and motor abnormalities, as well as structural changes seen on MRI). The prominence of either hepatic or central nervous system findings (or both) led to use of the term _hepatolenticular degeneration,_ in addition to the original eponym.

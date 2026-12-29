@@ -65,8 +65,6 @@ The shoulder may dislocate anteriorly, inferiorly, or posteriorly, but anterior 
 
 # Ulnar
 
-<!-- most common site of ulnar compression.. b:353437695405-->
-
 - most common compression site at medial epicondyle at elbow
 
 # Brachial Artery

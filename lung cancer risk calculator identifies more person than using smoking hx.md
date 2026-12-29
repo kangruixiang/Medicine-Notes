@@ -8,8 +8,6 @@ date: 2024-10-27
 - tags: #literature #pulmonology
 ---
 
-<!-- effect of lung cancer risk calculator compared to age and smoking for screening b:1218722903127-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241027105417.png)
 
 ==Lung cancer risk calculators are more efficient== (ie, find more people with lung cancer per person screened) at identifying individuals likely to have or develop lung cancer than age and smoking-based screening eligibility criteria (choice A is correct).

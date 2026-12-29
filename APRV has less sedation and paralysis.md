@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- outcome benefit of APRV in ARDS b:1253659527575-->
-
 The waveforms displayed are typical of patients ventilated with airway pressure release ventilation (APRV), a mode of ventilation that usually requires the patient to breathe in part spontaneously; hence, ==deep sedation and paralysis are usually avoided== during this mode of ventilation.
 
 APRV uses two levels of airway pressure, set by the clinician and designated $P_{high}$ and $P_{low}$ as shown in Figure 2. The ventilator cycles between these two pressures, essentially allowing the patient to breathe spontaneously, as in CPAP ventilation. By dropping from the higher pressure to the lower and then returning to the higher pressure at a rate set by the clinician, there is the opportunity for further augmentation of minute ventilation as well as lung recruitment.

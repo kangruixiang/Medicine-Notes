@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Step 1 Lupus
 
-<!-- lupus demographics b:1266258512303-->
-
 ![](https://i.imgur.com/0JBLtMZ.jpg)
 
 ![](https://i.imgur.com/J3n9dYp.jpg)
@@ -13,8 +11,6 @@ date: 2020-09-07
 - UV light may trigger
 
 # Diagnosis
-
-<!-- lupus antibodies and diagnosis b:330786714485-->
 
 ![](https://i.imgur.com/0cVJ7dr.jpg)
 
@@ -34,8 +30,6 @@ date: 2020-09-07
 
 - ribonucleoprotein: rna and protein
 
-<!-- antibody panels and diseases b:1179653599533-->
-
 ![](https://i.imgur.com/kweIk55.jpg)
 
 ![](https://i.imgur.com/uZlAYB4.jpg)
@@ -47,8 +41,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/NOrVTtB.jpg)
 
 # Symptoms
-
-<!-- lupus symptoms b:121519157781-->
 
 ![](https://i.imgur.com/bwepF8i.jpg)
 
@@ -68,21 +60,15 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/omxrjBj.jpg)
 
-<!-- drug induced lupus antibody and drugs b:454050287580-->
-
 ![](https://i.imgur.com/VRkJbAb.jpg)
 
 - serious complications are rare
 
 # Treatment
 
-<!-- lupus treatment b:1068762478298-->
-
 ![](https://i.imgur.com/Th5vfVt.jpg)
 
 # Neonatal Lupus
-
-<!-- neonatal lupus pathogenesis, association, antibody, symptoms b:1695635215723-->
 
 ![](https://i.imgur.com/BbWJtTg.jpg)
 

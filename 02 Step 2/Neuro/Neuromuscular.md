@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Neuromuscular
 
-<!-- neuromuscular weakness overview locations.. b:1208264630762-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13908.jpg)
 
 # DMD
-
-<!-- ignore.. b:1185997932271-->
 
 **Duchenne muscular dystrophy (DMD)** is an **X-linked disorder** that is the result of a **deficiency of dystrophin** (subsarcolemmal cytoskeletal protein).
 
@@ -25,8 +21,6 @@ Patients with Becker muscular dystrophy have an **abnormal copy of the dystrophi
 The onset of DMD occurs **between the ages of 2 and 6**.
 
 ## Symptoms
-
-<!-- DMD symptoms.. b:1587304510296-->
 
 The weakness associated with **Duchenne muscular dystrophy** can present in the following ways:
 
@@ -43,19 +37,13 @@ The weakness associated with DMD occurs in **proximal muscles before distal musc
 
 ## Myotonic Dystrophy
 
-<!-- myotonic dystrophy inheritance.. b:1497127841294-->
-
 Myotonic dystrophy is an **autosomal dominant muscular dystrophy that can present both in childhood and early adulthood.**
 
 ### Pathogenesis
 
-<!-- myotonic dystrophy pathogenesis.. b:1306869866966-->
-
 Myotonic dystrophy is caused by **trinucleotide repeats and the severity of the disease is determined by the number of repeats.** While many genes are affected, **skeletal muscle chloride channel dysfunction** is responsible for the myotonia.
 
 ### Symptoms
-
-<!-- myotonic dystrophy symptoms.. b:137235115922-->
 
 Myotonia is a **slowed relaxation following a normal muscle contraction and is most prominent in the early stages of the illness.** It is aggravated by cold and stress, and is **seen most consistently in facial, jaw, tongue, and hand intrinsic muscles.**
 
@@ -69,8 +57,6 @@ Other symptoms of myotonic dystrophy include:
 
 ## Diagnosis
 
-<!-- muscular dystrophies diagnosis.. b:820641638435-->
-
 **Genetic testing** using PCR or southern blot assay is the test of choice for patients with suspected muscular dystrophy. While muscle biopsy used to be the initial test of choice it is now used to confirm diagnosis in patients in which genetic testing is negative or inconclusive.
 
 Muscle biopsy findings associated with DMD include **muscle fiber degeneration, fibrosis, increased fatty tissue, and basophilic fibers.**
@@ -82,8 +68,6 @@ Serum creatinine kinase (CK) and aldolase levels are elevated in patients with D
 Electromyography findings associated with DMD include **polyphasic potentials and increased muscle fiber recruitment.**
 
 ## Treatment
-
-<!-- muscular dystrophy treatment, complications.. b:1665532019259-->
 
 The mainstay of treatment for patients with DMD and BMD is the use of **glucocorticoids**.
 
@@ -104,15 +88,11 @@ Complications associated with DMD include:
 
 # MG
 
-<!-- ignore.. b:476300027571-->
-
 Myasthenia gravis is an **autoimmune disorder characterized by weakness of skeletal muscles resulting in easy fatigability.**
 
 Myasthenia gravis is caused by **autoantibodies directed against the nicotinic acetylcholine receptors** of the neuromuscular junction. The autoimmune attack on postsynaptic receptors causes muscle fatigability and weakness.
 
 The peak incidence in **women is age 20 to 30**; in **men 50 to 70**. The disease is **more common in women**.
-
-<!-- myasthenia gravis association.. b:409894304096-->
 
 Myasthenia gravis has an association with other autoimmune diseases, such as:
 
@@ -123,16 +103,12 @@ Myasthenia gravis has an association with other autoimmune diseases, such as:
 
 ## Symptoms
 
-<!-- myasthenia gravis symptoms.. b:772570893103-->
-
 - Worsening weakness **later in the day** and **better with rest.**
 - **Spared reflex and sensation.**
 - **Progress slowly over years**, peaking within few years of onset
 - Ocular symptoms: **ptosis, diplopia**
 - Bulbar: **dysphagia, fatigable chewing**
 - Skeletal: **proximal limb weakness**
-
-<!-- myasthenia crisis is, cause.. b:1124887145980-->
 
 Myasthenic crisis is a medical emergency that occurs when the **diaphragm and intercostal muscles fatigue, resulting in respiratory failure**. These events require mechanical ventilation.
 
@@ -142,21 +118,15 @@ Myasthenic crisis may be precipitated by infection, surgery, pregnancy or medica
 
 - aminoglycosides, fluoroquinolones, macrolides, beta blockers
 
-<!-- MG vs LES vs myositis.. b:140458726053-->
-
 Myasthenia gravis differs from Lambert-Eaton syndrome in that **Lambert-Eaton syndrome tends to present with proximal limb weakness without ocular symptoms and is associated with small cell lung cancer**. Lambert-Eaton syndrome occurs due to **antibodies against presynaptic calcium channels**. Patients with Lambert-Eaton syndrome will also have **symptoms that improve with repeated stimulation**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13198.jpg)
 
 - Myositis: reflex intact
 
-<!-- LES management.. b:180350033844-->
-
 Patients should also be evaluated and treated for a primary underlying malignancy. Symptomatic therapy includes guanidine or 3,4-diaminopyridine to increase presynaptic acetylcholine levels. Refractory symptoms may respond to immunologic therapy with intravenous immunoglobulin or oral immunosuppressants (eg, corticosteroids, azathioprine).
 
 ## Diagnosis
-
-<!-- MG diagnosis.. b:94257088800-->
 
 Myasthenia gravis is diagnosed with an **acetylcholine receptor antibody test** (most specific).
 
@@ -172,8 +142,6 @@ CT scan of the chest is important to **rule out thymoma**, which is seen in 10-1
 
 ## Treatment
 
-<!-- MG treatment.. b:795007085819-->
-
 Treatment of myasthenia gravis involves acetylcholine esterase inhibitors (e.g. **pyridostigmine**). These drugs will increase acetylcholine at the nicotinic receptors. These are only symptomatic treatments.
 
 **Immunosuppressive drugs**, such as corticosteroids, can be used in those with poor response to acetylcholine esterase inhibitors. Azathioprine and cyclosporine are alternatives.
@@ -183,8 +151,6 @@ Treatment of myasthenia gravis involves acetylcholine esterase inhibitors (e.g. 
 **Thymectomy** can provide symptomatic benefit and complete remission in many patients. It is recommended for all patients with thymoma and patients with nonthymomatous MG younger than 60 years of age.
 
 # Tay-Sachs
-
-<!-- ignore.. b:1488013587053-->
 
 **Tay-Sachs disease** is an autosomal recessive neurodegenerative disease that is caused by **excess storage of the cell membrane glycolipid GM2 ganglioside** within cell lysosomes.
 
@@ -210,15 +176,11 @@ Treatment of Tay-Sachs includes **supportive care**. There is no cure for Tay-Sa
 
 # Complex Regional Pain
 
-<!-- complex regional pain aka, is, pathogenesis.. b:1270958897019-->
-
 **Complex regional pain syndrome**, aka reflex sympathetic dystrophy, is neurological problem resulting from **abnormal neurologic reorganization following trauma**.
 
 **Following a traumatic injury, pain fibers may become reorganized (or “wired”) into sympathetic neuronal pathways, leading to chronic pain.**
 
 ## Symptoms
-
-<!-- complex regional pain symptoms, PE.. b:563540564507-->
 
 CRPS can result in both **spontaneous pain** and **hyperalgesia**.
 
@@ -234,16 +196,12 @@ Physical exam findings associated with **CRPS** include:
 
 ## Diagnosis
 
-<!-- complex regional pain diagnosis.. b:905397542431-->
-
 Imaging findings associated with CRPS include:
 
 - **Decreased perfusion of the injured site via bone scan or MRI**
 - **X-ray may show osteopenia**
 
 ## Treatment
-
-<!-- complex regional pain treatment.. b:760540767885-->
 
 Suggested initial therapies for the management of CRPS include:
 

@@ -8,8 +8,6 @@ date: 2025-09-12
 - tags: #literature #nephrology
 ---
 
-<!-- PD peritonitis diagnosis, management b:412762853972-->
-
 The clinical diagnosis of primary peritonitis in these patients requires consistent clinical features (abdominal pain, cloudy dialysis effluent), a ==dialysis effluent WBC count >100/μL== (0.10 × 109/L) with ==greater than 50% neutrophils== (obtained after a dwell time of ≥2 h), and a ==positive fluid culture==. Infections can be due to either gram-positive or gram-negative organisms, and initial antibiotic management is often based on the initial fluid Gram stain, with ==heavy emphasis== on ==intraperitoneal administration== in stable patients. Recommendations when systemic infection is present include both gram-positive (vancomycin or first-generation cephalosporin) and gram-negative (third-generation cephalosporin or aminoglycoside) coverage based on prior cultures and local antibiogram sensitivities until cultures return. Peritoneal permeability typically increases during an episode of peritonitis, and temporary use of hypertonic exchanges with short dwell times or initiation of hemodialysis may be necessary until the infection is controlled.
 
 - watchout for polymicrobial culture ([[polymicrobial peritonitis suggests perforation]])

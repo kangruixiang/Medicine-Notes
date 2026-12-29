@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # Cholinometics
 
-<!-- cholinomimetics main MOA.. b:180328113570-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - mimic Ach of sympathetic nervous
 - Acetyl-Cola: acetylcholine receptor agonists
 - Mime drinking cola: cholinomimetics
-
-<!-- Ach 2 types of receptors and locations found each.. b:1131521329199-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
@@ -33,15 +29,11 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FYfEEXp.jpg)
 
-<!-- nicotinic Ach MOA.. b:526802311519-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - Ion Channel news behind smoker: nicotinic receptors act as ion channels
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FYfEEXp.jpg)
-
-<!-- M1, 2, 3 receptors MOA. M3 receptors 2 opposite MOA when.. b:1487115131911-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
@@ -53,16 +45,12 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FYfEEXp.jpg)
 
-<!-- Bethanechol is, uses.. b:574593590896-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - Beth with cola: bethanechol (a cholinomimetic)
 - Cement pouring from colon spout: muscarinic agonists (e.g. bethanechol) increase secretion and motor activity of the gut
 - "Do Not Obstruct": bethanechol is used to treat non-obstructive gastrointestinal dysmotility (e.g post-op ileus, neurogenic ileus)
 - Beth using bladder hose: bethanechol treats urinary retention
-
-<!-- Pilocarpine is, uses.. b:463439080095-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
@@ -74,8 +62,6 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
 
-<!-- carbachol is, uses.. b:263016293486-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - Carbon fumes from smoker: carbachol is both a muscarinic and nicotinic agonist
@@ -83,23 +69,17 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
 
-<!-- methacholine is, uses, SE.. b:1601049347511-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - Marathon: methacholine (a cholinomimetic)
 - Challenge: methacholine challenge instigates asthma for pulmonary testing
 - Wheezing man: cholinomimetics (e.g. methacholine) contract bronchial smooth muscle which may exacerbate asthma or COPD
 
-<!-- varenicline is, uses.. b:982512646237-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DFOECoI.jpg)
 
 - 1-800-VERY-CLEAN: varenicline (a nicotinic receptor partial agonist) is used for smoking cessation
 
 # Acetylcholinesterase Inhibitors
-
-<!-- ACHesterase inhibitors main MOA, main suffix.. b:934096014675-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
@@ -109,21 +89,15 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - ANTI-ESTablishment: anti-cholinesterase, a.k.a. acetylcholinesterase inhibitor
 - STIGMA: "c-stigmine"d drug suffix of acetylcholinesterase inhibitors
 
-<!-- ACHesterase inhibitors effect on skeletal muscle.. b:783958713368-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - Skeletal muscle brick wall: acetylcholinesterase inhibitors enhance effects of ACh at the NMJ (increase activity of NICOTINIC ACh receptors)
 - Electrical end plate: motor endplate (at the NMJ), increase contraction
 
-<!-- Myasthenia gravis pathogenesis.. b:342730784810-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - GRAVIS graffiti: myasthenia gravis (MG)-> antibodies against nicotinic ACh receptors at motor endplate (skeletal muscle NMJ)
 - Graffiti covering electrical end plates: MG causes progressive proximal weakness, ptosis, diplopia (inactivated nicotinic ACh receptors at motor endplate)
-
-<!-- MG treatment 3 drugs. Why are they grouped together.. b:173755991299-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
@@ -133,35 +107,25 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - Phone booth: edrophonium (acetylcholinesterase inhibitor that transiently reverses symptoms of MG)
 - Quarters only: pyridostigmine, neostigmine and edrophonium are quaternary amines and **do not penetrate the CNS**
 
-<!-- edrophonium tensilon test use.. b:539487524626-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - Phone wire tension: tensilon test -> edrophonium reverses (positive) or fails to reverse (negative) muscle weakness
 - Phone in working order: edrophonium REVERSES muscle weakness in undertreated MG patients (POSITIVE tensilon test)
 - Phone out of order, with anti-esterase graffiti: edrophonium FAILS to reverse muscle weakness during cholinergic crisis (NEGATIVE tensilon test)
 
-<!-- tubocurarine, pancuronium, cisatracurium are, MOA, and reversed by.. b:1646141693212-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - CURARE crayons stuck in end plate: **nondepolarizing** neuromuscular blocking agents (e.g. tubocurarine, pancuronium, cisatracurium) inhibit nicotinic ACh receptors at NMJ endplate (for inducing paralysis in surgery)
 - Neon sign store owner kicking out CURARE crayon kid: acetylcholinesterase inhibitors (e.g neostigmine) reverse nondepolarizing neuromuscular blockade
-
-<!-- depolarizing NMJ blocking agent. What is phase 1.. b:21926398954-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - SUCKS: succinylcholine is a depolarizing neuromuscular blocking agent (nicotinic ACh receptor AGONIST)
 - PHASE-1 cleanup crew getting shocked: initial PHASE-1 of depolarizing blockade is IRREVERSIBLE (acetylcholinesterase inhibitors potentiate blockade). Continuous depolarize: unresponsive muscles
 
-<!-- ACHesterase inhibitors effect on bladder.. b:412134715544-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - Bladder hose: acetylcholinesterase inhibitors can be used to treat urinary retention (muscarinic activation of detrusor)
-
-<!-- Physostigmine is, uses.. b:805885359687-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
@@ -171,27 +135,19 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - GYM weeds: Jimson weed is a naturally occurring form of atropine (overdose reversed by physostigmine)
 - PHYS ED teacher reprimanding atropine "cartist"d: physostigmine reverses atropine overdose (peripheral and CENTRAL effects)
 
-<!-- physostigmine SE.. b:539923673054-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - "Your brain on drugs": physostigmine (and organophosphates) enters CNS to reverse atropine and cause central cholinergic effects
-
-<!-- ACHesterase inhibitor SE.. b:1274967922441-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - DUMBBELS: acetylcholinesterase inhibitor toxicity (Diarrhea, Urination, Miosis, Bronchospasm Bradycardia, Lacrimation, Salivation)
 - Weak nicotine kid: acetylcholinesterase inhibitor toxicity includes flaccid paralysis (NMJ nicotinic ACh receptor over-activation)
 
-<!-- organophosphates are, examples, symptoms.. b:1306975215891-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - THIOL spray: thiosulfate insecticides (parathion, malathion, echothiophate) are organophosphates, a type of acetylcholinesterase inhibitor (also includes nerve agents and herbicides)
 - Green fumes: organophosphates are a major cause of acute cholinergic toxicity (DUMBBELS)
-
-<!-- organophosphates treatment.. b:1512852131985-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
@@ -199,14 +155,10 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - New toxic waste dumpsters: pralidoxime regenerates acetylcholinesterase at muscarinic and NICOTINIC receptors (reverses cholinergic toxicity INCLUDING FLACCID PARALYSIS)
 - Atropine Alice is in your head: atropine reverses both peripheral and CENTRAL muscarinic toxicity from organophosphate poisoning (pralidoxime is peripheral only) (atropine only M, but not reverse paralysis; pralidoxime reverses )
 
-<!-- what is caging of organophosphates.. b:616226057568-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
 - Old pest-control man: "caging" of the organophosphate-cholinesterase complex leads to irreversible binding
 - Corroded dumpster: pralidoxime is ineffective once aging of organophosphatecholinesterase complex has occurred
-
-<!-- Alzheimer treatment.. b:984142334289-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bEMl7O.jpg)
 
@@ -217,8 +169,6 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 
 # Antimuscarinics
 
-<!-- Muscarinic antagonists MOA, general muscarinic result, blocks what type of receptors and NT.. b:1123338149132-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
 - Motorcycle parking spots: muscarinic acetylcholine receptors (M1, M2, M3)
@@ -226,15 +176,11 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - Blocked tweedleDUMBBELS: antimuscarinics block the muscarinic effects of diarrhea, urination, miosis, bronchospasm, bradycardia, lacrimation, salivation
 - Blocked acetyl-cola bottle: antimuscarinics block the action of acetylcholine at M receptors
 
-<!-- atropine is, 2 natural versions, result.. b:73222861576-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
 - Alice: atropine (antimuscarinic)
 - Belladonna flower - a natural antimuscarinic alkaloid
 - Jimson weed - a natural antimuscarinic alkaloid
-
-<!-- scopolamine is, treats.. b:804348299352-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
@@ -243,16 +189,12 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - Eyepatch: scopolamine transdermal patch is used to treat motion sickness
 - CNS hat: antimuscarinics (e.g. scopolamine) cross the blood-brain barrier and inhibits central M1 receptors
 
-<!-- antimuscarinic effect on heart and treats.. b:430107895268-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
 - Heart with jewel nodes: antimuscarinics block parasympathetic activation of M2 receptors on the SA and AV nodes (increased heart rate, increased AV conduction). Parasympa slows HR/AV conduction. Inhibition results in opposite
 - Elevated heart watch: antimuscarinics (e.g. atropine) increase heart rate (useful in the treatment of bradycardia)
 - Heart shield: heart block (atrioventricular block)
 - Falling heart shields: antimuscarinics (e.g. atropine) increase AV conduction (useful in the treatment of heart block)
-
-<!-- Lung muscarinic antagonists drugs, given how, uses.. b:1204315327406-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
@@ -261,15 +203,11 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - Blue bloater with pink puffer: ipratropium and tiotropium are useful in the management of COPD (antagonize M3 receptors -> bronchodilation, decreased secretions)
 - Long lasting TIO smoke rings: tiotropium dissociates more slowly from the M3 receptor (longer bronchodilator action)
 
-<!-- renal muscarinic antagonists include and treats.. b:725389758490-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
 - Ox butler: oxybutynin (M3 muscarinic antagonist)
 - Turtle butler: tolterodine (M3 muscarinic antagonist)
 - Turning off bladder: oxybutynin and tolterodine treat incontinence (antagonize M3 receptors -> relax smooth muscle in ureters and bladder wall)
-
-<!-- CNS muscarinic receptor, antagonists include, treats.. b:717859540494-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 
@@ -280,8 +218,6 @@ Motorcycle parking spots: **muscarinic** acetylcholine receptors (M1, M2, M3) (s
 - Shaking antenna: centrally acting antimuscarinics (e.g. benztropine, trihexyphenidyl) treat tremor and rigidity in Parkinson's (block excess cholinergic activity)
 - Cogwheel: excessive M1 activation is associated with cogwheel rigidity in Parkinson's disease
 - Falling "cextra parking" cone: antimuscarinics treat extrapyramidal side effects caused by antipsychotics: e.g. dystonia, akathisia, parkinsonism (re-establish dopaminergiccholinergic balance)
-
-<!-- antimuscarinic drugs SE.. b:931368333653-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/16e56oc.jpg)
 

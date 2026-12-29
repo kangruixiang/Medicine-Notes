@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 15 High Yield EKG
 
-<!-- EKG steps b:154837855728-->
-
 - P
 - QRS
 - Intervals
 - ST
 
 # P
-
-<!-- P wave regular, irregular, none b:302761870232-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fXtXB7g.jpg)
 
@@ -25,15 +21,11 @@ date: 2020-09-07
 
 # QRS
 
-<!-- QRS wide, narrow causes b:751545113066-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wJqH9by.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1r8Zqz8.jpg)
 
 # Intervals
-
-<!-- PR, QT, T abnormalities b:638169935002-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Bk8oKqC.jpg)
 
@@ -41,13 +33,9 @@ date: 2020-09-07
 
 # ST
 
-<!-- ST abnormalities b:612007755308-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/u81HFBj.jpg)
 
 # Practice 1
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/koEaaAu.jpg)
 
@@ -158,15 +146,11 @@ date: 2020-09-07
 
 # VFib
 
-<!-- Vfib, torsades EKG b:37792695285-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/yoLDUAG.jpg)
 
 - top: VFIB, cardiac arrest
 
 # PAC, PVC
-
-<!-- PAC, PVC ekg b:571172946948-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/srWBTVf.jpg)
 

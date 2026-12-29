@@ -33,8 +33,6 @@ Baseline changes:
 
 ## Treatment
 
-<!-- sickle cell disease treatment b:668041025547-->
-
 Treatment of dactylitis involves pain control, **hydration**, and application of **heat**. **Oral nonsteroidal anti-inflammatory drugs** (NSAIDs) and **oral opioids** are typically initiated for mild to moderate pain. Because this patient still appears uncomfortable after treatment with NSAIDs, a short-acting oral opioid (eg, oxycodone) should be given. If the pain fails to improve, intravenous opioids are indicated.
 
 **(Choice A)** Cold compresses are not recommended as they can trigger local intravascular sickling and worsen vaso-occlusive pain episodes. In contrast, heat packs help by promoting vasodilation.

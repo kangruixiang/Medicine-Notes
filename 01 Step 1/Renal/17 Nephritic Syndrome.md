@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 17 Nephritic Syndrome
 
-<!-- nephritic damage site b:153001303779-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hC91Wj5.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9Rdl7EG.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vvtqUot.jpg)
-
-<!-- nephritic syndrome pathogenesis and classic symptoms b:1644715315771-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hBPxuCn.jpg)
 
@@ -27,15 +23,11 @@ date: 2020-09-07
 
 # Causes
 
-<!-- major nephritic syndrome causes b:1547168449757-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MnK5IbU.jpg)
 
 - membranoproliferative: either nephritic or nephrotic
 
 ## PSGN
-
-<!-- PSGN causes, pathogenesis, resulting lab b:5423735453-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tsv866H.jpg)
 
@@ -51,18 +43,11 @@ date: 2020-09-07
 - Cola: Cola colored urine with PSGN
 - Calendar: PSGN occurs 2 weeks after Strep infection
 - Pencil: Early penicillin for treatment (prevents RF but not PSGN). Even though chef has pencil, he still has symptoms
-
-<!-- 3 renal diseases with hypocomplementemia b:898546670248-->
-
 - PSGN, lupus, MPGN
-
-<!-- PSGN demographics, classic case, onset b:1190780971674-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3MgWltA.jpg)
 
 - takes time for immune system
-
-<!-- PSGN biopsy, IF, electron b:24517955020-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ue9Xg61.jpg)
 
@@ -88,28 +73,20 @@ date: 2020-09-07
 
 - worked their way into sub epithelium
 
-<!-- PSGN treatment, prognosis kids and adult b:1633381214493-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BqWeLWL.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VK75tdD.jpg)
 
 ## IgA
 
-<!-- IgA nephropathy aka, epidemiology, symptoms, classic case, prognosis, difference from other similar diseases b:1452480305066-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HPKv4oM.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vgphZ1C.jpg)
-
-<!-- IgA nephropathy pathogenesis b:925529802824-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2TDWyTS.jpg)
 
 - IgA usually does not activate complement but does here
 - weak complement activation, thus no hypocomplementemia
-
-<!-- IgA nephropathy IF b:420429093141-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mXG8Xgd.jpg)
 
@@ -118,8 +95,6 @@ date: 2020-09-07
 - IgA stain, like branches of tree
 
 ## HS Purpura
-
-<!-- HS purpura demographics, symptoms, biopsy, IF b:1545453017379-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a3I3fyb.jpg)
 
@@ -138,14 +113,10 @@ date: 2020-09-07
 
 ## DPGN
 
-<!-- lupus nephritis 5 types b:825435178673-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6LOGq7.jpg)
 
 - type 1/2: mild; 3-5 serious
 - focal: <50% glomerulus involved
-
-<!-- DPGN is, pathogenesis, findings b:1210585744234-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ody2zQg.jpg)
 
@@ -157,15 +128,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yhiqJMn.jpg)
 
-<!-- DPGN presentations b:1000056292537-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/AC133pm.jpg)
 
 - can be nephrotic, nephritic
 
 ## RPGN
-
-<!-- RPGN is, aka, pathogenesis, biopsy findings b:1580582978507-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/foC9Xcv.jpg)
 
@@ -182,15 +149,11 @@ date: 2020-09-07
 
 - elevated BUN:Cr
 
-<!-- RPGN 3 types, IF features b:641271235031-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OfEvVlB.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/geKtK0M.jpg)
 
 ### RPGN Type I
-
-<!-- RPGN type 1 disease, antibody, pathogenesis, findings, classic case and symptoms b:1397196914820-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MZUXdzB.jpg)
 
@@ -208,8 +171,6 @@ date: 2020-09-07
 
 ### RPGN Type II
 
-<!-- RPGN type 2, causes, pathogenesis, findings b:1221481308206-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XZTvLJ7.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1hsu2ge.jpg)
@@ -217,8 +178,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/geKtK0M.jpg)
 
 ### RPGN type III
-
-<!-- RPGN type 3 pathogenesis, causes, findings b:391571726112-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oZB4IKo.jpg)
 
@@ -229,8 +188,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/geKtK0M.jpg)
 
 ## Alport
-
-<!-- alport syndrome pathogenesis, inheritance, classic presentation b:1005736635809-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U01icLe.jpg)
 

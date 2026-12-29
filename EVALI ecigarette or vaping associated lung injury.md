@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- EVALI most common cause b:448283744038-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026104731.png)
 
 The term _vaping_ has been coined to describe ==inhalation of various aerosols== resulting from heating either a ==liquid or resin== composed of nicotine or other compounds such as a variety of flavorings, various additive agents such as glycerol or propylene glycol, and cannabinoids. A small, portable cartridge or similar device outfitted with a battery (e-cigarettes), or vape pens, are used to deliver the aerosol. Beginning in 2019, a cluster of cases comprising individuals who were vaping was identified. These patients experienced acute to subacute lung injury characterized by shortness of breath, cough, chest pain (often pleuritic in nature), subjective fever and chills, and occasionally hemoptysis. This condition was termed ==_e-cigarette or vaping product use-associated lung injury_ (EVALI)==. GI symptoms were common and included nausea or emesis as well as diarrhea and abdominal pain. More than 3,000 cases of EVALI have been reported to the Centers for Disease Control and Prevention, with as many as 75 deaths.

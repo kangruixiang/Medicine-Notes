@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 14 Other Anemias
 
-<!-- EPO made where, stimulation, decreased when. EPO injections given when.. b:396081252000-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uqIhGBT.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/blHxy5G.jpg)
@@ -19,8 +17,6 @@ date: 2020-09-07
 - increase mortality
 
 # Aplastic anemia
-
-<!-- aplastic anemia is, result, histology, symptoms.. b:384463930697-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LV5jdoI.jpg)
 
@@ -38,8 +34,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/sgesss0.jpg)
 
 ## Causes
-
-<!-- aplastic anemia causes.. b:1584324753360-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JO5ROkB.jpg)
 
@@ -75,8 +69,6 @@ date: 2020-09-07
 
 ## Fanconi
 
-<!-- fanconi anemia is, demographics, result, genetic, association.. b:1379669444064-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YxgF4yl.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3fW5Cyk.jpg)
@@ -87,11 +79,7 @@ date: 2020-09-07
 
 ## Treatment
 
-<!-- aplastic anemia treatment.. b:672738143898-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QBosrsJ.jpg)
-
-<!-- pure red cell aplasia is, association.. b:1627915971211-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/agEnNUE.jpg)
 
@@ -100,15 +88,11 @@ date: 2020-09-07
 
 # Macrocytic
 
-<!-- macrocytic anemia is, 2 major causes.. b:259276492543-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OOKljAK.jpg)
 
 - 2 causes: megaloblastic and others
 
 ## Megaloblastic
-
-<!-- megaloblastic anemia pathogenesis, histology, RBC indices, causes.. b:1029806640672-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LXSumsS.jpg)
 
@@ -145,8 +129,6 @@ date: 2020-09-07
 
 - _Diphyllobothrium_ latum
 - fish tapeworm: B12 deficiency, Megaloblastic anemia
-
-<!-- nonmegaloblastic macrocytic anemia causes.. b:623894337775-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/kbuNfdt.jpg)
 

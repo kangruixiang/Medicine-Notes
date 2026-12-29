@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 02 Pulmonary Physiology - Boards and Beyond
 
-<!-- lung volumes and capacities. What is FRC. Why is it so important b:1224432239180-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GZpAMjl.jpg)
 
 - TLC: average person, 6 L total
@@ -34,13 +32,9 @@ date: 2020-09-07
 
 # Ventilation
 
-<!-- ventilation rate is. 2 types of ventilation b:1129901377839-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BwkDj2c.jpg)
 
 ## Dead Space
-
-<!-- what is dead space. 2 types. Largest contributor. Which one increases in disease. Equation b:1722516640454-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H5JbMMc.jpg)
 
@@ -52,8 +46,6 @@ date: 2020-09-07
 - ratio of physiologic (not anatomic) deadspace to TV
 
 # Lung and Chest Wall
-
-<!-- lung volume and chest wall default state, volume, at equilibrium b:826804838525-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zIpX9iR.jpg)
 
@@ -79,8 +71,6 @@ date: 2020-09-07
 
 # Pressure
 
-<!-- Pressure of alveoli vs atmospheric at different stages of breathing b:134931925897-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/FBs4sho.jpg)
 
 - by convention, 0 mmHg, no difference between alveoli and atmospheric
@@ -96,8 +86,6 @@ date: 2020-09-07
 
 ## Pleural Space
 
-<!-- alveoli and pleural pressure during quiet breathing and forced exhalation b:356142223490-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vUEvs3y.jpg)
 
 - for pressure in alveoli to be 0 (no airflow), pressure in pleural space must be negative
@@ -108,8 +96,6 @@ date: 2020-09-07
 - intrapleural space: always negative during normal breathing
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2XTq1ck.jpg)
-
-<!-- what is transpulmonary pressure. Normal values b:1136678948479-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/dISh3d5.jpg)
 
@@ -133,8 +119,6 @@ date: 2020-09-07
 
 # Lung Compliance
 
-<!-- compliant vs noncompliant lung differences and diseases b:1664256416276-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5CrFM7z.jpg)
 
 - stiffness of lung
@@ -146,8 +130,6 @@ date: 2020-09-07
 
 - infiltrate in lung: stiff (water, fibrosis)
 - Aging: lung compliance increases (loss of elasticity). Chest wall compliance decreases (rib calcification, stiffening). RV increases (air trapping, like emphysema). FVC decreases (air trapping from increased RV). TLC stays same (decreased chest wall compliance balances lung compliance).
-
-<!-- resistance to air flow is, location with high and low resistance b:810245944809-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e3Uxrfe.jpg)
 

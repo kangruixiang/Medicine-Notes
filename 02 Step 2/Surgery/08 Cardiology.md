@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # CABG
 
-<!-- CABG indications, vs PCI usage.. b:540448339204-->
-
 A coronary artery bypass graft (CABG) utilizes arteries or veins from elsewhere in the patient's body to bypass atherosclerotic stenosis and improve coronary blood flow. The 2 primary indications for coronary artery bypass graft (CABG) are patients with:
 
 - **Left main coronary stenosis of 50%**
@@ -17,11 +15,7 @@ A coronary artery bypass graft (CABG) utilizes arteries or veins from elsewhere 
 
 Percutaneous coronary intervention is indicated in patients with **single or two vessel disease and normal LV function**.
 
-<!-- CABG uses which artery/vein.. b:154709901400-->
-
 Grafts used in coronary artery bypass surgery include the internal thoracic artery and saphenous vein, among others. **Internal thoracic arteries** are more commonly used as they have been shown to have the **best long term patency**.
-
-<!-- CABG complications.. b:1371930996214-->
 
 The four most common noncardiac complications of CABG are:
 
@@ -32,8 +26,6 @@ The four most common noncardiac complications of CABG are:
 
 ## Mediastinitis
 
-<!-- mediastinitis cause, symptoms, diagnosis, treatment.. b:1089425657120-->
-
 This patient presents with findings consistent with likely acute mediastinitis, a possible complication of cardiac surgery that is usually due to **intraoperative wound contamination**. Mediastinitis can complicate up to 5% of sternotomies. Patients typically present post-operatively (usually within 14 days) with fever, tachycardia, chest pain, leukocytosis, and **sternal wound drainage** or purulent discharge (as in this patient). Hamman’s sign is a **crunching sound** heard with a stethoscope over the precordium during systole and is suggestive of acute mediastinitis.
 
 Chest x-ray usually shows a **widened mediastinum** in non-postoperative mediastinitis, but this can also be seen in postoperative mediastinitis after cardiac surgery. Chest radiograph findings include **pneumomediastinum** and/or **air-fluid levels** within the mediastinum. A CT scan can also support the diagnosis by demonstrating **dehiscence** of the sternum and **stranding**, fluid and a**ir pockets** within the anterior mediastinum. The diagnosis is usually clinically made and confirmed during surgery when pus is noted in the mediastinum. Postoperative mediastinitis require**s drainage, surgical debridement with immediate closure, and prolonged antibiotic therapy**. Antibiotics alone do not appropriately treat mediastinitis. Acute mediastinitis has a mortality rate of 10%–50%, even with appropriate treatment.
@@ -42,23 +34,17 @@ Chest x-ray usually shows a **widened mediastinum** in non-postoperative mediast
 
 ## AFIB
 
-<!-- CABG and afib.. b:1123879135575-->
-
 Atrial fibrillation commonly (up to 15%–40%) occurs within a few days after CABG and is usually self-limited, with resolution in less than 24 hours. Rate control with beta-blockers or amiodarone is best. Anticoagulation and/or cardioversion is reserved for patients with atrial fibrillation lasting >24 hours after CABG. Since this patient requires immediate surgery anticoagulation should not be given.
 
 # Catherterization
 
 ## Hematoma
 
-<!-- catheterization hematoma cause, symptoms, diagnosis, treatment.. b:1350129626030-->
-
 This patient's presentation (recent cardiac catheterization, anticoagulation with heparin, sudden onset of hypotension, tachycardia, flat neck veins, and back pain) is consistent with **retroperitoneal hematoma** due to bleeding from the arterial access site (with retroperitoneal extension). Local vascular complications at the catheter insertion site - bleeding, hematoma (localized or with retroperitoneal extension), arterial dissection, acute thrombosis, pseudoaneurysm, or arteriovenous fistula formation - are the most common complications of cardiac catheterization. Most hemorrhage or hematoma formation occurs **within 12 hours** of catheterization.
 
 Patients with hematoma present with localized discomfort and/or swelling of the soft tissue. **If the arterial puncture site is above the inguinal ligament, the hematoma can extend into the retroperitoneal space**, even with minimal visible localized hematoma, and present with sudden **hemodynamic instability** and ipsilateral **flank or back pain**. Diagnosis is confirmed with **non-contrast CT scan** of abdomen and pelvis or abdominal ultrasound. Treatment is usually supportive, with intensive monitoring, bed rest, and intravenous fluids or blood transfusion. Surgical repair of hematomas or retroperitoneal hemorrhage is rarely required.
 
 # Prosthetic Valves
-
-<!-- 2 types of prosthetic valves, indications.. b:250218705212-->
 
 The two categories of valve replacement are **tissue** and **mechanical**.
 
@@ -76,8 +62,6 @@ Mechanical valves are indicated in patients:
 
 **The St. Jude mechanical valve** is the most commonly used valve in aortic and mitral valve replacement due to its **double-disk tilting, hemodynamics, and low thrombogenicity**.
 
-<!-- prosthetic valve risks.. b:455895699830-->
-
 The major risk associated with mechanical valves is the **need for lifelong anticoagulation**.
 
 The major risk associated with a tissue valve is **structural deterioration of the valve** requiring 30% of patients in need of replacement in 10 years and 50% in 15 years.
@@ -94,8 +78,6 @@ Non-structural dysfunction is a general term for valve complications that arise 
 - **Hemolysis**
 - **Tissue or suture entrapment**
 - **Paravalvular leak**
-
-<!-- prosthetic valve endocarditis early and late pathogenesis, organisms.. b:20466912554-->
 
 Operated prosthetic valvular endocarditis can be early (<60 days following implantation) or late. Early prosthetic valve endocarditis is when the valve is **seeded intraoperatively** or **via catheters, cannulas, or wound infections**.
 
@@ -118,13 +100,9 @@ Organisms involved in late prosthetic valve endocarditis include _Streptococcus 
 
 # Aortic Stenosis
 
-<!-- ignore.. b:1479810229021-->
-
 Aortic stenosis is **narrowing of the aortic valve** due to calcification of the valve leaflets or valvular damage.
 
 ## Causes
-
-<!-- aortic stenosis causes.. b:1105244963761-->
 
 The most common cause of aortic stenosis is **calcification of _otherwise normal_ valve leaflets with age**; the prevalence increases rapidly in the 7th decade of life.
 
@@ -133,8 +111,6 @@ Aortic stenosis commonly occurs at an early age in patients with **congenital bi
 Aortic stenosis can also result from **rheumatic fever**. _Though rheumatic fever is most strongly associated with mitral stenosis, other valves may also be affected._
 
 ## Symptoms
-
-<!-- ignore.. b:425709030822-->
 
 Advanced aortic stenosis is classically associated with **syncope**, **angina**, and **heart failure**. Disease may be asymptomatic up to this point.
 
@@ -149,8 +125,6 @@ Aortic stenosis is associated with an **S4 heart sound.**
 Physical exam may reveal \*\*pulsus parvus et tardus \*\*(weak peripheral pulses with a maximal intensity peak that is late relative to the heartbeat) due to the slowed emptying of left ventricle to the systemic circulation.
 
 ## Diagnosis
-
-<!-- ignore.. b:27598763955-->
 
 Echocardiography confirms the physical findings by demonstrating a **narrowed valve area with increased transvalvular pressure gradient and possible left atrial enlargement**.
 
@@ -168,15 +142,11 @@ The presentation of aortic stenosis has prognostic value. In order of _worsening
 - **Syncope**
 - **Heart failure**
 
-<!-- aortic stenosis bleeding and anemia.. b:531069039103-->
-
 Severely calcified aortic valves can **shred von Willebrand factor multimers**, leading to a bleeding diathesis that classically presents with **gastrointestinal bleeding from angiodysplasia**. (This is sometimes referred to as Heyde's syndrome.)
 
 Though it more commonly occurs with prosthetic valves, mechanical shearing of red blood cells across the damaged calcific valve may lead to an **intravascular hemolytic anemia**. Supportive findings include **schistocytes** on peripheral smear, **elevated lactate dehydrogenase (LDH)**, **low haptoglobin**, **hemoglobinuria**, and a \*\*normal platelet count \*\*in a patient with diagnosed aortic stenosis.
 
 ## Management
-
-<!-- aortic stenosis management.. b:587812888550-->
 
 Asymptomatic aortic stenosis is managed medically **until surgical valve replacement is indicated** and **in patients who are not good surgical candidates**.
 
@@ -200,17 +170,11 @@ _Severe stenosis_ is defined as a valve cross-sectional area less than 1.0 cm2, 
 
 # AVM
 
-<!-- ignore.. b:1472968034371-->
-
 Arteriovenous malformations (AVMs) are **congenital or acquired aberrant connections between arterial and venous circulations**, which **bypass the normal physiological pressure drop-off created by capillary beds**.
 
 AVMs involving the larger more proximal vasculature may result in a significant **reduction in systemic vascular resistance (SVR)**.
 
-<!-- chronic AVM causes.. b:41664107986-->
-
 **Penetrating traumatic injuries** with associated **vascular damage** may result in chronic AVMs.
-
-<!-- AVM symptoms, management.. b:742350713789-->
 
 **Superficial AVMs** can present as **palpable, warm, pulsatile masses**. **Deeper AVMs** may be asymptomatic or may produce symptoms secondary to **mass effect** and **local ischemia** as well as **reduced SVR**.
 
@@ -220,13 +184,9 @@ Large, symptomatic AVMs as well as AVMs located in the brain and bowel should be
 
 # Hypertensive Crisis
 
-<!-- hypertensive urgency definition, symptoms.. b:729618165932-->
-
 Hypertensive urgency is defined as a **systolic blood pressure (SBP) >180 mm Hg _or_ a diastolic blood pressure (DBP) >120 mm Hg _without physical evidence of target organ damage_**.
 
 Patients with hypertensive urgency present with **non-progressive symptoms** including **headache**, **shortness of breath**, **epistaxis**, or **pedal edema**.
-
-<!-- hypertensive emergency is, symptoms.. b:511491900473-->
 
 Hypertensive emergency in non-pregnant patients is defined as the **presence of end-organ damage** (cardiac, renal, central nervous system, etc.) which is **due to severely elevated blood pressure**. Generally this occurs when DBP > 120 mm Hg, but may occur at lower pressures if there has been a rapid increase above baseline.
 
@@ -241,8 +201,6 @@ Though patients suffering from hypertensive emergencies may be asymptomatic, by 
 
 **SBP > 159 mm Hg _or_ DBP > 109 mm Hg** that persists for at least **15 minutes** in a **pregnant female** is considered a hypertensive emergency, _regardless of the presence or absence of additional symptoms, signs, or laboratory findings_, and should be managed accordingly.
 
-<!-- hypertensive crisi triggers.. b:1638086237504-->
-
 Most hypertensive crises are due to an acute exacerbation of underlying hypertension, frequently brought on by noncompliance with antihypertensive therapy. Additional causes include:
 
 - **Medication side effect:** oral contraceptives, attention deficit hyperactivity disorder (ADHD) drugs, nonsteroidal anti-inflammatory agents (NSAIDs), linezolid, and monoamine oxidase inhibitors (MAOIs)
@@ -250,15 +208,11 @@ Most hypertensive crises are due to an acute exacerbation of underlying hyperten
 - \*\*Pregnancy: \*\*pre-eclampsia/eclampsia, HELLP syndrome
 - **Any cause of secondary hypertension** (recall the \*\*_DRAPE_ \*\*mnemonic)
 
-<!-- malignant hypertension is, result.. b:1622096111007-->
-
 Malignant hypertension is a **subset of a hypertensive emergency** marked by an **accelerated course of rapidly rising BP** and the presence of \*\*papilledema \*\*on physical exam.
 
 Renal pathological changes associated with malignant hypertension include a **flea bitten kidney** (multiple hemorrhages due to ruptured arterioles in a large swollen kidney).
 
 ## Management
-
-<!-- ignore.. b:1564020609273-->
 
 Initial evaluation of a hypertensive crisis should include:
 
@@ -270,8 +224,6 @@ Initial evaluation of a hypertensive crisis should include:
 - **Electrocardiogram**
 - **Chest x-ray** if the patient complains of chest pain
 - **Non-contrast CT** in patients with neurological symptoms or complaining of a headache
-
-<!-- hypertensive emergency treatment.. b:1461488976587-->
 
 Urgency treatment: oral captopril, furosemide, or clonidine.
 
@@ -295,12 +247,9 @@ Prolonged infusion with nitroprusside can lead to **cyanide toxicity** (nitropru
 
 #
 
-
 # Left CHF
 
 ## Causes
-
-<!-- 2 types CHF based on EF, causes.. b:574304957299-->
 
 Left congestive heart failure (CHF) is evaluated and treated on the basis of whether the **ejection fraction** (EF) **is preserved or reduced**:
 
@@ -312,8 +261,6 @@ Systolic dysfunction occurs when **chronic _volume_ overload** leads to **_eccen
 Diastolic dysfunction occurs when **chronic _pressure_ overload** leads to **_concentric_ hypertrophy** (i.e. sarcomeres added in _parallel_), and is most often a sequela of **poorly managed hypertension**. _You can think of this as the heart's attempt to accommodate a chronically escalating afterload through concentric remodeling._
 
 ## Symptoms
-
-<!-- CHF symptoms, pathogenesis.. b:245101713056-->
 
 Left-sided heart failure generally presents with **symptoms of pulmonary congestion and fluid overload**:
 
@@ -337,8 +284,6 @@ Hemoptysis may occur in left heart failure due to the **rupture of engorged bron
 Brick-red sputum results from an increased pressure in the alveolar capillaries that causes red cells to leak out. \*\*Alveolar macrophages ingest red blood cells. \*\*These **hemosiderin-laden macrophages** are called _heart failure cells_.
 
 ## Diagnosis
-
-<!-- CHF diagnosis.. b:313091604685-->
 
 Diagnosis of CHF is based primarily on clinical history and physical exam, which should include **initial and serial measurements of weight** as a proxy for determining volume status.
 
@@ -364,8 +309,6 @@ Chest x-ray findings include:
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9B9DA95-02DA-4999-B95B-DD7FEC672E7E.jpg)
 
 ## Management
-
-<!-- acute CHF management. Long term management.. b:180499022357-->
 
 Acutely decompensated CHF exacerbations are most appropriately treated with **LMNOP**:
 
@@ -394,8 +337,6 @@ Calcium channel blockers have equivocal effects on survival and are**currently n
 
 # CVC
 
-<!-- central venous catheter needed when, placed where, complications, comfirmation how.. b:1644199765201-->
-
 A **central venous catheter (CVC)** is commonly used for the administration of critical care medications (eg, pressors, hypertonic saline) and in the setting of difficult vascular access or need for long-term medication (eg, chemotherapy). The preferred points of central venous access are the internal jugular vein (typically by ultrasound guidance) or the subclavian vein (typically by anatomic landmark guidance). CVC **complications** occur in up to 15% of cases, and many are due to **inappropriate catheter placement**.
 
 The ideal placement of a CVC tip is in the lower superior vena cava. Tip placement in smaller veins (eg, subclavian, jugular, azygous) predisposes to **venous perforation**. In addition, inappropriately placed catheter tips may cause lung puncture, leading to **pneumothorax**, or myocardial perforation, leading to **pericardial tamponade**. Arterial (eg, subclavian) puncture is also a risk, particularly in the absence of ultrasound guidance.
@@ -403,7 +344,5 @@ The ideal placement of a CVC tip is in the lower superior vena cava. Tip placeme
 Confirmatory chest x-ray may be omitted in the setting of an uncomplicated (eg, first needle insertion, no resistance to catheter advancement) ultrasound-guided CVC placement. Otherwise, a **portable chest x-ray** should be performed immediately following CVC placement to facilitate timely recognition of a misplaced catheter tip, identify possible injury (eg, pneumothorax), and prevent exacerbation of injury (eg, infusion of fluid into the pericardial space). Visualization of the catheter tip just proximal to the angle between the trachea and right mainstem bronchus confirms appropriate placement.
 
 # MUGA
-
-<!-- MUGA scan is, used for.. b:123773800844-->
 
 Multi Gated Acquisition Scan (MUGA) scan. The MUGA scan is the most **accurate test in measuring ejection fraction**. It is a noninvasive nuclear test that uses a radioactive isotope called technetium to evaluate the function of the ventricles (for example, before trastuzumab). Though not as accurate, an echocardiogram (B) is used more commonly because it is cheaper and more readily available and can look for valve function as well as focal areas of wall motion abnormality. Electrocardiogram (C) and exercise stress test are unable to measure a patient’s ejection fraction. Coronary angiography (D) is considered the gold standard in identifying coronary artery disease and can estimate ejection fraction, but is not as accurate.

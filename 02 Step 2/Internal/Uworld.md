@@ -8,11 +8,7 @@ date: 2020-09-07
 
 ## PVD
 
-<!-- 6 P's of acute limb ischemia.. b:1103248992823-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30533.png)
-
-<!-- PVD vs nerve compression/infarct vs DVT.. b:1654277944272-->
 
 - PVD: pulselessness, paresthesia, weak muscle
 - nerve compression: paresthesia, weak muscle, but no pulselessness
@@ -20,27 +16,19 @@ date: 2020-09-07
 
 ## PAD
 
-<!-- PAD management.. b:858144209563-->
-
 PAD is a coronary artery disease risk equivalent, and the medical therapy for such patients should include aggressive risk factor modification with counseling for **smoking cessation**, lipid-lowering therapy, and evaluation and treatment for hypertension and diabetes mellitus.
 
 This patient is started appropriately on **low-dose aspirin** and **statin therapy**. The next step is to enroll the patient in a **supervised exercise program**. Exercise therapy for a minimum of 12 weeks, with 30-45 minutes of exercise at least 3 times a week, is recommended for all patients with claudication. The goal is to reproduce the claudication symptoms during each session. Supervised exercise programs have been shown in multiple clinical trials to reduce symptoms and improve the maximum walking distance in these patients.
 
 ## Cardiac Emboli
 
-<!-- different types of cardiac sources for emboli.. b:628288466611-->
-
 Potential cardiac sources of emboli include **left atrial thrombus** due to atrial fibrillation, **left ventricular thrombus** following an anterior myocardial infarction (as is likely in this patient), **infective endocarditis** (ie, septic emboli), and thrombus from prosthetic valves.
 
 ## Pericarditis
 
-<!-- viral pericarditis vs myocarditis.. b:319555950025-->
-
 - myocarditis: audible **S3** with **pulmonary congestions**
 
 ## GERD Chest Pain
-
-<!-- chest pain due to GERD symptoms and management.. b:144257172018-->
 
 This patient's chest pain is most likely due to **gastroesophageal reflux disease (GERD)**. Chest pain due to GERD can closely resemble anginal chest pain; however, the former is usually **prolonged, occurs at rest or after meals, often awakens patients from sleep, and is typically relieved with antacids.** In addition, patients with GERD will often have other **associated symptoms (eg, cough, hoarseness)** caused by reflux of gastric secretions into the larynx or upper pharynx.
 
@@ -50,19 +38,13 @@ The **initial management** of GERD in patients with fewer than 2 episodes of sym
 
 ## Tamponade s/p CABG
 
-<!-- equalization of chamber pressures s/p CABG next step?.. b:484304435435-->
-
 echo to evaluate tamponade
 
 ## Drug induced nephritis
 
-<!-- drug induced nephritis symptoms and u/a.. b:1377695526724-->
-
 Drug-induced interstitial nephritis can also present with acute kidney injury; however, urinalysis shows white blood cell casts and eosinophiluria. Patients may also have fever, rash, and eosinophilia. Thrombocytopenia and erythrocyte casts are not common.
 
 ## Meningococcal vaccine
-
-<!-- meningococcal vaccine when.. b:836131729011-->
 
 | **Meningococcal vaccination**                      |                                                              |
 | -------------------------------------------------- | ------------------------------------------------------------ |
@@ -79,25 +61,17 @@ Primary vaccination can also be given to adults age >18 who are at increased ris
 
 ## B19
 
-<!-- B19 adult symptoms and treatment.. b:1366457281831-->
-
 Adults most commonly develop a **polyarticular, symmetric** arthritis (60% of cases) involving peripheral joints, including the hands (metacarpophalangeal [MCP], proximal interphalangeal [PIP], and wrist), knees, and ankles. Arthritis due to parvovirus B19 typically does not cause joint destruction or chronic arthritis. Other possible nonspecific findings include fever, fatigue, and diarrhea. Parvovirus B19 infection is diagnosed by detecting **anti-B19 IgM antibodies** in the serum, which develop within **10-15 days** of infection and usually remain positive for 1-6 months. The symptoms typically resolve spontaneously in 2-3 weeks without the need for specific treatment.
 
 ## Mono Diagnosis
-
-<!-- mono diagnosis.. b:1476743036811-->
 
 **Heterophile antibodies** are specific, but test results may be **negative** **early** in the course of illness, especially during the first week. Repeating the test after several days may be helpful in establishing the diagnosis. For this reason, a negative antibody test does not exclude the diagnosis of IM.
 
 ## Mono lymphocytes
 
-<!-- mono lymphocytes histology features.. b:1336978275263-->
-
 Lymphoproliferation is a hallmark, and hematological studies reveal leukocytosis and variant lymphocytes with a large, vacuolated cytoplasm (**atypical lymphocytes**).
 
 ## Liver Mets Diagnosis
-
-<!-- ignore.. b:834102473155-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U362.jpg)
 
@@ -105,15 +79,11 @@ This patient with weight loss and fatigue has **multiple liver lesions** on CT s
 
 ## MI management
 
-<!-- MI initial management.. b:930530367040-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17784.jpg)
 
 - don't give beta blocker if pulmonary edema
 
 ## Shock
-
-<!-- hypovolemic, cardiogenic, septic shock heart cath results.. b:1507433463075-->
 
 | **Hemodynamic measurements in shock** |                    |                       |                       |                  |
 | ------------------------------------- | ------------------ | --------------------- | --------------------- | ---------------- |
@@ -131,21 +101,15 @@ This patient with weight loss and fatigue has **multiple liver lesions** on CT s
 
 ## Sarcoidosis
 
-<!-- sarcoidosis treatment.. b:719866785348-->
-
 - Glucocorticoids
 
 ## Outlier
-
-<!-- outlier change mean, median, mode how.. b:75155233221-->
 
 - The **mean** (mathematical average) is extremely sensitive to outliers and easily shifts toward them, especially with a small sample size.
 - The median tends to be more resistant to outliers because it is splits an ordered dataset in its middle, where the observations usually do not differ much from one another.
 - The mode (the most frequently observed value) is less likely to be affected by outliers.
 
 ## Catheter UTI
-
-<!-- catheter associated UTI bacteria and prevention.. b:589208584410-->
 
 **Catheter-associated urinary tract infection (CA-UTI)** is a common complication of urinary catheter use and can be caused by:
 
@@ -155,8 +119,6 @@ This patient with weight loss and fatigue has **multiple liver lesions** on CT s
 CA-UTI is most effectively prevented by avoiding unnecessary catheter use and minimizing the duration of catheterization. However, in patients with **neurogenic bladder**, long-term catheter use is required. In these patients, **clean intermittent catheterization (CIC)**, which involves periodic insertion and removal (eg, every 4-6 hours) of a clean urinary catheter and can often be performed by the patient, is usually the initial treatment. CIC interrupts the extraluminal and intraluminal mechanisms of infection and, compared with the use of indwelling catheters, is associated with a significantly lower risk of CA-UTI. Indwelling catheters (changed monthly) can be considered if patients or their caregivers cannot perform CIC but are associated with an increased risk of UTI, stricture, and bladder spasm; suprapubic tube placement is another option.
 
 ## Sleep Disorders
-
-<!-- delayed sleep phase syndrome vs advanced sleep phase vs shift work sleep disorder.. b:968761240405-->
 
 **Delayed sleep phase syndrome**, a circadian rhythm sleep-wake disorder characterized by **sleep-onset insomnia** and **excessive morning sleepiness**. Circadian rhythm sleep-wake disorders occur when the internal clock regulating sleep and wakefulness is misaligned with a person's desired sleep time or social/professional schedule.
 
@@ -168,21 +130,15 @@ Patients with delayed sleep phase syndrome commonly describe themselves as "nigh
 
 ## PAC
 
-<!-- PAC management when.. b:772994702893-->
-
 - Treatment is required only when symptoms cause distress or when there is supraventricular tachycardia. Even in asymptomatic patients, **precipitating factors** such as tobacco, alcohol, caffeine, and stress should be identified and avoided.
 - In the absence of obvious precipitants (eg, caffeine, alcohol), a **transthoracic echocardiogram** is useful in patients with documented PACs to assess for any cardiac/valvular structural and/or functional abnormality.
 - Patients with persistent symptomatic PACs can be managed with low-dose beta blockers.
 
 ## Screening Test
 
-<!-- screening test age and interval.. b:268308518123-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15561.jpg)
 
 ## Giant cell Arthritis
-
-<!-- ignore.. b:1526210413999-->
 
 | **Giant cell arteritis - clinical manifestations** |                                                              |
 | -------------------------------------------------- | ------------------------------------------------------------ |
@@ -196,8 +152,6 @@ AION = anterior ischemic optic neuropathy; CNS = central nervous system; CRP = C
 
 ## Vertigo
 
-<!-- common causes of vertigo.. b:889707774937-->
-
 | **Common causes of vertigo**    |                                                              |
 | ------------------------------- | ------------------------------------------------------------ |
 | **Ménière disease**             | Recurrent episodes lasting 20 minutes to several hours<br/>Sensorineural **hearing loss**<br/>**Tinnitus** and/or feeling of fullness in the ear |
@@ -208,15 +162,11 @@ AION = anterior ischemic optic neuropathy; CNS = central nervous system; CRP = C
 
 ## Multiple Myeloma vs Waldenstrom
 
-<!-- multiple myeloma vs waldenstrom vs MGUS.. b:1465696776221-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29731.png)
 
 Patients with monoclonal gammopathy of undetermined significance (MGUS) also have M spikes, but they are most commonly due to IgA, IgG, or IgD (IgM is seen in 15% of cases). MGUS is marked by smaller M spikes (<3 g/dL), bone marrow biopsy with <10% monoclonal plasma cells, and, unlike this patient, no end-organ effects (no anemia, hepatosplenomegaly, lymphadenopathy, or systemic symptoms).
 
 ## AFIb
-
-<!-- afib unstable treatment.. b:1030463233879-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8398.jpg)
 
@@ -226,8 +176,6 @@ By contrast, immediate **defibrillation** (as opposed to cardioversion) provides
 
 ## Hepatic Hydrothorax
 
-<!-- hepatic hydrothorax is, cause, symptoms, treatment.. b:1443915682980-->
-
 Patients with cirrhosis and portal hypertension frequently have abdominal ascites and peripheral edema due to low albumin levels and abnormal extracellular fluid volume regulation. A small number of these patients may also develop **hepatic hydrothorax**, a pleural effusion not due to underlying cardiac or pulmonary abnormalities.
 
 Hepatic hydrothorax generally results in transudative **pleural effusions** and is thought to occur due to small **defects** in the diaphragm. These defects permit peritoneal fluid to pass into the pleural space, which occurs much more commonly on the **right** side due to the less muscular **hemidiaphragm**. Patients have dyspnea, cough, pleuritic chest pain, and hypoxemia. Diagnosis involves documentation of the effusion (eg, chest x-ray) and testing to exclude other causes (eg, thoracentesis, echocardiogram).
@@ -235,8 +183,6 @@ Hepatic hydrothorax generally results in transudative **pleural effusions** and 
 Treatment involves salt restriction and diuretic administration. Therapeutic thoracentesis could be attempted in patients with prominent symptoms. Chest tube placement should be avoided as it can result in large-volume protein, fluid, and electrolyte losses as well as other severe complications (eg, renal failure). The definitive option for treatment is liver transplantation, although this may not be appropriate for all patients depending on other factors.
 
 ## Cardiac Myxoma
-
-<!-- cardiac myxoma location, symptoms, diagnosis and treatment.. b:1017419045442-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17375.jpg)
 
@@ -248,8 +194,6 @@ Although transesophageal echocardiography is the most sensitive test for diagnos
 
 ## Heat Stroke vs Low volume
 
-<!-- heat stroke vs low volume symptoms.. b:67389865584-->
-
 Heat stroke is categorized as exertional or nonexertional. Nonexertional heat stroke occurs in patients with chronic medical conditions, often because they cannot remove themselves from the inciting stimulus and/or have impaired thermoregulation due to medications and underlying illness. Exertional heat stroke occurs in otherwise healthy individuals undergoing conditioning in extreme heat and humidity. The body loses its ability to dissipate heat when the humidity is over 75% and the temperature is elevated.
 
 This patient, who collapsed while running for military training in hot, humid weather, provides a typical history for exertional heat stroke. Signs and symptoms of heat stroke include temperature > 40°C (105°F), **altered mental status**, hypotension, tachycardia, and tachypnea. Patients may have moist or dry skin and often are not volume-depleted, depending on underlying medical conditions, original hydration status, and rapidity of onset.
@@ -260,13 +204,9 @@ A body temperature of 41°C (105.8°F) may cause rhabdomyolysis and organ system
 
 ## Gout Prevention
 
-<!-- gout prevention how.. b:1300060222301-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10882.jpg)
 
 ## Endocarditis causes
-
-<!-- endocarditis micros and causes.. b:127253505012-->
 
 | **Microbiology & clinical associations of infective endocarditis** |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -281,13 +221,9 @@ _Streptococcus sanguinis_ belongs to the viridans group of streptococci, which a
 
 ## Charcot joint
 
-<!-- charcot joint causes, symptoms, treatment.. b:656568669251-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17706.jpg)
 
 ## Gonococcal infection
-
-<!-- disseminated gonococcal infection symptoms, diagnosis, treatment.. b:1021949963359-->
 
 Disseminated gonococcal infection:
 
@@ -299,8 +235,6 @@ Disseminated gonococcal infection:
 
 ## Chlamydia
 
-<!-- reactive arthritis symptoms, diagnosis, treatment.. b:351746524093-->
-
 Reactive arthritis is a type of seronegative spondyloarthropathy. Classic reactive arthritis consists of a triad of n**ongonococcal urethritis, asymmetric oligoarthritis and conjunctivitis.** The arthritis often involves the knee and sacroiliac spine, which explains this patient’s back pain. In addition to the classic triad, **mucocutaneous lesions** and **enthesitis** (Achilles tendon pain) are common findings in reactive arthritis. Because not all symptoms are always present, there should be a high suspicion for reactive arthritis in the case of any asymmetric oligoarthritis associated with urethritis, conjunctivitis or mouth ulcers. **Synovial fluid analysis is usually sterile**. Nonsteroidal anti-inflammatory agents (**NSAIDs**) are the first line therapy during the acute phase of this condition.
 
 Besides peripheral oligoarthritis, common manifestations include enthesitis, conjunctivitis, urethritis, oral ulcers, and keratoderma blennorrhagicum:
@@ -309,15 +243,11 @@ Besides peripheral oligoarthritis, common manifestations include enthesitis, con
 
 ## Lung
 
-<!-- pulmonary ascultation breath sounds, tactile, percussion, mediastinal shift ddx.. b:1686630204711-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12218.jpg)
 
 In general, sound travels faster in solids or liquids than in air, which results in increased intensity of breath sounds and increased tactile fremitus in patients with a consolidative process **inside** the lung (eg, bacterial pneumonia). However, if **fluid** (pleural effusion) or air (pneumothorax) are present just **outside** the lung in the thoracic cavity, they can act to **insulate** sounds and vibrations originating from the lung, which leads to **decreased breath sounds** and **decreased tactile fremitus**.
 
 ## Pseudogout
-
-<!-- pseudogout symptoms, diagnosis, treatment.. b:675665525464-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28195.jpg)
 
@@ -331,14 +261,10 @@ The finding of chondrocalcinosis in a joint with a typical acute inflammatory ar
 
 ## Trouseau Sign
 
-<!-- trouseau sign symptoms.. b:47534555388-->
-
 - unexplained superficial venous thrombosis at unusual sites (eg, arm, chest area)
 - red, itchy streaks; cord like veins
 
 ## Vitiligo
-
-<!-- vitiligo associations, treatment.. b:1643464039750-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L21402.jpg)
 
@@ -346,13 +272,9 @@ Vitiligo can occur as an isolated disorder but is often associated with other au
 
 ## Hypertrophic osteoarthropathy
 
-<!-- hypertrophic osteoarthropathy is.. b:1235547097965-->
-
 Hypertrophic osteoarthropathy (HOA) is a condition where digital clubbing is accompanied by sudden-onset arthropathy, commonly affecting the wrist and hand joints. Hypertrophic pulmonary osteoarthropathy (HPOA) is a subset of HOA where the clubbing and arthropathy are attributable to underlying lung disease like lung cancer, tuberculosis, bronchiectasis, or emphysema. Given this patient's smoking history, lung cancer should be of particular concern.
 
 ## Lower back pain
-
-<!-- lower back pain ddx, symptoms.. b:369571665809-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16017.jpg)
 
@@ -366,13 +288,9 @@ Iliac artery thrombosis can cause low back pain associated with claudication of 
 
 ## Leukemoid Reaction
 
-<!-- ignore.. b:641969224648-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28423.jpg)
 
 ## Senile Purpura
-
-<!-- senile purpura symptoms, treatment.. b:950285307645-->
 
 This patient's skin fragility, ecchymosis, and normal laboratory studies (blood counts and coagulation studies) are consistent with senile purpura. Senile purpura (solar or actinic purpura) is a noninflammatory disorder that is most common in the elderly but can also be seen in middle-aged patients with extensive sunlight exposure. It is caused by loss of elastic fibers in perivascular connective tissue. Minor abrasions that would merely stretch the skin in younger patients can rupture superficial blood vessels in the elderly. The subsequent extravasation of blood leads to ecchymosis over vulnerable areas, such as the dorsum of the hands and forearms. Patients can have residual brownish discoloration from hemosiderin deposition. The incidence and severity are also increased in patients taking anticoagulants, corticosteroids, or nonsteroidal anti-inflammatory drugs.
 
@@ -382,22 +300,15 @@ Senile purpura is usually not a dangerous condition and requires no further inve
 
 ##
 
-
 ## OTE
-
-<!-- malignant otitis externa symptoms.. b:675436093718-->
 
 This patient's presentation is most consistent with malignant otitis externa (MOE), which is a severe infection typically seen in elderly diabetic patients that is most commonly caused by _Pseudomonas aeruginosa_. Patients typically present with ear pain and ear drainage that is not responsive to topical medications. The granulation tissue seen within the ear canal in this patient is a characteristic manifestation of MOE, and her history of poorly controlled diabetes is also a diagnostic clue. Progression of the infection can lead to osteomyelitis of the skull base and cranial nerve damage. This patient's facial drooping, which is likely causing food to drop out of her mouth, is a result of damage to the left facial nerve. CT or MRI can be used to confirm the diagnosis.
 
 ## PE
 
-<!-- ignore.. b:1272005205809-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12165.jpg)
 
 ## Osteomalacia
-
-<!-- osteomalacia causes, symptoms, diagnosis.. b:1596756326381-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9080.jpg)
 
@@ -405,39 +316,27 @@ This patient's presentation suggests osteomalacia. Vitamin D deficiency most com
 
 ## Cystoscopy
 
-<!-- cystoscopy indication.. b:1571184463487-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15781.jpg)
 
 - even in BPH with hematuria
 
 ## Hypothermia
 
-<!-- hypothermia types, treatment.. b:21177220439-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10844.jpg)
 
 ## Mucormycosis
-
-<!-- mucormycosis diagnosis, treatment.. b:1152161105326-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30071.png)
 
 ## Gastrinoma
 
-<!-- gastrinoma diagnosis workup.. b:375284183346-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10930.jpg)
 
 ## PTU agranulocytosis
 
-<!-- PTU agranulocytosis management.. b:133165630429-->
-
 The antithyroid drugs propylthiouracil (PTU) and methimazole (MMI) are associated with a number of minor, as well as potentially life-threatening, side effects. Agranulocytosis is the most feared side effect, and is seen in approximately 0.3% of patients treated with antithyroid drugs. It is caused by immune destruction of granulocytes, and most cases occur within 90 days of treatment. Routine monitoring of the granulocyte count is not cost effective and not advocated. Current recommendations state that once the patient complains of fever and sore throat, the antithyroid drug should be discontinued promptly and the WBC count measured. A total WBC count less than 1,000/cubic mm warrants permanent discontinuation of the drug. If the total WBC count is more than 1,500 per cubic mm, antithyroid drug toxicity is unlikely to be the cause of the sore throat and fever.
 
 ## Lyme
-
-<!-- lyme disease treatment.. b:1642267098006-->
 
 - no pregnant: doxy
 - pregnant: amoxicillin
@@ -445,13 +344,9 @@ The antithyroid drugs propylthiouracil (PTU) and methimazole (MMI) are associate
 
 ## De Quervain
 
-<!-- De Quervain tenosynovitis is, symptoms, diagnosis.. b:1690863046537-->
-
 The patient described most likely has De Quervain tenosynovitis, a condition that classically affects new mothers who hold their infants with the thumb outstretched (abducted / extended). This condition is caused by inflammation of the abductor pollicis longus and extensor pollicis brevis tendons as they pass through a fibrous sheath at the radial styloid process. Tenderness can typically be elicited with direct palpation of the radial side of the wrist at the base of the hand. Additionally, the Finkelstein test, which is conducted by passively stretching the affected tendons by grasping the flexed thumb into the palm with the fingers, elicits pain.
 
 ## Fibromuscular Dysplasia
-
-<!-- fibromuscular dysplasia pathogenesis, symptoms, diagnosis, treatment.. b:1676562783928-->
 
 FMD is a systemic noninflammatory disease that typically affects the **renal and internal carotid arteries** and leads to arterial stenosis, aneurysm, or dissection. Less commonly, the vertebral, iliac, or mesenteric arteries can be affected.
 
@@ -461,15 +356,11 @@ Diagnosis of FMD is typically made by vascular imaging (eg, duplex ultrasonograp
 
 ### Sympathetic ophthalmia
 
-<!-- sympathetic ophthalmia is, pathogenesis, symptoms.. b:240643502444-->
-
 Sympathetic ophthalmia is also known as "spared eye injury." It is characterized by an immune-mediated inflammation of one eye (the sympathetic eye) after a penetrating injury to the other eye. The typical manifestation is anterior uveitis, but panuveitis, papillary edema, and blindness may develop. The pathophysiological mechanism is believed to be the uncovering of 'hidden' antigens. Some antigens contained within the eye are protected from immunologic recognition by natural barriers. Breaking these barriers results in the uncovering of 'hidden' antigens. An immune response against these antigens can involve autoantibodies as well as a cell-mediated reaction.
 
 case: A 30-year-old man is concerned about "floating spots" and blurred vision in his right eye. He had a penetrating injury to his left eye several weeks ago, which eventually led to vision loss in that eye. Inspection reveals a moderate perilimbal flush. What is the most probable cause of this patient's condition?
 
 ## Cutaneous Larva Migrans
-
-<!-- cutaneous larva migrans cause, symptoms, treatment.. b:200509823483-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30517.png)
 
@@ -480,8 +371,6 @@ Most infections occur in the **lower extremities** (70%), and symptoms usually s
 ![](https://photos.thisispiggy.com/file/wikiFiles/U10616.jpg)
 
 ## Rabies
-
-<!-- rabies bite management.. b:664738631684-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15932.jpg)
 
@@ -495,8 +384,6 @@ Most infections occur in the **lower extremities** (70%), and symptoms usually s
 
 ## Cholesterol Emboli
 
-<!-- cholesterol emboli cause, symptoms, treatment.. b:547963942776-->
-
 His pancreatitis is likely due to **cholesterol emboli**. Patients with risk factors for aortic atherosclerosis (eg, hypercholesterolemia, diabetes, peripheral vascular disease) who undergo **cardiac catheterization** or a vascular procedure are at increased risk for cholesterol emboli as a result of vascular manipulation. These emboli can occlude blood vessels and cause the following:
 
 - Skin manifestations: **Livedo reticularis** (reticulated, mottled, discolored skin), blue toe syndrome
@@ -509,8 +396,6 @@ His pancreatitis is likely due to **cholesterol emboli**. Patients with risk fac
 
 ## Paget disease
 
-<!-- paget pathogenesis, symptoms, diagnosis, treatment.. b:9677633102-->
-
 | Paget                  |                                                              |
 | ---------------------- | ------------------------------------------------------------ |
 | **Clinical features**  | Most patients are asymptomatic<br/>Bone pain & deformity<br/>**Skull:** Headache, hearing loss<br/>**Spine:** Spinal stenosis, radiculopathy<br/>**Long bones:** Bowing, fracture, arthritis of adjacent joints<br/>Giant cell tumor, osteosarcoma |
@@ -522,8 +407,6 @@ His pancreatitis is likely due to **cholesterol emboli**. Patients with risk fac
 - The most common cause of an isolated, **asymptomatic** elevation of alkaline phosphatase in an elderly patient is **Paget disease of bone** (osteitis deformans). Paget disease is frequently discovered incidentally on routine blood tests, and alkaline phosphatase levels can be strikingly elevated, often >10 times the upper limit of normal. Fractionation of alkaline phosphatase would show a predominance of bone rather than liver isoenzymes.
 
 ## Colon Cancer Screening
-
-<!-- colon cancer screening guidelines.. b:677533736610-->
 
 | **Colon cancer screening in patients at increased risk**     |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -539,8 +422,6 @@ A screening colonoscopy interval of 5 years is appropriate for patients without 
 
 ## CVID
 
-<!-- CVID pathogenesis, symptoms, diagnosis, treatment.. b:1709816864947-->
-
 | **Common variable immunodeficiency** |                                                              |
 | ------------------------------------ | ------------------------------------------------------------ |
 | **Manifestations**                   | Recurrent respiratory (eg, pneumonia, sinusitis, otitis) & GI (eg, _Salmonella, Campylobacter_) infections<br/>Autoimmune disease (eg, RA, thyroid disease)<br/>Chronic lung disease (eg, bronchiectasis)<br/>GI disorders (eg, chronic diarrhea, IBD-like conditions, bloody diarrhea) |
@@ -555,15 +436,11 @@ Most cases of CVID are due to sporadic mutation, and family history of the disea
 
 ## Cancer related cachexia
 
-<!-- cancer related anorexia vs HIV related cachexia treatment.. b:1544753566783-->
-
 Cancer-related anorexia/cachexia syndrome (CACS) is a hypercatabolic state associated with weight loss, anorexia, and an excessive reduction in skeletal muscle. Weight loss is multifactorial and thought to be a result of systemic inflammation in addition to caloric reduction. Nutritional counseling and supplementation with enteral or parenteral feeding do little to reverse CACS. Pharmacologic intervention with progesterone analogues (eg, **megestrol acetate**) or corticosteroids is effective at increasing appetite, causing weight gain, and improving well-being. In patients with longer life expectancies, progesterone analogues are preferred over corticosteroids due to their decreased incidence of side effects.
 
 Although synthetic cannabinoids like dronabinol are useful in advanced HIV cachexia, large studies have demonstrated little benefit in anorexia and weight gain in CACS. The reasons for this remain unclear, but the cachexia in HIV may operate somewhat differently than that due to cancer. Although cannabinoids are mildly better than placebo in cancer-related cachexia, progesterone analogues are far superior.
 
 ## Pemphigoid Vulgaris
-
-<!-- pemphigus vulgaris path, symptoms, IF/pathology, treatment. Vs bullous.. b:827101876724-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29231.png)
 
@@ -581,8 +458,6 @@ Bullous pemphigoid is an autoimmune blistering disease that causes pruritic, ten
 
 ## Bullous Pemphigoid
 
-<!-- bullous pemphigoid cause, symptoms, treatment.. b:643156121764-->
-
 **Bullous pemphigoid** is an autoimmune disorder characterized by severe pruritus and **tense bullae** on an erythematous base. It is most common in patients age >65 and has an increased incidence in those with malignancy or neurological disorders (eg, Parkinson disease, multiple sclerosis). The extent of involvement may range from just a few lesions to hundreds covering a large portion of the body, although mucous membrane involvement occurs only in a minority of patients. A **pre-bullous prodrome** is common and can present as urticarial or eczematous lesions.
 
 Bullous pemphigoid is caused by IgG autoantibodies against the hemidesmosome and basement membrane zone. Antibody binding activates complement and inflammatory mediators, and the resultant inflammation leads to blister formation. The diagnosis is made by skin biopsy; light microscopy shows subepidermal cleavage, and direct immunofluorescence microscopy shows linear IgG and C3 deposits along the basement membrane. First-line treatment for bullous pemphigoid is a **high-potency topical glucocorticoid** (eg, clobetasol), which is effective even for extensive disease. Systemic glucocorticoids are not more effective and are associated with an increased incidence of treatment-related complications, but these can be used when topical agents are not practical.
@@ -592,8 +467,6 @@ Bullous pemphigoid is caused by IgG autoantibodies against the hemidesmosome and
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26001.jpg)
 
 ## Dermatitis herpetiformis
-
-<!-- dermatitis herpetiformis pathogenesis, symptoms, diagnosis, treatment.. b:1190914939590-->
 
 Dermatitis herpetiformis is characterized by grouped pruritic vesicles on the buttocks and extensor surfaces of the limbs. It represents an autoimmune dermal reaction due to dietary gluten, and biopsy shows microabscesses at the tips of the dermal papillae with deposits of IgA antibodies against epidermal transglutaminase in the dermis. Treatment includes oral dapsone and elimination of dietary gluten.
 
@@ -605,13 +478,9 @@ Dermatitis herpetiformis is characterized by grouped pruritic vesicles on the bu
 
 ## PSA screening
 
-<!-- PSA screening when.. b:224677896687-->
-
 Due to the current controversy, screening decisions are left up to the individual and the physician and best determined with a discussion of the risks and benefits of screening with PSA and/or digital rectal examination.
 
 ## Herpes vs Cox
-
-<!-- herpes vs cox hand rash.. b:395746911250-->
 
 Coxsackievirus causes hand-foot-and-mouth disease and usually manifests with oral lesions and a bilateral macular, maculopapular, or vesicular rash of the hands and feet. This patient with a localized, unilateral rash on a small section of the hand is unlikely to have coxsackievirus.
 
@@ -625,21 +494,15 @@ herpes:
 
 ## Autoimmune adrenitis
 
-<!-- most common cause of primary adrenal insufficiency.. b:242387807142-->
-
 The most common cause of primary adrenal insufficiency in developed countries is autoimmune adrenalitis (responsible for more than 80% of patients with primary adrenal cortical insufficiency). The presence of autoantibodies against one or more adrenal steroidogenic enzymes has been postulated to be a cause of autoimmune adrenal destruction. In addition, approximately 50% of patients with autoimmune primary adrenal insufficiency (Addison's disease) have autoimmune diseases involving other endocrine glands, such as the thyroid, parathyroid, and ovaries. Other non-endocrine autoimmune conditions, such as pernicious anemia and vitiligo, are also common.
 
 ## Sensitivity
-
-<!-- TP and sensivity. FP and specificity.. b:1341753524819-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13909.jpg)
 
 At any particular cutoff point, there is a trade-off between sensitivity and specificity. Changing the cutoff point to increase the number of patients with the disease who test positive will increase the true-positive rate (which is **directly proportional to sensitivity**), but it will also increase the number of patients without the disease who test positive (increasing the false-positive rate, which is **inversely proportional to specificity**). As a result, specificity usually decreases as sensitivity increases and vice-versa.
 
 ## PPV
-
-<!-- PPV and NPV change in relation to sensitiviy and specificity.. b:515833051721-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12278.jpg)
 
@@ -652,20 +515,14 @@ In this example, disease prevalence is approximately 50% since the graph shows t
 
 ## Gallstones
 
-<!-- management of gallstones: no symptoms, biliary colic, complicated.. b:917763981854-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L27444.jpg)
 
 ## AAA
-
-<!-- AAA screening guidelines.. b:88898312120-->
 
 - nonsmoker: no screening
 - smoker: 65-75, use US
 
 ## Bias
-
-<!-- types of biases.. b:468887266018-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17297.jpg)
 
@@ -673,13 +530,9 @@ In this example, disease prevalence is approximately 50% since the graph shows t
 
 ## Legionella
 
-<!-- legionella sputum shows b:1116341152910-->
-
 - sputum shows many neutrophils but no organisms.,
 
 ## Vaccines
-
-<!-- tdap, flu, pneumococcal vacine schedule.. b:1564934011999-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19614.jpg)
 
@@ -687,13 +540,9 @@ The 13-valent pneumococcal conjugate vaccine (PCV13) is recommended for all adul
 
 ## HIV Diarrhea
 
-<!-- diarrhea in HIV patients ddx.. b:1373054153771-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28098.jpg)
 
 ## Sarcoidosis
-
-<!-- sarcoidosis diagnosis.. b:411469852314-->
 
 | sarcoidosis      |                                                              |
 | ---------------- | ------------------------------------------------------------ |
@@ -708,15 +557,11 @@ The 13-valent pneumococcal conjugate vaccine (PCV13) is recommended for all adul
 
 ## Hypercalcemia and Immobilization
 
-<!-- immobilization and hypercalcemia.. b:702906086315-->
-
 Hypercalcemia of immobilization is likely due to increased **osteoclastic bone resorption**. The risk is increased in patients with a pre-existing high rate of bone turnover (eg, younger individuals, Paget disease). The onset of hypercalcemia is usually around 4 weeks after immobilization, although patients with chronic renal insufficiency may develop hypercalcemia in as little as 3 days.
 
 The onset of hypercalcemia due to immobilization is often insidious, and the presenting symptoms can be nonspecific. **Bisphosphonates** inhibit osteoclastic bone resorption and are effective in treating hypercalcemia of immobilization and reducing the associated bone loss.
 
 ## Melanosis Coli
-
-<!-- melanosis coli cause.. b:385564759875-->
 
 Melanosis coli can develop within a few months of the onset of regular laxative ingestion and can similarly disappear if laxative use is discontinued. If melanosis coli is not seen on gross inspection, histological examination may demonstrate the pigment in the macrophages of the lamina propria.
 
@@ -728,27 +573,19 @@ Diagnosis is supported by a positive stool **screen** for diphenolic (eg, bisaco
 
 ## Lynch
 
-<!-- lynch syndrome cancers.. b:1247427959142-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29894.png)
 
 ## Constrictive Percarditis
 
-<!-- constrictive pericarditis causes.. b:1331803091339-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12878.jpg)
 
 ## Uremia induced platelet dysfunction
-
-<!-- uremia induced platelet dysfunction pathogenesis, treatment.. b:1009611417494-->
 
 The pathogenesis is multifactorial, but the major defect involves platelet-vessel wall and platelet-platelet interaction. Several uremic toxins have been implicated in the pathogenesis of platelet dysfunction seen in chronic renal failure (CRF), the chief among which is guanidinosuccinic acid. Activated partial thromboplastin (aPTT), prothrombin (PT), and thrombin times (TT) are generally normal. Bleeding time (BT) is reflective of platelet function, and is usually prolonged. The platelet count is normal, but there is platelet dysfunction that causes bleeding.
 
 A number of agents such as desmopressin (DDAVP), cryoprecipitate, and conjugated estrogens have been used to correct the coagulopathy in uremic patients. DDAVP increases the release of factor VIII:von Willebrand factor multimers from endothelial storage sites.
 
 ## Running Injuries
-
-<!-- foot and ankle running injuries ddx and symptoms.. b:943459115769-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22708.jpg)
 
@@ -762,15 +599,11 @@ Tarsal tunnel syndrome is due to compression of the tibial nerve as it passes th
 
 ## Aphthous Stomatitis
 
-<!-- aphthous stomatitis is.. b:791038485850-->
-
 Refers to localized, shallow, painful ulcers with a gray base. Recurrent aphthous stomatitis is the most common cause of oral ulcers.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U10718.jpg)
 
 ## Rare Disease Assumption
-
-<!-- what is rare disease assumption.. b:775856988007-->
 
 If the disease is rare (low disease prevalence), disease incidence (number of new cases) is typically low, and the OR generally approximates the RR. This is called the "**rare disease assumption**."
 
@@ -778,27 +611,19 @@ In addition to the "rare disease assumption," OR also approximates RR (regardles
 
 ## Hypertriglyceride
 
-<!-- hypertriglyceridemia management.. b:723293900014-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9517.jpg)
 
 ## Lower Back Pain
 
-<!-- lower back pain indications for imaging.. b:963196585734-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29755.png)
 
 ## Nephrotic syndrome
-
-<!-- nephrotic syndrome associations.. b:1550668742717-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17619.jpg)
 
 membranoproliferative glomerulonephritis is associated with hepatitis B and C infections, chronic bacterial infections (eg, endocarditis), and some autoimmune conditions. It is uncommonly associated with leukemias (chronic lymphocytic leukemia) or lymphomas (non-Hodgkin lymphoma, B-cell lymphoma) and is not typically seen in Hodgkin lymphoma.
 
 ## ChadVasc
-
-<!-- chadvasc score, when to use warfarin.. b:702456981770-->
 
 | Chad              |                                                              |       |
 | ----------------- | ------------------------------------------------------------ | ----- |
@@ -817,8 +642,6 @@ membranoproliferative glomerulonephritis is associated with hepatitis B and C in
 
 ## Venous Insufficiency
 
-<!-- chronic venous insufficiency cause, symptoms, risks, diagnosis, treatment.. b:220424000011-->
-
 This patient's lower extremity (LE) swelling is likely due to **chronic venous insufficiency** (CVI), which is most commonly caused by incompetence of venous valves leading to **venous hypertension** in the deep venous system of the legs. Patients may present with leg discomfort, pain, or swelling that is typically **worse in the evening** or following **prolonged standing** and improves after walking or leg elevation. **Pitting edema** is the most common physical examination finding. In relatively severe cases, redirection of blood from the deep venous system to the superficial venous system may lead to other physical examination findings, including abnormal venous dilation (eg, telangiectasia, varicose veins), skin discoloration, **lipodermatosclerosis**, or **skin ulceration** (characteristically on the **medial aspect** of the lower leg). Risk factors for CVI include **advancing age**, **obesity**, family history, pregnancy, sedentary lifestyle, previous LE trauma, and previous LE venous thrombosis.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U19741.jpg)
@@ -829,13 +652,9 @@ The diagnosis of CVI is usually based on history and physical examination, and i
 
 ## Stent Thrombosis
 
-<!-- MI in pt after stenting causes.. b:231293806656-->
-
 **Stent thrombosis** is a potentially fatal complication of coronary artery stenting, and long-term **dual antiplatelet therapy** with **aspirin and platelet P2Y12 receptor blocker** (clopidogrel, prasugrel, ticagrelor) is recommended to reduce the risk of stent thrombosis after intracoronary drug-eluting stent placement. **Premature discontinuation** of antiplatelet therapy is the strongest predictor of stent thrombosis within the first 12 months, and all patients should be screened for, and counseled regarding, medication compliance to reduce the risk of stent thrombosis.
 
 ## Ankylosing Spondylitis
-
-<!-- ankylosing spondylitis symptoms, association, complications, diagnosis, imaging.. b:965050487336-->
 
 | **Ankylosing spondylitis** |                                                              |
 | -------------------------- | ------------------------------------------------------------ |
@@ -855,8 +674,6 @@ Polymyalgia rheumatica (PMR) is characterized by achy pain in the shoulders and 
 
 ## Giant Cell Tumor
 
-<!-- giant cell tumor xray, pt, symptoms.. b:258050666800-->
-
 This patient's x-ray findings of an expansile and eccentric lytic area ("soap-bubble" appearance) are highly suggestive of giant cell tumor of bone (GCTB). GCTB is a benign and locally aggressive skeletal neoplasm seen in young adults. Patients usually present with pain, swelling, and decreased range of joint motion at the involved site. Nearly 10%-35% of affected patients experience pathologic fractures due to thinning of the bone cortex in weight-bearing areas.
 
 GCTB typically presents on x-ray of the epiphyseal regions of the long bones, most commonly the distal femur and proximal tibia around the knee joint. Magnetic resonance imaging can show the tumor containing both cystic and hemorrhagic regions. Pathology typically shows sheets of interspersed large osteoclast giant cells that appear as round-to-oval polygonal or elongated mononuclear cells. Surgery (eg, intralesional curettage with or without bone grafting) is first-line treatment for GCTB.
@@ -867,13 +684,9 @@ GCTB typically presents on x-ray of the epiphyseal regions of the long bones, mo
 
 ## Baker's cyst
 
-<!-- baker cyst path, risk, symptoms, complications.. b:640046642094-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9616.jpg)
 
 ## Osgood Schlatter
-
-<!-- osgood schlatter xray b:479487390193-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6675.jpg)
 
@@ -883,8 +696,6 @@ X-ray of the knee typically shows avulsion of the apophysis of the tibial tuberc
 
 ## Osteoarthritis
 
-<!-- osteoarthritis xray b:926299602569-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10309.jpg)
 
 .,
@@ -892,8 +703,6 @@ X-ray of the knee typically shows avulsion of the apophysis of the tibial tuberc
 Knee x-ray findings in patients with osteoarthritis include joint space narrowing, subchondral sclerosis, osteophyte formation, and subchondral cysts.
 
 ## Osteoid Osteoma
-
-<!-- osteoid osteoma xray b:512334370070-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12436.jpg)
 
@@ -903,32 +712,22 @@ appears as a sclerotic, cortical lesion on imaging with a central nidus of lucen
 
 ## Gastrinoma
 
-<!-- gastrinoma fatty diarrhea pathogenesis.. b:1402688630865-->
-
 The excess gastric acid in the small intestine can cause diarrhea and steatorrhea due to **inactivation of pancreatic enzymes** and injury to the mucosal brush border.
 
 ## Toxic ingestion
-
-<!-- caustic and cyanide toxication symptoms.. b:1411527340767-->
 
 - Caustic: conscious, alert. GI damage and severe pain. Dysphagia, heavy salivation, white tongue, GI ulceration
 - Cyanide is highly lethal and toxicity presents with headache, vomiting, abdominal pain and flushed skin. Inhalational exposure causes a bitter almond odor.
 
 ## Otosclerosis
 
-<!-- otosclerosis pts, pathogenesis, symptoms, treatment.. b:1433976939243-->
-
 Otosclerosis is a common cause of conductive hearing loss in adults, especially those in their 20s and 30s, with a slight female predominance. The disorder involves an abnormal remodeling of the otic capsule thought to be a possible autoimmune process in genetically susceptible individuals. The stapes footplate becomes fixed to the oval window, resulting in loss of its piston action. This disorder is sometimes referred to as otospongiosis as CT scan may show a lucent (as opposed to sclerotic) focus in the temporal bone near the oval window. Conductive hearing loss. Treatment involves hearing amplification or surgical stapedectomy.
 
 ## Peritonsilar abscess
 
-<!-- peritonsilar abscess symptoms, management.. b:211297278576-->
-
 This patient's symptoms are most likely secondary to a peritonsillar abscess. Although the three-day history of fever, chills, and sore throat were most likely secondary to tonsillitis\*\*, his muffled or "hot potato voice" and deviation of the uvula suggest that a peritonsillar abscess has developed as a complication of his tonsillitis.\*\* Patients with a peritonsillar abscess typically have prominent **unilateral lymphadenopathy**, as seen in this patient. This condition can be fatal secondary to either airway obstruction or spread of the infection into the parapharyngeal space, which may lead to involvement of the carotid sheath. Initial treatment consists o**f aspiration of the peritonsillar abscess** and initiation of **intravenous antibiotics**. Surgical intervention may be necessary if the purulent material cannot be removed with aspiration alone.
 
 ## Diffused Esophageal spasm
-
-<!-- diffused esophageal spasm path, symptoms, diagnosis, treatment.. b:188353710554-->
 
 | **Diffuse esophageal spasm** |                                                              |
 | ---------------------------- | ------------------------------------------------------------ |
@@ -945,25 +744,17 @@ The diagnosis of DES is challenging due to the episodic nature of clinical featu
 
 ## Costochondritis
 
-<!-- costochondritis symptoms.. b:1100054301642-->
-
 Costosternal syndrome (costochondritis) usually occurs after repetitive activity. It is characterized by pain that is reproducible with palpation and worsened with movement or position changes. It would not cause dysphagia.
 
 ## Eosinophilic esophagitis
-
-<!-- eosinophilic esophagitis symptoms, EGD shows.. b:1357965986175-->
 
 Eosinophilic esophagitis is characterized by food impaction, dysphagia, or heartburn that does not respond to standard medications. Endoscopy usually reveals esophageal rings or strictures.
 
 ## Globus Sensation
 
-<!-- globus sensation symptoms.. b:313522873299-->
-
 Globus sensation is a functional disorder of the esophagus characterized by the sensation of a foreign body in the throat. It is often worse when swallowing saliva and is frequently associated with anxiety. Pain, dysphagia, dysphonia, or systemic symptoms are not typical for globus and suggest another condition.
 
 ## Transfusion reaction
-
-<!-- transfusion reaction types and symptoms.. b:552946405734-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14865.jpg)
 
@@ -976,43 +767,29 @@ Globus sensation is a functional disorder of the esophagus characterized by the 
 
 ## Hyperbilirubinemia
 
-<!-- ignore.. b:1251406821151-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13480.jpg)
 
 ## HIV esophagitis
-
-<!-- HIV esophagitis causes and differences.. b:213374211990-->
 
 The most common cause of esophagitis in patients with HIV is _Candida albicans_ (>60% of cases); however, in patients whose predominant symptom is **severe odynophagia** (pain with swallowing) **without dysphagia** (difficulty swallowing) or **thrush**, **viral esophagitis** is more likely than candidal esophagitis. The most commonly implicated viruses include herpes simplex virus (HSV) and cytomegalovirus (CMV).
 
 #
 
-
 ##
 
-
 ## Drug Induced Acne
-
-<!-- drug induced acne trigers, symptoms.. b:99638886337-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L31145.jpg)
 
 ## Acetaminophen toxicity
 
-<!-- acetaminophen toxication management.. b:495153082187-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19496.jpg)
 
 ## Common Hip pain
 
-<!-- common hip pain ddx.. b:1403066756758-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8790.jpg)
 
 ## Polyp
-
-<!-- increased colonic surveillance in polyps requirements.. b:797755360030-->
 
 - Predominance of **villous** features (long glands on histologic examination, particularly in the presence of **high-grade dysplasia**
 - Large **size** (eg, >1 cm)
@@ -1024,8 +801,6 @@ In addition, **sessile** (nonpedunculated) adenomatous polyps are associated wit
 
 ## Asthma
 
-<!-- asthma severity.. b:1703589541501-->
-
 | **Asthma severity for patients not on controller medication** |                                |                                |                                  |
 | ------------------------------------------------------------ | ------------------------------ | ------------------------------ | -------------------------------- |
 | **Asthma severity**                                          | **Symptom frequency/SABA use** | **Nighttime awakenings**       | **Indicated therapy initiation** |
@@ -1034,13 +809,9 @@ In addition, **sessile** (nonpedunculated) adenomatous polyps are associated wit
 | **Moderate persistent**                                      | Daily                          | >1 time a week but not nightly | Step 3                           |
 | **Severe persistent**                                        | Throughout the day             | 4-7 times a week               | Step 4 or 5                      |
 
-<!-- step up therapy in asthma.. b:1421008938621-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L31007.jpg)
 
 ## Hyperthyroidism
-
-<!-- hyperthyroidism treatment choices.. b:138566249408-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16329.jpg)
 
@@ -1051,8 +822,6 @@ Patients with mild disease, small goiters, and low TSH receptor antibody titers 
 In patients who have significant symptoms and thyroid hormone levels >2-3 times normal, an ATD with a beta blocker is initially recommended to stabilize the patient before definitive treatment with RAI or thyroidectomy. Pretreatment with ATDs is also recommended for patients at increased risk (eg, elderly, significant comorbidities) for complications due to the transient worsening of hyperthyroidism following RAI treatment. In light of this patient's age and severe thyrotoxicosis, treatment with an ATD is recommended prior to definitive treatment with RAI.
 
 ## Panhypopituitarism
-
-<!-- panhypopituitarism hormones, symptoms, causes.. b:1440404380067-->
 
 This patient's presentation suggests **panhypopituitarism** with inadequate production of multiple anterior pituitary hormones. Potential features include:
 
@@ -1066,8 +835,6 @@ Hypopituitarism is often due to compression by pituitary or extrapituitary tumor
 
 ## Alkalosis
 
-<!-- metabolic alkalosis causes, symptoms, treatment.. b:1456934487219-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12810.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17462.jpg)
@@ -1078,8 +845,6 @@ If the history cannot provide the etiology, urine chloride can differentiate bet
 
 ## Chronic pancreatitis
 
-<!-- chronic pancreatitis symptoms.. b:1325196873433-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12415.jpg)
 
 CP typically presents with chronic epigastric abdominal pain that can radiate to the back and is partially relieved by sitting upright or **leaning forward**.
@@ -1088,19 +853,13 @@ Patients with CP develop progressive pancreatic inflammation that causes nonreve
 
 ## Mono
 
-<!-- anemia and thrombocytopenia in mono.. b:142659864243-->
-
 Rare but dangerous complications of infectious mononucleosis include splenic rupture, airway compromise, and **autoimmune hemolytic anemia and thrombocytopenia**. Anemia and thrombocytopenia are a result of the cross-reactivity of EBV-induced antibodies against red blood cells and platelets. These antibodies are IgM cold-agglutinin antibodies that cause complement-mediated destruction of red blood cells. Hemolysis likely explains the elevations in bilirubin and transaminase levels seen in this patient. Coombs test is generally positive, and **reticulocyte count** is elevated (also seen in this patient). The onset of the hemolytic anemia can be 2-3 weeks after the onset of symptoms.
 
 ## TPN and gallstones
 
-<!-- tpn and gallstones.. b:553626104428-->
-
 Gallbladder stasis is the most likely cause of gallstone formation in this patient. The presence of proteins and fatty acids in the duodenum acts as a stimulus for release of cholecystokinin (CCK), which in turn stimulates the contraction of the gallbladder. In patients on total parenteral nutrition or prolonged fasting, the normal stimulus for CCK release and gallbladder contraction is absent. This leads to biliary stasis and promotes the formation of bile sludge and gallstones.
 
 ## ARDS
-
-<!-- ARDS oxygenation goal.. b:711763582537-->
 
 Most patients with ARDS require **mechanical ventilation** with the following goals:
 
@@ -1108,8 +867,6 @@ Most patients with ARDS require **mechanical ventilation** with the following go
 - Providing adequate **oxygenation**: Increasing the fraction of inspired oxygen (FiO2) administered by the ventilator improves oxygenation; however, prolonged FiO2 levels >0.6 are associated with oxygen toxicity. Increasing positive end-expiratory pressure (PEEP) also improves oxygenation by preventing alveolar collapse at the end of expiration, thereby decreasing shunting and the work of breathing. Given the severe hypoxemia seen in ARDS, PEEP levels up to 15-20 cm H2O may be necessary to maintain oxygenation. The goal is arterial partial pressure of oxygen (PaO2) at 55-80 mm Hg or peripheral saturation (SpO2) at 88%-95% (ie, **preventing SpO2 <88%**, not <92%).
 
 ## Sjogren
-
-<!-- sjogren symptoms, diagnosis.. b:308625012570-->
 
 **Sjögren syndrome (SS)** is an autoimmune disorder characterized by inflammation of exocrine glands, with a greatest incidence in middle-aged women. Patients can have severe **dry mouth** (xerostomia) with **dysphagia** (difficulty swallowing), thrush, and dental **caries**. Involvement of lacrimal glands causes **keratoconjunctivitis sicca** (eg, dry eyes). Extraglandular features include arthritis, Raynaud phenomenon, cutaneous vasculitis, interstitial lung disease, and increased risk for non-Hodgkin lymphoma.
 
@@ -1121,8 +878,6 @@ The diagnosis of SS is made in patients with ocular or oral dryness when there i
 Antinuclear antibodies and rheumatoid factor are less specific but helpful when positive.
 
 ## Scabies
-
-<!-- scabies spread, symptoms, treatment.. b:799181940975-->
 
 | **Scabies**           |                                                              |
 | --------------------- | ------------------------------------------------------------ |
@@ -1138,19 +893,13 @@ Diagnosis is confirmed by light microscopy of skin scrapings revealing mites, ov
 
 ## Bed Bugs
 
-<!-- bed bugs symptoms.. b:614943606870-->
-
 However, bed bug bites most often cause small, punctate lesions with surrounding erythema, classically in linear tracks or clusters ("breakfast, lunch, and dinner" bites). Bites on the palms and soles are uncommon due to the thickness of the skin. Intense pruritus that is worse at night, pustules, finger web involvement, and excoriations (due to mites digging burrows) are all more suggestive of scabies.
 
 ## Papillary Thyroid Cancer
 
-<!-- papillary thyroid cancer treatment.. b:107342039314-->
-
 surgery
 
 ## Duputren
-
-<!-- duputren contracture pathogenesis.. b:593142193768-->
 
 Dupuytren contracture is due to progressive fibrosis of the palmar fascia and presents with a palmar nodule or thickening (usually at the fourth and fifth digits), with possible nodule formation along the flexor tendons near the distal palmar crease. Progressive disease leads to decreased extension of the digits.
 
@@ -1158,13 +907,9 @@ Dupuytren contracture is due to progressive fibrosis of the palmar fascia and pr
 
 ## PTH
 
-<!-- PTH dependent hypercalcemia vs independent hypercalcemia.. b:839383000726-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L7026.jpg)
 
 ## Lyme disease prophylaxis
-
-<!-- lyme disease prophylaxis criteria.. b:1541457966722-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8473.jpg)
 
@@ -1172,13 +917,9 @@ Although anaplasmosis and babesiosis are typically transmitted soon after tick a
 
 ## Cardiac Stress Test
 
-<!-- drugs to be held before cardiac stress test.. b:243155267695-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12422.jpg)
 
 ## Interstitial Cystitis
-
-<!-- interstitial cystitis is, symptoms, diagnosis, treatment.. b:1073966248498-->
 
 |                           |                                                              |
 | ------------------------- | ------------------------------------------------------------ |
@@ -1193,14 +934,10 @@ The diagnosis of interstitial cystitis is primarily clinical. Urinalysis is obta
 
 ## Condyloma vs Kaposi
 
-<!-- condyloma vs kaposi lesions in groin.. b:438187580124-->
-
 - condyloma: has no lymphadema
 - kaposi: has lymphedema: prominent lymphedema (due to vascular obstruction by KS lesion or to cytokine production), which can manifest as extremity swelling, can sometimes be seen.
 
 ## Dermatitis Herpetiformis
-
-<!-- dermatitis herpetiformis location, association, histology, treatment.. b:1011018893146-->
 
 **Dermatitis herpetiformis** (DH) causes **intensely pruritic** erythematous papules, vesicles, and bullae that occur symmetrically in **grouped** ("herpetiform") clusters on the extensor surfaces of the elbows, knees, back, and buttocks. DH represents an autoimmune dermal reaction due to dietary gluten and is commonly associated with**celiac disease** (the likely cause of this patient's diarrhea and weight loss), although it may precede the gastrointestinal manifestations.
 
@@ -1211,8 +948,6 @@ Skin biopsy in DH shows subepidermal microabscesses (blisters) at the tips of th
 ![](https://photos.thisispiggy.com/file/wikiFiles/U7993.jpg)
 
 ## HIV associated neurocognitive
-
-<!-- HIV associated neurocognitive disorder symptoms, when in HIV. Vs PML.. b:1349506510341-->
 
 symptoms
 
@@ -1232,13 +967,9 @@ Progressive multifocal leukoencephalopathy is caused by reactivation of the JC v
 
 ## Oliguria
 
-<!-- acute oliguria management.. b:147670242370-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13481.jpg)
 
 ## Pyuria
-
-<!-- sterile pyuria definition, causes.. b:600414161575-->
 
 - wbc on UA but negative clx
 
@@ -1258,27 +989,19 @@ Also, some women with UTI may have low bacterial counts in their midstream urine
 
 ## Pulmonary contusion
 
-<!-- pulmonary contusion pathogenesis.. b:1304784702608-->
-
 **Pulmonary contusion** results in intraalveolar **hemorrhage**.
 
 ## CO Poisoning
 
-<!-- Co poisoning symptoms b:284739250350-->
-
 Manifestations of mild to moderate toxicity include **headache**, nausea, dyspnea, malaise, **altered mentation**, **seizures,** and dizziness.,
 
 ## Post cholecystectomy
-
-<!-- postcholecystectomy syndrome cause, symptoms, diagnosis, treatment.. b:1433216456604-->
 
 This patient's presentation is concerning for postcholecystectomy syndrome (PCS). PCS refers to persistent abdominal pain or dyspepsia (eg, nausea) that occurs either postoperatively (early) or months to years (late) after a cholecystectomy. PCS can be due to biliary (eg, retained common bile duct or cystic duct stone, biliary dyskinesia) or extra-biliary (eg, pancreatitis, peptic ulcer disease, coronary artery disease) causes. Patients usually not**ice the same pain they had prior to surgery, new pain just after surgery, or the same pain that never went away.**
 
 Laboratory findings can include elevated alkaline phosphatase, mildly abnormal serum aminotransferases, and **dilated common bile duct** on abdominal ultrasound. These findings usually suggest common bile duct stones or biliary sphincter of Oddi dysfunction. The next step involves **endoscopic ultrasound, endoscopic retrograde cholangiopancreatography (ERCP), or magnetic resonance cholangiopancreatography** for final diagnosis and guiding therapy. Treatment for PCS is directed at the causative factor.
 
 ## Aortic Dissection
-
-<!-- aortic dissection diagnosis approach.. b:1592682389537-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13920.jpg)
 
@@ -1289,13 +1012,9 @@ Laboratory findings can include elevated alkaline phosphatase, mildly abnormal s
 
 ## Flu vs viral vs strep
 
-<!-- ignore.. b:1298501366733-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13989.jpg)
 
 ## Takayasu
-
-<!-- takayasu pathogenesis, symptoms, diagnosis, treatment.. b:849766484171-->
 
 This patient with exertional arm pain (likely claudication), systemic symptoms, and pulse deficits has typical features of **Takayasu arteritis**, a chronic large artery vasculitis that predominantly affects Asian **women age <40**. It primarily involves the **aorta** and its branches and is characterized by mononuclear infiltrates and granulomatous inflammation of the vascular media, leading to arterial wall thickening with aneurysmal dilation or narrowing and occlusion.
 
@@ -1305,8 +1024,6 @@ Initial symptoms are nonspecific (eg, fever, arthralgias, weight loss). As the d
 
 ## Male Hypogonadism
 
-<!-- male hypogonadism primary and secondary causes, symptoms, management.. b:1106127621188-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29786.png)
 
 - Secondary hypogonadism can be due to mass lesions in the hypothalamus or pituitary, hyperprolactinemia (due to suppression of gonadotropin-releasing hormone), long-term use of glucocorticoids or opiates, or severe systemic illness. Secondary hypogonadism is also more common in individuals with obesity or type 2 diabetes mellitus. Patients with secondary hypogonadism should have measurement of **serum prolactin**.
@@ -1314,21 +1031,15 @@ Initial symptoms are nonspecific (eg, fever, arthralgias, weight loss). As the d
 
 ## Steven Johnsons
 
-<!-- steven johnsons and TEN differences, treatment.. b:1701596352211-->
-
 TEN and Stevens-Johnson syndrome (SJS) are related disorders and may be considered on a continuum of severity. By convention, SJS denotes involvement of less than 10% of body surface area, >30% is designated TEN, and 10-30% is referred to as a SJS/TEN overlap syndrome. The treatment of TEN and SJS is primarily supportive, with wound care similar to that for burns (and often provided in a designated burn unit). Aggressive fluid support is often needed due to poor oral intake and profound cutaneous fluid loss. Secondary infections are common, and antiseptic precautions are needed.
 
 ## Contact lens keratitis
-
-<!-- contact lens keratitis bug, symptoms, treatment.. b:1238259817043-->
 
 This patient with a painful, red eye and opacification and ulceration of the cornea has typical features of **contact lens-associated keratitis**. Most cases are due to Gram-negative organisms such as **Pseudomonas** and _Serratia_, but can also be due to Gram-positive organisms as well as certain fungi and amoebas. Contact lens-associated keratitis is a **medical emergency** and can lead to corneal perforation, scarring, and permanent vision loss if not addressed promptly. In addition to removal and discarding of the contact lens, most patients require topical broad-spectrum antibiotics.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U11889.jpg)
 
 ## Porphyria
-
-<!-- porphyria cutanea tarda symptoms, association, diagnosis.. b:882437040665-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8926.jpg)
 

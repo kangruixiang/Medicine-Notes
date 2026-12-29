@@ -67,11 +67,7 @@ Fungal infections are most common in the middle period after SOT but may also oc
 
 ## Prevention of Infections in Transplant Recipients
 
-<!-- post transplant immunization b:921437997961-->
-
 Prevention is preferred over treatment strategies for most common infections after transplantation because most opportunistic infections have devastating effects and the cost and toxicity of prophylaxis and immunization are relatively low. Recommended immunizations for SOT and HSCT are shown in **[Table 54](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t54)**. Most immunizations are safe in patients after transplantation except for live virus vaccines, which should be avoided after transplantation. Close contacts of transplant recipients can receive most routine live vaccines.
-
-<!-- post transplant ppx b:151431371197-->
 
 ==Trimethoprim-sulfamethoxazole== is one of the most important prophylactic medications used to prevent ==_Pneumocystis_== and ==toxoplasmosis==. The duration of trimethoprim-sulfamethoxazole prophylaxis is determined by the degree of immunosuppression but in most cases is 6 months to 1 year. Prophylaxis may extend longer if immunosuppression cannot be adequately reduced. Trimethoprim-sulfamethoxazole should be continued lifelong in high-risk cardiac transplantation patients (donor +/recipient -).
 

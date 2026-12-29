@@ -20,8 +20,6 @@ Other specific features that should prompt evaluation for androgen deficiency in
 
 **(Choice D)**  Nocturnal penile tumescence can be useful in differentiating psychogenic (normal) and organic (reduced tumescence) causes of erectile dysfunction.  However, it is not commonly used in clinical practice, and the decreased morning erections in this patient suggest an organic cause.
 
-<!-- male hypogonadism initial diagnosis b:1543788487240-->
-
 - testosterone has diurnal varriation
 - obtain testosterone at 8 am
 - repeat morning measurement if low

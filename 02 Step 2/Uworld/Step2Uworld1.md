@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Study Designs
 
-<!-- different study design uses.. b:462550249171-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13767.jpg)
 
 - Cohort: compares incidence and calculate relative risks
@@ -19,8 +17,6 @@ date: 2020-09-07
 
 # Traumatic Amputations
 
-<!-- traumatic amputation what to do.. b:1151392266359-->
-
 All patients suffering traumatic amputations should be treated as candidates for reimplantation while in the field.  As such, their amputated limb or digit should be **wrapped in sterile gauze, moistened with sterile saline and placed in a plastic bag.  The bag should be then placed on ice** and transported with the patient to the nearest emergency department.  The amputated part should not be allowed to freeze.  Packaging of the amputated part in this manner prolongs the viability of the part for up to 24 hours.  Younger patients suffering sharp amputations with no crush injury or avulsion are the best candidates for amputation reimplantation.
 
 - In water: damages vessels
@@ -28,8 +24,6 @@ All patients suffering traumatic amputations should be treated as candidates for
 - Ice directly: frostbite
 
 # DVT
-
-<!-- DVT different treatment, onset of warfarin vs 10a inhibitors.. b:1039723456908-->
 
 - 10a inhibitors: 2-5 hours onset, no overlap, no lab monitoring needed
 - Warfarin: 5-7 days onset
@@ -39,8 +33,6 @@ Thrombolytic therapy is typically reserved for **hemodynamically unstable** pati
 Anticoagulation failure (eg, recurrent or **extending thromboembolism while fully anticoagulated**) or anticoagulation contraindication (eg, active bleeding) are indications for inferior vena cava filter placement.  This patient is not considered to have anticoagulation failure as his INR is grossly subtherapeutic (he is not fully anticoagulated).
 
 # Sexual behavior in kids
-
-<!-- normal and abnormal sexual behavior in toddlers and school age.. b:1673520893277-->
 
 | **Sexual behavior in preadolescents**                        |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -54,8 +46,6 @@ There are, however, sexual behaviors that are of **concern** in young children, 
 
 # Cyclic Vomiting Syndrome
 
-<!-- cyclic vomiting syndrome is, diagnosis, treatment.. b:314446543388-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18761.jpg)
 
 This child has a **recurrent, predictable pattern** of acute and frequent **vomiting** that resolves spontaneously with no symptoms in between episodes. This patient's growth, eating patterns, and diagnostic tests are also normal. In the context of a family history of migraines, these findings suggest **cyclic vomiting syndrome (CVS)**.
@@ -65,8 +55,6 @@ The incidence of CVS is highest in children whose parents have a history of **mi
 Complications that may arise from recurrent vomiting include anemia and dehydration. Treatment consists of hydration, **antiemetics** (eg, ondansetron), and reassurance of the parents. Children with a family history of migraines are likely to benefit from anti-migraine therapy such as sumatriptan. Approximately 2/3 children with CVS have gradual resolution of their symptoms in 5–10 years.
 
 # Digital Clubbing
-
-<!-- digital clubbing causes.. b:1467224762765-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18043.jpg)
 
@@ -78,13 +66,9 @@ Pathophysiology involves megakaryocytes that skip the normal route of fragmentat
 
 # GBS respiratory
 
-<!-- GBS respiratory management.. b:1655164899082-->
-
 Once GBS is suspected in a hemodynamically stable patient, the next step in management is to assess pulmonary function with spirometry.  **Forced vital capacity** (FVC) and **negative inspiratory force** monitor respiratory muscle strength, and serial pulmonary function testing should be performed given the potential for rapid progression of disease.  A decline in FVC (≤20 mL/kg) indicates impending respiratory failure warranting endotracheal intubation.  Additional indications for elective or emergency intubation include respiratory distress (eg, tachypnea, accessory muscle use), severe **dysautonomia** (eg, heart rate and blood pressure instability), or widened pulse pressure.  With early diagnosis and cardiopulmonary monitoring and support, most young patients experience spontaneous recovery.
 
 # Toddler development
-
-<!-- 1st year development.. b:152789352866-->
 
 | **Developmental milestones during first year of life** |                                                              |                                                        |                                            |                                          |
 | ------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------ | ---------------------------------------- |
@@ -101,8 +85,6 @@ At age 12 months, an infant should **stand** well and **walk** with support. Fir
 
 Although this infant may not demonstrate full language abilities at the physician's office due to shyness in an unfamiliar environment, his reported language development is age-appropriate. This patient also exhibits normal motor milestones and will likely begin walking independently within the next few months. The parents should be reassured that their son is growing and developing normally.
 
-<!-- toddler development 12 months to 5 years old.. b:1537142863290-->
-
 | **Developmental milestones during toddlerhood** |                                                              |                                                              |                                                        |                                                              |
 | ----------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------------ |
 | **Age**                                         | **Gross motor**                                              | **Fine motor**                                               | **Language**                                           | **Social/Cognitive**                                         |
@@ -115,15 +97,11 @@ Although this infant may not demonstrate full language abilities at the physicia
 
 # Pseudotumor cerebri
 
-<!-- pseudotumor cerebri management.. b:497498827526-->
-
 Treatment goals for IIH are prevention of vision loss, reduction of intracranial pressure, and symptomatic relief of headaches. Funduscopy and routine monitoring of visual acuity and visual fields are required to prevent vision loss. IIH can be caused by certain medications (eg, tetracyclines, isotretinoin), which should be avoided in this patient population. Weight loss may help with resolution of symptoms. **Acetazolamide** is the first-line medical treatment for IIH. It **inhibits choroid plexus carbonic anhydrase**, thereby decreasing CSF production and IH. Furosemide can be added for patients with continued symptoms on acetazolamide.
 
 For patients with symptoms refractory to medical therapy or those with progressive vision loss, surgical intervention with optic nerve sheath decompression or lumboperitoneal shunting is recommended **(Choice E)**. Short-term use of corticosteroids or serial lumbar puncture (LP) can serve as bridging therapy for patients awaiting definitive surgical treatment **(Choice C)**. These are not recommended as primary intervention due to side effects associated with long-term corticosteroid use and the complications associated with LPs.
 
 # Myasthenic Crisis
-
-<!-- myasthenic crisis cause, symptoms, treatment.. b:714485130115-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28439.jpg)
 
@@ -135,15 +113,11 @@ Once stabilized, patients in myasthenic crisis require treatment with intravenou
 
 # Heat Stroke
 
-<!-- heat stroke management.. b:305213353648-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17200.jpg)
 
 When ice water immersion is not readily available or is difficult (eg, lack of equipment/staff, need for intubation), other cooling techniques, such as continual high-flow dousing with cold water, cold water shower, gastric lavage with cool water, or evaporative cooling (ie, spraying the naked patient with lukewarm water and running fans to circulate air), may be considered.  These appear to be less effective than ice water immersion.  Evaporative cooling is preferred for **nonexertional or classic** heat stroke (seen in elderly patients with underlying comorbidities that limit their ability to cope with excessive heat) as ice water immersion is associated with higher morbidity and mortality in these patients.
 
 # Mitral Stenosis
-
-<!-- mitral stenosis cause and complications.. b:1231969609621-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17606.jpg)
 
@@ -154,8 +128,6 @@ In a young patient from a developing country, the clinical presentation of progr
 In addition, the left atrial enlargement resulting from increased left atrial pressure predisposes to the development of **atrial fibrillation** (eg, palpitations, irregular heartbeat), which increases the risk of left atrial thrombus formation and **systemic thromboembolic complications** (eg, stroke).
 
 # Abnormal flow volume loop
-
-<!-- flow volume loop: asthma, laryngeal edema, panic attack, pneumothorax, pulmonary edema.. b:1437515382160-->
 
 - Pulmonary edema, pneumothorax:
 
@@ -173,15 +145,11 @@ In addition, the left atrial enlargement resulting from increased left atrial pr
 
 # Infectious Mono
 
-<!-- infectious mono symptoms and complications.. b:431377882177-->
-
 **Infectious mononucleosis** commonly presents with prolonged **fever, sore throat, malaise**, and **jaundice**. Physical findings include **enlarged, erythematous tonsils with exudates**, hepatosplenomegaly, and lymphadenopathy (commonly cervical but may be generalized). The etiologic agent is usually Epstein-Barr virus (EBV). Laboratory findings can include decreased leukocytes due to viral suppression, positive antiheterophile antibodies in the serum (monospot test), and atypical lymphocytes on blood smear.
 
 Rare but dangerous complications of infectious mononucleosis include splenic rupture, airway compromise, and **autoimmune hemolytic anemia and thrombocytopenia**. Anemia and thrombocytopenia are a result of the cross-reactivity of EBV-induced antibodies against red blood cells and platelets. These antibodies are IgM cold-agglutinin antibodies that cause complement-mediated destruction of red blood cells. Hemolysis likely explains the elevations in bilirubin and transaminase levels seen in this patient. Coombs test is generally positive, and **reticulocyte count** is elevated (also seen in this patient). The onset of the hemolytic anemia can be 2-3 weeks after the onset of symptoms.
 
 # Constrictive Pericarditis
-
-<!-- constrictive pericarditis causes, symptoms, labs.. b:1277956625993-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12878.jpg)
 
@@ -190,8 +158,6 @@ The most likely diagnosis in this patient is constrictive pericarditis, a condit
 In developing countries and endemic areas (eg, Africa, India & China), **tuberculosis** is a common cause of constrictive pericarditis. In the United States, the most common causes include idiopathic or viral pericarditis (>40%), radiation therapy (30%), cardiac surgery (10%), and connective tissue disorders.
 
 # Perivalvular Abscess
-
-<!-- perivalvular abscess due to AR vs tricuspid endocarditis.. b:1251468418686-->
 
 On physical examination, this patient shows evidence of intravenous drug use (needle track marks) and aortic regurgitation (early diastolic murmur). When aortic regurgitation (AR) is due to valvular disease, the early diastolic murmur is best heard along the left sternal border (3rd and 4th intercostal spaces). However, when the AR murmur is due to aortic root disease, it is best heard along the right sternal border. In this patient, the electrocardiogram (ECG) shows evidence of conduction abnormality with 2:1 second-degree atrioventricular (AV) block. These features are suggestive of aortic valve endocarditis complicated by a perivalvular abscess and resulting AV conduction block and syncope.
 
@@ -203,8 +169,6 @@ Case: drug abuser with episode of syncope, early diastolic murmur at left sterna
 
 # Antipsychotic extrapyramidal treatment
 
-<!-- antipsychotic extrapyramidal treatment.. b:1164852668622-->
-
 - Acute dystonia: benztropine, diphenhydramine
 - Akathisia: add beta blocker
 - Parkisonism: Amantadine, benztropine
@@ -212,15 +176,11 @@ Case: drug abuser with episode of syncope, early diastolic murmur at left sterna
 
 # Catatonia
 
-<!-- catatonia symptoms, treatment.. b:123058490305-->
-
 This patient's history of severe bipolar disorder and current **immobility** and **mutism** are suggestive of **catatonia**. Catatonia is a syndrome (not a specific disorder) of marked psychomotor disturbance that occurs in severely ill patients with mood disorders with psychotic features, psychotic disorders, autism spectrum disorder, and medical conditions (infectious, metabolic, neurologic, rheumatologic). Common features include decreased motor activity, lack of responsiveness during interview, **posturing**, and waxy flexibility (initial resistance to repositioning by the examiner, followed by maintenance of new repositioned posture). Catatonia can range from stupor to marked agitation (catatonic excitement), which contributes to difficulty in recognition.
 
 Treatment of catatonia includes **benzodiazepines** (most commonly lorazepam) and/or **electroconvulsive therapy (ECT)**. A **lorazepam** challenge test (intravenous lorazepam 1-2 mg) resulting in partial, temporary relief within 5-10 minutes confirms the diagnosis. Catatonia generally responds to lorazepam within a week; ECT is the treatment of choice in patients who do not improve.
 
 # Diamond Blackfan
-
-<!-- diamond-blackfan anemia symptoms, labs, treatment, vs Fanconi.. b:1216249660883-->
 
 | **Diamond-Blackfan anemia** |                                                              |
 | --------------------------- | ------------------------------------------------------------ |
@@ -237,13 +197,9 @@ Laboratory testing differentiates the type of anemia.  In contrast to Fanconi a
 
 # High Cardiac Output
 
-<!-- high cardiac output due to shunt physiology, symptoms.. b:1540483196322-->
-
 Shunting of a large amount of blood through the fistula decreases systemic vascular resistance, increases cardiac preload, and increases cardiac output. Clinical signs include widened pulse pressure, strong peripheral arterial pulsation (e.g brisk carotid upstroke), systolic flow murmur (as in this patient), tachycardia, and usually flushed extremities. The left ventricle hypertrophies, and the point of maximal impulse is displaced to the left. An ECG usually shows left ventricular hypertrophy.
 
 # Pediatric Joint Pain
-
-<!-- ddx pediatric joint pain infectious, autoimmune, neoplastic.. b:807001296672-->
 
 |                          |                                                 |                                                        |                        |
 | ------------------------ | ----------------------------------------------- | ------------------------------------------------------ | ---------------------- |
@@ -260,8 +216,6 @@ Characteristic laboratory findings include **leukocytosis**, **thrombocytosis**,
 
 # Biliary Cyst
 
-<!-- biliary cyst cause, symptoms, diagnosis, treatment.. b:1587704231226-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22212.jpg)
 
 A **biliary cyst** (or choledochal cyst) is a congenital dilatation of the biliary tree. These dilatations may be single or multiple and can be intraor extrahepatic. The most common type of biliary cyst (type I) is a single, extrahepatic cyst. Biliary cysts can be congenital or acquired.
@@ -272,8 +226,6 @@ Classic signs of a biliary cyst include **abdominal pain, jaundice** (due to obs
 
 # Prolactinoma
 
-<!-- prolactinoma management.. b:1186179510935-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28485.jpg)
 
 This patient has a **pituitary microadenoma** (less than 10 mm) associated with **galactorrhea** and symptoms of low estrogen (eg, amenorrhea, vaginal dryness). Any mass lesion in the pituitary gland can cause a mild elevation in prolactin due to disruption of the normal inhibitory dopaminergic regulation of prolactin secretion. However, significant elevations in the prolactin level (eg, serum prolactin level more than 200 ng/mL or repeat level >100 ng/mL) suggest a prolactin-secreting tumor (**prolactinoma**). Elevated prolactin levels suppress gonadotropin-releasing hormone, LH, and estradiol, leading to oligo-amenorrhea in premenopausal females. Men and postmenopausal women often have minimal early symptoms and are more likely to seek evaluation when a large tumor (>1 cm, macroadenoma) causes mass-effect symptoms (eg, headache, visual field defects).
@@ -282,15 +234,11 @@ Asymptomatic patients with an incidental finding of a microprolactinoma may be o
 
 # Lichen
 
-<!-- lichen sclerosus vs planus vs simplex.. b:1522795884844-->
-
 - Lichen sclerosus: Autoimmune. Thin, dry, wrinkled skin. Risk for cancer
 - Lichen simplex: hyper plastic response to itching/scratching. Thick, leathery skin
 - Lichen planus: Autoimmune. Erosive, red, ulceration
 
 # Cortisol Insufficiency
-
-<!-- adrenal insufficiency primary vs central labs and symptoms.. b:960252890847-->
 
 | **Primary versus central adrenal insufficiency** |                                                              |                                                              |
 | ------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -305,21 +253,15 @@ The diagnosis of central AI begins with measurement of **morning cortisol** (l
 
 # Stroke
 
-<!-- ischemic stroke turned hemorrhagic cause, when, management.. b:1541253282810-->
-
 This patient with deterioration of neurologic status 2 days after an **ischemic stroke**most likely had a **hemorrhagic transformation** (HT).  HT is a common complication of ischemic stroke, especially when the stroke affects a **large area** (as in this patient), is due to an embolic cause, or has been treated with thrombolytics.  Manifestations typically arise **<48 hours** after the initial event and are characterized by deterioration in the patient's neurologic status.  Emergent **noncontrast CT scan of the head** is required to evaluate for HT as urgent surgical decompression is often needed.
 
 # Central Retinal Artery Occlusion
-
-<!-- central retinal artery occlusion symptoms, fundoscopy, treatment.. b:782386507917-->
 
 The most likely diagnosis is central retinal artery occlusion (CRAO) secondary to embolism. Painless loss of monocular vision is the usual presenting symptom. Risk factors include carotid artery disease, endocarditis, cardiac valvular disease, long bone fracture, hypercoagulable conditions, vasculitis, atrial myxoma, etc. It occurs when a severe, abrupt diminution of blood flow through the central retinal artery causes ischemia of the inner retina. (Remember that the ophthalmic artery is the first intracranial branch of the internal carotid artery. It supplies blood to the eye via the (1) central retinal artery, which is an end artery that supplies the inner retina, and the (2) ciliary branches, which supply the choroids and anterior portion of globe). Embolism of the retinal artery is the most common cause of ocular stroke. Emboli may travel to the distal branches of the retinal artery, causing loss of only a section of the visual field. It is commonly associated with amaurosis fugax before the occlusion (as in this patient). Visual acuity is typically 20/800 (6/240) or worse. Fundoscopy reveals **diffuse ischemic retinal whitening and cherry red spots** (typical but not specific for CRAO).
 
 CRAO is an ophthalmologic emergency. A delay in treatment may result in permanent loss of vision. Immediate intervention includes **ocular massage**, which dislodges the embolus to a point further down the arterial circulation and improves retinal perfusion. Medical management and **anterior chamber paracentesis** to lower the intraocular pressure may be used, but ocular massage has the most rapid action. **Carbogen therapy (5 % CO2 and 95% O2) or hyperbaric oxygen (HBO)** therapy have been shown to be beneficial if given early.
 
 # Entamoeba Histolytica
-
-<!-- entamoeba histolytica symptoms, imaging, treatment.. b:685077041301-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L452.jpg)
 
@@ -330,8 +272,6 @@ _E histolytica_ infection (amebiasis) is most common in areas of poor sanitation
 Treatment of amebic liver abscess is with **metronidazole** (>90% cure with oral therapy). A **luminal** agent (ie, paromomycin) is also required to eradicate intestinal colonization. Drainage is **not recommended** routinely due to the high response rate to appropriate antiamebic therapy and the risk of rupture into the peritoneum. Drainage is reserved for mass effect, imminent rupture, or when the diagnosis remains uncertain or the patient is not improving with therapy. In contrast, large hydatid cysts due to _Echinococcus_ can be treated with aspiration in combination with albendazole **(Choice C)**.
 
 # Cavernous Sinus Thrombus
-
-<!-- cavernous sinus thrombus case, symptoms.. b:1478669621930-->
 
 - 23 year old bitten with insect on cheek presenting with headache, fever, swollen cheeks, swollen eyes, restricted ocular movement
 
@@ -344,8 +284,6 @@ The most likely diagnosis in this patient is infectious cavernous sinus thrombos
 Cranial nerves III, IV, V, and VI pass through the cavernous sinus, which has anastomoses crossing midline. As a result, unilateral symptoms (eg, **headache, binocular palsies, periorbital edema,** **hypoesthesia, or hyperesthesia** in V1/V2 distribution) can rapidly become **bilateral**. Magnetic resonance imaging with magnetic resonance venography is the imaging modality of choice for diagnosis of CST. Treatment includes broad-spectrum intravenous antibiotics and prevention or reversal of cerebral herniation.
 
 # Orbital Cellulitis
-
-<!-- preseptal vs orbital cellulitis.. b:91526961547-->
 
 | **Preseptal vs orbital cellulitis** |                                         |                                                              |
 | ----------------------------------- | --------------------------------------- | ------------------------------------------------------------ |
@@ -371,15 +309,11 @@ Preseptal cellulitis must be differentiated from orbital cellulitis, a more seve
 
 # Toxo
 
-<!-- HIV with ring enhancing lesions in CNS and headache, confusion, focal neurological deficits.. b:1518859874504-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L25958.gif)
 
 This patient with **HIV** has neurologic symptoms (headache, confusion, focal deficits), **fever**, and evidence of **ring-enhancing lesions** on MRI, strongly suggesting **toxoplasmosis**.
 
 # Endocarditis
-
-<!-- endocarditis bacteria.. b:654956187011-->
 
 | **Microbiology & clinical associations of infective endocarditis** |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -394,23 +328,15 @@ A variety of microorganisms can cause IE, and certain bacteria are more frequent
 
 # Acne
 
-<!-- acne management.. b:1426860244516-->
-
 Initial management for inflammatory acne includes topical retinoids and benzoyl peroxide.  However, most patients with moderate or moderate-to-severe inflammatory acne require topical antibiotics (eg, erythromycin, clindamycin).  Oral antibiotics (eg, tetracyclines) are reserved for patients with severe or nodular acne and for moderate acne unresponsive to topical antibiotics.  Oral antibiotics are also considered in patients with widespread acne (eg, on the back or upper arms) that makes topical therapy impractical.
 
 # Hypertension, Hypokalemia
 
-<!-- causes of hypertension and hypokalemia.. b:1240535576308-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14175.jpg)
-
- <!-- mechanism of aldosterone escape.. b:259810945884-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24133.jpg)
 
 # Lung Breathing
-
-<!-- increased peak pressure with normal plateau and increased plateau causes.. b:973654175347-->
 
 > ![](https://photos.thisispiggy.com/file/wikiFiles/L11539.jpg)
 
@@ -430,13 +356,9 @@ Increased peak pressure associated with an unchanged plateau pressure suggests a
 
 # Clozapine
 
-<!-- when to use clozapine. Why is it special.. b:1206139333287-->
-
 This patient has signs and symptoms consistent with an acute exacerbation of **schizophrenia** and requires treatment with antipsychotic medication.  Review of his medication history indicates that he is **treatment resistant** (poor response to at least 2 antipsychotic trials).  The patient has failed 3 trials, including the first-generation antipsychotic haloperidol and 2 second-generation antipsychotics (risperidone, olanzapine).  With the exception of clozapine, there is no evidence that one antipsychotic is more effective than another.  **Clozapine** is unique in that it has shown **superiority** in treatment-resistant schizophrenia and schizophrenia associated with persistent suicidality.
 
 # Pediatric Constipation
-
-<!-- pediatric constipation causes, symptoms, complications, treatment.. b:18539524086-->
 
 |                       |                                                              |
 | --------------------- | ------------------------------------------------------------ |
@@ -453,21 +375,15 @@ Behavioral modifications include increasing water and fiber intake, limiting cow
 
 # Alzheimers
 
-<!-- alzheimers MRI.. b:579604351550-->
-
 In patients with early AD, MRI may be normal.  However, **temporal and parietal lobe atrophy**, most prominent in the medial temporal lobes and hippocampi, is typically seen in later stages of AD.
 
 # Gestational DM
-
-<!-- gestational DM targeted glucose.. b:1301351872908-->
 
 - Fasting ≤95 mg/dL (5.3 mmol/L)
 - 1-hour postprandial ≤140 mg/dL (7.8 mmol/L)
 - 2-hour postprandial ≤120 mg/dL (6.7 mmol/L)
 
 # Pressure Ulcer
-
-<!-- pressure ulcer risks, prevention.. b:820920785962-->
 
 This patient has an extended nursing facility stay with **decreased mobility** and evidence of significant neurologic injury, and now has a stage II pressure ulcer at the heel and a stage I lesion at the sacrum. Besides reduced mobility, risk factors for pressure ulcers include **malnutrition, abnormal mental status (eg, dementia), decreased skin perfusion, and reduced sensation.**
 
@@ -485,15 +401,11 @@ Patients at risk for pressure ulcers should be cared for on beds with features t
 
 # Refeeding Syndrome
 
-<!-- refeeding syndrome pathogenesis, symptoms.. b:637048372252-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17365.jpg)
 
 Chronic starvation and acute refeeding are potentially life-threatening in patients with anorexia nervosa. Refeeding syndrome is the constellation of pathologic derangements resulting from a surge in insulin activity as the body resumes anabolism (Flow chart). Carbohydrate ingestion, whether enteral or intravenous, causes pancreatic **insulin secretion** and cellular uptake of phosphorus, potassium, and magnesium. **Phosphorus** is the primary deficient electrolyte as it is required for energy (adenosine triphosphate). Deficiencies in potassium and magnesium potentiate **cardiac arrhythmias** in a heart that is already atrophic from prolonged malnutrition. Therefore, aggressive initiation of nutrition without adequate electrolyte repletion can quickly precipitate **cardiopulmonary failure**. This patient has signs of volume overload from heart failure based on increased pulse and respiratory rate, jugular venous distention, and bibasilar lung crackles.
 
 # Renal, bladder US
-
-<!-- indications for renal/bladder ultrasound in children.. b:879555576747-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10240.jpg)
 
@@ -501,21 +413,15 @@ This child's clinical presentation and laboratory studies are consistent with he
 
 # Retropharyngeal Abscess
 
-<!-- retropharyngeal abscess complication.. b:975935310178-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12861.jpg)
 
 The **retropharyngeal space** is a deep compartment of the neck defined anteriorly by the buccopharyngeal fascia and constrictor muscles of the pharynx and posteriorly by the alar fascia. It communicates laterally with the parapharyngeal space. This patient has a **retropharyngeal abscess** with neck pain, odynophagia, and fever following penetrating trauma to the posterior pharynx. Examination findings can include nuchal rigidity and bulging of the pharyngeal wall. Although deep space infections of the neck have become less common since the advent of widespread antibiotic use, they can progress rapidly with potentially fatal complications.
 
 Infection within the retropharyngeal space drains inferiorly to the **superior mediastinum**. Spread to the **carotid sheath** can cause thrombosis of the internal jugular vein and deficits in cranial nerves IX, X, XI, and XII. Extension through the alar fascia into the "**danger space**" (between the alar and prevertebral fasciae) can rapidly transmit infection into the posterior mediastinum to the level of the diaphragm. **Acute necrotizing mediastinitis** is a life-threatening complication characterized by fever, chest pain, dyspnea, and odynophagia, and requires urgent surgical intervention.
 
-<!-- Ludwig angina is, symptoms.. b:221614318003-->
-
 Ludwig angina is a rapidly progressive bilateral cellulitis of the submandibular and sublingual spaces, most often arising from an infected mandibular molar.  Clinical findings include fever, dysphagia, odynophagia, and drooling.
 
 # Hereditary Thrombophilias
-
-<!-- hereditary thrombophilias labs.. b:448983805311-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29396.jpg)
 
@@ -524,8 +430,6 @@ The most commonly found disorder is **factor V Leiden** (FVL), especially in Cau
 Patients who inherit FVL are at an increased risk for DVT and PE, although not all express this phenotype as most are heterozygous. Those who are homozygous are at an even greater risk.
 
 # IDA in children
-
-<!-- iron deficiency anemia in children causes, symptoms, diagnosis, management.. b:1608425286358-->
 
 - prematurity
 - Lead exposure
@@ -543,15 +447,11 @@ Children with iron deficiency are often asymptomatic and may not have telltale s
 
 # Liver Cirrhosis
 
-<!-- liver cirrhosis after initial clinical diagnosis next step.. b:1053017494544-->
-
 If the initial evaluation (history, examination, basic laboratory studies) reveals clinical findings consistent with alcohol liver disease, further evaluation for an underlying cause is not indicated. Instead, management goals should include identifying and treating reversible factors and **potential complications** (eg, variceal hemorrhage, hepatocellular carcinoma). **Esophageal varices** are the major cause of morbidity and mortality and can occur in 30%-60% of patients with cirrhosis. As a result, all patients with cirrhosis should undergo **screening endoscopy** to exclude varices, determine risk of variceal hemorrhage, and indicate strategies for prevention of hemorrhage.
 
 - Abdominal CT: not required of US and LFT
 - Biopsy: not necessary if clinical diagnosis
 - Ammonia: only check for symptomatic encephalopathy
-
-<!-- liver cirrhosis after diagnosis management.. b:259454526140-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13534.jpg)
 
@@ -560,8 +460,6 @@ A transjugular intrahepatic portosystemic shunt is often used as salvage thera
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30851.jpg)
 
 # Multiple System Atrophy
-
-<!-- multiple system atrophy symptoms, management.. b:1604352153801-->
 
 The clinical presentation of this patient is suggestive of multiple system atrophy (Shy-Drager syndrome), which is a degenerative disease characterized by the following:
 
@@ -573,19 +471,13 @@ Always consider Shy-Drager syndrome when a patient with Parkinsonism experiences
 
 # Secondary Pneumonia
 
-<!-- secondary MRSA pneumonia symptoms, imaging.. b:834178427318-->
-
 Secondary bacterial pneumonia is the most common complication of influenza but is rare in young individuals (most are age >65).  An exception occurs with community-associated methicillin-resistant **Staphylococcus aureus (CA-MRSA)**, an organism that preferentially attacks **young** patients with influenza.  CA-MRSA causes severe, **necrotizing** pneumonia that is rapidly progressive and often fatal.  Manifestations include high fever, productive cough with hemoptysis, leukopenia, and **multilobar cavitary infiltrates**.  Most patients require admission to the intensive care unit and broad-spectrum, empiric antibiotics, including either vancomycin or linezolid.
 
 # Carpal Tunnel
 
-<!-- carpal tunnel diagnosis if unclear clinical.. b:233178832946-->
-
 - Nerve conduction not EMG
 
 # Vertigo
-
-<!-- Vertigo ddx, acute/chronic, constant/episodic, other symptoms.. b:563042399138-->
 
 | Disease        | Acute/Chronic | Constant/Episodic | Others                                |
 | -------------- | ------------- | ----------------- | ------------------------------------- |
@@ -596,8 +488,6 @@ Secondary bacterial pneumonia is the most common complication of influenza but i
 | Otosclerosis   | Chronic       | Worsening         | Conductive hearing loss, no vertigo   |
 
 # Dopamine pathways
-
-<!-- 3 types of dopamine pathways and antidopamine effects.. b:663862007715-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17787.jpg)
 
@@ -614,22 +504,16 @@ The nigrostriatal pathway extends from the substantia nigra to the basal ganglia
 
 # Microcytic Anemia
 
-<!-- iron studies in microcytic anemia.. b:584972646278-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8769.jpg)
 
 Acquired sideroblastic anemia frequently manifests as microcytic hypochromic anemia simulating iron-deficiency anemia. Usually two groups of RBC can be demonstrated on microscopy - hypochromic and normochromic ("dimorphic" RBC population). Besides that, iron studies typically reveal i**ncreased serum iron concentration and decreased total iron binding capacity (TIBC)**, which helps to differentiate sideroblastic anemia from iron-deficiency anemia.
 
 # DVT Vs PE
 
-<!-- DVT vs PE management.. b:410276332264-->
-
 - PE: prophylactic anticoagulation
 - DVT: confirm diagnosis
 
 # Anorexia
-
-<!-- anorexia management, when to hospitalize.. b:876433354971-->
 
 | **Anorexia nervosa**                |                                                              |
 | ----------------------------------- | ------------------------------------------------------------ |
@@ -641,14 +525,10 @@ Pharmacotherapy is not a first-line treatment for AN.  **First-line** treatme
 
 # Psychotherapy
 
-<!-- DBT, biofeedback uses.. b:1321487142394-->
-
 - Biofeedback: identify/control responses to stimuli (pain triggered by emotional stressors)
 - DBT: borderline personality
 
 # Rotavirus
-
-<!-- rotavirus vaccination CI.. b:314090756733-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16337.jpg)
 
@@ -656,19 +536,13 @@ Live virus vaccinations should not be administered to pregnant women due to theo
 
 # AOM
 
-<!-- acute otitis media vs serous otitis media.. b:390863586494-->
-
 Serous otitis media, or otitis media with effusion, can be distinguished from AOM by the lack of acute inflammatory signs (eg, fever, tympanic membrane bulging).  This effusion may be asymptomatic and present in the weeks following AOM treatment or, if chronic, can lead to hearing loss.
 
 # Maltese Cross
 
-<!-- Babesiosis blood smear.. b:1360500946380-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19887.jpg)
 
 # AIDS brain lesions
-
-<!-- toxoplasmosis vs PML vs AIDS brain lesion.. b:729228132062-->
 
 - Toxoplasmosis: MRI reveals multiple, ring-enhancing, spherical lesions in the basal ganglia. 
 - Progressive multifocal leukoencephalopathy lesions are non-enhancing, and do not produce mass effects.
@@ -676,19 +550,13 @@ Serous otitis media, or otitis media with effusion, can be distinguished from AO
 
 # CURB 65
 
-<!-- curb 65 categories.. b:575843891039-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8657.jpg)
 
 # Fibromuscular Dysplasia
 
-<!-- fibromuscular dysplasia symptoms.. b:1694286762955-->
-
 In adults, approximately 90% of FMD cases occur in women.  Recurrent headache caused by carotid artery stenosis or aneurysm is the most common presenting symptom.  **Pulsatile tinnitus**, neck pain, or flank pain are also common, and symptoms of transient ischemic attack (eg, focal weakness, vision loss) may occur.  **Hypertension** results from **renal artery stenosis (RAS)** leading to secondary hyperaldosteronism.  An **abdominal bruit** may be present.  In young patients, a **subauricular systolic bruit** is highly suggestive of FMD as carotid atherosclerosis should not be present.  Even in older patients, such a bruit suggests FMD as the subauricular location indicates involvement of the internal carotid artery, which, in contrast with the carotid bulb, is not commonly affected by atherosclerosis.
 
 # Osteoid Osteoma
-
-<!-- osteoid osteoma symptoms, xray, treatment.. b:1130892940236-->
 
 **Osteoid osteoma** is a benign, bone-forming tumor that typically occurs in adolescent boys. The femur (particularly the proximal bone), tibia, and spine are the most common sites affected. Patients develop increasing **pain** that is **worse at night** and is **unrelated to physical activity**. Pain relieved by **nonsteroidal anti-inflammatory drugs** (NSAIDs) is a classic feature that is strongly suggestive of the diagnosis; the absence of this finding should raise suspicion for alternate diagnoses.
 
@@ -698,8 +566,6 @@ Tenderness, deformity, or swelling may be present on examination; however, adole
 
 # Amyloidosis
 
-<!-- amyloidosis symptoms.. b:513985191513-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24653.jpg)
 
 Amyloidosis can cause **multisystemic** disease due to fibril deposition in tissues. **Cardiac amyloidosis**, a form of **restrictive cardiomyopathy**, should be suspected in patients who have manifestations of congestive heart failure (eg, progressive dyspnea, lower extremity edema, jugular venous distension, ascites) with echocardiographic findings of concentric **left ventricular (LV) hypertrophy** and nondilated LV cavity, especially in the absence of a history of hypertension. Right heart failure symptoms tend to predominate. As LV wall thickness increases (due to fibril deposition), LV cavity size decreases and a restrictive physiology develops. Atrial enlargement is common and cardiac conduction abnormalities may occur. Restrictive cardiomyopathy is less common than dilated or hypertrophic cardiomyopathy but is an important cause of heart failure with preserved ejection fraction. It may be idiopathic or due to infiltrative diseases (eg, sarcoidosis, amyloidosis), storage diseases (eg, hemochromatosis), or endomyocardial fibrosis.
@@ -707,8 +573,6 @@ Amyloidosis can cause **multisystemic** disease due to fibril deposition in tiss
 Other clinical manifestations suggestive of amyloidosis include asymptomatic **proteinuria** (seen in this patient) or nephrotic syndrome, **waxy skin**, anemia (seen in this patient), easy bruising with ecchymosis, hepatomegaly, gastrointestinal bleeding, early satiety (also seen in this patient), subcutaneous nodules, **enlarged tongue**, and peripheral or autonomic **neuropathy**.
 
 # D Xylose
-
-<!-- nl vs abnormal D vs false abnormal xylose.. b:307769566886-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13473.jpg)
 
@@ -720,15 +584,11 @@ A false-positive D-xylose test can be seen in SIBO due to bacterial fermentation
 
 # Pellagra
 
-<!-- pellagra cause, symptoms.. b:328048527324-->
-
 Deficiency of niacin (vitamin B3) leads to **pellagra**, which is characterized by **d**iarrhea, **d**ermatitis, **d**ementia, and if severe, **d**eath. Pellagra is common in resource-limited countries where the main diet consists of cereal or corn, but can also be seen in people with **bowel disease** that interferes with vitamin absorption.
 
 Pellagra typically presents with gastrointestinal complaints (eg, nausea, abdominal pain, epigastric discomfort) along with glossitis (eg, swollen, red tongue) and watery **diarrhea**. The characteristic **dermatitis** seen in pellagra occurs in sun-exposed areas and resembles a **sunburn**; it is also typically bilateral and symmetric. As the rash progresses, the skin becomes hyperpigmented and thickened. Mental status changes can range from poor concentration to irritability, aggressiveness, and dementia. Death can occur in severe niacin deficiency if untreated. Treatment of pellagra is niacin replacement.
 
 # Diarrhea
-
-<!-- different types of diarrhea, diagnosis.. b:272497264621-->
 
 This patient with chronic nonbloody diarrhea and weight loss after multiple abdominal surgeries most likely has **secretory diarrhea**. Diarrhea can be divided into 3 main categories: watery, fatty, and inflammatory. Watery diarrhea can be further broken down into osmotic, secretory, and functional. Hallmarks of secretory diarrhea include larger daily stool volumes (>1 L/day) and diarrhea that **occurs even during fasting or sleep**. Secretory diarrhea most commonly occurs when luminal ion channels are disrupted in the gastrointestinal tract, resulting in a state of active secretion.
 
@@ -748,8 +608,6 @@ Inflammatory diarrhea is usually accompanied by either grossly bloody stools or 
 
 # Prader Willi
 
-<!-- prayer willi cause, symptoms, complications.. b:912816717339-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14173.jpg)
 
 This patient has the characteristic features of Prader-Willi syndrome (PWS), a sporadic disorder due to **maternal uniparental disomy**. Normally, people inherit 2 active copies of each gene - 1 from the mother and 1 from the father. Patients with PWS inherit both copies of a section of chromosome 15 from their mother. The **deletion of the paternal copy of chromosome 15q11-q13** results in **poor suck and feeding problems in infancy** followed by a life of compulsive **binge-eating**and obesity-related problems. Other common manifestations are shown in the table.
@@ -757,8 +615,6 @@ This patient has the characteristic features of Prader-Willi syndrome (PWS), a s
 Genetic testing is required to confirm diagnosis and begins with karyotype and methylation studies, followed by fluorescence in-situ hybridization, and then microsatellite probes. Management revolves around **obesity** and its complications. Patients benefit from a structured eating environment and strict limitation of food intake (eg, locks on refrigerator, close supervision). They should be screened for **sleep apnea** (central and obstructive) as well as **type 2 diabetes mellitus**. Some patients undergo growth hormone therapy to improve linear growth and body composition, including fat-free mass and bone density.
 
 # Primary Amenorrhea
-
-<!-- primary amenorrhea evaluation.. b:131431047301-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L38795.jpg)
 
@@ -770,8 +626,6 @@ This patient has **primary amenorrhea**, the absence of menarche in girls **age 
 Based on the FSH level, additional testing for specific etiologies is performed (eg, karyotype analysis, MRI of pituitary).
 
 # LCP
-
-<!-- LCP pathogenesis, symptoms, diagnosis, treatment, vs SCFE.. b:188356743072-->
 
 | **Legg-Calvé-Perthes disease** |                                                              |
 | ------------------------------ | ------------------------------------------------------------ |
@@ -792,8 +646,6 @@ Slipped capital femoral epiphysis also presents with limp and insidious hip pai
 
 # Systemic Sclerosis
 
-<!-- systemic sclerosis symptoms, antibodies.. b:1645012615458-->
-
 | **Systemic sclerosis**                                       |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Pathogenesis**                                             | Progressive tissue fibrosis<br/>Vascular dysfunction         |
@@ -806,21 +658,15 @@ Slipped capital femoral epiphysis also presents with limp and insidious hip pai
 
 # MG
 
-<!-- Myasthenia graves symptoms.. b:378580089929-->
-
 Myasthenia gravis is a NMJ disorder caused by autoantibodies against acetylcholine receptors in the **motor end plate**.  Patients typically have fluctuating and fatigable **extraocular** (eg, diplopia, ptosis) and **bulbar** (eg, dysarthria, dysphagia) muscle weakness.  They may also experience **symmetric proximal** weakness involving the neck (eg, difficulty holding up the head) and upper extremities (eg, difficulty combing hair).  Sensation, reflexes, muscle bulk/tone, and autonomic function are usually intact.
 
 # Sinus Bradycardia
-
-<!-- sinus bradycardia causes, management.. b:751244074656-->
 
 Sinus bradycardia can occur normally in adolescents and younger adults, in well-conditioned athletes, and in some elderly patients, especially during sleep.  Pathologic causes include sick sinus syndrome, myocardial ischemia or infarction, obstructive sleep apnea, hypothyroidism, increased intracranial pressure, and medications.
 
 The first step in symptomatic patients is to identify and treat reversible causes, followed by administration of **intravenous (IV) atropine** for initial treatment of the bradycardia and hypotension.  In patients with an inadequate response, further treatment options include IV **epinephrine** or **dopamine**, or transcutaneous **pacing**.
 
 # Pediatric Tumors
-
-<!-- pediatric tumors location, symptoms.. b:1246040927256-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28539.jpg)
 
@@ -836,15 +682,11 @@ Glioblastomas are supratentorial, high-grade astrocytic tumors that typically ar
 
 # Warfarin
 
-<!-- warfarin mechanism.. b:1433329115850-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4326.jpg)
 
 Warfarin is a coumarin anticoagulant most commonly used in the setting of thrombophilia and cardiac conditions that predispose to intracardiac thrombus formation. Warfarin functions by inhibiting synthesis of the vitamin K-dependent clotting factors II, VII, IX, and X, as well as the vitamin K-dependent anticoagulant proteins C and S. As a result, it can cause a decrease in measured levels of protein S. This may lead to an incorrect diagnosis of inherited protein S deficiency. If possible, vitamin K antagonists such as warfarin should be discontinued for 2 weeks prior to evaluating protein S levels.
 
 # Meningitis in Children
-
-<!-- causes of meningitis in children by age.. b:798190386607-->
 
 | **Causes of meningitis in children** |                                                              |
 | ------------------------------------ | ------------------------------------------------------------ |
@@ -856,8 +698,6 @@ This patient has signs of **meningitis** (fever, lethargy, Brudzinski sign) and 
 
 Meningococcal disease often presents with a **petechial rash** on the extremities that may become **purpuric** as the infection progresses. The disease progresses rapidly and carries very high morbidity and mortality rates even with appropriate treatment. Empiric therapy for suspected bacterial meningitis should include a third-generation cephalosporin (eg, ceftriaxone) and vancomycin. _N meningitidis_ is generally susceptible to penicillin and third-generation cephalosporins.
 
-<!-- neonatal sepsis most common cause, symptoms, management.. b:1230175167499-->
-
 This infant's hypothermia, lethargy, and low white blood cell count with left shift are highly concerning for **neonatal sepsis**, a systemic bacterial infection in infants age <28 days. His full fontanelles and apnea are concerning for the presence of **meningitis** as well. **Group B Streptococcus (GBS)** is the most common cause of both early onset (age ≤7 days) and late-onset neonatal sepsis as well as meningitis in young infants.
 
 - The incidence of vertically transmitted (ie, mother to infant during delivery), early-onset GBS disease has decreased thanks to universal screening of pregnant women and administration of intrapartum antibiotic prophylaxis (IAP) to GBS-colonized mothers. IAP is not necessary for planned cesarean delivery without labor or rupture of membranes, as GBS transmission is low in such settings (because the infant does not go through the birth canal).
@@ -867,39 +707,27 @@ Because of the comparatively high incidence of sepsis in neonates, the **nonspec
 
 # Epidural Spinal Cord Compression
 
-<!-- malignant spinal cord compression management.. b:785413266648-->
-
 Although imaging (MRI) plays an important role in the diagnosis of ESCC, **intravenous glucocorticoids** should be given without delay in a patient with suspected ESCC. Glucocorticoids decrease vasogenic edema (caused by obstructed epidural venous plexus), help alleviate pain, and may restore neurologic function. Once imaging confirms ESCC, neurosurgical consultation is typically required.
 
 # Tinea
-
-<!-- Tinea versicolor association.. b:1497430486254-->
 
 HIV infection increases the risk for tinea versicolor, which typically presents with hypopigmented macules.
 
 # Doctor gifts
 
-<!-- Can doctors accept gifts?.. b:188022968386-->
-
 To safeguard patients and preserve the reputation of doctors, the American Medical Association (AMA) guidelines (Opinion 8.061 - Gifts to Physicians from Industry) suggest **accepting nonmonetary gifts** from interested parties only if the gifts **directly benefit patient care** and are of **small monetary value** (eg, unbiased educational materials, drug samples).  No gifts of cash or high value, or with implied reciprocity, should be accepted. 
 
 # Nephrotic Syndrome
 
-<!-- nephrotic syndrome causes.. b:1478363857996-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17619.jpg)
 
 # Vitamin Deficiencies
-
-<!-- chromium, copper, selenium, zinc deficiency symptoms.. b:989974343548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30589.jpg)
 
 Zinc is absorbed mostly in the duodenum and jejunum, and deficiency can be due to **malabsorption** (eg, Crohn disease, celiac disease), bowel resection, gastric bypass, or poor nutritional intake. In addition, patients dependent on **parenteral nutrition (PN)** are at risk for trace mineral deficiency (eg, zinc, selenium, copper, chromium) due to inadequate supplementation of parenteral intake. Comorbid **diarrhea** and malabsorption further increase the risk of trace mineral deficiency in patients on PN due to excessive gastrointestinal losses.
 
 # HIV PEP
-
-<!-- Healthcare HIV exposure management.. b:1697724728665-->
 
 The exposed health care worker should have HIV testing immediately to establish baseline serologic status; testing should be repeated at 6 weeks, 3 months, and 6 months.  In addition to obtaining baseline serological studies, PEP should be started urgently, preferably in the first few hours following exposure **(Choice D)**.  If possible, workers should be relieved of duties immediately to initiate PEP (eg, operating room personnel should scrub out of the procedure).  Standard PEP consists of **triple-drug therapy** (Table) **(Choice C)**.  Tenofovir-emtricitabine with raltegravir is preferred due to a low side effect profile and few drug-to-drug interactions.  PEP should be continued for **4 weeks**.
 
@@ -913,15 +741,11 @@ The exposed health care worker should have HIV testing immediately to establish 
 
 # Laryngomalacia
 
-<!-- laryngomalacia cause, symptoms, diagnosis, treatment.. b:921524217858-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29313.jpg)
 
 **Laryngomalacia**, which causes chronic stridor in infants, is caused by "floppy" supraglottic structures that collapse during inspiration. Stridor from laryngomalacia usually begins in the neonatal period and is loudest at **age 4-8 months**. Presentation includes **inspiratory stridor worse** in the **supine** position and exacerbated by feeding or upper respiratory illnesses; prone positioning improves symptoms. The **diagnosis** is made **clinically** but can be confirmed with visualization of the larynx by direct or flexible fiber-optic **laryngoscopy**. Findings include an omega-shaped (Ω) epiglottis and collapse of the supraglottic structures during inspiration.
 
 Most infants with laryngomalacia will feed, grow, and ventilate normally with **spontaneous resolution** of stridor by age 18 months. However, the majority of patients will have symptoms of gastroesophageal reflux (eg, vomiting, arching of the back with feeds, poor weight gain) and should be treated accordingly (eg, upright positioning after feeds, acid reducers).
-
-<!-- types of stridor beside infectious.. b:656011791194-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14766.jpg)
 
@@ -931,13 +755,9 @@ Most infants with laryngomalacia will feed, grow, and ventilate normally with **
 - Systemic symptoms: anterior mediastinal mass/lymphoma, chest xray
 - Dysphagia, neck pain, fever: retropharyngeal abscess, neck radiography
 
-<!-- 43 year old male with erectile dysfunction, fatigue, skin hyperpigmentation, and elevated transaminases.. b:1166368375613-->
-
 Hemochromatosis
 
 # Joint Pain X ray
-
-<!-- joint pain xray images.. b:1301110718051-->
 
 - Osteoarthritis: narrowing of joint and osteophytes
 - Gout: punched out erosions
@@ -947,8 +767,6 @@ Hemochromatosis
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6283.jpg)
 
 # Wiskott Aldrich
-
-<!-- wiskott aldrich cause, symptoms, treatment.. b:282591969024-->
 
 | **Wiskott-Aldrich syndrome** |                                                              |
 | ---------------------------- | ------------------------------------------------------------ |
@@ -962,17 +780,11 @@ Similarly, the cytoskeleton of platelets is also dysfunctional. Virtually all pa
 
 # Brain Mets
 
-<!-- brain mets management.. b:440853408843-->
-
 For patients with a **single brain metastasis** in a surgically accessible location and good performance status, **surgical resection** offers the best therapeutic option.  This is typically followed by stereotactic radiosurgery (SRS) or whole brain radiation therapy (WBRT) to the tumor bed.  SRS may be used as an alternate therapeutic option for patients who are not candidates for surgery, have a surgically inaccessible lesion, or smaller metastasis (<3 cm).  For patients with multiple brain metastases or poor performance status, WBRT or supportive care is typically recommended **(Choice E)**.
-
-<!-- 25 year old healthy male with right shoulder, achilles, iliac crest, tibial tuberosity pain.. b:472053848579-->
 
 Ankylosing spondylitis
 
 # RV MI
-
-<!-- right ventricular MI management.. b:1122611351668-->
 
 Therefore, in addition to standard MI therapy, such patients (without pulmonary congestion) are typically treated with boluses of intravenous fluids (isotonic saline) to improve RV preload and facilitate left ventricular filling.
 
@@ -980,13 +792,9 @@ Therefore, in addition to standard MI therapy, such patients (without pulmonary
 
 # Digitalis EKG
 
-<!-- digitalis toxicity EKG.. b:628154555153-->
-
 Atrial tachycardia with AV block is the arrhythmia most specific for digitalis toxicity.  Digitalis can increase ectopy in the atria or ventricles, which can lead to atrial tachycardia.  Atrial tachycardia is distinguished from atrial flutter by its somewhat slower atrial rate (150-250 bpm as opposed to 250-350 bpm).  P-waves are present, but may appear different from the p-waves normally seen when conduction originates in the SA node.  In atrial tachycardia, the closer the ectopic focus is to the SA node, the closer the resemblance of its p-waves to normal p-waves originating from the SA node.  In addition to causing ectopic rhythms, digitalis can also increase vagal tone and decrease conduction through the AV node, potentially causing AV block.  Since it is rare for both ectopy and AV block to occur at the same time, when they do, the combination is fairly specific for digitalis toxicity.
 
 # MDMA
-
-<!-- MDMA toxicity.. b:11594431475-->
 
 **MDMA** (3,4-methylenedioxy-methamphetamine), also known as **Ecstasy** or Molly, is a **synthetic amphetamine** with mild hallucinogenic properties. It causes an increase in synaptic norepinephrine, dopamine, and serotonin. Neurotoxicity may develop with long-term use.
 
@@ -999,21 +807,15 @@ Coma and death can result. As in this patient, combining MDMA with other seroton
 
 # Lyme Disease
 
-<!-- Lyme disease treatment.. b:1154411486992-->
-
 - Nl: doxycycline
 - Pregnant/lactating women: amoxicillin
 - Kids: amoxicillin
 
 # Anticholinergic
 
-<!-- anticholinergic symptoms.. b:162773078882-->
-
 Symptoms include hallucinations/delirium, hyperthermia, tachycardia, nonreactive mydriasis, and dry, red skin ("mad as a hatter, hot as a hare, blind as a bat, dry as a bone, and red as a beet").
 
 # Serum sickness like
-
-<!-- serum sickness like reaction cause, symptoms, treatment.. b:847335771043-->
 
 | **Serum sickness-like reaction** |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |
@@ -1029,15 +831,11 @@ Laboratory findings that support the diagnosis of serum sickness-like reaction i
 
 # ENT Cancer
 
-<!-- ENT scc management.. b:391220878108-->
-
 Squamous cell carcinoma of the mucosa of the head and neck is common in people with a significant history of alcohol and tobacco use (as in this patient).  The first manifestation may be a palpable cervical lymph node.  The best initial test is **panendoscopy** (triple endoscopy = esophagoscopy, bronchoscopy, laryngoscopy) to detect the primary tumor.
 
 Panendoscopy is typically followed by a biopsy when a primary tumor is detected.  This establishes a histologic diagnosis, which is essential for determining the proper management, as well as prognosis of the disease.  The treatment of head and neck cancer is dependent on the stage, grade and histology of the tumor.  The various treatment options include radical neck dissection, tumor resection, platinum-based chemotherapy, radiotherapy and palliative management.
 
 # Livedo Reticularis
-
-<!-- cholesterol emboli is, cause, symptoms.. b:926843237718-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U9652.jpg)
 
@@ -1051,8 +849,6 @@ case: 67 yo man s/p elective coronary angiography present with N/V, abdominal pa
 
 # Septic Abortion
 
-<!-- septic abortion cause, symptoms, management.. b:1403501707301-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30917.jpg)
 
 This patient's presentation is consistent with a **septic abortion**, which typically presents with fever; lower abdominal pain; heavy vaginal bleeding; and a **malodorous, purulent vaginal discharge**. It can occur as a complication of any type of abortion but most frequently follows an unsterile and/or incomplete procedure for an elective abortion. Findings of a purulent discharge and **enlarged, boggy, tender uterus** on pelvic examination and an ultrasound showing intrauterine echogenic material with blood flow are consistent with inflammation and infection from retained products of conception.
@@ -1061,27 +857,19 @@ Although the infection usually remains confined to the placental tissue of the r
 
 # Statin
 
-<!-- start statin when.. b:1056098344351-->
-
 - ASCVD: pts with cardiovascular disease, chronic renal failure, DM, or LDL > 190
 - no ASCVD: start statin when 10 year risk >7.5%
 
 # Restless leg
 
-<!-- restless leg syndrome treatment.. b:118442915214-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16390.jpg)
 
 # SCC vs BCC
-
-<!-- scc vs bcc location.. b:784065978434-->
 
 - bcc: upper lip
 - scc: lower lip
 
 # HAND
-
-<!-- HAND syndrome cause, symptoms, MRI.. b:183848650793-->
 
 | **HIV-associated neurocognitive disorders** |                                                              |
 | ------------------------------------------- | ------------------------------------------------------------ |
@@ -1095,8 +883,6 @@ This patient has personality changes, forgetfulness, and signs of impaired neuro
 HAND is due to replication of HIV in the central nervous system and has been associated with a broad range of deficits from asymptomatic impairments noted only on neuropsychological testing to severe dementia. The incidence of HIV dementia has declined with widespread use of highly active antiretroviral therapy, but less severe syndromes are common and may affect up to 69% of patients with chronic HIV. The risk increases with duration of HIV infection and is greatest in patients age >50 and with CD4 counts **<200/mm3**.
 
 # Vitamin D Deficiency
-
-<!-- vitamin D deficiency in kids causes, symptoms, xray.. b:217652109984-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16167.jpg)
 
@@ -1112,19 +898,13 @@ Clinical manifestations typically appear after several months of deficiency. X-r
 
 # NRDS
 
-<!-- NRDS risks.. b:1244587371076-->
-
 The most important risk factor for RDS is **prematurity**; other factors that increase RDS risk include male sex, perinatal asphyxia, **maternal diabetes**, and cesarean section without labor.  Maternal diabetes increases the incidence of RDS by delaying the maturation of pulmonary surfactant production.  Maternal hyperglycemia causes fetal hyperglycemia, which in turn triggers fetal hyperinsulinism.  High levels of circulating insulin antagonize cortisol and block the maturation of sphingomyelin, a vital component of surfactant.
 
 - anything increases neonatal stress is good for lungs (PROM, growth restriction, maternal hyptertension, vaginal delivery)
 
 # Succinylcholine
 
-<!-- don't use succinylcholine in these situations.. b:564431442638-->
-
 This patient has experienced an extensive skeletal muscle crush injury, which places him at risk for hyperkalemia due to skeletal muscle cell lysis (rhabdomyolysis).  In addition, skeletal muscle injury leads to **upregulation of postsynaptic acetylcholine receptors**, which can result in massive efflux of potassium following administration of succinylcholine.  Other relevant conditions that cause upregulation of acetylcholine receptors include burn injury, disuse muscle atrophy, and denervation (eg, stroke, Guillain-Barré syndrome, critical illness polyneuropathy)
-
-<!-- halothane, etomidate, nitrous oxide, propofol se.. b:307585904187-->
 
 Halothane can lead to acute liver failure due to production of hepatoxic intermediary compounds; therefore, it is now rarely used. Adult women are at greatest risk of developing halothane-associated liver toxicity.
 
@@ -1135,8 +915,6 @@ Nitrous oxide inactivates vitamin B12, leading to inhibition of methionine synth
 Severe hypotension due to myocardial depression is a common adverse effect of propofol. Therefore, propofol should be avoided or used with extreme caution in patients with ventricular systolic dysfunction.
 
 # Kawasaki
-
-<!-- Kawasaki symptoms, treatment.. b:1388211652409-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12671.jpg)
 
@@ -1154,8 +932,6 @@ Although KD is self-limited, treatment with **intravenous immunoglobulin** shoul
 
 # Friedreich Ataxia
 
-<!-- Friedreich ataxia genetics, symptoms, death from.. b:767546898302-->
-
 | **Friedreich ataxia** |                                                              |
 | --------------------- | ------------------------------------------------------------ |
 | **Genetics**          | Autosomal recessive<br/>Loss-of-function, trinucleotide repeat (GAA) in _frataxin_ gene |
@@ -1166,13 +942,9 @@ Friedreich ataxia (FA) classically presents as **progressive gait ataxia** and d
 
 Treatment typically involves multidisciplinary supportive care and monitoring for complications; there is no specific disease-modifying therapy. After disease onset, survival rarely exceeds 20 years. The most common **cause of death** is **cardiac dysfunction** related to cardiomyopathy, typically a fatal arrhythmia or congestive heart failure.
 
-<!-- case: 15 yo boy present with worsening articulation and progressive ataxia. Falling more frequently, loss of DTR in lower extremities. MRI shows atrophy of medulla and dorsal column.. b:572233143748-->
-
 Friedreich ataxia
 
 # Reye Syndrome
-
-<!-- Reye syndrome symptoms, labs, diagnosis, treatment.. b:687394179661-->
 
 Clinical features of hepatic dysfunction include nausea, vomiting, and hepatomegaly. Laboratory derangements include **elevated transaminases**, **coagulopathy** (prolonged PT, INR, and PTT), and **hyperammonemia**. Excess ammonia is neurotoxic and causes cerebral edema and encephalopathy (eg, mental status changes).
 
@@ -1181,8 +953,6 @@ A diagnosis of Reye syndrome is rare but potentially life-threatening (30% morta
 Treatment: supportive
 
 # Homocysteine DVT
-
-<!-- homocysteine DVT treatment.. b:1291375436122-->
 
 This patient has deep venous thrombosis (DVT) in the setting of increased homocysteine levels. Homocysteine is a highly reactive amino acid. Increased levels predispose to venous thrombosis as well as atherosclerosis, presumably due to a combination of direct vascular damage, activation of clotting mechanisms, and inhibition of antithrombotic pathways. Thus, this patient's DVT treatment should include an attempt to correct her homocysteine level.
 
@@ -1194,8 +964,6 @@ Independent of the underlying cause, homocysteine levels can usually be normaliz
 
 # CF peumonia
 
-<!-- cystic fibrosis pneumonia causes by age.. b:1696328319489-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16627.jpg)
 
 Patients with CF are at high risk of infection from unusual and resistant bacteria, viruses, and fungi due to exposure to multiple antibiotic courses. The most common pathogen isolated from sputum cultures in infants and young children is _Staphylococcus aureus_, a gram-positive coccus that grows in clusters_._ _S aureus_ colonization decreases with age but remains a significant source of disease in adults with CF.
@@ -1204,15 +972,11 @@ Colonization and infection with _Pseudomonas aeruginosa_ can occur as early as i
 
 # Paget's
 
-<!-- Paget's disease labs, symptoms.. b:50850914258-->
-
 Typical findings on imaging include cortical thickening and osteolytic or mixed lytic/sclerotic lesions on x-ray as well as focally increased radiotracer uptake on bone scan. Also increased alkaline phosphatase activity.
 
 Patients with Paget disease can develop symptoms due to focal enlargement, weakness, or fracture of bone. Bowing of long bones, bone pain, and arthritis in adjacent joints are common. Involvement of **cranial bones** may cause frontal bossing, increased hat size, headaches, and cranial nerve palsies. \*\*Hearing loss \*\*may occur due to enlargement of the temporal bone and encroachment on the cochlea.
 
 # Duodenal vs Jejunal
-
-<!-- duodenal vs jejunal atresia.. b:1714858742801-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L147.jpg)
 
@@ -1224,13 +988,9 @@ The presence of the **"triple bubble" sign** and **gasless colon** on abdominal 
 
 # Pulmonary nodules on Xray
 
-<!-- pulmonary nodules on xray management.. b:1553980050976-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U6808.jpg)
 
 # Trachoma
-
-<!-- trachoma cause, symptoms, diagnosis, treatment.. b:208049322563-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20180705083840430.jpg)
 
@@ -1240,16 +1000,12 @@ The diagnosis can be made clinically by examination of the tarsal conjunctivae. 
 
 # TB
 
-<!-- 5mm TB, treat.. b:1441747014196-->
-
 - HIV-positive patients
 - Recent contacts of known TB case
 - Nodular or fibrotic changes on chest x-ray consistent with previously healed TB
 - Organ transplant recipients & other immunosuppressed patients
 
 # Bacterial Meningitis
-
-<!-- bacterial meningitis age group common organisms, coverage.. b:1420676320537-->
 
 | **Bacterial meningitis**                  |                                                              |                                                        |
 | ----------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------ |
@@ -1266,13 +1022,9 @@ The diagnosis can be made clinically by examination of the tarsal conjunctivae. 
 
 # Zonisamide CI
 
-<!-- zonisamide SE and CI.. b:1384045003824-->
-
 nephrolithiasis
 
 # Stroke
-
-<!-- stroke location and symptoms.. b:882001807985-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14911.jpg)
 
@@ -1282,31 +1034,21 @@ A posterior cerebral artery stroke is characterized by homonymous hemianopia, al
 
 # Testosterone usage
 
-<!-- exogenous testosterone effects.. b:607785525381-->
-
 This patient's increased **aggression**, accelerated **male pattern baldness**, and **gynecomastia** are concerning for **anabolic (androgenic) steroid** use. Anabolic steroids (eg, **testosterone**, trenbolone, boldenone, stanozolol, nandrolone) are popular among young people and athletes looking to improve their physical appearance and performance.
 
 Anabolic steroid side effects include impaired endogenous testicular function and **decreased testicular size and sperm count**. Hepatic dysfunction may occur, and patients can develop erythrocytosis due to androgen-stimulated erythropoiesis. HDL levels decrease, and high doses may even cause cardiac dysfunction. Gynecomastia can develop when excess testosterone is converted to estradiol, leading to breast enlargement. Skin changes include acne and premature or accelerated male pattern baldness. Psychiatric effects include **aggression** and **mood** disturbances that are often complicated by concurrent alcohol use.
 
 # Lithium
 
-<!-- Lithium level increase with, decrease with.. b:704322767198-->
-
 Medications that can increase lithium levels include **Thiazides, ACE inhibitors**, **nonsteroidal anti-inflammatory drugs**, **tetracyclines**, and **metronidazole**.  Can also increase with volume depletion. Medications that can decrease serum lithium levels include theophylline and potassium-sparing diuretics (eg, spironolactone).
 
 # HIDA
 
-<!-- HIDA scan usage.. b:435094195164-->
-
  The hepatobiliary iminodiacetic acid (HIDA) scan uses a nuclear tracer that is excreted in bile.  Failure to visualize the tracer in the gallbladder suggests obstruction.  HIDA can be used for evaluating cholecystitis in patients with indeterminate ultrasound findings.
-
-<!-- ERCP usage.. b:925530410581-->
 
 Endoscopic retrograde cholangiopancreatography (ERCP) is recommended in patients with gallstone pancreatitis who have cholangitis, visible common bile duct dilation/obstruction, or increasing liver enzyme levels.  ERCP allows for cannulation and sphincterotomy in an attempt to relieve the obstruction.Copyright (c) UWorld, Please do not save, print, cut, copy or paste anything while a test is active.
 
 # Double Duct Sign
-
-<!-- double duct sign is.. b:941162688148-->
 
 - pancreatic cancer, enlarged common hepatic and pancreatic duct
 
@@ -1314,19 +1056,13 @@ Endoscopic retrograde cholangiopancreatography (ERCP) is recommended in patients
 
 # Courvoisier sign
 
-<!-- Courvoisier sign is.. b:45378192406-->
-
 - nontender enlarged gallbladder, sign of pancreatic cancer
 
 # Down syndrome
 
-<!-- down syndrome symptoms.. b:1489777550128-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24588.jpg)
 
 # LCP
-
-<!-- LCP cause, symptoms, treatment.. b:1358714548130-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L34586.jpg)
 
@@ -1338,8 +1074,6 @@ Patients are made non–weight bearing and are managed conservatively with braci
 
 # BPH
 
-<!-- BPH treatment.. b:1626988508162-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L25973.jpg)
 
 This patient's presentation is consistent with **benign prostatic hyperplasia (BPH)**. BPH typically affects men age >50 and is the most common cause of **lower urinary tract symptoms** (eg, urinary frequency, urgency, weak stream, nocturia) in these patients. Prostate cancer (which is associated with elevated prostate-specific antigen levels) can also cause lower urinary tract symptoms. However, prostate cancer more often involves the periphery of the gland and presents with firm asymmetric or nodular enlargement, whereas BPH involves the center (transitional zone) and presents with smooth, nonindurated, symmetric enlargement.
@@ -1348,31 +1082,21 @@ The preferred initial treatment for uncomplicated BPH includes **alpha-1 blocker
 
 # Study design
 
-<!-- factorial design.. b:211315387796-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Patients_Randomized_Chart.jpg)
 
 A factorial design (as shown above) involves 2 or more experimental interventions, each with 2 or more variables that are studied independently.
 
 # Compartment
 
-<!-- 88 yo. man s/p femoral artery embolectomy present with right calf pain with burning sensation. PE shows swollen, tense, tender right calf with worsened pain on passive extension.. b:943503651579-->
-
 compartment syndrome
 
 # Unilateral Hip Pain
 
-<!-- trochanteric bursitis cause, symptoms.. b:946075286391-->
-
 Trochanteric bursitis is inflammation of the bursa surrounding the insertion of the gluteus medius onto the femur’s greater trochanter.  Excessive frictional forces secondary to overuse, trauma, joint crystals, or infection are responsible.  Patients with this condition complain of hip pain when pressure is applied (as when sleeping) and with external rotation or resisted abduction.
-
-<!-- hip osteoarthritis cause, symptoms.. b:280261709607-->
 
 Hip osteoarthritis causes pain localized deep within the joint (in contrast to the superficial tenderness here) that may be referred to the inguinal area or rarely to the knee.  Hip osteoarthritis is uncommon before the age of 50.  Classically, internal rotation of the hip worsens this pain.
 
 # Urethra Injury
-
-<!-- posterior urethra injury cause, symptoms, management.. b:387776778533-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30714.jpg)
 
@@ -1382,13 +1106,9 @@ In patients with suspected urethral injury, a **retrograde urethrogram** should 
 
 # CF
 
-<!-- CF xray.. b:583899228422-->
-
 thin microcolon from underdevelopment
 
 # SSSS
-
-<!-- SSSS symptoms.. b:1068296868630-->
 
 - superficial flaccid blister
 - located predominantly in flexural areas exposed to mechanical pressure (eg, axillae, groin).  Although perioral crusting can occur, mucosal surfaces are typically spared. (TEN has +mucous membrane)
@@ -1396,13 +1116,9 @@ thin microcolon from underdevelopment
 
 # Asymptomatic Bacteriuria
 
-<!-- pregnant patient, asymptomatic bacteriuia treatment.. b:1617647868977-->
-
 First-line antibiotics include **cephalexin**, **amoxicillin-clavulanate**, and **nitrofurantoin**. 
 
 # Thyroid Lymphoma
-
-<!-- thyroid lymphoma association, symptoms, labs.. b:76915491053-->
 
 **Thyroid lymphoma** is uncommon, but the incidence is approximately 60 times greater in patients with preexisting **chronic lymphocytic (Hashimoto) thyroiditis** (ie, chronic hypothyroidism, positive antithyroid peroxidase antibody). As seen in this patient, the typical presentation of thyroid lymphoma includes a **rapidly enlarging, firm goiter** associated with **compressive symptoms** (eg, dysphagia, hoarseness). As with other lymphomas, patients may have **systemic B symptoms**(eg, fever, night sweats, weight loss).
 
@@ -1410,13 +1126,9 @@ Mild pain and tenderness may be present, and the gland is frequently fixed to th
 
 Inflammatory markers (eg, erythrocyte sedimentation rate) can be elevated but are nonspecific. CT imaging typically reveals diffuse enlargement of the thyroid around the trachea (doughnut sign). Core or excisional biopsy may be required, and flow cytometry can confirm monoclonal lymphoma cells.
 
-<!-- case: 60 yo female with hx of hypothyroidism presenting with 4 wk hx of hoarseness, difficulty swallowing, fever, night sweats, enlarged tender thyroid. On elevation of arm, she develops facial congestion, cyanosis, inspiratory stridor. Lab shows increased ESR. Antithyroid peroxidase antibody elevated.. b:1444454658378-->
-
 Thyroid lymphoma
 
 # Malaria
-
-<!-- malaria histology b:107139184972-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/l12770.jpg)
 
@@ -1424,19 +1136,13 @@ Thyroid lymphoma
 
 # Hemophilia
 
-<!-- hemophilic arthropathy is, tap shows.. b:475360700104-->
-
 Hemophilic arthropathy refers to joint damage caused by intra-articular bleeding.  **Hemosiderin deposition** within the joint triggers synovial inflammation, which leads to **fibrosis** and destruction of cartilage and bone.  Chronic, worsening joint pain and swelling are accompanied by limited mobility on examination. 
 
 # Pseudotumor Cerebri
 
-<!-- pseudotumor cerebri medication causes.. b:1714033740431-->
-
 Several medications, including growth hormone, tetracyclines (eg, minocycline, doxycycline), and excessive vitamin A and its derivatives (eg, isotretinoin, all-trans-retinoic acid) can cause IIH.  Withdrawal of the offending medication usually leads to resolution of symptoms.
 
 # Patellofemoral syndrome
-
-<!-- patellofemoral pain syndrome cause, symptoms, diagnosis, management.. b:178109872020-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14545.jpg)
 
@@ -1449,8 +1155,6 @@ The diagnosis is often challenging to confirm and is based primarily on history 
 Management of PFS is primarily mechanical - **exercises to stretch and strengthen the thigh muscles** and avoiding activities that aggravate the pain. Nonsteroidal anti-inflammatory drugs are often prescribed but frequently not helpful. Persistence is required on the part of the patient as resolution of symptoms may often take weeks to months.
 
 # Parapneumonic effusion
-
-<!-- complicated vs uncomplicated parapneumonic effusion fluid analysis.. b:43257502549-->
 
 - Effusions divided into transudative and exudative
 
@@ -1466,8 +1170,6 @@ Pleural fluid **glucose <60 mg/dL** is usually due to rheumatoid pleurisy, com
 
 Normal pleural fluid pH is approximately 7.60.  Transudative fluid is usually due to systemic factors (eg, increased hydrostatic pressure or hypoalbuminemia) and has a pleural fluid pH of 7.4-7.55.  Exudate is usually due to inflammation with a pleural fluid pH of 7.30-7.45.  Pleural fluid pH <7.30 (with normal arterial pH and low pleural glucose) is usually due to increased acid production by pleural fluid cells and bacteria (eg, empyema) or decreased hydrogen ion efflux from the pleural space (eg, pleuritis, tumor, pleural fibrosis).
 
-<!-- abscess vs lung empyema.. b:1681383677437-->
-
 - abscess: cavity with air fluid
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L425.jpg)
@@ -1475,8 +1177,6 @@ Normal pleural fluid pH is approximately 7.60.  Transudative fluid is usually d
 ![](https://photos.thisispiggy.com/file/wikiFiles/U9586.jpg)
 
 # Neuroblastoma
-
-<!-- neuroblastoma cause, gene, symptoms, diagnosis.. b:772395357687-->
 
 | **Neuroblastoma**       |                                                              |
 | ----------------------- | ------------------------------------------------------------ |
@@ -1492,12 +1192,8 @@ Tumor involvement of the **cervical paravertebral sympathetic chain** can lead t
 
 # AIDS diarrhea
 
-<!-- aids diarrhea ddx.. b:892587319352-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28098.jpg)
 
 # Cancer Pain
-
-<!-- cancer pain management.. b:1431396049433-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8818.jpg)

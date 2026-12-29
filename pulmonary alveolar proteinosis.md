@@ -8,14 +8,9 @@ date: 2024-09-17
 - tags: #literature #pulmonology
 ---
 
-<!-- c:1424888409069 -->
-
 - disease: ==1.pulmonary alveolar proteinosis==
 - antibody: ==2.GM-CSF==
 - BAL finding: ==2.classy milky white appearance==
-
-<!-- pulmonary alveolar proteinosis pathogenesis, etiology, patient and presentation, CT, BAL finding, antibody, treatment b:1703450551661-->
-
 - pathogenesis: clearance of surfactant altered
 - etiology: congenital, autoimmune, exposure
 - patient: middle age, dyspnea, productive cough

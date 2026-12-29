@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- start roflumilast when b:836831294077-->
-
 The principal action of phosphodiesterase 4 inhibitors is to reduce inflammation by inhibiting the breakdown of intracellular cyclic adenosine monophosphate. ==Roflumilast== is a once daily oral medication that ==reduces the frequency of moderate and severe exacerbations== treated with systemic corticosteroids in patients with chronic bronchitis, severe to very severe COPD, and a history of exacerbations. The effects on lung function are noted when roflumilast is added to long-acting bronchodilators and in patients whose disease is not controlled with fixed-dose long-acting β-agonist (LABA) + inhaled corticosteroid (ICS) combinations. The beneficial effects of roflumilast have been reported to be greater in patients with a previous history of hospitalization for an acute exacerbation.
 
 In patients treated with LABA + long-acting muscarinic antagonist (LAMA) + ICS (or those with an eosinophil count <100/µL [0.10 × 109/L]) still experiencing exacerbations, the following options may be considered to reduce the risk of exacerbations:

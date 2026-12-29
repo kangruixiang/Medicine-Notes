@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 23 Cystic Kidney
 
-<!-- types of cystic kidney diseases b:491742762265-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X1NTsKH.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A8ew4bd.jpg)
 
 # Multicystic Dysplastic Kidney
-
-<!-- multicystic dysplastic kidney pathogenesis, symptoms, inheritance b:189342323383-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Erb8Bwj.jpg)
 
@@ -28,13 +24,9 @@ date: 2020-09-07
 
 # Polycystic Kidney Disease
 
-<!-- polycystic disease 2 types, demographics b:1017078438566-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pD4zb8A.jpg)
 
 ## ARPKD
-
-<!-- ARPKD demographics, pathogenesis, symptoms, association b:176992864260-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OwdIrLo.jpg)
 
@@ -46,8 +38,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/A8ew4bd.jpg)
 
 ## ADPKD
-
-<!-- ADPKD demographics, symptoms, inheritance, association, classic presentation b:412407414154-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MCdIUrr.jpg)
 
@@ -76,8 +66,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/A8ew4bd.jpg)
 
 # Medullary Cystic Kidney Disease
-
-<!-- medullary cystic kidney disease pathogenesis, symptoms, inheritance b:311024964487-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sXwUAVq.jpg)
 

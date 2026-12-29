@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # pediatric oropharyngeal lesions
 
-<!-- children common oropharyngeal lesions b:789758753814-->
-
 ![](https://www.uworld.com/media/L17639.jpg)
 
 **Herpangina** is an oropharyngeal infection caused primarily by **Coxsackie group A** virus. It is usually seen during the **summer** in children age 3-10, who present with fever, drooling, sore throat, decreased appetite, headache, and **painful posterior pharyngeal vesicles**. The lesions can evolve rapidly from erythematous macules to vesicles on the soft palate and tonsillar pillars, creating a painful pharyngitis.

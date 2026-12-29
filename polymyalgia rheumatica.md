@@ -39,8 +39,6 @@ Treatment of polymyalgia rheumatica involves **==low dose corticosteroids== that
 
 ## Uworld
 
-<!-- PMR is, age, sx, dx, rx, vs RA b:980640842492-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6820.jpg)
 
 This patient with bilateral shoulder pain and stiffness most likely has **polymyalgia rheumatica** (PMR), a condition that occurs almost exclusively in individuals **age >50**. Patients characteristically have **aching pain** and **stiffness** that involve the **shoulders**, **neck**, and/or **hip girdle** and are often worse in the morning. Difficulty getting dressed is common, and malaise, fatigue, and weight loss are often reported. Muscle strength is typically intact, but range of motion may be decreased. **Inflammatory markers** (eg, erythrocyte sedimentation rate, C-reactive protein) are typically elevated on laboratory testing.

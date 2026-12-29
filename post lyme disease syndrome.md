@@ -12,8 +12,6 @@ sr-ease: 276
 
 ---
 
-<!-- post lyme disease syndrome sx b:319247969037-->
-
 Post–Lyme disease syndrome has been reported in approximately 10% of patients after treatment. Although often erroneously called “chronic Lyme disease,” studies have found no microbiologic evidence of chronic or latent infection after appropriate treatment.
 
 Symptoms include **fatigue, arthralgia, myalgia, and impairment of memory or cognition** that can **last for years** after treatment of the acute infection.

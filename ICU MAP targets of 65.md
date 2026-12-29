@@ -23,6 +23,7 @@ date: 2023-03-31
 - stratified based on baseline hx of hypertension
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729091911.png)
+
 - no difference, but less RRT in high target in chronic HTN at the expense of more afib [^5]
 
 [^1]: https://pubmed.ncbi.nlm.nih.gov/28101605/

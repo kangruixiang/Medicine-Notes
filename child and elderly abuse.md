@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # child and elderly abuse
 
-<!-- nonaccidental trauma risks, features, management, vs OI and osteomalacia b:936656521431-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713170233539.png)
 
 **Nonaccidental trauma** (NAT), or child abuse, occurs most frequently in infants age <1. Delayed presentation to medical care is typical, and red flags for abuse include a vague history of injury and a supposed mechanism that is inconsistent with the child's development. Siblings or pets are also commonly blamed for the injury.

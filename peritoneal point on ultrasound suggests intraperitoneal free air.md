@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #icu
 ---
 
-<!-- what's peritoneal point on US? -->
-
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/ab7b3437-aea7-4c05-9637-33fbeedbc7dd.mp4"></video>
 
 Point-of-care ultrasonography can detect many causes of acute hemodynamic instability by revealing sources of sepsis (eg, hydroureter, biliary obstruction, lung consolidation) or other bases for shock (eg, tamponade, hemorrhage, severe cardiac dysfunction, tension pneumothorax). Although CT scanning is often more sensitive and specific, point-of-care ultrasonography can be obtained more readily and without leaving the ICU.

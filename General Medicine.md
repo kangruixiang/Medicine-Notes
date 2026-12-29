@@ -48,8 +48,6 @@ date: 2020-09-07
 
 ## End of life
 
-<!-- end of life care steps when disagreeing b:1655345412904-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191224101348284.png)
 
 **End-of-life care** may involve discontinuation of ongoing therapies and/or shift to palliative therapies. This phase of treatment may begin when curative therapy is likely **futile**. Futility may be physiologic if the treatment is extremely unlikely to allow survival, or qualitative if it offers only minimal benefit at the cost of significant pain and suffering. When this point is reached, the primary goals of therapy shift toward minimizing discomfort, anxiety, and distress for the patient and family.
@@ -67,8 +65,6 @@ Acute **lead** poisoning can present with constipation, anemia, and irritability
 **Deferoxamine** is the preferred chelating agent for **iron** overdoses or overload due to multiple blood transfusions. It binds circulating iron and facilitates its urinary excretion.
 
 ## Stress Ulcers
-
-<!-- stress ulcer prophylaxis indications b:1279953071322-->
 
 1 factor:
 
@@ -90,8 +86,6 @@ This mechanically ventilated patient with recent head trauma has developed an **
 
 ## Kidney donations
 
-<!-- kidney donations contraindications b:1088784876436-->
-
 - Inability to consent (age <18, intellectual
   disability, untreated psychiatric disease)
 - Diabetes mellitus
@@ -103,8 +97,6 @@ The most important factors in matching a kidney donor to a recipient include **h
 
 ## TURP
 
-<!-- TURP complications b:884756345947-->
-
 Retrograde ejaculation is the most frequent complication of transurethral resection of the prostate (TURP), which is an invasive procedure used in the management of benign prostatic hyperplasia (BPH).
 
 Urinary tract infections and urethral strictures are also complications of TURP, but are less common.
@@ -112,8 +104,6 @@ Urinary tract infections and urethral strictures are also complications of TURP,
 Urinary incontinence and erectile dysfunction have been described with TURP but are relatively uncommon.
 
 ## Flex Sig
-
-<!-- flex sigmoidoscopy findings requiring colonoscopy b:476947806887-->
 
 Flexible sigmoidoscopy requires less preparation and is an acceptable alternative. If findings are normal, it should be repeated at 5-year intervals (or 10-year intervals if combined with annual fecal immunochemical testing).
 
@@ -127,8 +117,6 @@ Therefore, all patients who have such polyps detected on sigmoidoscopy should ha
 
 ## Tetanus
 
-<!-- tetanus vaccine when b:74838103189-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200127200708056.png)
 
 Following a **mammalian bite**, the decision to administer **tetanus prophylaxis** (ie, tetanus toxoid-containing vaccine ± tetanus immune globulin) is based on the severity of the wound and the immunization status of the patient.
@@ -140,8 +128,6 @@ This child has severe wounds with evidence of contamination (eg, bite wound, spe
 
 ## Pneumococcal
 
-<!-- pneumococcal vaccine schedules b:244365568707-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200128200131482.png)
 
 The **13-valent conjugated pneumococcal vaccine (PCV13)** is recommended for all adults age >65; it should be followed by the **23-valent pneumococcal polysaccharide vaccine (PPSV23)** 6-12 months later **(Choice B)**. Sequential PCV13 and PPSV23 are also recommended for adults age <65 with certain high risk underlying conditions (eg, cerebrospinal fluid [CSF] leaks, sickle cell disease, cochlear implants, congenital/acquired asplenia, immunocompromise, chronic renal failure). PPSV23 alone is recommended for adults age <65 with other chronic medical conditions including smoking, diabetes, heart or lung disease, and chronic liver disease.
@@ -149,8 +135,6 @@ The **13-valent conjugated pneumococcal vaccine (PCV13)** is recommended for all
 - [[narcolepsy type 1 and 2]]
 
 ## Coin ingestion
-
-<!-- esophageal coin ingestion management b:1454725359273-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713165557688.png)
 
@@ -162,8 +146,6 @@ Emergency bronchoscopy would be appropriate for an airway foreign body causing r
 
 ## Gout HTN
 
-<!-- gout HTN meds b:936798826352-->
-
 This patient has uncontrolled **hypertension** that has failed lifestyle interventions. Hypertension must be managed cautiously in patients with **gout**. Most diuretics (eg, hydrochlorothiazide, furosemide) decrease the fractional excretion of urate and should be avoided when possible **(Choice E)**. This patient's serum uric acid level is at goal, but an increase could put him at risk for further gout flares.
 
 The angiotensin II receptor blocker **losartan** has a mild **uricosuric** effect and is effective as first-line treatment for hypertension in patients with gout. If additional lowering of blood pressure is needed, calcium channel blockers (eg, amlodipine) are safe to use in gout and work well in combination with angiotensin II receptor blockers.
@@ -171,8 +153,6 @@ The angiotensin II receptor blocker **losartan** has a mild **uricosuric** effec
 **(Choice B)** Beta blockers with alpha-blocking activity (eg, labetalol, carvedilol) are not recommended as first-line treatment for hypertension. Beta blockers are generally associated with an increased risk of gout flare.
 
 ## Varicocele
-
-<!--varicocele sx, dx, rx, complications b:1215398981359-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200716091041285.png)
 
@@ -185,8 +165,6 @@ If needed, the diagnosis can be confirmed by ultrasound, which can show retrogra
 The left spermatic vein drains to the left renal vein, which then passes between the superior mesenteric artery and the aorta. Compression beneath the superior mesenteric artery ("nutcracker effect") can lead to increased pressure in the spermatic vein and venous dilation. For this reason, varicoceles are more common on the left side. In contrast, the right spermatic vein drains directly into the inferior vena cava, and right-sided varicoceles are relatively rare. A right-sided varicocele can be a sign of malignant compression (eg, renal cell carcinoma) and therefore warrants CT imaging. CT scan is not recommended for workup of an isolated, left-sided varicocele.
 
 ## Acetaminophen toxicity
-
-<!-- acetaminophen toxicity sx, dx, rx b:173600870445-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200717142420452.png)
 
@@ -201,8 +179,6 @@ Liver failure is rare in children and adolescents who receive NAC early. Althoug
 Except in rare cases, gastric lavage is not recommended for gastric decontamination due to the significant risk for aspiration pneumonia.
 
 ## GBS
-
-<!-- GBS sx, dx, rx b:494725401561-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718092330205.png)
 
@@ -219,7 +195,5 @@ GBS is an acute, immune-mediated polyneuropathy due to cross-reacting antibodies
 The diagnosis of GBS is largely clinical, but suspicion is supported by characteristic cerebrospinal fluid (high protein with normal leukocytes) and electrodiagnostic studies. Treatment with intravenous immunoglobulin or plasmapheresis can shorten time to recovery. Most patients recover completely but some have residual neurologic sequelae.
 
 ## DAN
-
-<!-- diabetic autonomic neuropathy is b:1329000696153-->
 
 This patient most likely has **overflow urinary incontinence** (OUI) due to **diabetic autonomic neuropathy** (DAN). In patients with longstanding diabetes mellitus, microvascular damage often leads to neuropathy affecting the autonomic nervous system. Autonomic parasympathetic innervation controls contraction of the detrusor muscle during urination; **impaired detrusor muscle contraction** due to DAN or other autonomic nerve injury (eg, spinal cord trauma, multiple sclerosis) leads to **urinary retention**, elevated intravesicular pressure, and eventually OUI. This patient's orthostatic hypotension provides additional evidence of autonomic impairment due to DAN.

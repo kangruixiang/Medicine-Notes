@@ -13,19 +13,17 @@ sr-ease: 310
 
 ---
 
-<!-- LIP image findings b:1148542810046-->
+NSIP can have very close resemblance to LIP radiographically. They both can have ground glass opacities, seen with autoimmune and especially Sjogren disease. NSIP, however, does not have predominant cystic findings.[^1]
 
-NSIP can have very close resemblance to LIP radiographically. They both can have ground glass opacities, seen with autoimmune and especially Sjogren disease. NSIP, however, does not have predominant cystic findings.[^2]
-
-The main CT findings are ground-glass opacities, centrilobular micronodules, thickening of bronchovascular bundles, and a few cystic airspaces. The cysts have thin walls, have a perivascular and subpleural distribution, and typically involve <10% of the lung parenchyma.[^2]
+The main CT findings are ground-glass opacities, centrilobular micronodules, thickening of bronchovascular bundles, and a few cystic airspaces. The cysts have thin walls, have a perivascular and subpleural distribution, and typically involve <10% of the lung parenchyma.[^1]
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230105161142.png)
 
-[^1]
+[^2]
 
-As disease progresses, fibroses can happen.[^2]
+As disease progresses, fibroses can happen.[^1]
 
 - [[LAM vs PLCH vs LIP vs PBML image, histology, PFT]]
 
-[^1]: [[An Algorithmic Approach to Lung Disease]]
-[^2]: [[SEEK Questionnaires]]
+[^1]: [[SEEK Questionnaires]]
+[^2]: [[An Algorithmic Approach to Lung Disease]]

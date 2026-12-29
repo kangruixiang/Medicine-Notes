@@ -6,13 +6,9 @@ date: 2020-09-07
 
 ---
 
-<!-- 66 yo man present with anemia, constipation, increased BUN/Cr, lower back pain.. b:1183933898580-->
-
 multiple myeloma: anemia, hypercalcemia, bone pain, renal insufficiency
 
 # Rabies
-
-<!-- rabies reservoir.. b:1422050686056-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17428.jpg)
 
@@ -24,26 +20,18 @@ Known bites from bats or other high-risk animals require thorough wound cleansin
 
 # Bipolar
 
-<!-- bipolar I vs II.. b:508516665222-->
-
 - bipolar I: manic episode, no depression. 7 days, psychosis
 - bipolar II: hypomanic episode, must have depression in past
 
 # Vitreous Hemorrhage
 
-<!-- vitreous hemorrhage symptoms, fundoscopy.. b:1425488625528-->
-
 Vitreous hemorrhage typically presents as a sudden loss of vision and onset of floaters.  The most common cause is diabetic retinopathy.  An important diagnostic clue is that the fundus is hard to visualize, and even if it is visualized, details may be obscured.  Immediate ophthalmologic consultation is required.  For patients with underlying medical conditions, conservative treatment  (i.e upright position during sleep, which enhances settling of the hemorrhage) is recommended
 
 # LEMS
 
-<!-- MG vs LEMS vs myositis.. b:1228904559922-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13198.jpg)
 
 # Chikungunya Fever
-
-<!-- chikungunya fever location, symptoms, management.. b:712909342076-->
 
 | **Chikungunya fever**      |                                                              |
 | -------------------------- | ------------------------------------------------------------ |
@@ -53,13 +41,9 @@ Vitreous hemorrhage typically presents as a sudden loss of vision and onset 
 
 # Vitamins
 
-<!-- vitamin B deficiency symptoms.. b:659660308484-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18881.jpg)
 
 # Eye Problems
-
-<!-- dacrocystitis, hordeolum, chalazion.. b:848088657265-->
 
 Dacryocystitis is an infection of the lacrimal sac. It usually occurs in infants and adults over the age of 40. Acute dacryocystitis is characterized by the sudden onset of pain and redness in the medial canthal region. Sometimes, a purulent discharge is noted from the punctum. A few patients present with fever, prostration, and an elevated leukocyte count. _Staphylococcus aureus_ and beta-hemolytic _Streptococcus_ are the usual infecting organisms. It usually responds to systemic antibiotic therapy.
 
@@ -75,8 +59,6 @@ Dacryocystitis is an infection of the lacrimal sac. It usually occurs in infants
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20180717090820167.jpg)
 
-<!-- central retinal artery vs vein occlusion vs HTN retinopathy.. b:1360009191943-->
-
 Central retinal artery occlusion: retinal whitening and cherry red macula
 
 Central retinal vein occlusion: dilated and tortuous veins leading to scattered and diffuse hemorrhages ("blood and thunder"), disk swelling, and/or cotton wool spots.
@@ -87,31 +69,21 @@ Patients with hypertensive retinopathy typically do not have acute vision loss
 
 # TTP
 
-<!-- 25 yo male with HIV and hep C present with "acting weird," fever, scleral icterus, Hgb 7, increased reticulocytes, low platelets, increased BUN/Cr, bilirubin, alk phos.. b:1026670146174-->
-
 TTP
 
 # Visual Field Defect
-
-<!-- visual field defect ddx, locations.. b:201319241974-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11209.jpg)
 
 # Pregnancy Hypertension
 
-<!-- pregnancy HTN complications.. b:744368793259-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28476.jpg)
 
 # HCM
 
-<!-- HCM EKG.. b:1274993672561-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L7342.jpg)
 
 # Retinitis
-
-<!-- CMV vs toxo retinitis.. b:1679542370030-->
 
 - CMV: painless
 - toxo: painful
@@ -124,8 +96,6 @@ Patients with toxoplasmic chorioretinitis present with eye pain and decreased vi
 
 # CO
 
-<!-- CO poisoning vs cyanide vs methehemoglobinemia.. b:1704956294102-->
-
 Carbon monoxide is a colorless, odorless gas emitted by automobiles, furnaces and charcoal grills.  When inhaled, it prevents the body's tissues from utilizing oxygen effectively.  Acute exposure can present with headaches, nausea, vomiting, abdominal discomfort, confusion and coma.  Patients often present with a pinkish-red skin hue.   Diagnosis is established by obtaining carboxyhemoglobin levels.  Treatment consists of hyperbaric oxygen administration.
 
 Methehemoglobinemia: cyanosis
@@ -133,8 +103,6 @@ Methehemoglobinemia: cyanosis
 Burning of rubber or plastic, not wood, can result in cyanide inhalation.  The symptoms can be similar to those of carbon monoxide exposure, so the history is very important.  Bitter almond breath is characteristic of inhaled cyanide.
 
 # VAP
-
-<!-- ventilator associated pneumonia bacteria, management.. b:1469107424195-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23812.jpg)
 
@@ -144,8 +112,6 @@ The first step is to obtain a **chest x-ray**. Patients with a normal chest x-ra
 
 # Lower back pain
 
-<!-- MRI vs xray for lower back pain.. b:1184502143073-->
-
 | **Indications for imaging in low back pain** |                                                              |
 | -------------------------------------------- | ------------------------------------------------------------ |
 | **X-ray**                                    | Osteoporosis/compression fracture<br/>Suspected **malignancy**<br/>Ankylosing spondylitis (eg, insidious onset, nocturnal pain, better with movement) |
@@ -154,8 +120,6 @@ The first step is to obtain a **chest x-ray**. Patients with a normal chest x-ra
 |                                              |                                                              |
 
 # Takayasu
-
-<!-- takayasu arteritis symptoms, PE, imaging, treatment.. b:1648618695997-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29720.jpg)
 
@@ -167,21 +131,15 @@ Initial symptoms are nonspecific (eg, fever, arthralgias, weight loss). As the d
 
 # AIN
 
-<!-- AIN u/a shows.. b:641974239222-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L27567.jpg)
 
 The clinical presentation is typical of **allergic interstitial nephritis** (AIN): **acute renal failure**, **fever**, **rash**, a recent history of para-aminobenzoic acid analogue antibiotic (sulfonamide) ingestion, and **white blood cell (WBC) casts** on urinalysis.  Patients may also have arthralgias and eosinophiluria.  Symptoms usually appear 5 days to several weeks after use of an offending agent.  Drugs cause the majority of AIN cases; examples include antibiotics (eg, penicillins, cephalosporins, trimethoprim, rifampin), nonsteroidal anti-inflammatory drugs, and diuretics.  Less commonly, AIN may be caused by infectious agents (eg, _Legionella_, _Mycobacterium tuberculosis_, _Streptococcus_).
 
 # Felty syndrome
 
-<!-- This patient has inflammatory arthritis, splenomegaly, and neutropenia.. b:1080955873300-->
-
 This triad of clinical findings is characteristic of **Felty syndrome** (FS).
 
 # Dermatofibroma
-
-<!-- dermatofibroma is.. b:1023453311667-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U10971.jpg)
 
@@ -189,15 +147,11 @@ This patient's skin lesion is consistent with a **dermatofibroma (DF)**, which i
 
 Diagnosis of DF is made clinically based on the appearance of the lesion. Treatment (cryosurgery or shave excision) is usually not required unless the lesion is symptomatic, bleeds, or changes in color or size. Patients may also request treatment for cosmetic reasons or because of recurrent cuts when shaving the legs.
 
-<!-- pyogenic granuloma is.. b:787038790951-->
-
 Pyogenic granuloma is a benign vascular skin tumor that presents as a small red papule that grows rapidly over weeks or months to a pedunculated or sessile shiny mass.  The lesions most commonly occur on the lip and oral mucosa and can bleed with minor trauma.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U10673.jpg)
 
 # Keratoacanthoma
-
-<!-- keratoacanthoma is.. b:1080702532611-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U16951.jpg)
 
@@ -206,8 +160,6 @@ Pyogenic granuloma is a benign vascular skin tumor that presents as a small red
 Keratoacanthoma is a rapidly growing, "volcano-like" nodule with a central keratotic plug.  Although these lesions may regress spontaneously, many are treated as well-differentiated squamous cell carcinomas.  Early treatment is indicated if the lesion is near an important structure, such as the eye.
 
 # Transfusion Reaction
-
-<!-- transfusion reactions.. b:271164889295-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14871.jpg)
 
@@ -221,8 +173,6 @@ Management includes stopping the transfusion to exclude other serious reactions,
 
 # Thyroid
 
-<!-- hyperthyroidism evaluation.. b:547330411331-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24678.jpg)
 
 This patient, with fatigue, sweating, palpitations, and weight loss, has features of **hyperthyroidism**. The first step in evaluating hyperthyroidism is to measure serum **TSH** and **free T4** levels. In the absence of a TSH-secreting pituitary adenoma (secondary hyperthyroidism), patients with hyperthyroidism will have an elevated T4 and suppressed TSH. The most common cause of hyperthyroidism is Graves' disease, which is caused by an autoantibody to the TSH receptor and is characterized by a diffuse goiter and ocular abnormalities (proptosis, periorbital edema). Patients with clear features of Graves' disease may be managed accordingly, but those without require further investigation.
@@ -231,23 +181,17 @@ Patients with undiagnosed hyperthyroidism may be evaluated further with **radioa
 
 # Febrile Neutropenia
 
-<!-- febrile neutropenia bugs, abx.. b:23647614761-->
-
 Neutropenia is defined as an absolute neutrophil count (ANC) <1500/µL (severe neutropenia is ANC <500/µL). Patients with ANC <1000/µL are at higher risk for overwhelming bacterial infection due to an absent or blunted neutrophil-mediated inflammatory response. Chemotherapy may also lead to disruption of the skin and mucosal barrier of the mouth and gastrointestinal tract, resulting in mucositis and subsequent translocation of the bacteria into the bloodstream. Gram-negative organisms, particularly **Pseudomonas aeruginosa**, are most frequently identified. Gram-positive infections are also common and increasing in frequency.
 
 Febrile neutropenia is a medical emergency, and starting early empiric antibiotic therapy can avoid progression of infection to severe sepsis and life-threatening complications. Initial evaluation includes blood and urine cultures, followed by immediate intravenous broad-spectrum antibiotics. Monotherapy with an **anti-pseudomonal** beta-lactam agent (eg, cefepime, meropenem, piperacillin-tazobactam) provides both gram-negative and gram-positive coverage and is recommended initially.
 
 # CML
 
-<!-- CML symptoms, smear.. b:1459581138828-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L20999.jpg)
 
 Patients with CML may present asymptomatically, although fatigue, night sweats, weight loss, and abdominal fullness (due to splenomegaly) are not uncommon.  Patients may experience weight loss and early satiety from splenomegaly.  Peripheral blood smear in CML reveals dramatic leukocytosis (often >100,000/mm3) with absolute basophilia and a shift toward very early neutrophil precursors (promyelocytes, myelocytes).
 
 # Antipsychotics
-
-<!-- second gen antipsychotics SE.. b:72049221555-->
 
 |                                                  |                                    |                                |                   |
 | ------------------------------------------------ | ---------------------------------- | ------------------------------ | ----------------- |
@@ -261,13 +205,9 @@ Patients with CML may present asymptomatically, although fatigue, night sweats, 
 
 # Serotonin
 
-<!-- serotonin syndrome symptoms.. b:1176534890314-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17949.jpg)
 
 # C Different
-
-<!-- C Diff treatment.. b:1330699488938-->
 
 | **Treatment of Clostridium difficile infection**        |                                                              |
 | ------------------------------------------------------- | ------------------------------------------------------------ |
@@ -276,8 +216,6 @@ Patients with CML may present asymptomatically, although fatigue, night sweats, 
 | **Fulminant** (eg, hypotension/shock, ileus, megacolon) | Metronidazole IV     <br/>**plus**     <br/>high-dose vancomycin PO (or PR if ileus is present)<br/>Surgical evaluation |
 
 # Esophageal Perforation
-
-<!-- esophageal perforation diagnosis/imaging.. b:998231307751-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19432.jpg)
 
@@ -288,8 +226,6 @@ Esophageal rupture is a life-threatening condition that requires emergent evalua
 ![](https://photos.thisispiggy.com/file/wikiFiles/L5721.jpg)
 
 # Medication Induced Esophagitis
-
-<!-- medicine induced esophagitis meds.. b:769970423974-->
 
 | **Medication-induced esophagitis** |                                                     |
 | ---------------------------------- | --------------------------------------------------- |
@@ -305,8 +241,6 @@ Typical symptoms of pill esophagitis include **sudden-onset** odynophagia and re
 
 # Hematuria
 
-<!-- total, terminal, initial hematuria causes.. b:65044128023-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29079.jpg)
 
 Gross (ie, visible or macroscopic) **hematuria** can be classified based on the stage of voiding at which bleeding predominates:
@@ -319,19 +253,13 @@ Gross (ie, visible or macroscopic) **hematuria** can be classified based on the 
 
 # PSC
 
-<!-- PSC imaging.. b:217472981535-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12907.jpg)
 
 # Thalassemia
 
-<!-- thalassemia types.. b:1055602461181-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11367.jpg)
 
 # Cardiac Myxoma
-
-<!-- cardiac myxoma symptoms.. b:124072166183-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17375.jpg)
 
@@ -342,8 +270,6 @@ Left atrial myxomas can cause obstruction of blood flow across the mitral valve,
 Although transesophageal echocardiography is the most sensitive test for diagnosis, transthoracic echocardiography is usually adequate. Once diagnosis is established, prompt surgical resection is recommended to avoid complications of embolization and risk of sudden death.
 
 # Statistical Comparison
-
-<!-- types of statistical comparisons.. b:1018031171881-->
 
 The two-sample t test is commonly employed to compare two means.  Several statistical approaches can be used, but the basic requirements needed to perform this test are the two mean values, the sample variances, and the sample size.  The t statistic is then obtained to calculate the p value.  If the 'p' value is less than 0.05, the null hypothesis (that there is no difference between two groups) is rejected, and the two means are assumed to be statistically different.  If the 'p' value is large, the null hypothesis is retained.
 
@@ -357,16 +283,11 @@ Meta-analysis is an epidemiologic method of pooling the data from several studie
 
 # Hypercalcemia
 
-<!-- hypercalcemia algorithm and ddx.. b:727356807703-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L7026.jpg)
 
 #
 
-
 # CSF
-
-<!-- CSF analysis ddx.. b:1197308542731-->
 
 | **Cerebrospinal fluid analysis** |                         |                    |                    |
 | -------------------------------- | ----------------------- | ------------------ | ------------------ |
@@ -381,19 +302,13 @@ Meta-analysis is an epidemiologic method of pooling the data from several studie
 
 # Pancreatic Pseudocyst
 
-<!-- pseudocyst management.. b:704082122504-->
-
 In patients with minimal or **no symptoms** and without complications (eg, pseudoaneurysm), **expectant management** (eg, symptomatic therapy, nothing by mouth) is preferred initially.  **Endoscopic drainage** is typically reserved for those (such as this patient) with significant **symptoms** (eg, abdominal pain, vomiting), infected pseudocyst, or evidence of pseudoaneurysm (usually embolized before drainage procedure).
 
 # GERD
 
-<!-- GERD management.. b:320566799449-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13232.jpg)
 
 # Fragile X
-
-<!-- fragile x cause, symptoms.. b:247850846268-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26380.jpg)
 
@@ -403,25 +318,12 @@ In addition to the physical features, patients with FXS often have speech and mo
 
 # Trinucleotide
 
-<!-- fragile X trinucleotide b:1217365154325-->
-
 - CGG.,
-
-<!-- myotonic dystrophy trinucleotide b:494021590041-->
-
 - CTG.,
-
-<!-- friedreich ataxia trinucleotide b:696151265675-->
-
 - GAA.,
-
-<!-- Huntinton trineuclotide b:104467390223-->
-
 - CAG.,
 
 # Alcohol Use
-
-<!-- alcohol use disorder treatment, CI.. b:1166907334426-->
 
 **First-line** treatment options include **naltrexone**, a mu-opioid receptor antagonist, and **acamprosate**, a glutamate modulator.
 
@@ -430,8 +332,6 @@ Naltrexone has been shown to decrease alcohol craving, reduce heavy drinking day
 The aldehyde dehydrogenase inhibitor disulfiram is an aversive agent that causes an unpleasant physiologic reaction (tachycardia, flushed skin, headache, nausea, vomiting) when alcohol is consumed.  It can be used only in abstinent patients and would not be preferred in this patient who is actively drinking.  Candidates for disulfiram must be highly motivated or take the medication in a supervised setting as a patient may skip a dose to avoid the medication's aversive reaction when alcohol is desired.  It is considered a second-line agent that is used when naltrexone and acamprosate are either ineffective or contraindicated.
 
 # Arsenic Poisoning
-
-<!-- arsenic poisoning path, source, symptoms, treatment.. b:493459508971-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26091.jpg)
 
@@ -443,13 +343,9 @@ Patients chronically exposed to arsenic develop a sensorimotor **neuropathy** in
 
 # HACEK
 
-<!-- HACEK is, disease.. b:1585797586363-->
-
 This patient has developed infective endocarditis (IE) of the mitral valve due to infection with _Eikenella corrodens_.  _E corrodens_ belongs to the HACEK group of organisms, which includes **\*H**aemophilus aphrophilus_, **\*A**ggregatibacter\*\*actinomycetemcomitans_ (previously _Actinobacillus actinomycetemcomitans_), **\*C**ardiobacterium hominis_, **\*E** corrodens_, and **\*K**ingella kingae_.  These organisms are responsible for only a minority (approximately 3%) of cases of IE.  _E corrodens_ is a Gram-negative anaerobe and a common constituent of normal human oral flora.  IE due to _E corrodens\* is usually seen in the setting of poor dentition and/or periodontal infection, along with dental procedures that involve manipulation of the gingival or oral mucosa.
 
 # Seborrheic Dermatitis
-
-<!-- seborrheic dermatitis adult association, symptoms.. b:505321107940-->
 
 This patient with dandruff and a scaly rash involving the nasolabial folds has **seborrheic dermatitis** (SD). SD is a common inflammatory disease that affects the scalp (dandruff), face (eyebrows, nasolabial folds, and external ear canal/posterior ear), chest, and intertriginous areas. SD occurs in all ages but is most common in the first year of life and again at age 30-60. It is also associated with central nervous system disorders (especially **Parkinson disease**) and **HIV**.
 
@@ -457,15 +353,11 @@ The diagnosis of SD is clinical, with typical findings characterized by pruritic
 
 # Diverticulitis
 
-<!-- diverticulitis management.. b:1180087749836-->
-
 Uncomplicated diverticulitis in stable patients can be managed in the outpatient setting with bowel rest, oral antibiotics, and observation **(Choice D)**. However, hospitalization and intravenous antibiotics are recommended for patients who are elderly, immunosuppressed, have high fever or significant leukocytosis, or have significant comorbidities.
 
 **(Choices A, B, and C)** **Complicated diverticulitis** refers to diverticulitis associated with an **abscess** (as seen in this patient), perforation, obstruction, or fistula formation. A fluid collection less than 3 cm can be treated with intravenous antibiotics and observation, with surgery reserved for patients with worsening symptoms. However, a fluid collection >3 cm should have **CT-guided percutaneous drainage**. If the symptoms are not controlled by the fifth day, surgical drainage and debridement are recommended. Sigmoid resection is generally reserved for patients with fistulas, perforation with peritonitis, obstruction, or recurrent attacks of diverticulitis.
 
 # Bipolar
-
-<!-- bipolar maintenance therapy.. b:768641067276-->
 
 Maintenance treatment typically involves continuation of mood stabilizers to treat the acute mood episode. Evidence-based monotherapy options include **lithium**, **valproate**, **quetiapine**, and **lamotrigine**.
 
@@ -474,8 +366,6 @@ Patients with inadequate response to monotherapy, severe episodes (eg, psychosis
 Antidepressants (eg, fluoxetine, sertraline, venlafaxine) should generally be avoided in the maintenance treatment of bipolar I disorder due to the risk of mood destabilization.  If an antidepressant is used to treat an acute depressive episode, it should be slowly tapered and discontinued during maintenance treatment.  The anticonvulsant carbamazepine has been used in bipolar maintenance; however, it increases metabolism of both itself and other medications, making stable blood levels difficult to achieve.
 
 # Wilson's
-
-<!-- wilson's disease treatment.. b:1478495261756-->
 
 - Chelators (eg, D-penicillamine, trientine)
 - Zinc (interferes with copper absorption)

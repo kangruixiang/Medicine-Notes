@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Hemochromatosis
 
-<!-- hereditary hemochromatosis sx b:574221042283-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718073426005.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813090640.png)

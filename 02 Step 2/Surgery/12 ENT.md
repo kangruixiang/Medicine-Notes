@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Risks
 
-<!-- ENT cancers risks, histology. Young nonsmoker cancer. ENT cancer in children cause.. b:150902017720-->
-
 Head and neck cancers are becoming more common in younger patients. Risk factors for its development include:
 
 - **Smoking tobacco products** (including second hand smoking)
@@ -30,8 +28,6 @@ The most common type of head and neck cancer in children is **lymphoma.**
 **Human papillomavirus (HPV)** is becoming an increasingly recognized cause of squamous cell head and neck cancer in young, non-smokers. This is thought to be **transmitted sexually**.
 
 ## Symptoms
-
-<!-- oral, pharyngeal, laryngeal cancer symptoms. HPV symptoms.. b:797031946222-->
 
 Oral cavity cancers typically present with symptoms of:
 
@@ -66,8 +62,6 @@ Nasopharyngeal carcionoma (NPC) tumors obstruct the nasopharynx and invade adjac
 
 ## Diagnosis
 
-<!-- ENT cancers diagnosis.. b:763535614701-->
-
 The diagnosis of a head and neck cancer relies upon a **history and a physical exam which includes direct laryngoscopy for visualization of any masses.**
 
 Head and neck cancers may present with a **single, painless, enlarged jugular lymph node.**
@@ -82,8 +76,6 @@ Open biopsy should never been done as it could \*\*alter staging and surgical ma
 
 ## Treatment
 
-<!-- ENT cancer treatment.. b:480503811546-->
-
 Head and neck cancers are typically treated depending on the extent of malignancy involvement:
 
 - **Localized tumors are treated by radiation or resection (resection for oral cavity tumors)**
@@ -97,13 +89,9 @@ Human papillomavirus (HPV) related head and neck cancers may be prevented with t
 
 ## Ludwig
 
-<!-- ludwig's angina is b:197824060870-->
-
 A **form of cellulitis located in the submandibular space bilaterally and is typically secondary to a dental infection**.,
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4B5C31DC-D43D-428D-AB95-22CF9241B108.jpg)
-
-<!-- ludwig angina symptoms, PE, diagnosis.. b:880107841199-->
 
 Patients with Ludwig's angina symptomatically present with:
 
@@ -122,8 +110,6 @@ On physical examination, Ludwig's angina typically presents with:
 
 Ludwig's angina is diagnosed by both **physical exam and CT imaging.**
 
-<!-- Ludwig's angina treatment, complications.. b:496604643090-->
-
 The initial therapy for Ludwig's angina is **supportive therapy,** however advanced cases require:
 
 - **Airway protection via nasal intubation** (tracheostomy if emergent)
@@ -132,8 +118,6 @@ The initial therapy for Ludwig's angina is **supportive therapy,** however advan
 If left untreated, Ludwig's angina may cause **airway obstruction and asphyxiation.**
 
 ## Epiglottitis
-
-<!-- ignore.. b:497297709860-->
 
 Epiglottitis is the inflammation of the epiglottis commonly caused by:
 
@@ -156,8 +140,6 @@ Patients with epiglottitis typically present with acutely developing symptoms of
 
 The diagnosis of epiglottitis depends on **visualization of an inflamed epiglottis and lateral neck radiographs which classically demonstrate the thumb print sign**.
 
-<!-- epiglottitis treatment.. b:1400280385909-->
-
 The management of epiglottitis involves:
 
 - **Airway management**
@@ -170,8 +152,6 @@ If left untreated, patients with epiglottitis may develop:
 
 ## Mastoiditis
 
-<!-- mastoiditis is, cause.. b:1170535227841-->
-
 Mastoiditis, the inflammation of the mastoid air cells, is usually caused by **direct extension of an acute otitis media.**
 
 Mastoiditis is typically caused by:
@@ -179,8 +159,6 @@ Mastoiditis is typically caused by:
 - **_Streptococcus pneumoniae_**
 - **_Streptococcus pyogenes_**
 - **_Staphylococcus aureus_**
-
-<!-- mastoiditis symptoms, diagnosis.. b:669000244577-->
 
 Patients with mastoiditis typically present with:
 
@@ -192,8 +170,6 @@ Patients with mastoiditis typically present with:
 - **May be asymptomatic**
 
 Mastoiditis is diagnosed by **history and physical exam, with CT scan used to confirm the diagnosis.**
-
-<!-- mastoiditis treatment, complications.. b:1474801029617-->
 
 Mastoiditis is managed depending on its severity:
 
@@ -210,13 +186,9 @@ If left untreated, patients with mastoiditis may develop:
 
 # Rhinoplasty
 
-<!-- nasal septal perforation cause, symptoms.. b:767783257010-->
-
 Complications are common following rhinoplasty, and up to one in four rhinoplasties may need revision. Common complications include patient **dissatisfaction, nasal obstruction and epistaxis.** Those that involve the nasal septum are less common but more serious. The septum is made up of cartilage and has poor blood supply contrasting sharply with the rich anastomosing blood supply of the nasal sidewall. The underlying cartilage relies completely on the overlying mucosa for nourishment by diffusion. Because of the poor regenerating capacity of the septal cartilage, trauma or surgery on the septum may result in **septal perforation**. The typical postoperative presentation is a **whistling noise heard during respiration**. Following nasal surgery, septal perforation is typically the result of a septal hematoma though a septal abscess may also be the cause. Additional conditions that can cause septal perforation are self-inflicted trauma (nose picking), syphilis, tuberculosis, intranasal cocaine use, sarcoidosis and granulomatosis with polyangiitis (Wegener's).
 
 # Otitis Externa
-
-<!-- ignore.. b:46097350745-->
 
 Otitis externa is the inflammation of the external auditory canal. Risk factors for otitis externa include:
 
@@ -248,8 +220,6 @@ On physical exam, patients with otitis externa typically have:
 - **Mobile tympanic membrane on pneumatic insufflation** (versus otitis media)
 - **No granulation tissue or mastoid tenderness** (versus malignant otitis externa)
 
-<!-- otitis externa management, complications.. b:1188886868739-->
-
 Patients with otitis externa are typically managed through:
 
 - **Cleaning of the ear canal using otoscopy and a cotton swab**
@@ -265,8 +235,6 @@ If left untreated, patients with otitis externa may develop:
 - \*\*Otomycosis \*\*(fungal infection following an antibiotic regimen)
 
 ## Malignant OTE
-
-<!-- malignant otitis eterna is, demographics, cause, symptoms, diagnosis, management.. b:1406215729400-->
 
 Malignant (or necrotizing) otitis externa is an **infection of the external auditory canal and the surrounding bony skull.**
 
@@ -294,8 +262,6 @@ Intravenous **ciprofloxacin** is the the antibiotic of choice for the treatment 
 
 # Otitis Media
 
-<!-- ignore.. b:1292358397320-->
-
 Otitis media refers to an **infection of the middle ear.**
 
 The most common causes of otitis media include:
@@ -318,8 +284,6 @@ Symptoms and signs of **otitis media** include:
 - Fever
 - An inflamed tympanic membrane with decreased mobility and poor light reflex
 
-<!-- Otitis media with effusion is, demographics, symptoms, vs OTM.. b:1016212406922-->
-
 Otitis media with effusion (OME) refers to the **presence of middle ear fluid in the absence of extensive inflammation, localized pain, and systemic signs** (e.g. fever, malaise).
 
 Patients with HIV have an increased risk of developing otitis media with effusion (OME) due to regional lymphoid tumors. Thus, the presence of **lymphomas** should be excluded in patients with HIV that present with OME.
@@ -329,8 +293,6 @@ Despite the absence of signs of inflammation, pain and systemic signs, patients 
 Otitis media with effusion can be distinguished from acute otitis media by the presence of a **retracted tympanic membrane** in otitis media with effusion.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3481196B-9801-43CD-B19C-9D307F8AA035.jpg)
-
-<!-- ignore.. b:657652258347-->
 
 **Pneumatic otoscopy** is the standard examination technique for diagnosing otitis media.
 
@@ -348,8 +310,6 @@ Resistant cases may require **amoxicillin and clavulanic acid** or a **stronger 
 
 Surgical placement of tympanostomy tubes into the tympanic membrane is indicated in **recurrent cases** to help promote drainage of the middle ear.
 
-<!-- recurrent otitis media complicaitons.. b:1522701967794-->
-
 Complications of chronic or recurrent otitis media include:
 
 - \*\*Extracranial and intracranial spread of infection \*\*
@@ -357,8 +317,6 @@ Complications of chronic or recurrent otitis media include:
 - **Cholesteatoma**
 
 # Peritonsillar Abscesses
-
-<!-- peritonsillar abscess is, causes.. b:1332175765479-->
 
 Peritonsillar abscesses are **loculations of purulence located between the palatine tonsillar capsule and the pharyngeal muscles.**
 
@@ -372,8 +330,6 @@ Peritonsillar abscesses are typically **polymicrobial,** including:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B4053DBA-E8F5-45B3-85BD-2DFFDBFC6F06.jpg)
 
-<!-- peritonsillar abscess symptoms, ddx, diagnosis.. b:349008097066-->
-
 On physical exam, patients with a peritonsillar abscess are toxic-appearing and have concerning symptoms of **trismus** (inability to fully open mouth, spasm of jaw), \*\*muffled voice, odynophagia \*\*and **respiratory distress.**
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L25820.jpg)
@@ -381,8 +337,6 @@ On physical exam, patients with a peritonsillar abscess are toxic-appearing and 
 Differential diagnoses that may resemble peritonsillar abscess include other deep tissue infections of the head and neck (e.g. retropharyngeal abscess) and epiglottitis. The presence of **uvular deviation** and **unilateral cervical lymphadenopathy** are relatively unique to peritonsillar abscess and can aid in diagnosis.
 
 A **CT scan with IV contrast** is the imaging modality of choice for confirming the diagnosis of a peritonsillar abscess and also to see the extent of spread.
-
-<!-- peritonsilar abscess management.. b:1604790182627-->
 
 Two key components of the management of patients with peritonsillar abscess are:
 
@@ -398,8 +352,6 @@ Initial empiric antibiotics used to treat peritonsillar abscess include parenter
 
 Vancomycin or linezolid can be added to either of these agents in patients who do not respond to treatment or those with severe disease.
 
-<!-- peritonsillar abscess complications.. b:977466111439-->
-
 If left untreated, a peritonsillar abscess may cause:
 
 - **Respiratory obstruction**
@@ -408,8 +360,6 @@ If left untreated, a peritonsillar abscess may cause:
 - **Vascular compromise** (internal jugular vein thrombosis)
 
 # Salivary Gland Tumors
-
-<!-- salivary gland tumors risks, types, epidemiology.. b:625701817649-->
 
 Salivary gland tumors are rare, representing **6 - 8% of all head and neck tumors in the United States.**
 
@@ -433,8 +383,6 @@ The most common salivary gland malignancy is the **mucoepidermoid tumor**, which
 Warthin’s tumors are \*\*benign cystic tumors \*\*most commonly in the **parotid glands**.
 
 ## Symptoms
-
-<!-- salivary gland tumors symptoms, diagnosis, treatment, complications.. b:580131629421-->
 
 Patients with salivary gland tumors typically present with:
 

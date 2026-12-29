@@ -8,8 +8,6 @@ date: 2024-10-13
 - tags: #literature #pulmonology
 ---
 
-<!-- when to initiate night time NIV for chronic hypercapnia in COPD patients? b:1361813962139-->
-
 - consider initiating once awake PCO2 > 52 mmHg
 - European guideline and ATS have different recommendation for acute hospitalized patients:
 	- European guideline favors starting NIV after acute COPD exacerbation in hospital

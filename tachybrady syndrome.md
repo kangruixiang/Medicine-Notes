@@ -8,8 +8,6 @@ date: 2025-07-19
 - tags: #literature #cardiology
 ---
 
-<!-- tachybrady syndrome pathophysiology, treatment b:277371398542-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719073548.png)
 
 - tachy brady syndrome: SVT/af/aflutter, sinus node shut down from fibrosis/rate control blockade/suppression. At time of conversion, goes into long pauses

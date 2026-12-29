@@ -10,15 +10,11 @@ date: 2020-09-07
 
 ## Causes
 
-<!-- abdominal trauma causes.. b:210936486515-->
-
 Abdominal trauma can be caused by a variety of mechanisms including **penetrating trauma (e.g. from a stab wound or gunshot wound)** or **blunt trauma (e.g. from a motor vehicle accident).**
 
 **Rib fractures** may be a cause or complication of these injuries.
 
 ## Symptoms
-
-<!-- abdominal trauma high risk organs and symptoms.. b:28961062157-->
 
 The **liver and spleen** are at high-risk for injury during blunt abdominal trauma.
 
@@ -34,8 +30,6 @@ Clinical presentation may include:
 - **Bowel sounds in the thorax**
 - **Crepitation of lower thoracic cage**
 
-<!-- duodenal and pancreatic injury in abdominal injury symptoms.. b:402747804091-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L424.jpg)
 
 Duodenal and pancreatic injuries due to BAT are relatively uncommon but may present with **nausea, vomiting, inability to tolerate oral intake, progressive abdominal pain, and sepsis**. Patients with **duodenal hematomas may also have evidence of small-bowel obstructions**. However, neither duodenal hematomas nor pancreatic transections are commonly associated with free intraperitoneal fluid.
@@ -47,8 +41,6 @@ Patients with DH due to BAT may initially have only symptoms of abdominal wall t
 Most DHs will resolve in 1-2 weeks. Management involves decompression by nasogastric tube and, in many patients, parenteral nutrition. Surgery or percutaneous drainage may be considered to evacuate the hematoma if nonoperative management fails.
 
 ## Management
-
-<!-- abdominal trauma management.. b:1134501327377-->
 
 The goal of the primary survey of a patient that has sustained abdominal trauma is to \*\*identify and treat life-threatening injuries. \*\*This is dictated by the Advanced Trauma Life Support protocol, and includes:
 
@@ -87,8 +79,6 @@ Patients should be kept on **hemodynamic monitoring** and followed clinically wi
 
 ## Complications
 
-<!-- abdominal trauma complications.. b:1003156079854-->
-
 Complications of abdominal trauma to the liver and spleen may include:
 
 - **Hypovolemic shock**
@@ -101,23 +91,15 @@ Complications of abdominal trauma to the liver and spleen may include:
 
 # Airway
 
-<!-- ignore.. b:979806507450-->
-
 In trauma resuscitation, always **secure the airway** first.
 
 If the patient is speaking in a normal tone of voice, s/he has a patent airway.
 
 If emphysema in the neck or an expanding neck hematoma is noted, the patient has a threatened airway, **requiring airway management**.
 
-<!-- intubation GCS scale.. b:1683868805435-->
-
 Intubation is indicated in all patients with a Glasgow Coma Scale **(GCS) score equal to or less than 8**.
 
-<!-- cervical spine injury airway management.. b:1477472192833-->
-
 Neck hyperextension in patients with possible cervical spine injury should be avoided; **in-line stabilization** and/or **fiberoptic intubation** should be used when intubating.
-
-<!-- 3 ways to secure airway.. b:261994690336-->
 
 The three main ways to secure an airway are:
 
@@ -137,8 +119,6 @@ Nasotracheal intubation is a blind procedure that is **contraindicated** in apne
 
 Due to the risk of carbon dioxide retention, needle cricothyroidotomy is not ideal in patients with head injury who might require hyperventilation to prevent or treat intracranial hypertension. However, it is preferred to surgical cricothyroidotomy in **children** age <12 as it is easier to perform anatomically.
 
-<!-- ignore.. b:1677760210124-->
-
 Breathing is assessed by the movement of air:
 
 - **Breath sounds in both right and left lung fields**
@@ -146,13 +126,9 @@ Breathing is assessed by the movement of air:
 
 # Head Injuries
 
-<!-- head injuries, CT scan when.. b:942187145562-->
-
 Every patient who sustains head trauma and becomes unconscious for any period of time requires a **head CT scan**.
 
 ## Hospitalization
-
-<!-- head trauma, no hospitalization when.. b:735611613866-->
 
 Patients who sustain head trauma and become unconscious for any period of time do not need to be hospitalized if the following conditions are met:
 
@@ -162,8 +138,6 @@ Patients who sustain head trauma and become unconscious for any period of time d
 
 ## Linear Fractures
 
-<!-- linear skull fractures management.. b:1364781831851-->
-
 Generally, the rules for linear skull fractures are the following:
 
 - If the fracture is closed (no overlying wound), it requires no direct treatment.
@@ -172,8 +146,6 @@ Generally, the rules for linear skull fractures are the following:
 
 ## Skull Base Fractures
 
-<!-- skull base fractures symptoms.. b:1337165957280-->
-
 Signs of skull base fractures are:
 
 - **Periorbital ecchymoses** (i.e. raccoon eyes)
@@ -181,21 +153,15 @@ Signs of skull base fractures are:
 - **Otorrhea** (CSF leaking from ears)
 - **Ecchymosis behind the ear** (i.e. Battle’s sign)
 
-<!-- skull base fractures management.. b:1228930998108-->
-
 If skull base fracture is suspected in a conscious patient, a CT of the c-spine is indicated to check for cervical spine fractures.
 
 If skull base fracture is suspected in a patient who was unconscious, a **CT of the head including the c-spine** is indicated to check for intracranial bleeding and cervical spine fractures.
 
 ## Epidural
 
-<!-- ignore.. b:1649440386871-->
-
 **Epidural hematoma** is usually caused by _tearing of the middle meningeal artery_ due to head trauma. Classically, the patient will initially lose consciousness from the initial trauma then have a "_lucid interval_" followed by rapid neurologic deterioration. The clinical course is commonly described as "_talk and die_."
 
 Head CT scan provides the most definitive diagnosis of an epidural hematoma. It will classically show a **biconvex, lens-shaped hematoma**.
-
-<!-- epidural hematoma management.. b:598912479935-->
 
 Once diagnosed by head CT scan, the treatment for epidural hematoma is **rapid craniotomy** to evacuate the hematoma. Generally, a good outcome is expected if treated promptly.
 
@@ -203,17 +169,11 @@ If not treated with craniotomy, the expanding hematoma can lead to compression o
 
 ## Subdural
 
-<!-- acute subdural hematoma symptoms. Chronic subdural demographics.. b:1051124103267-->
-
 Acute subdural hematoma is usually caused by tearing of the bridging veins in the subdural space. Classically, there is more severe trauma than that associated with an acute epidural hematoma. A patient may be immediately knocked unconscious and \*\*never fully regain consciousness due to the severity of the initial injury. \*\*Mass effects of the acute subdural hematoma may cause a midline shift.
 
 Chronic subdural hematomas are most commonly seen in **alcoholics** and **the elderly**. These patients have significant **brain atrophy** causing an increased susceptibility to bridging vein tearing.
 
-<!-- ignore.. b:881016986649-->
-
 Head CT scan provides the most rapid and definitive diagnosis of acute subdural hematoma. It will classically show a **semilunar crescent-shaped hematoma**.
-
-<!-- subdural hematoma management.. b:1680563667043-->
 
 Once diagnosed by head CT scan, the treatment for an acute subdural hematoma depends on whether there is an midline shift.
 
@@ -229,15 +189,11 @@ Increased ICP is managed in the following ways:
 
 Once diagnosed by head CT scan, **craniotomy** may result in dramatic improvement of a chronic subdural hematoma.
 
-<!-- ignore.. b:1096880649007-->
-
 Penetrating head trauma requires **immediate surgery** to repair damage.
 
 Diffuse axonal injury is seen in severe trauma. Head CT scan shows **no mass lesion, but multiple small lesions involving the gray-white matter interface**.
 
 # Neck Injuries
-
-<!-- 3 zones of neck.. b:591554832996-->
 
 In order to help guide management, the neck is divided into the following 3 zones:
 
@@ -246,8 +202,6 @@ In order to help guide management, the neck is divided into the following 3 zone
 - **Zone III: Superior to the angle of the mandible**
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F0192EB9-0F76-4038-8811-8E72B9697DAC.jpg)
-
-<!-- penetrating neck injuries management.. b:1552896366448-->
 
 Penetrating neck injuries warrant surgical exploration if any of the following conditions are present:
 
@@ -266,8 +220,6 @@ If patients with severe blunt trauma to the neck have **neurologic deficits** or
 
 # Shock
 
-<!-- traumatic injury types of shock.. b:819753577962-->
-
 In the setting of traumatic injury, shock is usually caused by:
 
 - **Hypovolemia/hemorrhage** (most common cause in trauma patients)
@@ -277,11 +229,7 @@ In the setting of traumatic injury, shock is usually caused by:
 
 ## Hypovolemic
 
-<!-- hypovomemic shock vs tamponade/pneumothorax.. b:930908978318-->
-
 The most important clinical feature that distinguishes hypovolemia/hemorrhage from tension pneumothorax and pericardial tamponade in a tachycardic trauma patient is **flat neck veins (low CVP)**.
-
-<!-- hypovolemic shock management.. b:1497956603976-->
 
 The first step in management of a patient with hypovolemia/hemorrhagic is **volume replacement with intravenous fluids**. 2 liters of normal saline or lactated ringers are given as fast as possible through large-bore (e.g. 14-gauge) peripheral IVs. This is followed by blood (packed red cells). The general rule for trauma resuscitation is 3 ml of fluid is needed for each ml of blood lost (**"3-to-1 rule"**). Note: Colloids (vs. crystalloids) have not been shown to improve mortality in hemorrhagic patients.
 
@@ -295,8 +243,6 @@ If peripheral IV access cannot be established quickly, alternatives include:
 
 ## Tamponade
 
-<!-- tamponade symptoms.. b:1711234561738-->
-
 A patient with pericardial tamponade will have the following clinical features:
 
 - **Trauma to the chest** (e.g. penetrating chest trauma most common)
@@ -306,18 +252,12 @@ A patient with pericardial tamponade will have the following clinical features:
 
 _Beck Triad = Hypotension, JVD, muffled heart sounds_
 
-<!-- tamponade diagnosis and management.. b:228256800711-->
-
 Pericardial tamponade is a medical emergency and is usually diagnosed clinically. When diagnosis is unclear, **sonogram** (FAST) is used for confirmation. Immediate **pericardial sac evacuation by pericardiocentesis, tube, pericardial window, or open thoracotomy** is required for treatment.
-
-<!-- acute vs chronic tamponade X-ray.. b:937194714964-->
 
 - acute: small amount of blood needed, normal cardiac silouette
 - chronic: heart adapts, large amount of blood needed, large cardiac silouette
 
 ## Pneumothorax
-
-<!-- pneumothorax symptoms.. b:8062810386-->
 
 A patient with a tension pneumothorax will have the following clinical features:
 
@@ -326,11 +266,7 @@ A patient with a tension pneumothorax will have the following clinical features:
 - **Hypotension**
 - **Severe respiratory distress**
 
-<!-- pneumothorax diagnosis and imaging.. b:1535026187778-->
-
 On physical exam of the chest of a patient with tension pneumothorax, the **affected side has no breath sounds and is hyperresonant to percussion**. On x-ray, the **mediastinum is displaced to the opposite side**,**marked most notably by tracheal deviation**.
-
-<!-- pneumothorax management.. b:1676922533390-->
 
 Since a tension pneumothorax is a clinical diagnosis and a medical emergency, NO chest x-ray or other study is necessary and is contraindicated. Management is **insertion of a large-bore needle or IV catheter into the pleural space** (inserted high on anterior chest wall in the second intercostal space) then insertion of a chest tube and connect it to underwater seal and suction (chest tube also inserted high on anterior chest wall).
 
@@ -344,8 +280,6 @@ Note that diagnostic imaging plays no role in the emergent stabilization of thes
 
 ## Neurogenic
 
-<!-- neurogenic shock vs other forms, symptoms.. b:1094873490722-->
-
 The most important clinical feature to distinguish neurogenic shock from the other forms of trauma shock is **bradycardia**. Other signs and symptoms include:
 
 - **Flaccid paralysis**
@@ -354,17 +288,11 @@ The most important clinical feature to distinguish neurogenic shock from the oth
 
 # Thoracic Trauma
 
-<!-- ignore.. b:1091861299860-->
-
 **Thoracic trauma** is unique in that blunt trauma may cause secondary penetrating trauma via fractured rib penetration. Therefore, penetrating trauma must be considered in any case of thoracic trauma.
 
 Due to the curvature of the diaphragm, one cannot rule out abdominal trauma that occurs **below the nipple line.**
 
-<!-- thoracic trauma breathing management.. b:1346120701962-->
-
 Pain on breathing from rib fractures and other injuries in thoracic trauma may limit chest wall excursion. Management in these cases centers around **local anesthesia,** as opposed to pain medications that may decrease respiratory drive.
-
-<!-- thoracic trauma hypotensive tachycardia causes.. b:1686188276237-->
 
 Both **tension pneumothorax and pericardial tamponade** can cause extrinsic compression of the heart and acute heart failure, and must be considered as differential diagnoses of hypotensive tachycardia in the setting of thoracic trauma. Note that these are _both clinical diagnoses_; taking time for diagnostic imaging risks increased mortality.
 
@@ -374,13 +302,9 @@ Both of these pathologies are differentiated from hypovolemic shock by the prese
 
 \*\*Pulmonary exam findings of decreased breath sounds and hyperresonant percussion \*\*are indicative of tension pneumothorax.
 
-<!-- what is sucking chest wound, result, management.. b:1607020412213-->
-
 Sucking chest wounds are those that visibly can be seen to suck in air, and can lead to a tension pneumothorax. Management is bandaging with an **occlusive dressing taped at only 3 points**, which acts as a one-way valve to let air out of the thorax. Intubation and further surgical management may be needed.
 
 ## Hemothorax
-
-<!-- hemothorax diagnosis, management.. b:1216430358986-->
 
 Hemothorax, an accumulation of blood outside the visceral lung pleura, is a differential diagnosis of decreased breath sounds along with pneumothorax. However, it is differentiated by the presence of **dullness to percussion** on physical exam.
 
@@ -389,8 +313,6 @@ The management of hemothorax is often non-emergent, as parenchymal lung bleeding
 _Either_ a massive immediate drainage (greater than 1.5 L) _or_ large ongoing drainage of the chest tube (200 to 300 ml per hour) warrants surgical intervention with **thoracotomy** to ligate the vessel. Bleeding in this manner is known to be thoracic (e.g. intercostal artery), as opposed to pulmonary parenchymal.
 
 ## Flail Chest
-
-<!-- flail chest is, management.. b:1674607416596-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19886.jpg)
 
@@ -407,8 +329,6 @@ If patients with flail chest are intubated and PEEP is utilized, **prophylactic 
 Pain control and supplemental oxygen are the most important early steps in managing this condition. However, **respiratory failure** often occurs due to associated **pulmonary contusion** and accumulation of edema/blood in the alveoli, and intubation with mechanical positive pressure ventilation (MPPV) is required in many patients. In addition to improving oxygenation, MPPV also corrects the paradoxical motion of the flail segment by replacing the normal negative intrapleural pressure with positive intrapleural pressure and forcing the segment to move outward with the rest of the rib cage during inspiration. Lung puncture due to sharp rib edges and resulting tension pneumothorax are potential complications of MPPV in the management of flail chest. Although it is not required, bilateral chest tube placement prior to intubation can help minimize this risk.
 
 ## Alarming Signs
-
-<!-- alarming signs to look for secondary complication of trauma. Causes.. b:1615890505870-->
 
 There are 4 signs of trauma that are extreme enough to warrant active investigation for occult secondary complications of trauma. These signs are:
 
@@ -427,8 +347,6 @@ Initial evaluation includes chest radiograph, EKG, and cardiac enzymes for these
 
 ## Aortic Rupture
 
-<!-- aortic rupture diagnosis and management.. b:438422529453-->
-
 The first diagnostic study to evaluate a patient for a traumatic aortic rupture is a **chest x-ray**. Finding of a \*\*widened mediastinum \*\*on chest x-ray is highly concerning.
 
 Most patients with aortic rupture die in the field. Those that survive to the emergency department typically have suffered an injury of the aorta just distal to the left subclavian artery that may be contained as hematomas within the mediastinum. This form of aortic rupture typically causes **hypertension** (due to visceral afferent reflexes and a pseudocoarctation syndrome) and **not jugular venous distention**.
@@ -438,8 +356,6 @@ Regardless of CXR results, if clinical suspicion of traumatic aortic rupture is 
 The final diagnostic study that may be needed in the evaluation of a potential aortic rupture is an arteriogram. Arteriograms are only indicated in the case of a **positive chest radiograph and negative follow-up CT/TEE with high clinical suspicion**.
 
 ## Pulmonary Contusion
-
-<!-- pulmonary contusion pathogenesis, imaging, management.. b:360712466827-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30299.jpg)
 
@@ -451,13 +367,9 @@ Acute respiratory distress syndrome (ARDS) is a common complication of PC. Howev
 
 ## Myocardial Contusion
 
-<!-- myocardial contusion causes, symptoms, imaging.. b:956590547321-->
-
 Myocardial contusion may also result from blunt trauma. **Tachycardia** is a common sign, and chest x-ray may demonstrate **rib fractures**, a common cause of cardiac contusion. Other symptoms include new **bundle branch block**s or **arrhythmia**. Sternal fracture is a commonly associated finding. Mediastinal widening is not seen with myocardial contusion alone. Can have **increased PCWP with infusion of saline** suggesting left ventricular dysfunction.
 
 ## Diaphragmatic Rupture
-
-<!-- diaphragmatic rupture pathogenesis, management.. b:636218905230-->
 
 Diaphragmatic ruptures most commonly occur on the left, because the liver prevents right-sided rupture. Two radiographic findings on chest x-ray are \*\*multiple air-fluid levels \*\*and **presence of nasogastric tube in the thorax.**
 
@@ -473,15 +385,11 @@ The treatment is surgical correction.
 
 ## Tracheobronchial rupture
 
-<!-- tracheobronchial rupture symptoms, management.. b:550109147642-->
-
 Tracheobronchial injury can lead to extravasation of air into other tissues and persistent respiratory trouble. Suspect rupture of the trachea or bronchi when a **pneumothorax/pneumomediastinum persists despite chest tube placement** and other stabilization measures. Also can have **subcutaneous emphysema.** Right main bronchus most commonly injured.
 
 The next best step in evaluation of a tracheobronchial injury is **bronchoscopy.**
 
 ## Esophageal rupture
-
-<!-- esophageal rupture symptoms.. b:529310724603-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L5738.jpg)
 
@@ -489,15 +397,11 @@ An esophageal rupture typically presents with severe retrosternal chest pain and
 
 ## Air Embolism
 
-<!-- air embolism symptoms.. b:971925828284-->
-
 Air embolism following major thoracic trauma might present with acute circulatory failure or neurologic signs (eg, focal weakness, facial droop, dysarthria)
 
 # Urologic
 
 ## Causes
-
-<!-- urological injuries causes.. b:746766239674-->
 
 Urological injuries are often overlooked in the initial evaluation of a trauma patient but need to be suspected in the following situations:
 
@@ -508,8 +412,6 @@ Urological injuries are often overlooked in the initial evaluation of a trauma p
 - **Pelvic fracture**: posterior hip dislocation
 
 ## Symptoms
-
-<!-- urologic injury symptoms.. b:155390806985-->
 
 The most common signs and symptoms of urethral injury include:
 
@@ -525,8 +427,6 @@ The bulbomembranous junction (junction of the anterior and posterior urethra) is
 ## Management
 
 ## Urethral
-
-<!-- urologic injury management. Anterior/posterior urethral injury. Bladder injury. Renal/ureteral injury.. b:1701708930120-->
 
 When an urethral injury is suspected, _before a Foley_ can be placed \*\*retrograde urethrogram must be done \*\*to evaluate the extent of the urethral injury. (not retrograde cystogram that's used for bladder injuries)
 
@@ -568,8 +468,6 @@ The most common cause of ureteral injury is iatrogenic trauma during abdominal s
 
 ## Penis Fracture
 
-<!-- penis fracture causes, symptoms, management, complications.. b:2753698439-->
-
 Penis fractures usually occur **when the penis is erect during vigorous sexual intercourse**.
 
 The signs and symptoms of a fracture of the penis are:
@@ -598,8 +496,6 @@ Diagnosis is usually clinical, and **surgical management** of PF, a urological e
 All patients suffering traumatic amputations should be treated as candidates for reimplantation while in the field. As such, their amputated limb or digit should be **wrapped in sterile gauze, moistened with sterile saline and placed in a plastic bag. The bag should be then placed on ice** and transported with the patient to the nearest emergency department. The amputated part **should not be allowed to freeze**. Packaging of the amputated part in this manner prolongs the viability of the part for up to **24 hours**. Younger patients suffering **sharp amputations with no crush injury** or avulsion are the best candidates for amputation reimplantation.
 
 # Extremity Vascular Trauma
-
-<!-- extremity vascaular trauma hard and soft signs, management.. b:1316994029425-->
 
 | **Extremity vascular trauma** |                                          |
 | ----------------------------- | ---------------------------------------- |

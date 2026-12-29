@@ -7,7 +7,6 @@ date: 2024-09-15
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- nintedanib vs pirfenidone side advere events b:466667342031-->
 
 Nintedanib reacts with CYP450 enzymes whereas Pirfenidone does not.
 

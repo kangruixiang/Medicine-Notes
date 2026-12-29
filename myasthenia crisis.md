@@ -8,14 +8,10 @@ date: 2022-08-13
 - tags: #neuro #literature #pulmonology #icu
 ---
 
-<!-- undiagnosed MG and myasthenia crisis clues for diagnosis b:752429480025-->
-
 - bulbar symptoms (dysphagia, vision problems, shortness of breath)
 - normal respiratory mechanics if intubated for hypercapnic respiratory failure
 - recent antibiotics, infection, surgery
 	- macrolides, fluoroquinolones, aminoglycosides, magnesium, and β-blockers.
-
-<!-- myasthenia crisis causes, numbers to look for, treatment b:101462079925-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813130009.png)
 
@@ -40,15 +36,6 @@ Thymectomy is considered in select patients with MG, either for treatment of thy
 Ravulizumab is a humanized monoclonal antibody that can be used as a corticosteroid-sparing agent in the long-term management of MG. It blocks the membrane attack complex by binding to C5, thereby preventing destruction of the postsynaptic membrane. It has onset in 1 to 2 weeks, with a long-lasting effect, and can be dosed at 8-week intervals (choice D is incorrect).[^1][^2][^3]
 
 ---
-
-<!--
-A 32-year-old woman is admitted to the ICU after undergoing intubation in the emergency department (ED) for altered mental status and hypercapnic respiratory failure. She was brought to the ED by ambulance after her roommate found her in bed, diffusely weak, and minimally responsive. The roommate did not know how long the patient had been in bed but reported that the patient had been experiencing several months of worsening vision problems at night and shortness of breath without an established cause. The patient's health records also show that she was recently treated with ciprofloxacin for a urinary tract infection.
-
-Immediately before intubation, her temperature was 37 °C; heart rate, 105/min; BP, 110/62 mm Hg; respiratory rate, 32/min; and SpO2 at pulse oximetry, 93% while breathing ambient air. Her Glasgow Coma Scale score was 7 with normal pupillary examination results and normal bulk and tone, with diminished deep tendon reflexes in all four extremities. She had no nuchal rigidity, no clonus, and normal plantar reflexes. At cardiac examination, she was tachycardic with regular rhythm and no murmurs. She was using accessory muscles of respiration with abdominal paradox and had moderately diminished breath sounds bilaterally with no wheezing or crackles.
-
-After intubation, the patient is receiving volume-control ventilation with a respiratory rate of 32/min, tidal volume of 6 mL/kg of predicted body weight, PEEP of 8 cm H2O, and FIO2 of 0.4. With these settings, the patient has a peak inspiratory pressure of 23 cm H2O, a static inspiratory pressure of 21 cm H2O, and total PEEP of 8 cm H2O when measured with an expiratory hold. Initial laboratory values are shown in Figure 1.
-
-Based on the most likely cause of this patient's presentation, which of the following is the best next step? -->
 
 - myasthenia crisis, IVIG
 

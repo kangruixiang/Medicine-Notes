@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology
 ---
 
-<!-- how REM sleep affects pulmonary disorders b:432426813110-->
-
 In adults, approximately 20% to 25% of total sleep time is spent in REM sleep. REM sleep is more prevalent during the second half of the sleep period and is characterized by ==intermittent rapid eye movements==, ==low or no muscle tone== (ie, atonia), and the propensity to ==dream vividly==. The atonia characterizing REM sleep also involves ==intercostal and accessory muscles of respiration==. Moreover, REM sleep is also characterized by a ==significant decrease in hypoxic and hypercapnic ventilatory drive== compared with non-REM sleep and wakefulness. Accordingly, patients with COPD may experience ==hypoventilation and hypoxemia== only during REM sleep (choice A is correct). In patients with severe hypercapnic COPD, hypoventilation can worsen during sleep, particularly during REM sleep. In patients with nonhypercapnic COPD, however, hypoventilation and hypoxemia may be present only during REM sleep. 
 
 Distinguishing between wakefulness, non-REM sleep (stages 1, 2, and 3), and REM sleep requires EEG, electro-oculography (EOG), and electromyography (EMG), which are available in polysomnography laboratories. Home sleep apnea testing devices lack EEG, EOG, and EMG and thus cannot provide sufficient data for accurate staging of sleep. Various technologies and proprietary algorithms have been used by commercially available consumer wearable devices to measure sleep, including sleep stages. Ultimately, however, accurate staging of sleep requires EEG, EOG, and EMG.

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 22 UTI
 
-<!-- UTI 2 types, pathway of infection b:1720024152005-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/674Ysqq.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zlmfQ4u.jpg)
@@ -15,8 +13,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/QtBdrle.jpg)
 
 # Causes
-
-<!-- UTI causes b:642554043963-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MfGgCin.jpg)
 
@@ -48,8 +44,6 @@ date: 2020-09-07
 
 # Risks and Demographics
 
-<!-- UTI risks and demographics b:852059815912-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wx5yFBh.jpg)
 
 - urethra shorter and closer to rectum
@@ -61,8 +55,6 @@ date: 2020-09-07
 - trickling urinary flow: bacteria climb up
 
 # Symptoms and Diagnosis
-
-<!-- cystitis vs pyelonephritis symptoms and labs, diagnosis. Sterile pyuria causes b:946746918253-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oGSyZWS.jpg)
 
@@ -85,8 +77,6 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- UTI treatment b:493914617874-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/mlh3Ur0.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6VwAAW7.jpg)
@@ -102,8 +92,6 @@ date: 2020-09-07
 - Egg down pants: treats acute prostatitis
 
 # Chronic pyelonephritis
-
-<!-- chronic pyelonephritis causes, result b:273847430019-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GHYpbVq.jpg)
 

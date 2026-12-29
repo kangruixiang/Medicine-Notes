@@ -7,7 +7,6 @@ date: 2025-07-24
 - related: [[Cardiology and Hemodynamics]], [[ICU intensive care unit]]
 - tags: #literature #icu #cardiology
 ---
-<!-- what are components of CVP wave tracing? How is CVP measured b:296157219858-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724074946.png)
 

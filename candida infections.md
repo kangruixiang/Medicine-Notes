@@ -8,7 +8,6 @@ date: 2022-08-07
 - tags: #pulmonology #pulmonology
 
 ---
-<!-- invasive candidiasis locations, diagnosis, cross reactivity, treatment b:1607032514620-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145721.png)
 
@@ -22,11 +21,7 @@ date: 2022-08-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145913.png)
 
-<!-- candida auris treatment b:505255102830-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145945.png)
-
-<!-- ignore -->
 
 ## Lung
 
@@ -46,8 +41,6 @@ This patient improved after initial treatment for pneumonia and has no symptoms 
 
 ## Eye
 
-<!-- candida endophthalmitis symptoms, treatments b:44585927750-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200223084529991.png)
 
 The eye is frequently affected, and patients often have fever, decreased visual acuity, and eye pain. Funduscopic examination typically reveals focal, glistening, white, **mound-like** lesions on the retina that may extend into the vitreous, with resultant **vitreous haze**.
@@ -57,8 +50,6 @@ _Candida_ endophthalmitis is a vision-threatening infection and must be treated 
 Patients with vitreous involvement usually require **systemic antifungals** such as **amphotericin B**, intravitreal antifungal injection, and **vitrectomy** (to reduce fungal microabscesses that may be recalcitrant to therapy). Treatment with systemic antifungals for 4-6 weeks is required.
 
 ## Vaginosis
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220814152412.png)
 

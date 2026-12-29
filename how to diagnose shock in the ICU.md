@@ -7,7 +7,6 @@ date: 2025-07-29
 - related: [[shock in icu]]
 - tags: #literature #icu #cardiology
 ---
-<!-- what are signs to look for that indicates shock? b:230289364783-->
 
 - can have shock without hypotension
 - look for clinical and lab signs of tissue hypoperfusion instead

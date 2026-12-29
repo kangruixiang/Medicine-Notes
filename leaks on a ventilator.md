@@ -8,8 +8,6 @@ date: 2025-10-16
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- what does a leak on a ventilator look like, causes? -->
-
 The important change on the ventilator graphics is in the volume tracing where the ==inspiratory volume== is ==markedly larger than the expiratory volume== (Figure 2, arrow indicates when ==expiration is complete== and the ==ventilator resets the volume to zero== as it transitions into inspiration). This is a typical pattern in a circuit leak resulting from such things as a ==partial circuit disconnect==, ==ruptured endotracheal tube cuff==, or a ==large bronchopleural fistula==. Under the right conditions (as in this case), a significant leak can ==overwhelm the ventilator's leak compensation== mechanisms, ==causing an airway pressure drop== that the ==ventilator interprets as a patient effort== and responds with delivery of repeated assisted breaths.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251016143804.png)

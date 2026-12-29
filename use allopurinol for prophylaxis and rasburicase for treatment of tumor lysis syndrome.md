@@ -7,7 +7,6 @@ date: 2023-08-05
 - related: [[tumor lysis syndrome]]
 - tags: #permanent
 ---
-<!-- tumor lysis syndrome treatment b:1309741613389-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813201735.png)
 

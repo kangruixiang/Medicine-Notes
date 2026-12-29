@@ -8,8 +8,6 @@ date: 2025-09-20
 - tags: #literature #id
 ---
 
-<!-- what to use to treat MDR pseudomonas b:1134552836683-->
-
 This patient meets the definition of complicated urinary tract infection based on the structural abnormalities in his kidney from not only his polycystic kidney disease but also his obstructive uropathy. Epidemiologically, he is at risk for all three of the clinically important patterns of resistance to β-lactam antibiotics: (1) extended-spectrum β-lactamase (ESBL) production by gram-negative Enterobacteriaceae like _Escherichia coli_ and _Klebsiella pneumoniae,_ (2) carbapenem-resistant _P aeruginosa_, and (3) carbapenemase-producing bacteria with a serine structure ((ie, the Ambler A eg, _K pneumoniae_ carbapenemases (KPCs) or Ambler D (eg, OXA-like)) β-lactamase or with a metallo structure (ie, Ambler B (eg, NDM, VIM, IMP)) β-lactamase. These are depicted in the accompanying concept map (Figure 1). With his clinical presentation of septic shock and his risk factors for multiple mechanisms of resistance (including his recent 6-month residence in Asia and Eastern Europe, where NDM and OXA β-lactamases are prevalent), antimicrobial therapy should be selected with emphasis on coverage for as many of the resistance mechanisms as possible.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250920081240.png)

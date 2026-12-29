@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # HIV exposure
 
-<!-- healthcare HIV exposure types, management b:977260362376-->
-
 At risk exposures:
 
 - **Percutaneous injury** from a contaminated needlestick or sharp object (eg, scalpel)

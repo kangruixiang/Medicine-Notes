@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 14 EKG Basics
 
-<!-- components of EKG and association with heart contraction b:87822785679-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dbJ9ah8.jpg)
 
 - SA to LA and RA myocytes
@@ -21,8 +19,6 @@ date: 2020-09-07
 
 # Pacemaker and Hr
 
-<!-- heart pacemaker speeds. Conduction velocity speeds b:413478167205-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KCUSLrr.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1JUdAwB.jpg)
@@ -33,8 +29,6 @@ date: 2020-09-07
 
 - most of time between P and QRS is by AV nodal conduction
 
-<!-- HR determination on EKG b:1213539851533-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/y0Ynsbj.jpg)
 
 - small box: 40 ms
@@ -42,8 +36,6 @@ date: 2020-09-07
 - 300 / # of big boxes
 
 # EKG lead
-
-<!-- 12 EKG lead different QRS, explain b:780772175577-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YrfvXDG.jpg)
 
@@ -61,8 +53,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/dp1l7gZ.jpg)
 
 # QRS Axis
-
-<!-- determine QRS axis, normal, abnormal causes. What is physiologic quick axis b:1376689888410-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YIm4CKj.jpg)
 
@@ -99,13 +89,9 @@ date: 2020-09-07
 
 # Intervals
 
-<!-- PR normal, long and short b:1672049426875-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TYwpKCV.jpg)
 
 - PR: shorter than 1 big box
-
-<!-- QRS normal, abnormal causes and how on EKG b:1518495965297-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iLtjrqw.jpg)
 
@@ -123,8 +109,6 @@ date: 2020-09-07
 - Pushing away the curtain: class IA antiarrhythmics also block K+ channels, prolonging phase 2 and 3 of the cardiac action potential -> prolonged refractory period
 - Twisted torsades streamer: class IA antiarrhythmics can cause Q-T interval prolongation (precipitates torsades) (K channel prolongation)
 - Wide QRS shaped crack: class I antiarrhythmics widen the QRS complex on the ECG (decreased AP conduction velocity) (faster cells bind more and slow down more) (QRS widen as HR increases)
-
-<!-- QT normal, abnormal causes, pathogenesis b:22239932272-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CPprsGV.jpg)
 
@@ -167,8 +151,6 @@ date: 2020-09-07
 - Wide QRS crack: TCAs can widen the QRS complex on ECG
 - Twisted torsades streamer: TCAs can induce torsades
 
-<!-- Long QT result, causes b:411450674111-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/AZRcoE9.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6VwAAW7.jpg)
@@ -198,8 +180,6 @@ date: 2020-09-07
 - Wide QRS crack: TCAs can widen the QRS complex on ECG
 - Twisted torsades streamer: TCAs can induce torsades
 
-<!-- congenital long QT cause and pathogenesis, classic case, Jervell and Nange syndrome b:1440656087875-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4KRKPwF.jpg)
 
 - longer to depolarize/repolarize, longer QT
@@ -207,8 +187,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/a80eNX2.jpg)
 
 - not really seizures, passing out from torsades
-
-<!-- T wave abnormality causes b:1263856958636-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9DiJwr7.jpg)
 

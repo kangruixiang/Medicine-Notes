@@ -23,13 +23,9 @@ _Mycobacterium avium_ complex is the most common cause of ==chronic lung infecti
 
 ## _Mycobacterium kansasii_
 
-<!-- M. kansasii infection b:717584094545-->
-
 _M. kansasii_ infection mimics pulmonary tuberculosis with cavitary lung disease. Predisposing conditions include underlying lung disease, alcoholism, cancer, and immunocompromised status.
 
 ## Rapidly Growing Mycobacteria
-
-<!-- rapidly growing nonTB mycobacteria includes, infections b:1491416356431-->
 
 Rapidly growing NTM have been implicated in NTM outbreaks. The most common rapidly growing mycobacterial species include ==_M. abscessus, M. chelonae_, and _M. fortuitum_==. Of these, _M. abscessus_ is most frequently identified and one of the most difficult to treat. These mycobacteria are associated with ==chronic, nonhealing ulcers== unresponsive to appropriate empiric antibiotic therapy for typical skin and soft tissue infections.
 

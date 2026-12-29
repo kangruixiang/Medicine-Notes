@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 36 Pericardial Disease
 
-<!-- pericardial diseases include b:873131501519-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3mEmBya.jpg)
 
 # Pericarditis
-
-<!-- pericarditis is, causes, symptoms, EKG, treatment b:623713942681-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XkbeAtE.jpg)
 
@@ -40,15 +36,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DnkFwGe.jpg)
 
-<!-- pericarditis vs myocarditis b:969738069057-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8JF6VH5.jpg)
 
 - inflammation of myocardium not from ischemia
 
 # Tamponade
-
-<!-- tamponade causes, symptoms, diagnosis, treatment, EKG, venous tracing, pressure b:985530008579-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/kwJPndS.jpg)
 
@@ -90,8 +82,6 @@ date: 2020-09-07
 
 # Constrictive
 
-<!-- constrictive pericarditis causes, pathogenesis, symptoms, diagnosis, venous tracing, wigger b:678800307362-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gkoFIb1.jpg)
 
 - viral carditis
@@ -117,8 +107,6 @@ date: 2020-09-07
 
 - square root sign: RV falls much more rapidly and deeper than normal, same physiology as RA tracing
 - pericardial knock: abrupt stop and shoot up pressure, similar to S3
-
-<!-- pulsus, Kussmaul in pericardial disease b:42182477465-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/851E8qe.jpg)
 

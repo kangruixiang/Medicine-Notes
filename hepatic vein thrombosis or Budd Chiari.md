@@ -8,8 +8,6 @@ date: 2025-10-07
 - tags: #literature #GI
 ---
 
-<!-- acute Budd-chiari syndrome causes, symptoms -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251007201531.png)
 
 This patient has developed ==acute Budd-Chiari syndrome== (BCS), ==hepatic venous outflow obstruction== not due to passive causes such as cardiac disease. ==Primary BCS== is defined as venous obstruction due to ==occlusion of any of the three major hepatic veins== or the ==inferior vena cava==, usually due to ==thrombosis==, and ==secondary BCS== is due to ==extrinsic mechanical or invasive causes== such as compression or invasion from an extrinsic lesion. In this patient, the BCS is likely due to hepatic vein thrombosis from hypercoagulability related to an oral contraceptive agent. The thrombus or obstruction can be easily diagnosed with ==Doppler ultrasonography with duplex flow== analysis of the hepatic vasculature, which is the best test to confirm this diagnosis.

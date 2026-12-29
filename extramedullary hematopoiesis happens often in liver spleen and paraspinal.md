@@ -17,5 +17,4 @@ date: 2023-07-11
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230711083131.png)
 
 [^1]: Leong CS, Stark P. Thoracic manifestations of sickle cell disease. _J Thorac Imaging_. 1998;13(2):128-134. [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/9556290)
-
 [^2]: Roberts AS, Shetty AS, Mellnick VM, et al. Extramedullary haematopoiesis: radiological imaging features. _Clin Radiol_. 2016;71(9):807-814. [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/27377325)

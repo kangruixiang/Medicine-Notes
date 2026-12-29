@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 04 Emesis
 
-<!-- Baby emesis is, timeframe, 3 causes.. b:8395843401-->
-
 Baby Emesis: projectile vomitting because of obstruction on **day 0**
 
 - Normal feeding: not projectile, formula colored, occurs after eating
@@ -14,16 +12,12 @@ Baby Emesis: projectile vomitting because of obstruction on **day 0**
 
 # Bilious
 
-<!-- bilious emesis causes.. b:1009253455870-->
-
 - malrotation
 - duodenal atresia
 - annular pancreas
 - intestinal atresia
 
 ## Malrotation
-
-<!-- malrotation path, pt, diagnosis, treatment.. b:1003034317470-->
 
 - path: failure of rotation, strangulation, obstruction, vascular ischemia
 - pt: normal pregnancy, normal uterine course, non polyhydramnio or Down syndrome. **Bilious** vomitting
@@ -37,8 +31,6 @@ Baby Emesis: projectile vomitting because of obstruction on **day 0**
 
 ## Duodenal Atresia
 
-<!-- duodenal atresia path, pt, diagnosis, treatment.. b:1473897476079-->
-
 - path: failure to recanulize. Blood flow is good. Making urine but not swallowing. Polyhydramnio
 - pt: polydydramnios. Down syndrome. Biliary emesis
 - diagnosis: (babygram) xray, double bubble, no gas beyond (too early for air to get in)
@@ -46,16 +38,12 @@ Baby Emesis: projectile vomitting because of obstruction on **day 0**
 
 ## Annular Pancreas
 
-<!-- annular pancreas path, pt, diagnosis, treatment.. b:1019539297365-->
-
 - path: pancreas encircle duodenum. Failure of apoptosis
 - pt: polyhydramnios, biliary emesis, down
 - diagnosis: xray double bubble and no gas
 - treatment: surgery
 
 ## Intestinal Atresia
-
-<!-- intestinal atresia path, pt, diagnosis, treatment.. b:512351131883-->
 
 - path: vascular accidents in utero. Vasospasm cut off blood supply. Atresia
 - pt: mom does vasoconstrictor (cocaine). Maybe polyhydramnios (happens late). No Downs association
@@ -66,14 +54,10 @@ Baby Emesis: projectile vomitting because of obstruction on **day 0**
 
 # Nonbilous
 
-<!-- nonbilious emesis includes.. b:1552492464125-->
-
 - TE fistula
 - pyloric stenosis
 
 ## Tracheoesophageal Fistula
-
-<!-- TE fistula most common type, symptoms, diagnosis, treatment.. b:1066893224670-->
 
 Many types. Most common type: blind pouch, fistula:
 
@@ -83,8 +67,6 @@ Many types. Most common type: blind pouch, fistula:
 - treatment: parenteral, prepare for surgery reconnect
 
 ## Pyloric Stenosis
-
-<!-- pyloric stenosis path, pt, diagnosis, treatment.. b:1526186944682-->
 
 - path: hypertrophy of pylorus, gastric outlet obstruction
 - pt: male, 2-8 weeks, normal feeds going to projectile, nonbilious vomitting

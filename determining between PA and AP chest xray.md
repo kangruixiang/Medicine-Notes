@@ -8,15 +8,11 @@ date: 2025-02-02
 - tags: #pulmonology #literature
 ---
 
-<!-- how are PA CXRs captured b:1587198811256-->
-
 - patient faces the receptor
 - shoulders are rotated anteriorly. Scapula move laterally off lung fields.
 [^1]
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250202132228.png)
-
-<!-- how to determine PA vs AP CXR b:66841879426-->
 
 - In PA, ==scapula should not be visible within lung field==.
 

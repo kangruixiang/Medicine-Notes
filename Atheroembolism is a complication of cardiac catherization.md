@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- heart cath atheroembolism sx b:153988834008-->
-
 - Risk of cardiac catherization is small. One risk is atheroembolism
 - Atheroembolism: atherosclerotic fragments dislodged from aortic wall and embolizes elsewhere
 - Sx:

@@ -4,19 +4,13 @@ date: 2020-09-07
 
 # Herpes
 
-<!-- Herpes Simplex Virus morphology, family b:1442448658798-->
-
 **Icosahedral, enveloped** capsid virus with **linear double-stranded DNA** (dsDNA). Is part of the Herpesviridae family..
 
 clothed, double lines, blue color
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
 
-<!-- HSV types and infected locations b:532128535170-->
-
 Includes two types, HSV-1 and HSV-2. **HSV-1 typically infects above the waist** and **HSV-2 typically infects below the waist**. Infections from HSV-1 and HSV-2 can each be seen both above and below the waist, possibly due to **oral sex practices**..
-
-<!-- HSV skin association b:62601310991-->
 
 Associated with **erythema multiforme**, which appears as a "target lesion" with a pink-red ring around a pale center.
 
@@ -28,13 +22,9 @@ appear 1-2 weeks after infection
 
 ## HSV-1
 
-<!-- HSV-1 Transmission b:315607161845-->
-
 is transmitted through **respiratory secretions and saliva** and is typically involved with **infections above the waist**..
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KU2p21f.jpg)
-
-<!-- HSV-1 symptoms b:386951941377-->
 
 When the virus invades the mucous membranes, the infection is typically asymptomatic but can cause vesicular lesions that can ulcerate and cause..
 
@@ -47,8 +37,6 @@ When the virus invades the mucous membranes, the infection is typically asymptom
   ![](https://photos.thisispiggy.com/file/wikiFiles/2ln6nw6.jpg)
   ![](https://photos.thisispiggy.com/file/wikiFiles/x5ohcLN.jpg)
 
-<!-- Keratoconjunctivities, herpes b:770385725206-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OW0av2c.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2ln6nw6.jpg)
@@ -57,15 +45,11 @@ When the virus invades the mucous membranes, the infection is typically asymptom
 
 Primary infection with HSV-1 results in herpetic **gingivostomatitis**. Peak age for primary infection is age 6 months to 5 years. Prodromal symptoms (eg, fever, malaise, chills) begin approximately 1 week after contact with an infected person (who is generally asymptomatic). Painful **vesicles** appear, extensively covering the lips and gingiva, and may include the palate, tongue, or oropharynx. The vesicles organize into extensive ulcers and resolve within 1-2 weeks. The pain of gingivostomatitis often results in**dehydration**, the most common reason for hospitalization.
 
-<!-- HSV1 latent and result b:463451473854-->
-
 Primary infection resolves after 2-3 weeks and can enter local sensory nerve endings and through axonal transport the virus can become latent in **trigeminal ganglion** or other sensory ganglia. Stress can cause **viral reactivation** and can results in **herpetic labialis (cold sores around the mouth)**, gingivostomatitis, or keratoconjunctivitis..
 
 3 gems on his helmet
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
-
-<!-- HSV-1 CNS symptoms b:452777286645-->
 
 Can spread via cranial nerves to the brain and cause **focal necrotic lesion in the temporal lobe, causing inflammation and encephalitis**. Most common cause of sporadic encephalitis, and can present with
 
@@ -83,19 +67,13 @@ wings: temporal lobe encephalitis
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
 
-<!-- HSV hand lesions name and demographics b:1457083758087-->
-
 **Herpetic whitlow** is a painful hand vesicle that can occur in healthcare workers who come in contact with herpetic lesions (ie. dental procedure)..
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
 
 ## HSV-2
 
-<!-- HSV2 transmission b:633146994386-->
-
 Through **sexual contact** and is typically involved with **infections below the waist**..
-
-<!-- HSV2 symptoms b:824501924245-->
 
 When the virus invades the mucous membranes, the infection is typically asymptomatic but can cause vesicular lesions that can cause **genital herpes** and painful inguinal lymphadenopathy..
 
@@ -109,15 +87,11 @@ inguinal knots around skirt
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
 
-<!-- Herpes b:779614942918-->
-
 Thin roof lesions. Histology shows ground glass, multinucleated viral inclusions..
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uCV0WxX.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/j2QAFr5.jpg)
-
-<!-- HSV2 latent in b:1115275731263-->
 
 Primary infection resolves after 2-3 weeks and can enter local sensory nerve endings and through axonal transport the virus can become latent in the **lumbosacral ganglia** or other sensory ganglia..
 
@@ -126,8 +100,6 @@ sacral plate
 ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
 
 ## Congenital Herpes
-
-<!-- Herpes congenital transmission and symptoms b:202251129805-->
 
 Vertical transmission can occur through the placenta (intrauterine HSV) or during delivery (neonatal HSV). Neonatal HSV can be classified into three main categories:
 
@@ -139,8 +111,6 @@ Vertical transmission can occur through the placenta (intrauterine HSV) or durin
 
 ## Torch infections
 
-<!-- Torch infections b:267051757252-->
-
 Congenital infections..
 
 - **To**xoplasma
@@ -148,8 +118,6 @@ Congenital infections..
 - **C**MV
 - **He**rpes simplex, **H**IV
 - **S**yphilis
-
-<!-- HSV diagnosis b:817531000408-->
 
 Diagnosis includes:
 
@@ -168,8 +136,6 @@ Diagnosis includes:
   cowdry: cow shirt
 
   ![](https://photos.thisispiggy.com/file/wikiFiles/4AhLlmF.jpg)
-
-<!-- HSV treatment b:586627185493-->
 
 Treatment includes **acyclovir for only active infections**, since HSV thymidine kinase and DNA polymerase are not made during latency..
 

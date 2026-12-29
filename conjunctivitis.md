@@ -8,8 +8,6 @@ date: 2021-07-24
 
 Conjunctivitis is a diagnosis of exclusion, and is made in a patient with **red eye and discharge** only if **vision is normal** and there is no evidence of glaucoma, iritis, or keratitis.
 
-<!-- conjunctivitis rx b:1153450551390-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200208091556120.png)
 
 **Bacterial conjunctivitis** is highly contagious and presents with **conjunctival erythema** and **mucopurulent discharge**. The discharge is often thick and accumulates quickly, causing matting of the eyelid. The condition is often unilateral although it can be bilateral. Bacterial conjunctivitis is usually self-limited, but topical antibiotics are prescribed to shorten symptom duration and reduce person-to-person transmission.
@@ -23,7 +21,5 @@ Ceftriaxone is used to treat gonococcal infection. Typical patients with gonococ
 Because of concerns about antimicrobial resistance and cost, topical fluoroquinolones (such as levofloxacin) are not first-line therapy for routine cases of bacterial conjunctivitis. Topical fluoroquinolones are indicated for conjunctivitis in contact lens wearers as a result of the high incidence of _Pseudomonas_ infection.
 
 Olopatadine ophthalmic drops are used for seasonal allergies; the mucopurulent discharge, morning matting of the eyes, and lack of itching make allergic conjunctivitis a less likely cause of this patient's symptoms.
-
-<!-- bacterial conjunctivitis complications b:971972058146-->
 
 Bacterial conjunctivitis can progress to bacterial **keratitis**, which most commonly occurs in patients who wear contact lenses improperly (eg, overnight use) or have decreased immunity (eg, corticosteroid use).

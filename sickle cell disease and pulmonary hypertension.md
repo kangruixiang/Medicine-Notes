@@ -8,8 +8,6 @@ date: 2024-09-02
 - tags: #literature #pulmonology
 ---
 
-<!-- treatment for sickle cell patients with pulmonary hypertension b:1011135459524-->
-
 Treatment with hydroxyurea is recommended regardless of pre or postcapillary pulmonary hypertension.
 
 PDE5 inhibitors can be used if there's precapillary pulmonary hypertension

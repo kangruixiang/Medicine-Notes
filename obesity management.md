@@ -9,8 +9,6 @@ date: 2022-08-03
 
 ---
 
-<!-- obesity management b:33891217050-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200717143334032.png)
 
 This patient has failed to improve with an adequate trial of dietary modification. In addition, she has continued to gain weight and now meets the definition of **obesity** (BMI >30 kg/m2). In light of the risk of obesity-related complications, pharmacologic therapy is indicated.

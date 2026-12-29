@@ -9,8 +9,6 @@ date: 2020-10-31
 
 ---
 
-<!-- empiric MRSA coverage when b:287693956049-->
-
 Empiric MRSA coverage may be included in patients with risk factors for MRSA infection. Risks inculde:
 
 - MRSA nasal colonization

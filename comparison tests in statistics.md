@@ -6,8 +6,6 @@ date: 2020-09-11
 
 - related: [[Biostats and Study Design]]
 
-<!-- comparing variables b:1297464789233-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200704101844589.png)
 
 - The **Two-sample t test** (also called Student's t test) is commonly employed to compare means of **two independent groups**. The basic requirements needed to perform this test are the two mean values, the sample variances, and the sample size. The t statistic is then obtained to calculate the p value.

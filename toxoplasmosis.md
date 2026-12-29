@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Toxoplasmosis
 
-<!-- toxoplasmosis cause, sx, dx, rx b:1399251237013-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200901075129508.png)
 
 Hydrocephalus, intracranial calcifications, and hepatomegaly are signs of congenital toxoplasmosis, which is acquired by **transplacental transmission**. Maternal infection is acquired via inadvertent ingestion of _Toxoplasma gondii_ from **cat feces**, **contaminated soil** on fruits/vegetables, or **undercooked meat**; infection rates are highest in South America, where more virulent strains exist. Routine screening is not undertaken in the United States.

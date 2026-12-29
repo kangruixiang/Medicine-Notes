@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #pharm
 ---
 
-<!-- voriconazole and seizure medication interactions -->
-
 ==Voriconazole==, an antifungal agent with potent activity against _Aspergillus_, is almost ==exclusively metabolized by the cytochrome P450 system==. Clinically significant reductions in the plasma concentration of voriconazole are observed when the drug is coadministered with medications that induce the cytochrome P450 system, such as carbamazepine. In this case, administration of ==voriconazole and carbamazepine== likely led to ==subtherapeutic dosing of voriconazole==, which led to ineffective treatment of the invasive fungal disease.
 
 Invasive aspergillosis is most commonly seen in immunocompromised hosts and is characterized by nonspecific symptoms such as fever, malaise, and encephalopathy. Aspergillosis can be angioinvasive, and patients may present with symptoms that reflect tissue destruction of the affected organ (eg, pulmonary infarction or hemoptysis in invasive pulmonary aspergillosis). Cerebral aspergillosis typically results from hematogenous spread of disease and may manifest as meningitis, stroke from infarction or hemorrhage, or intracranial abscess.

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 22 Myeloproliferative
 
-<!-- myeloproliferative disorders include, mutations.. b:230895148677-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Fi9uIFY.jpg)
 
 - proliferation of cells of myeloid lineage
@@ -24,8 +22,6 @@ date: 2020-09-07
 
 ## Pathogenesis
 
-<!-- polycythemia vera pathogenesis, symptoms, complications.. b:1712963166108-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Iu6o6UD.jpg)
 
 - increased resistance to flow, stasis, thrombosis
@@ -42,8 +38,6 @@ date: 2020-09-07
 
 ## Diagnosis
 
-<!-- polycythemia vera diagnosis and treatment.. b:1453929433742-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6raFFXZ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tH829b3.jpg)
@@ -55,8 +49,6 @@ date: 2020-09-07
 - hydroxyurea: converts RNA nucleotide to DNA nucleotide
 
 # Essential Thrombocytosis
-
-<!-- essential thrombocytosis pathogenesis, symptoms, treatment.. b:1218666605887-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DaMBZgj.jpg)
 
@@ -75,8 +67,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/oUzzZsC.jpg)
 
 # Myelofibrosis
-
-<!-- myelofibrosis 2 types, pathogenesis, symptoms, histology, treatment.. b:1317196486492-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iP45XYF.jpg)
 
@@ -107,8 +97,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/rPF2EKw.jpg)
 
 # Langerhan Histiocytosis
-
-<!-- langerhan histiocytosis cell origin, cell marker, histology, 3 types.. b:1610783713078-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Bj9KArF.jpg)
 

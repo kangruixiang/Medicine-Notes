@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- monkeypox sx, treatment b:274154093503-->
-
 The history of this patient and the skin findings strongly suggest a presentation of ==mpox==, formerly known as ==monkeypox==, in an immunocompromised patient. The recommended antiviral treatment in this setting is tecovirimat.
 
 Mpox is caused by an orthopox DNA virus that is in the same genus as variola (the etiologic agent of smallpox) and varicella. In prior decades infections due to mpox were almost entirely limited to endemic areas of Africa, but in 2022 an outbreak with person-to-person transmission spread to 16 countries, including the United States and Europe. In early reports characterizing this outbreak, over 95% of the patients were men who had sex with men. ==Almost all patients presented with a rash==, commonly in the anogenital area but occasionally more widely spread as in this patient. The lesions may be macular, pustular, vesicular, or crusted and often exhibit varying stages of development. Spread to mucosal surfaces is common as is regional lymphadenopathy. Early diagnosis can be made by polymerase chain reaction assay of specimens recovered from involved tissues.

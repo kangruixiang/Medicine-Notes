@@ -8,8 +8,6 @@ date: 2024-10-14
 - tags: #literature #pulmonology
 ---
 
-<!-- middle mediastinal masses differentials b:663798766225-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026095357.png)
 
 The most common middle mediastinal masses belong in one of ==three "A" categories==—adenopathy, aneurysm, and abnormalities of development. Many other less common causes have been reported. Adenopathy may be present due to ==neoplasm== (including lymphoma or carcinoma), ==infections== (most commonly fungal or mycobacterial), and ==sarcoidosis==. Abnormalities of development include ==bronchogenic cysts==, ==esophageal duplication cysts==, and ==pericardial cysts==. Bronchogenic cysts are often found adjacent to the lower trachea or proximal mainstem bronchi while pericardial cysts are most commonly seen in the right cardiophrenic angle. Cysts are typically the attenuation of water on CT imaging though they can have a higher density after infection or hemorrhage.

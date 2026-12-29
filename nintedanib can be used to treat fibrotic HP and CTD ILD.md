@@ -8,8 +8,6 @@ date: 2024-10-21
 - tags: #literature #pulmonology
 ---
 
-<!-- fibrotic HP and CTD ILD treatment b:99219275942-->
-
 The regulatory approval and increasing use of the antifibrotic agents ==nintedanib==, an oral tyrosine kinase inhibitor, and ==pirfenidone==, an oral medication with antiproliferative, antioxidative and anti-inflammatory effects, in patients with ==idiopathic pulmonary fibrosis== (IPF) have led to investigation of these medications in patients with other forms of fibrotic ILD. On the basis of the randomized placebo-controlled ==INBUILD trial== in patients with progressive fibrosing ILD, the United States Food and Drug Administration ==extended the approval for nintedanib== to additional patients with ==fibrotic ILD==, including those with fibrotic ==hypersensitivity pneumonitis and CTD-related ILD==. Patients enrolled in the INBUILD study had evidence of fibrotic ILD based on high-resolution CT (reticulation and traction bronchiectasis with or without honeycomb fibrosis of >10%) and a combination of worsening dyspnea, decline in FVC, and/or worsening fibrosis on chest CT scan over the past 24 months. Mean annual decline in FVC was significantly less (107 mL) in the nintedanib group compared with placebo over 52 weeks. The subsequent ==SENSCIS trial==, a randomized placebo-controlled trial of nintedanib in patients with systemic sclerosis-related ILD, also demonstrated a slowing of the decline in FVC over 12 months.
 
 Numerous investigations of ==pirfenidone== in patients with a variety of forms of fibrotic ILD including unclassifiable ILD, rheumatoid arthritis-related ILD, and systemic sclerosis-related ILD ==have yet to demonstrate an unequivocal benefit to this treatment==, although some trials are still ongoing.

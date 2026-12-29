@@ -5,9 +5,6 @@ date: 2020-09-07
 # lichen sclerosis
 
 - related: [[OBGYN]], [[lichen simplex]]
-
-<!-- lichen sclerosis pt, cause, sx, rx, complications b:483564378237-->
-
 - Pt: postmenopausal women
 - cause: autoimmune, atrophy etiology. Benign lesion characterized by a **thinning of the epidermis and fibrosis (sclerosis) of the underlying dermis.**
 - sx:
@@ -24,8 +21,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/Yv6Not3.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200904103120_7.png)
-
-<!-- Difference between lichen sclerosis and simplex chronicus b:1568151521002-->
 
 | Lichen sclerosis    | Lichen simplex chronicus |
 | ------------------- | ------------------------ |

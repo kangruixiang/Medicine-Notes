@@ -8,8 +8,6 @@ date: 2024-11-10
 - tags: #literature #pulmonology
 ---
 
-<!-- what are type 1 and 2 errors in biostats b:957961775191-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013110327.png)
 
 - type 1 error: false positive

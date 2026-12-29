@@ -55,19 +55,24 @@ sr-ease: 270
 - rule out other causes of ALF: viral panel, anti smooth muscle, autoimmune hepatitis
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093329.png)
+
 - chronic inflammation with portal hypertension, nutritional deplete
 - acute inflammation on top can lead to acute liver failure
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093417.png)
+
 - use Maddrey's discriminant function
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093518.png)
+
 - after about a month, benefit disappears
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093537.png)
+
 - if not better in a week, stop steroids
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093605.png)
+
 - very clear data the No section is not helpful[^1]
 
 [^1]: [[CHEST Board Review Critical Care?]]

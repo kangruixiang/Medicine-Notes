@@ -6,8 +6,6 @@ date: 2020-09-06
 
 - related: [[Pediatric]]
 
-<!-- turner syndrome child diagnosis management b:1061426475391-->
-
 After initial diagnosis, management:
 
 - echo for cardiac defects: coarctation of the aorta, [[bicuspid aortic valve]], [[mitral valve prolapse]], and hypoplastic heart

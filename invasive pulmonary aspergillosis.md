@@ -8,8 +8,6 @@ date: 2025-09-10
 - tags: #literature #pulmonology #id
 ---
 
-<!-- invasive aspergillosis demographics, symptoms, treatment b:491559970232 -->
-
 Invasive pulmonary aspergillosis:
 
 - most often occurs in ==immunosuppressed patients== who are **==neutropenic==** or are HSC transplant recipients

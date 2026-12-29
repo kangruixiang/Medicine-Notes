@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- primary graft dysfunction risk factors -->
-
 Risk factors, both proven and postulated, for the development of PGD can be divided into donor, recipient, intraoperative, and postoperative factors.
 
 For the ==donor==, these include age ==extremes older than 55 years==, ==African American== race, ==smoking== history, ==alcohol== use, donor aspiration, donor head or chest ==trauma==, ==prolonged mechanical ventilation==, ==inhalational smoke exposure==, ==hemodynamic instability== after brain death, and ==massive donor blood transfusion==.

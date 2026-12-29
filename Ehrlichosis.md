@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- ehrlichiosis cause, symptoms, labs, diagnosis, treatment b:1636680523469-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17252.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220712074813.png)

@@ -14,15 +14,11 @@ title: Vaccines
 
 # Overview
 
-<!-- ignore.. b:1119041203162-->
-
 - Do not memorize schedule
 - Understand how many vaccines they need and what to do if behind schedule
 - When in doubt: give vaccine
 
 ## Active Vaccine
-
-<!-- active and passive vaccine types.. b:739064679741-->
 
 Antibody against antigens include:
 
@@ -39,15 +35,11 @@ Includes:
 
 ## Herd immunity
 
-<!-- ignore -->
-
 - if enough people get vaccined in the community, disease disappears
 
 # Vaccine Reactions
 
 ## Allergies
-
-<!-- vaccine allergies include which vaccines. Allergic component.. b:1404993967523-->
 
 Egg Allergies
 
@@ -66,15 +58,11 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## Live attenuated
 
-<!-- live attenuated vaccines include, do not give in what population.. b:1029232354718-->
-
 - Immunocompromised: AIDS, transplants, biologics drugs (Etanercept), pregnant women
 - MMRV
 - Flu, intranasal
 
 ## Normal Reaction
-
-<!-- normal vs abnormal vaccine reactions.. b:971126242811-->
 
 - If temp < 104
 - Erythema
@@ -88,8 +76,6 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## Scenarios
 
-<!-- vaccine to sick patients or family history of reaction?.. b:475794392847-->
-
 - Sick: give vaccine
 - family history: give vaccine
 - autism: give vaccine
@@ -97,8 +83,6 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 # Individual Vaccines
 
 ## Hep B
-
-<!-- Hep B vaccine scenarios.. b:617259357598-->
 
 ![](https://i.imgur.com/XTN3l6e.png)
 
@@ -108,8 +92,6 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## DTaP
 
-<!-- Dtap vs Tdap doses and when.. b:1504442112795-->
-
 ![](https://i.imgur.com/rcWx69r.png)
 
 - DTaP: 5 doses. Big D = bigger dose
@@ -118,21 +100,15 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## HiB
 
-<!-- HiB vaccine given why.. b:549413844237-->
-
 ![](https://i.imgur.com/6QVsgbX.png)
 
 - Getting Hib does not give immunity
 
 ## MMRV
 
-<!-- MMRV vaccine given when.. b:468245790552-->
-
 ![](https://i.imgur.com/nqn72Ta.png)
 
 ## Pneumococcal
-
-<!-- pneumococcal vaccine b:345061509942-->
 
 ![](https://i.imgur.com/JA1izTI.png)
 
@@ -147,27 +123,19 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## HPV
 
-<!-- HPV vaccine population.. b:823142661810-->
-
 ![](https://i.imgur.com/0x0pu0l.png)
 
 ## Hep A, B
 
-<!-- Hep A vs B vaccine.. b:52576288255-->
-
 ![](https://i.imgur.com/Lr0q1sX.png)
 
 ## Flu
-
-<!-- ignore -->
 
 ![](https://i.imgur.com/INfRXwD.png)
 
 # Diseases shouldn't see
 
 ## Tetanus
-
-<!-- tetanus cause, symptoms, diagnosis, treatment, prevention.. b:1101266289388-->
 
 - cause: dirty wound from rusty metal puncture
 - symptoms: lock jaw, spastic paralysis, die
@@ -176,8 +144,6 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 - prevention: Tdap, Td booster, tetanus IVIG
 	- get 3 doses as adult (tdap, dtap, td, tt; 1 must be in adulthood), get every 10 years
 
-<!-- managing tetanus wound.. b:1483368878017-->
-
 ![](https://i.imgur.com/gbws6sm.png)
 
 - dirty wound: metal, dirt, feces, soil, saliva
@@ -185,15 +151,11 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 
 ## Diptheria
 
-<!-- diptheria symptoms, diagnosis, treatment.. b:790689797275-->
-
 - Symptoms: Fever; dysphasia, dyspnea from pseudomembrane (do not try to peel)
 - Diagnosis: clinical
 - Treatment: secure airway (intubate), anti-toxins,IV antibiotics
 
 ## Pertussis
-
-<!-- pertussis symptoms phases, diagnosis, treatment.. b:17462337157-->
 
 - Symptoms: 3 phases
 	- Catarrhal: nonspecific symptoms looks like cold, **infectious**
@@ -203,8 +165,6 @@ The vaccines for **rotavirus** and **meningococcus** are contraindicated in case
 - Treatment: supportive, erythromycin
 
 ## Rotavirus
-
-<!-- rotavirus type of vaccine, CI population.. b:1255205551761-->
 
 - oral vaccine
 - CI in anyone with

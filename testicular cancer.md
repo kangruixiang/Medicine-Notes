@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Testicular cancer
 
-<!-- testicular cancer pt, sx, dx, rx, prognosis b:1340021604863-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220812160717.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200828073123368.png)

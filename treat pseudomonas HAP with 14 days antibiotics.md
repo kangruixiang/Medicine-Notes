@@ -8,8 +8,6 @@ date: 2025-10-04
 - tags: #literature #id
 ---
 
-<!-- how to treat pseudomonas VAP -->
-
 This patient has developed ==ventilator-associated pneumonia== (VAP) with ==_P aeruginosa_==, a nonfermenting gram-negative bacillus. Of the available choices, continuing ==piperacillin-tazobactam for a 14-day course==.
 
 Nonfermenting gram-negative bacilli, such as _P aeruginosa_, _Acinetobacter baumannii_, and _Stenotrophomonas maltophilia_, are important nosocomial pathogens contributing significantly to morbidity and mortality. They often are also multidrug resistant and require special attention to antibiotic treatment choice and duration, often including consultation with the hospital's specific antibiogram.

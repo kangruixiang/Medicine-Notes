@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[GI gastroenterology]]
 
-<!-- colon cancer screening average risk and high risk b:866493770614-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200905162632_.png)
 
 ## ![](https://photos.thisispiggy.com/file/wikiFiles/20200905162632_1.png)

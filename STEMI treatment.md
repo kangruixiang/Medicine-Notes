@@ -8,8 +8,6 @@ date: 2025-06-04
 - tags: #literature #cardiology
 ---
 
-<!-- STEMI treatment and target timing b:467557638603-->
-
 - Either PCI or fibrinolytic is appropriate for patients with symptom onset < 12 hours with no contraindication
 - PCI is better at restoring blood flow when it can be done fast enough
 - Door to balloon time: 90 minutes
@@ -33,10 +31,12 @@ date: 2025-06-04
 - PCI capable: very rare to do lytics. Pretty much only if there's no physical room
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250718072755.png)
+
 - at 45 minutes mark, if there is no 50% decrease in ST elevation and still has symptom, that means rescue PCI is needed
 - Basically, lytics and transfer. Patient will get PCI even after lytics
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250718073028.png)
+
 - every one with lytics also gets heparin (different from stroke), antiplateletes
 
 [^2]

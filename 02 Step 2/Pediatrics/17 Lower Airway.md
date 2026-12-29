@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 17 Lower Airway
 
-<!-- FBAO is, path, pt, symptoms intra and extra, diagnosis in trachea and not, treatment b:764417282513-->
-
 - Path: foreign body
 - pt: < 3, go unattended, sudden onset dyspnea
 - symptoms
@@ -25,22 +23,14 @@ date: 2020-09-07
 
 # Asthma
 
-<!-- ignore.. b:1040562637684-->
-
 - path: obstructive, reversible, inducible with trigger
 - pt: norma pt with attacks
 	- allergies, atopy, asthma
 - symptoms: wheezing, dyspnea
-
-<!-- asthma diagnosis.. b:702111561069-->
-
 - diagnosis
 	- PFT: FEV1/FVC reduced
 	- reversed with bronchodilators
 	- induced with methacholines
-
-<!-- asthma treatment overview, avoids.. b:509026625316-->
-
 - treatment
 	- avoid triggers
 		- get rid of pets, carpets, pillows
@@ -53,8 +43,6 @@ date: 2020-09-07
 	- last option: oral steroids
 
 # Bronchiolitis
-
-<!-- bronciolitis path, pt, season, symptoms, diagnosis, treatment, complication b:890804077434-->
 
 - path: RSV
 - pt: < 2 yo, **winter months**
@@ -71,17 +59,12 @@ date: 2020-09-07
 
 # CF
 
-<!-- ignore.. b:1387172154612-->
-
 - path: AR CFTR gene
 - symptoms
 	- newborn: meconium ileum
 	- older kid: recurrent pulmonary infections (bad cilia)
 	- FTT: no pancreatic enzyme
 	- mom: salty baby
-
-<!-- CF diagnosis and treatment.. b:1683003840930-->
-
 - diagnosis
 	- prenatal screening
 	- Screen + sweat Cl test

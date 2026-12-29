@@ -8,8 +8,6 @@ date: 2023-05-24
 - tags: #permanent #pulmonology
 ---
 
-<!-- TNM staging for lung cancer b:349921183740-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240917092916.png)
 
 The tumor (T) category is based on the size of the tumor, its location, or its invasion of nearby structures, whichever leads to the highest category. The T category was updated in the last iteration of the staging classification to reflect better the influence that size has on prognosis and to include an improved understanding of the effect of the tumor's location. The T category now has subdivisions in 1-cm increments up to a tumor size of 5 cm. The effect of larger tumors on outcomes is reflected by higher T categories for tumors 5 to 7 cm in diameter and greater than 7 cm. ==Tumors that involve the main bronchus== are T2a regardless of how far they are from the main carina or how much atelectasis they cause. ==Those that directly invade the visceral pleura== are ==T2a==; the parietal pleura, pericardium, or chest wall, ==T3==; and the mediastinum, diaphragm, trachea, main carina, esophagus, vertebral body, or great vessels, ==T4==. A satellite tumor in the same lobe as the primary tumor is T3 and in a different lobe in the same lung is T4.

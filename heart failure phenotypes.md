@@ -8,8 +8,6 @@ date: 2025-07-21
 - tags: #cardiology #literature
 ---
 
-<!-- what are the classic phenotype grid for heart failure? b:252832329475-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250721075017.png)
 
 [^1]

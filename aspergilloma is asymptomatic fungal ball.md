@@ -8,8 +8,6 @@ date: 2025-09-28
 - tags: #literature #pulmonology
 ---
 
-<!-- aspergilloma sx, dx, treatment b:831681267273-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010144943.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010145051.png)

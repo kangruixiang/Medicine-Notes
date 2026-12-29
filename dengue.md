@@ -6,8 +6,6 @@ date: 2020-10-31
 
 - related: [[zika]], [[dengue]], [[chikungunya]]
 
-<!-- dengue fever endemic areas, sx, dx, rx b:397148937357-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220812215906.png)
 
 - Dengue fever is the most prevalent arthropod-borne viral infection in the world. Endemic areas include Southeast Asia, the South Pacific, South and Central America, and the Caribbean.

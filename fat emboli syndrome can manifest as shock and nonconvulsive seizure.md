@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- fat embolism cause, symptoms b:1437008827190-->
-
 This patient has ==fat embolism syndrome== (FES) complicated by ==shock== and ==nonconvulsive status epilepticus== (NCSE). In FES, ==bone marrow== (or other source of fat particles) is displaced into the circulation by long-bone fracture, orthopedic surgery, sickle cell crisis, or even cosmetic surgery that involves withdrawal or injection of fat. FES is associated with ==direct endothelial injury and microvascular occlusion==, as well as ==systemic inflammatory changes==.
 
 Clinically, FES often manifests with ==hypotension==, ==neurological dysfunction==, and ==rash==. In severe cases, pulmonary vascular resistance increases, which may lead as in this case to ==right ventricular cardiogenic shock==. The clips from transthoracic echocardiography show right heart failure, with some evidence of impingement of the right ventricle on the left ventricle (the D-shaped septum on the parasternal short axis view) and decreased right ventricular systolic function on the apical 4-chamber view.

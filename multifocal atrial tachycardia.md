@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- what is multifocal atrial tachycardia? Treatment? b:644891923594-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250720075748.png)
 
 - irregularly irregular like afib but has P waves

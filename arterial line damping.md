@@ -8,8 +8,6 @@ date: 2023-02-06
 - tags: #literature #cardiology #icu
 ---
 
-<!-- underdamping vs overdamping arterial line b:1545404984164-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241002203411.png)
 
 Performing a rapid flush test is an important step to ensure the integrity of the arterial line system. In this clinical scenario, the arterial waveform with the rapid flush test is normal. There is a rapid rise in the pressure where the transducer is briefly exposed to pressure straight from the counter pressure bag, which is typically inflated at 300 mm Hg. When the rapid flush abruptly ends, the transducer system ==should oscillate no more than two or three times== before returning to its natural frequency, and the arterial waveform must ==show a clear dicrotic notch== (choice C is incorrect).[^1]

@@ -11,8 +11,6 @@ date: 2022-07-07
 
 # Metabolic Alkalosis
 
-<!-- metabolic alkalosis ddx.. b:1113517784939-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17462.jpg)
 
 This patient's presentation is consistent with metabolic alkalosis, defined as arterial pH >7.45 and serum bicarbonate level >24 mEq/L. Metabolic alkalosis can be further classified as **==saline-responsive==** and **==saline-unresponsive==**. It can also be classified according to low (<20 mEq/L) or higher levels of ==urinary chloride==. ==Saline-unresponsive metabolic alkalosis typically presents with a higher level of urinary chloride== (>20 mEq/L). Patients can have expanded extracellular fluid (ECF) with hypervolemia (eg, primary hyperaldosteronism, Cushing syndrome, excessive black licorice ingestion) or appear hypo/euvolemic (eg, Bartter syndrome, Gitelman syndrome). These conditions require treatment of the underlying disorder; the metabolic alkalosis is not corrected by saline infusion alone.

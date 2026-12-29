@@ -115,8 +115,6 @@ Prophylactic anticoagulation in combination with mechanical devices is recommend
 
 ## Paraneoplastic Neurologic Syndromes
 
-<!-- paraneoplastic neurologic syndromes sx, associated cancer and antibodies b:1044947764153-->
-
 Antibody-mediated neurologic syndromes may occur as primary autoimmune or paraneoplastic disorders. Various syndromes have been described with different neurologic manifestations and findings on serum and CSF studies (**[Table 53](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t53)**). Suggestive symptoms include ==new-onset status epilepticus== in a patient without epilepsy, ==acute psychosis== in a healthy patient, ==acute movement disorder== (ataxia, chorea, myoclonus, tremor), ==acute progressive peripheral neuropathy==, and ==systemic signs of malignancy== (severe anorexia, weight loss, lymphadenopathy).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220328102214.png)

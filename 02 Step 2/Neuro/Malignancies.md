@@ -8,11 +8,7 @@ date: 2020-09-07
 
 # Metastatic
 
-<!-- ignore.. b:590456306418-->
-
 Malignancies that metastasize to the brain will **occur in 10-30% of cancer patients**. >50% of all brain tumors originate somewhere else in the body.
-
-<!-- most common mets to brain.. b:1081834280457-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12974.jpg)
 
@@ -24,13 +20,9 @@ The five types of tumors that most commonly metastasize to the brain are (in ord
 - **Breast cancer**
 - **Colorectal cancer**
 
-<!-- mets to brain spread how, where.. b:1525802646442-->
-
 The most common mechanism of metastasis to the brain is **hematogenous spread.** Metastases are usually located directly at the junction of the gray matter and white matter where blood vessels decrease in diameter and trap tumor cells.
 
 ## Symptoms
-
-<!-- brain mets symptoms.. b:163856888540-->
 
 Common presenting symptoms of metastatic brain cancer mimic those of primary CNS tumors and include:
 
@@ -42,8 +34,6 @@ Common presenting symptoms of metastatic brain cancer mimic those of primary CNS
 
 ## Diagnosis
 
-<!-- brain mets diagnosis.. b:1445212139759-->
-
 Diagnosis of metastatic brain cancer is made via **MRI and biopsy** to determine the origin of the tumor.
 
 Radiographic features that can help differentiate brain metastases from other CNS lesions include the following:
@@ -52,13 +42,9 @@ Radiographic features that can help differentiate brain metastases from other CN
 - **Localization at the junction of the grey and white matter**
 - **Circumscribed margins**
 
-<!-- metastatic brain cancer vs lymphoma.. b:1227509148257-->
-
 **Primary central nervous system lymphoma** is an uncommon form of non-Hodgkin lymphoma seen primarily in patients with **HIV** or other forms of immunocompromise. Imaging typically reveals a **periventricular (not gray and white matter junction like in metastatic cancer) lesion**.
 
 ## Treatment
-
-<!-- brain mets treatment.. b:1542114622834-->
 
 Treatment of metastatic brain cancer includes:
 
@@ -73,8 +59,6 @@ _Palliative_ treatment means treatment to shrink a cancer, slow down its growth,
 Chemotherapy might be used in case of brain metastasis from chemosensitive tumors (eg, small cell lung cancer, lymphoma, choriocarcinoma). However, it has not shown to be beneficial in the management of brain metastasis from NSCLC.
 
 # Primary Tumors
-
-<!-- ignore.. b:1169786759331-->
 
 The most common intracranial tumors are **metastatic** rather than primary CNS tumors.
 
@@ -92,13 +76,9 @@ The three most common primary CNS tumors in children are:
 - **Medulloblastoma**
 - **Ependymoma**
 
-<!-- primary brain tumors diagnosis principle.. b:1270800711255-->
-
 In general, when diagnosing primary brain malignancies **imaging is first line**. **If imaging is negative, and suspicion is high, a lumbar puncture should be performed**.
 
 ## Pilocytic astrocytoma
-
-<!-- ignore.. b:223546584863-->
 
 Pilocytic astrocytoma is a type of glioma and is **GFAP** positive.
 
@@ -122,8 +102,6 @@ Pseudopalisading necrosis is characterized by areas of necrosis and hemorrhage s
 
 **Located within white matter of cerebral hemispheres** (often in the centrum semiovale), glioblastoma multiforme can **spread to the contralateral hemisphere via the corpus callosum**, straddling the cerebral hemispheres to form the classic “butterfly glioma.”
 
-<!-- glioblastoma biopsy diagnosis criteria, imaging reveals.. b:1265743326917-->
-
 The 4 diagnostic criteria on biopsy are:
 
 - **Necrosis**
@@ -133,13 +111,9 @@ The 4 diagnostic criteria on biopsy are:
 
 Imaging of a patient with glioblastoma multiforme with contrast CT or contrast MRI will reveal **butterfly-shaped space-occupying lesion with central necrosis outlined by serpiginous, heterogeneous contrast enhancement.**
 
-<!-- glioblastoma treatment.. b:1670238121825-->
-
 Treatment of glioblastoma multiforme consists of \*\*surgical excision \*\*with **adjuvant radiation** and **temozolomide**, an alkylating (methylating) agent.
 
 ## Meningioma
-
-<!-- ignore.. b:1639054925448-->
 
 Meningiomas are **benign, slow-growing tumors that arise from arachnoid cap cells** and are commonly attached to the dura. They can be found in many different locations along the falx cerebri or anywhere on the cerebral convexities.
 
@@ -149,11 +123,7 @@ Meningiomas are benign slow-growing tumors that arise from meningothelial cells 
 
 Meningiomas are most common in older adults (median age at diagnosis of 65 years) and are more common in women.
 
-<!-- meningioma risks b:1029383433673-->
-
 Risk factors for developing in childhood include **neurofibromatosis type 2** and **prior radiation exposure** (e.g. cranial radiation for leukemia treatment).,
-
-<!-- ignore.. b:1512415274991-->
 
 Most meningiomas are asymptomatic and are thus discovered incidentally on neuroimaging. Of the tumors that are symptomatic, **seizures** are a common manifestation.
 
@@ -167,13 +137,9 @@ Meningiomas are treated with **surgery** and/or **radiation therapy**.
 
 **Medulloblastoma** is the most common malignant intracranial tumor in children and accounts for 20% of all pediatric brain tumors.
 
-<!-- medulloblastoma symptoms.. b:795191502953-->
-
 Patients with medulloblastoma can present with signs and symptoms of **increased intracranial pressure** (e.g. **morning headache**, **vomiting**, **papilledema**) and manifestations of **cerebellar dysfunction** (e.g. **nystagmus**, **ataxia**).
 
 Medulloblastoma most frequently arise in the **posterior fossa** (often in the inferior cerebellar vermis), **where they may compress the 4th ventricle and impede CSF outflow** via the midline foramen of Magendie and lateral foramina of Luschka leading to **hydrocephalus**.
-
-<!-- ignore.. b:1664748577409-->
 
 Histopathologically, medulloblastomas show **Homer-Wright rosettes**, which are halos of tumor cells surrounding a central cavity containing neuropil.
 
@@ -187,13 +153,9 @@ Neuroblastoma occurs almost exclusively in **children** and are the most common 
 
 Neuroblastoma is associated with amplification of the oncogene **_MYCN_** (**_N-myc_**).
 
-<!-- neuroblastoma vs wilms.. b:175299590379-->
-
 _Neuroblastoma_ can be detected on physical exam of the abdomen; it most commonly presents as **a firm**,**irregular mass that crosses the midline**.
 
 In contrast, _Wilms tumor_ most commonly presents as a **smooth**, **unilateral mass**.
-
-<!-- ignore.. b:801413544131-->
 
 **Neuroblastoma** is associated with opsoclonus-myoclonus syndrome, a paraneoplastic syndrome characterized by ataxia, horizontal and vertical saccades (opsoclonus), and rhythmic jerking (myoclonus).
 
@@ -239,19 +201,13 @@ Imaging reveals a **calcified tumor in the white matter, usually involving the f
 
 # Acoustic Neuroma
 
-<!-- acoustic neuroma pathogenesis.. b:1319337316447-->
-
 An **acoustic neuroma**, or **schwannoma**, is an **intracranial tumor** that **arises from the schwann cell sheath of the vestibulocochlear nerve** (CN VIII).
 
 **Acoustic neuromas** represent 80% of all tumors of the cerebellopontine angle, with the remaining 20% being mostly meningiomas.
 
-<!-- acoustic neuroma association.. b:494980245756-->
-
 The presence of bilateral acoustic neuromas is suggestive of **neurofibromatosis II.**
 
 ## Symptoms
-
-<!-- acoustic neuroma symptoms.. b:1598916107353-->
 
 The most common presentation of an acoustic neuroma is **hearing loss in the affected ear(s)**.
 
@@ -261,15 +217,11 @@ As the tumor expands, it may **compress the facial or trigeminal nerves**, causi
 
 ## Diagnosis
 
-<!-- acoustic neuroma diagnosis.. b:539221896255-->
-
 A **gadolinium (contrast) enhanced MRI** is the diagnostic test of choice for patients with an acoustic neuroma. **S100** positive.
 
 Audiometry may still appear on a standardized exam as a diagnostic procedure, but it is **no longer used** as it has a tendency to miss smaller tumors that have not yet affected hearing.
 
 ## Treatment
-
-<!-- acoustic neuroma treatment, complications.. b:1560182074937-->
 
 Treatment strategies for managing an acoustic neuroma include:
 
@@ -281,21 +233,15 @@ Complications associated with acoustic neuromas include **cerebellar and brainst
 
 # NF1
 
-<!-- NF 1 inheritance.. b:722207229730-->
-
 Neurofibromatosis type 1, aka von Recklinghausen disease, is an **autosomal dominant disease** with multiple neurologic tumor and dermatologic manifestations.
 
 ## Pathogenesis
-
-<!-- NF 1 pathogenesis.. b:1271746222724-->
 
 NF1 is due to **mutations in the** _NF1_ **gene** located at chromosome 17q11.2. Mutations in the _NF1_ gene result in **reduced amounts of the functional protein neurofibromin,** causing the wide spectrum of clinical findings, including NF1-associated tumors.
 
 **Neurofibromatosis type 1** is the most common type of neurofibromatosis.
 
 ## Symptoms
-
-<!-- NF 1 symptoms, diagnosis.. b:1580391794701-->
 
 The initial signs of neurofibromatosis type 1 include:
 
@@ -331,8 +277,6 @@ MRI will show multiple areas of **increased signal intensity** in the brain and 
 
 ## Treatment
 
-<!-- ignore.. b:927828410512-->
-
 Treatment of neurofibromatosis type 1 is aimed at **maintaining function** and **treating complications**.
 
 Complications of neurofibromatosis include:
@@ -349,8 +293,6 @@ Complications of neurofibromatosis include:
 
 ## Pathogenesis
 
-<!-- NF2 inheritance, pathogenesis.. b:299501334881-->
-
 **Neurofibromatosis type 2** is a **dominantly inherited syndrome** that predisposes patients to **multiple tumors of the central nervous system.**
 
 **Neurofibromatosis type 2 is less common** than neurofibromatosis type 1.
@@ -360,8 +302,6 @@ Neurofibromatosis type 2 (NF2) is consistently linked with **abnormalities of th
 Development of schwannomas in individuals with neurofibromatosis type 2 requires **inactivation of both NF2 alleles**.
 
 ## Symptoms
-
-<!-- NF2 symptoms, diagnosis.. b:35082276252-->
 
 Patients with neurofibromatosis type 2 present around the **age of 20** with:
 
@@ -389,8 +329,6 @@ The diagnosis of neurofibromatosis type 2 consists of **possessing one of the fo
 
 ## Treatment
 
-<!-- NF2 diagnosis, treatment.. b:1414948180621-->
-
 The goal of treatment in patients with neurofibromatosis revolves around **maintaining quality of life and preservation of function.**
 
 **Stereotactic radiosurgery** (high single dose of radiation) **and stereotactic radiotherapy** (focused doses of radiation over several treatment sessions) have become important modalities in the treatment of appropriately selected patients with sporadic vestibular schwannomas.
@@ -399,15 +337,11 @@ The goal of treatment in patients with neurofibromatosis revolves around **maint
 
 ## Pathogenesis
 
-<!-- sturge-weber syndrome pathogenesis.. b:1197047978098-->
-
 **Sturge-Weber Syndrome (encephalotrigeminal angiomatosis)** is a **rare congenital vascular disorder** characterized by facial capillary malformation (port wine stain) and associated capillary-venous malformations affecting the brain and eye.
 
 Sturge weber is caused by **somatic mosaic mutations** and thus is **not a heritable disorder.**
 
 ## Symptoms
-
-<!-- sturge weber symptoms.. b:507475348118-->
 
 The most common presentation of Sturge-Weber syndrome is the **port-wine stain nevus flammeus “birthmark”**. This is a macular vascular lesion (congenital unilateral capillary or cavernous hemangioma) on the face in the dermatomal distribution of cranial nerve V — usually the V1 or V2 dermatomal distribution. It does not blanch with pressure.
 
@@ -424,8 +358,6 @@ Children develop progressive neurologic deterioration:
 
 ## Diagnosis
 
-<!-- sturge weber diagnosis.. b:48979673025-->
-
 The diagnosis of Sturge-Weber syndrome is **based upon demonstration of the facial capillary malformations and leptomeningeal capillary-venous malformations.**
 
 **MRI with contrast** will reveal the presence of the leptomeningeal capillary-venous malformation and the extent of involvement with brain structures\*\*.\*\*
@@ -434,23 +366,17 @@ The diagnosis of Sturge-Weber syndrome is **based upon demonstration of the faci
 
 ## Treatment
 
-<!-- sturge weber treatment.. b:672497287622-->
-
 There is no specific treatment for Sturge-Weber syndrome and management revolves around **controlling seizures and glaucoma** as they present in the patient.
 
 # Tuberous Sclerosis
 
 ## Pathogenesis
 
-<!-- tuberous sclerosis pathogenesis.. b:1043557049403-->
-
 **Tuberous sclerosis** is an **inherited neurocutaneous disorder** that presents with benign hamartomas of multiple organ systems.
 
 Tuberous sclerosis is an autosomal dominant disorder caused by \*\*mutation in tumor suppressor genes TSC1 or TSC2.\*\*TSC1 codes for the protein hamartin and TSC2 codes for the protein tuberin.
 
 ## Symptoms
-
-<!-- tuberous sclerosis symptoms.. b:1279624014377-->
 
 Tuberous sclerosis **most often presents in infancy with**:
 
@@ -472,8 +398,6 @@ Classic exam findings of tuberous sclerosis can be remembered with **AASS RRRASH
 - **H**amartomas
 
 ## Diagnosis
-
-<!-- tuberous sclerosis diagnosis, treatment.. b:1270998698882-->
 
 **Tuberous sclerosis is a clinical diagnosis** based on the exam findings above. While not necessary to make the diagnosis, genetic testing can confirm the genetic mutation of TSC1 or TSC2.
 

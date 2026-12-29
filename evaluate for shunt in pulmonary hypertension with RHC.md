@@ -11,7 +11,6 @@ sr-ease: 330
 - tags: #permanent
 - source: [[Murray and Nadel Textbook of Respiratory Medicine]]
 ---
-<!-- what's the role of RHC in PHTN besides obtaining pressures? b:959719088691-->
 
 ==Thermodilution== (injecting of fluid bolus in RA and measuring temperature change in the PA) can be used to calculate cardiac output.
 

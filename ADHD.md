@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # ADHD
 
-<!-- ADHD diagnosis b:1072560364994-->
-
 However, comprehensive evaluation for possible ADHD includes obtaining information to confirm the presence, persistence, and pervasiveness of inattentive and hyperactive/impulsive symptoms in **2 or more settings** (eg, school and home). Symptoms must be present for at least **6 months** and cause significant **functional impairment**. Although the mother describes the child as "very active" in general and the teachers note disruptive behavior, a more detailed assessment of specific ADHD symptoms is necessary. **ADHD-specific behavior scales** completed by the **parent** and **teacher** are most commonly used to obtain a systematic evaluation of the child's behaviors. These scales enable the physician to identify the presence of ADHD symptoms in both settings, and to assess symptom severity and the degree of related impairment, which are necessary for accurate diagnosis.
-
-<!-- ADHD management b:101584823072-->
 
 - Initial treatment
 	- Preschool age: **nonpharmacological interventions (behavior therapy)** in **preschool-age** children (3-5)

@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- transverse myelitis vs GBS b:1113261005322-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823061357863.png)
 
 Transverse myelitis is an **inflammation of the spinal cord**. The term _myelitis_ refers to inflammation of the spinal cord; _transverse_ refers to the pattern of changes in sensation—there is often a band-like sensation across the trunk of the body, with sensory changes below.

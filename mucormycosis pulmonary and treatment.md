@@ -8,8 +8,6 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- mucormycosis patient, histology, images, diagnosis, treatment b:68905930560-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010110016.png)
 
 - DM and patients on deferoxamine differentiates from aspergillosis, otherwise very similar population

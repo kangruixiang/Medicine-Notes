@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ## Wernecke Korsakoff
 
-<!-- Wernicke sx, treatment. Korsakoff sx b:490595195615-->
-
 **Wernicke encephalopathy** (WE) is a life-threatening disorder of **thiamine deficiency** seen most commonly in patients with **heavy alcohol use** and/or severe malnutrition. The classic features of WE include:
 
 - **Encephalopathy** - disorientation and confusion
@@ -26,8 +24,6 @@ Treatment with **intravenous thiamine**, a well-tolerated and low-risk medicatio
 Patients with KS typically have **mammillary body atrophy** on MRI of the brain. Unlike WE, the neurocognitive changes of KS rarely improve; most patients require long-term supervision and social support.
 
 ## MELAS
-
-<!-- mitochondrial enceophalopathy is, sx, inheritance b:730286470678-->
 
 **Mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes (MELAS)**, one of the most common mitochondrial myopathies, typically affects patients age <40 and presents with **stroke-like episodes** (eg, hemiparesis, vision abnormalities), **seizures**, muscle weakness, **hearing loss**, and **lactic acidosis** (due to mitochondrial dysfunction). Brain lesions, which are the result of defective mitochondrial energy production, are termed "stroke-like" as they do not correspond to vascular territories.
 

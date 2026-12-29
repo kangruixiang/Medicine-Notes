@@ -15,13 +15,9 @@ Spondyloarthritis refers to a group of arthritic disorders that tends to involve
 
 ## Pathophysiology
 
-<!-- spondyloarthritis pathophysiology b:226579424179-->
-
 Pathophysiologic processes involved in these disorders include T-cell activation and proliferation; elaboration of cytokines, particularly tumor necrosis factor (TNF)-α and the interleukins (IL)-1 and -23/17; and bony proliferation and destruction. Although the exact trigger for these processes is unknown, genetic and environmental factors are likely to play a role.
 
 ### Genetic Factors
-
-<!-- ignore -->
 
 The most important genetic risk factor for spondyloarthritis is the presence of HLA-B27. The prevalence of HLA-B27 is high among Northern Europeans (about 6%) and low in Africans; accordingly, spondyloarthritis is seen with greater frequency in the former group. However, only 5% to 6% of those carrying HLA-B27 develop spondyloarthritis, and not all patients with spondyloarthritis are positive for HLA-B27. For these reasons, ==HLA-B27 should not be used as a screening test== for these disorders, although its presence in a patient with a high pretest probability can support the diagnosis.
 
@@ -52,8 +48,6 @@ Although the categories listed here are extremely helpful in identifying and dia
 - [[ankylosing spondylitis]]
 
 ### Psoriatic Arthritis
-
-<!-- psoritic arthritis sx, xray findings b:773537374308-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220731153910.png)
 
@@ -87,15 +81,11 @@ Radiograph showing pencil-in-cup deformity of the fifth metatarsal joint and ank
 
 Hand x-rays can reveal erosive changes with new bone formation, lysis of the terminal phalanges, joint destruction, "pencil-in-cup" appearance, and joint lysis with ankylosis.
 
-<!-- ignore -->
-
 Symptomatic and radiographic spine involvement is unusual at disease onset but increased over long-term follow-up, particularly in the cervical spine. The presence of sacroiliitis is associated with an increased likelihood for HLA-B27 positivity. In contrast to the almost universally bilateral sacroiliitis of ankylosing spondylitis, sacroiliitis is not always present in psoriatic arthritis and is more likely to be unilateral. Extra-articular manifestations are listed in **[Table 17](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t17)**.
 
 Poor prognostic factors in psoriatic arthritis include the presence of polyarticular or erosive disease at the time of diagnosis. Patients additionally have an increased risk for cardiovascular disease.
 
 ### Inflammatory Bowel Disease–Associated Arthritis
-
-<!-- IBD arthritis sx b:1471244607573-->
 
 Inflammatory bowel disease (IBD), including Crohn disease and ulcerative colitis, may be associated with inflammatory arthritis in 6% to 46% of patients. Onset of arthritis may occur at any time in the course of the bowel disease.
 
@@ -108,8 +98,6 @@ IBD–associated arthritis occurs in three patterns:
 See **[Table 17](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t17)** for information on extra-articular manifestations.
 
 ### Reactive Arthritis
-
-<!-- ignore -->
 
 Reactive arthritis is a rare cause of inflammatory arthritis that can occur following specific genitourinary and gastrointestinal infections, including _Chlamydia trachomatis_ and _Ureaplasma urealyticum_ in the urethra and _Campylobacter, Escherichia coli, Salmonella_, _Shigella_, and _Yersinia_ in the intestine. Reactive arthritis occurs following 2% to 33% of cases of bacterial dysentery, with a higher incidence reported after single source outbreaks. About 90% of _Yersinia_-related cases occur in patients who are HLA-B27 positive, whereas only 30% to 50% of patients with reactive arthritis associated with other infectious agents are HLA-B27 positive.
 
@@ -141,8 +129,6 @@ Management goals in spondyloarthritis are to control pain and inflammation, pres
 
 ### Ankylosing Spondylitis
 
-<!-- ankylosing spondylitis treatment b:754723846205-->
-
 ==NSAIDs are recommended as first-line treatment== in ankylosing spondylitis and remain important in management throughout the course of disease. Patients with ankylosing spondylitis are more likely to respond to NSAIDs and to do so more rapidly and completely than patients with chronic low back pain from other causes. Several studies suggest that, in contrast to most forms of arthritis, ==continuous use of NSAIDs== may help slow disease progression in ankylosing spondylitis. Oral glucocorticoids are not recommended, but intra-articular glucocorticoid injections, including in the sacroiliac joints, can help alleviate pain. Nonbiologic disease-modifying antirheumatic drugs (DMARDs) such as methotrexate have no efficacy in axial disease and limited efficacy in peripheral disease.
 
 According to a 2019 treatment update (**[Figure 33](https://mksap18.acponline.org/app/topics/rm/figures/mk18_a_rm_f33)**), ==persistent symptoms during NSAID== therapy is an indication to escalate treatment to ==TNF inhibitors==. The efficacy of TNF inhibitors in patients with active ankylosing spondylitis has been demonstrated in numerous randomized controlled trials, which showed improvements in clinical, radiographic, and MRI outcomes. Routine serial spine radiography for monitoring, however, is not recommended. With the probable exception of etanercept, TNF-α inhibitors are also effective in treating ankylosing spondylitis–associated anterior uveitis.
@@ -153,8 +139,6 @@ Total hip arthroplasty can be highly effective in reducing pain and restoring fu
 
 ### Psoriatic Arthritis
 
-<!-- psoriatic arthritis treatment b:188639414404-->
-
 Treatment choices in psoriatic arthritis take into account the extent of both skin and joint involvement. ==NSAIDs== may be effective for mild joint disease. ==Methotrexate== is the most commonly used DMARD for psoriatic arthritis. Although benefit can be demonstrated in control of skin disease and joint pain, methotrexate has not been shown to reduce progression of joint damage. ==Sulfasalazine and leflunomide== can also improve joint symptoms. Apremilast is modestly effective for psoriasis and psoriatic arthritis.
 
 In more severe psoriatic arthritis, ==TNF-α inhibitors== (infliximab) have been shown to have superior efficacy in the management of joint symptoms and to slow the progression of radiographic damage, including joint-space narrowing and erosions. In patients with psoriatic arthritis who have uncontrolled disease while taking methotrexate at a dose of 25 mg weekly, the addition of a TNF-α inhibitor is indicated.
@@ -162,8 +146,6 @@ In more severe psoriatic arthritis, ==TNF-α inhibitors== (infliximab) have been
 The biologic agents ==ustekinumab (anti-IL-12/23 antibody) and secukinumab== (anti-IL-17A antibody) have also been approved for treating both psoriasis and psoriatic arthritis, and can improve dactylitis and enthesitis.
 
 ### Inflammatory Bowel Disease–Associated Arthritis
-
-<!-- ignore -->
 
 Various pharmacologic agents may be useful in the treatment of both intestinal and peripheral arthritis related to Crohn disease and ulcerative colitis, including sulfasalazine, azathioprine, 6-mercaptopurine, methotrexate, glucocorticoids, and the TNF-α inhibitors infliximab and adalimumab. NSAIDs can provide symptomatic relief of arthritis symptoms but may occasionally exacerbate IBD.
 

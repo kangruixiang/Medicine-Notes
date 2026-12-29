@@ -17,8 +17,6 @@ Rhabdomyolysis is characterized by the release of intracellular muscle contents 
 
 AKI in rhabdomyolysis typically results from an abundance of filtered heme-pigment leading to acute tubular necrosis; however, the **fractional excretion of sodium** (FENa) is often **unexpectedly low** (<1%) despite the intrinsic renal injury that occurs, possibly due to renal vasoconstriction.  Hyperkalemia, hyperphosphatemia, and ==hyperuricemia== are predominantly due to muscle cell lysis and are often **disproportionate** to the degree of renal failure.  Markedly elevated serum **creatine kinase** (often **>10,000 U/L**) confirms the diagnosis.
 
-<!-- rhabdomyolysis ua b:980646130624-->
-
 This patient with a seizure from phencyclidine (PCP) has urinalysis evidence of blood with minimal red blood cells, raising suspicion for **myoglobinuria** due to **rhabdomyolysis**.
 
 Rhabdomyolysis is characterized by the release of intracellular muscle components into the circulation after muscular injury. Most cases arise due to trauma, compression injury, infection, drug use (eg, PCP), or toxin exposure. Diagnosis is typically made when laboratory results show **markedly elevated creatine kinase** levels (usually >10,000 U/L). Urinalysis often reveals **blood with no red blood cells**, indicating myoglobinuria.

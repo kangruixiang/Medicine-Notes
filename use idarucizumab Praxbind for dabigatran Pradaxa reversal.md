@@ -8,8 +8,6 @@ date: 2023-07-10
 - tags: #literature #icu #hemeonc
 ---
 
-<!-- dabigatran reversal agent b:855767430388-->
-
 - Praxbind (idarucizumab) is a monoclonal antibody Fab fragment that binds dabigatran
 - works in 15 min, lasts 24 h
 - has no effect on factor 10a inhibitors (heparin) [^1]

@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Bactrim
 
-<!-- Bactrim is and MOA, bacteriocidal or static?.. b:1559694370570-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5XGsQLW.jpg)
 
 - Panda: PABA - intermediate in folate synthesis (foliage for folate)
@@ -18,8 +16,6 @@ date: 2020-09-07
 - Toilet paper: trimethoprim (TMP)
 - 2 leaves ducking: TMP blocks dihydrofolate reductase
 - bacteriocidal when together
-
-<!-- Bactrim treats.. b:524278701185-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5XGsQLW.jpg)
 
@@ -32,14 +28,10 @@ date: 2020-09-07
 - Purple fence: activity against gram positive bacteria
 - Old ping pong man in PJs: treats Pneumocystis jirovecii pneumonia (PJP) (old man: cane for inmmunocompromised)
 
-<!-- Bactrim prophylaxis for.. b:1459985466513-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5XGsQLW.jpg)
 
 - Address 200: PJP prophylaxis for CD4 < 200
 - Address 100: toxoplasmosis prophylaxis with TMP/SMX for CD4 <100
-
-<!-- Bactrim SE.. b:70515911707-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5XGsQLW.jpg)
 
@@ -61,8 +53,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sNmuIJJ.jpg)
 
-<!-- Pyrimethamine/sulfadiazine treats.. b:1437821361804-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5XGsQLW.jpg)
 
 - Ghandi cat: treat toxoplasmosis caused by Toxoplasma gondii
@@ -71,15 +61,11 @@ date: 2020-09-07
 
 # Fluoroquinones
 
-<!-- Fluoroquinones MOA, cidal or static?.. b:735716213071-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6VwAAW7.jpg)
 
 - Flowers: fluoroquinolones
 - unwinding braid: inhibit bacterial topoisomerases (e.g. DNA gyrase)
 - bacterialcidal because inhibit transcription
-
-<!-- Fluoroquinones treats.. b:1104737293511-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6VwAAW7.jpg)
 
@@ -96,8 +82,6 @@ date: 2020-09-07
 - Cold walking snowshoer: respiratory quinolones treat atypical “walking” pneumonia caused by Mycoplasma pneumoniae (e.g. levofloxacin, moxifloxacin)
 - Legion of ships: respiratory quinolones treat atypical “walking” pneumonia caused by Legionella pneumophila (e.g. levofloxacin, moxifloxacin)
 
-<!-- Fluoroquinone resistance and SE.. b:1204794965437-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6VwAAW7.jpg)
 
 - Medals: divalent and trivalent cations (e.g. calcium, iron, magnesium) decrease absorption
@@ -110,8 +94,6 @@ date: 2020-09-07
 
 # RIPE
 
-<!-- Ripe is, treatment plan, common SE.. b:374690523759-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - RIPE: Combination of rifampin, isoniazid, pyrazinamide, and ethambutol used to prevent development of resistance
@@ -120,28 +102,20 @@ date: 2020-09-07
 
 ## INH
 
-<!-- INH is, MOA, activated how.. b:971675430302-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - The Isolated Ranger: isoniazid (INH)
 - Mycobacteria cowboy shot off wall: INH acts on the mycobacterial cell wall by inhibiting mycolic acid production
 - Aggravating G tailed cat: INH is activated by a catalase-peroxidase (KatG)
 
-<!-- INH treats.. b:703310678486-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - Middle lobe bullet hole: primary TB (often presents as middle lobe cavity
 - Sleeping: INH can be used alone to treat latent TB infections
 
-<!-- INH resistance.. b:1214734131756-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - Silenced G tailed cat: resistance to INH by downregulating Kat G
-
-<!-- INH SE and prevention.. b:321868687972-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
@@ -157,8 +131,6 @@ date: 2020-09-07
 
 ## Rifampin
 
-<!-- Rifampin is, MOA, prophylaxis, treats, SE.. b:814977532777-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - The Rifle: rifampin
@@ -171,8 +143,6 @@ date: 2020-09-07
 
 ## Ethambutol
 
-<!-- Ethambutol is, MOA, SE.. b:1068124484847-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - Ethel the Horse Whisperer: ethambutol
@@ -182,8 +152,6 @@ date: 2020-09-07
 
 ## Pyrazinamide
 
-<!-- Pyrazinamide SE.. b:634686216588-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvHSCoF.jpg)
 
 - The Pyro: pyrazinamide
@@ -191,8 +159,6 @@ date: 2020-09-07
 - Yarn ball on toe: pyrazinamide may precipitate gout attacks
 
 # Leprosy
-
-<!-- MAC demographics, treatment, prophylaxis, SE.. b:371250656222-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HkOUx2l.jpg)
 
@@ -204,8 +170,6 @@ date: 2020-09-07
 - Buttes: rifabutin (may be added as a third agent in treatment of MAC infection)
 - Rifle: rifampin (related to rifabutin)
 - Speeding chrome bumper: rifampin and rifabutin activate cytochrome P450; not as strong of an activator as driver brings cart to a halt
-
-<!-- leprosy treatment and SE.. b:1325448797093-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HkOUx2l.jpg)
 

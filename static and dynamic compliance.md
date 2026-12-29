@@ -8,8 +8,6 @@ date: 2023-11-07
 - tags: #permanent #pulmonology
 ---
 
-<!-- static vs dynamic compliance b:1018922994052-->
-
 ==Static compliance== is normal between 70-100. It's tidal volume over driving pressure.
 
 $$\frac{T_v}{P_{plat}-PEEP}$$

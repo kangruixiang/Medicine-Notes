@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 25 Immunodeficiency
 
-<!-- ignore.. b:599821716506-->
-
 |          | Cellular | Humoral          |
 | -------- | -------- | ---------------- |
 | Adaptive | T        | B and Antibodies |
@@ -72,8 +70,6 @@ Immune deficiency types:
 
 ## Hyper IgM
 
-<!-- hyper IgM treatment.. b:323373971461-->
-
 - Path: can't convert M to G
 - symptoms: nonspecific
 - diagnosis
@@ -82,8 +78,6 @@ Immune deficiency types:
 - treatment: nothing. IgM usually enough
 
 # T
-
-<!-- ignore.. b:1543524091311-->
 
 ## DiGeorge
 
@@ -120,8 +114,6 @@ Immune deficiency types:
 
 ## SCID
 
-<!-- SCID path, symptoms, diagnosis, treatment b:369186762492-->
-
 - path: no immune system, defense, no B or T. ADA def. Mega-AIDS but HIV negative.,
 - symptoms: infection on any exposure
 - diagnosis
@@ -130,8 +122,6 @@ Immune deficiency types:
 - treatment: isolate. Bubble baby. Bactrim. Bone marrow transplant
 
 # Phagocytosis
-
-<!-- ignore.. b:884219691003-->
 
 ## CGD
 

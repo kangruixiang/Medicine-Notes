@@ -7,7 +7,6 @@ date: 2020-09-07
 - related: [[Endocrinology]]
 
 ---
-<!-- euglycemic DKA cause, sx b:309644398563-->
 
 This patient has acute anion gap metabolic acidosis associated with abdominal pain, nausea, and vomiting. In light of the positive urine ketone screen, this most likely represents **euglycemic diabetic ketoacidosis** (euDKA), a recognized complication of **sodium-glucose cotransporter-2 (SGLT2) inhibitor** (eg, canagliflozin) therapy.
 

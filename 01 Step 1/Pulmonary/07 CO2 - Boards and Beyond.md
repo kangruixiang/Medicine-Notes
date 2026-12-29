@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 07 CO2 - Boards and Beyond
 
-<!-- CO2 transported how, enzyme responsible, where is enzyme located b:874941334432-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/r02ZvQI.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4z2tUF0.jpg)
@@ -13,8 +11,6 @@ date: 2020-09-07
 - CO2 stored as HCO3 to be transported to lungs
 
 ## Bohr Effect
-
-<!-- Bohr effect, result on O2 curve b:940899745090-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4YNdSiJ.jpg)
 
@@ -29,15 +25,11 @@ date: 2020-09-07
 
 ## Cl Shift
 
-<!-- Cl shift b:1677507633087-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4phtB6k.jpg)
 
 - high bicarb inside cell diffuse out, in exchange for Cl
 
 ## Haldane
-
-<!-- Haldane effect b:137668330356-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ilmGT5K.jpg)
 
@@ -52,15 +44,11 @@ date: 2020-09-07
 - purple line: normally, more PCO2 in blood = more bound to Hb
 - in reality, blue line: even more bound to Hb at low O2 level
 
-<!-- Tissue vs lungs. Significance of Bohr and Haldane effect b:273554934046-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/l4Z0Iy0.jpg)
 
 - B**o**hr for **O**2
 
 # High Altitude
-
-<!-- high altitude and blood gas, dissociation curve, other symptoms b:134649050832-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/kvpjtfO.jpg)
 
@@ -76,8 +64,6 @@ date: 2020-09-07
 
 # Exercise
 
-<!-- exercise and blood gas. Arterial vs venous b:1577359105741-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UdhURcm.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/x7IWb0o.jpg)
@@ -90,8 +76,6 @@ date: 2020-09-07
 
 # Cerebral blood flow
 
-<!-- cerebral blood flow control. Panic attack result b:1526616899033-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sUtZlQO.jpg)
 
 - cerebral vasodilator
@@ -102,14 +86,10 @@ date: 2020-09-07
 
 # Breathing
 
-<!-- breathing stimulus central and peripheral b:761962734985-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LFrtDQK.jpg)
 
 - CO2 in blood stream major stimulus, not O2
 - PNS chemoreceptor: only kick in under severe hypoxia, normally CNS working
-
-<!-- COPD, ventilator, ALS common blood gas, pathogenesis b:909173575149-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/K9IKJnq.jpg)
 

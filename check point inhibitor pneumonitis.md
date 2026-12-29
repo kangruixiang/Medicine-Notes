@@ -8,8 +8,6 @@ date: 2024-10-13
 - tags: #literature #pulmonology
 ---
 
-<!-- check point inhibitor pneumonitis cause, duration on onset, stages, treatment -->
-
 This patient has developed pneumonitis from checkpoint inhibitor immunotherapy. ==Nivolumab== and other antiprogrammed cell death receptor 1 ==(PD-1)== or antiprogrammed cell death ligand 1 ==(PD-L1)== monoclonal antibodies have been associated with toxicity, including pneumonitis, in an increasing number of patients treated. PDL-1 agents are used in the treatment of lung cancer and melanoma. Immune checkpoint inhibitors (ICI) work by harnessing the intrinsic immune response against tumor antigens by removing the controls on T-cell activation by antigen presenting cells. Normally, the role of the PD-1 pathway is to promote tolerance to self-antigens to prevent autoimmunity and to limit normal tissue damage. Nivolumab is a human IgG4 monoclonal antibody.
 
 The pneumonitis following treatment with checkpoint inhibitors can range from mild to severe and fatal. ICI toxicity usually starts at a median of ==2.8 months== (range 9 days to 19 months) after initiating therapy. Patients present with the gradual onset of dyspnea, dry cough, and exercise desaturation usually without associated symptoms. Fever, chills, sweats, weight loss, chest pain, or hemoptysis are described but are less common. Up to one-third of patients are asymptomatic. On chest imaging (CT is the imaging procedure of choice), findings may include ==interstitial pneumonitis== favoring ==nonspecific interstitial pneumonia== (NSIP) (as in this case), acute interstitial pneumonitis, ground glass opacities, cryptogenic organizing pneumonia pattern with patchy consolidation/mass like formation with or without air bronchograms in a peripheral or subpleural distribution, hypersensitivity like pattern with centrilobular nodules, bronchiolitis, tree-in–bud pattern, ==cysts==, bronchiectasis, or a mixture of nodular and other subtypes. A sarcoidal-like reaction with hilar and mediastinal adenopathy and nodular disease has also been described.
@@ -28,13 +26,9 @@ Lymphangitic spread of lung cancer would be less likely to occur this soon durin
 
 ---
 
-<!-- checkpoint inhibitor pneumonitis grading b:1560030511104-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026123810.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241112101157.png)
-
-<!-- checkpoint inhibitor pneumonitis treatment b:116519747276-->
 
 This patient has ==pneumonitis== due to treatment with pembrolizumab, an ==immune checkpoint inhibitor== (ICI). ==ICI pneumonitis== is a diagnosis of exclusion and requires the rejection of other diagnostic possibilities including infection, pulmonary edema, pulmonary embolism, and exacerbation of chronic respiratory disease. ICI pneumonitis is graded from 1-5 (see Figure 9). ==Withholding of ICI therapy== and, for grade 2 or higher toxicity, administration of ==glucocorticoids== are the cornerstones of therapy for ICI pneumonitis. While most patients with ICI pneumonitis respond to these interventions, a minority, such as this patient, experience progression to life-threatening respiratory failure. While data are limited, addition of an additional immunosuppressive agent such as ==infliximab== (with or without ==cyclophosphamide==) or ==mycophenolate== is generally indicated. This patient improved clinically after infliximab was added, and follow-up chest CT images obtained approximately 12 weeks after treatment are shown in Figures 10-12. The incidence of ICI pneumonitis is approximately 5% and is lower in patients treated with an ICI combination that includes an anti-programmed cell death protein 1 or anti-programmed cell death ligand 1 monoclonal antibody (3%) than in patients treated with an ICI combination that includes an anti-cytotoxic T-lymphocyte antigen 4 antibody (10%). The incidence of the most severe forms of ICI pneumonitis (grade ≥3) is slightly below 1%. The timing of ICI pneumonitis is variable, with a median onset of symptoms of 2.8 months after treatment. The choice to reinitiate ICI therapy after toxicity has occurred is complex and dependent on multiple factors, including the severity of the toxicity, the degree of responsiveness to immunosuppressive agents, and the availability of non-ICI treatment options.
 

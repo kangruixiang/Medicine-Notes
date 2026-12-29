@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- diagnostic criteria and treatment of acute chest syndrome in sickle cell patients b:262508489837-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241012100936.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250918092959.png)

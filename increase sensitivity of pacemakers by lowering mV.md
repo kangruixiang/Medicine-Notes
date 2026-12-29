@@ -11,8 +11,6 @@ sr-ease: 270
 - tags: #permanent
 ---
 
-<!-- pacemaker sensitivity, what does increase or decrease sensitivity mean? b:280709294365-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719081342.png)
 
 - pacemaker will see based on how high the "brick-wall" is

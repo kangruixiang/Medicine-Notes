@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 16 Cardiac AP
 
-<!-- cardiac myocyte AP happen where in heart, different phases b:31473392761-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kKYkDpY.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cDKm4Ps.jpg)
@@ -50,20 +48,14 @@ date: 2020-09-07
 
 - Pushing away the curtain: class III antiarrhythmics block K+ channels prolonging phase 2 and 3 of the cardiac action potential -> prolonged refractory period
 
-<!-- skeletal muscle vs heart muscle AP b:98682242856-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wAEE568.jpg)
 
 - No Ca involvement
 - each cell individually depolarized by neuron
 
-<!-- refractory period of cardiac myocyte is b:177961877831-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/WQKAX6m.jpg)
 
 # Pacemaker AP
-
-<!-- pacemaker AP, phases. AV and SA differ how b:564976773205-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JVD4PMg.jpg)
 
@@ -82,8 +74,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/l00WrIq.jpg)
 
 - fast Na need -85 to function: fewer inward rectifier K (-85 resting membrane) > resting always above -60 > fast Na does not work
-
-<!-- drugs affecting pacemaker include, moa, effects b:1267725946023-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/W7iCSDR.jpg)
 
@@ -115,8 +105,6 @@ date: 2020-09-07
 - Sliding up the keys: beta blockers prolong phase 4 of the nodal action potential -> decreased pacemaker activity, prolonged conduction time and refractory period.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R0a6ktG.jpg)
-
-<!-- ways to modify phase 4, result b:1342228888175-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MWjamNY.jpg)
 

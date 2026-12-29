@@ -7,7 +7,7 @@ date: 2024-09-17
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- Mounier Kuhn Syndrome etiology, patient, imaging b:27489762904-->
+
 - etiology: atrophy of elastic fibers in trachea and major airways
 - patient: usually younger, recurrent pneumonia
 - CXR: dilated trachea

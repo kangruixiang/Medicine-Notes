@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #pulmonology #icu #literature
 ---
 
-<!-- lung transplant medication interaction with azoles b:952409288089-->
-
 - azoles are CYP450 inhibitors ([[CYP450 inducers, inhibitors]]) and also metabolized by liver
 - lung transplant medications frequently are CYP450 substrates
 	- substrates: tacrolimus (neurotoxicity as hand tremor and AKI), cyclosporine

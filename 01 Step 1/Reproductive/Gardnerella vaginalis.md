@@ -4,23 +4,17 @@ date: 2020-09-07
 
 # Gardnerella vaginalis
 
-<!-- Gardnerella vaginalis morphology and disease b:367992030614-->
-
 **Pleomorphic, gram-variable bacillus** that causes **bacterial vaginosis** (infection of vagina by bacteria).
 
 Gram variable stain: pink and purple on wall
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e8DGnEz.jpg)
 
-<!-- G. vaginalis cause and trasmission b:446688040577-->
-
 **Alterations in natural vaginal flora such as sexual activity** may lead to the proliferation and overgrowth of _G. vaginalis_, leading to bacterial vaginosis. However, bacterial vaginosis is **not a sexually-transmitted infection**.
 
 - normally maintained by lactobacillus at 4.0-4.5
   Bacterial overgrowth disrupts normal flora:
   ![](https://photos.thisispiggy.com/file/wikiFiles/e8DGnEz.jpg)
-
-<!-- Risks for changing vaginal flora b:1300295165603-->
 
 Risks for changing flora
 
@@ -30,16 +24,12 @@ Risks for changing flora
 - Douching
 - Common in pregnant women
 
-<!-- G. vaginalis symptoms b:1483800999975-->
-
 Women with bacterial vaginosis are **mainly asymptomatic**. Symptomatic women typically present with **off-white, thin, and homogenous** **vaginal discharge**and/or **fishy** **vaginal odor**.
 
 - pregnant women at risk of spontaneous abortion (Foster)
   ![](https://photos.thisispiggy.com/file/wikiFiles/1eSb24M.jpg)
   Fishy smell, thin white on vulva:
   ![](https://photos.thisispiggy.com/file/wikiFiles/e8DGnEz.jpg)
-
-<!-- G. vaginalis diagnosis b:548361322495-->
 
 Diagnosis of bacterial vaginosis is made based on the presence of at least three of the following four criteria:
 
@@ -48,8 +38,6 @@ Diagnosis of bacterial vaginosis is made based on the presence of at least three
 - **Positive whiff-amine test**, which is characterized by the presence of fishy odor when KOH is added to a sample of vaginal discharge
   Dog: KOH whiff
   ![](https://photos.thisispiggy.com/file/wikiFiles/e8DGnEz.jpg)
-
-<!-- Gardnerella vaginalis histology b:240945128039-->
 
 **Clue cells on saline wet mount**
 
@@ -62,8 +50,6 @@ Clue cells:
 Clue
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e8DGnEz.jpg)
-
-<!-- G. vaginalis treatment b:728361338383-->
 
 Treatment for bacterial vaginosis includes **metronidazole** or **clindamycin**. 
 

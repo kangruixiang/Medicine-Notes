@@ -6,13 +6,9 @@ date: 2020-09-07
 
 - related: [[02 Platelets]]
 
-<!-- inherited platelet disorders include.. b:209713914867-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8ZEWR3w.jpg)
 
 ## Glanzman's
-
-<!-- glanzman's thrombasthenia pathogenesis, symptoms, diagnosis.. b:676524971093-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/kGPUWCf.jpg)
 
@@ -20,8 +16,6 @@ date: 2020-09-07
 - nl aggregation with ristocetin test
 
 ## Bernard
-
-<!-- Bernard Soulier syndrome pathogenesis, symptoms, diagnosis, smear.. b:983971165730-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BZypoMZ.jpg)
 
@@ -32,13 +26,9 @@ date: 2020-09-07
 
 ## WiskottAldrich
 
-<!-- wiskott aldrich syndrome pathogenesis, gene mutation, symptoms.. b:611843271381-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ofJ93TG.jpg)
 
 # Acquired
-
-<!-- acquired platelet disorders include.. b:53162344953-->
 
 - ITP
 - TTP
@@ -50,8 +40,6 @@ date: 2020-09-07
 - Hayde's
 
 ## ITP
-
-<!-- ITP cause, pathogenesis, diagnosis, treatment.. b:680397077639-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/h6UEXib.jpg)
 
@@ -65,8 +53,6 @@ date: 2020-09-07
 - platelet thrombi: platelet low, coagulation factors not consumed
 
 ## TTP
-
-<!-- TTP pathogenesis, causes, symptoms, diagnosis, treatment.. b:1532419751198-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XfsfewP.jpg)
 
@@ -100,8 +86,6 @@ date: 2020-09-07
 
 ## HUS
 
-<!-- HUS is, pathogenesis, demographics, causes.. b:1468554505884-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tqcsx57.jpg)
 
 - distinguish from TTP: no fever or CNS symptoms (TTP only with kidney)
@@ -111,8 +95,6 @@ date: 2020-09-07
 - platelet thrombi: platelet low, coagulation factors not consumed
 
 ## DIC
-
-<!-- DIC pathogenesis, causes, diagnosis, treatment.. b:913792800765-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/o3zOq2u.jpg)
 
@@ -137,23 +119,17 @@ date: 2020-09-07
 
 ## Uremia
 
-<!-- uremia causes, pathogenesis, labs.. b:1149002570865-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VWNk4x5.jpg)
 
 - caused by toxins, not platelets
 
 ## Thrombocytopenia
 
-<!-- thrombocytopenia causes, normal vs when bleeding, treatment.. b:1142809965536-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6KjJGS4.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DIkU16w.jpg)
 
 ## Von Willebrand
-
-<!-- von willebrand disease inheritance, symptoms, diagnosis, treatment.. b:1271556299051-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZrgXMS5.jpg)
 
@@ -173,8 +149,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/1BHxHbz.jpg)
 
 ## Hayde's
-
-<!-- Heyde's syndrome pathogenesis, symptoms, treatment.. b:455167557608-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s4EF1vV.jpg)
 

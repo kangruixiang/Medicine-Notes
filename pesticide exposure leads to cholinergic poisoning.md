@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #literature #icu
 ---
 
-<!-- what does pesticide exposure and poisoning look like? Treatment? -->
-
 This patient is exhibiting many of the clinical characteristics of ==cholinergic poisoning==, likely related to ==carbamate pesticide exposure==. Proper management of severe poisoning includes ==supportive measures==, high doses of ==atropine==, and ==diazepam and pralidoxime==.
 
 Cholinergic poisoning can be caused by ==organophosphate pesticides==; ==military nerve agents==; and many medications, including ==neostigmine and physostigmine==. Organophosphates act by ==inhibiting acetylcholinesterase== at neural junctions. Exposed humans can have prominent CNS and autonomic nervous system effects. In many cases, muscarinic, nicotinic, and CNS effects are apparent.

@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #icu
 ---
 
-<!-- what is recirculation in ECMO? What sign to look for? b:922651675964-->
-
 Recirculation occurs with VV-ECMO when reinfused oxygenated blood is withdrawn through the drainage cannula without passing through the systemic circulation and therefore is not contributing to the patient’s oxygenation. A ==classic sign== of recirculation is the ==presence of a low peripheral SpO2== and a ==high preoxygenator saturation==. Factors that commonly affect recirculation include cannula configuration and positioning, pump speed, and ECMO blood flow rate. Strategies to mitigate recirculation include a trial to ==decrease ECMO blood flow rates==, ==repositioning of the femoral venous drainage cannula==, or ==conversion of a dual-cannula configuration== to a single-cannula configuration where recirculation is less commonly observed. [^1][^2][^3][^4][^5]
 
 [^1]: [[SEEK Questionnaires]]

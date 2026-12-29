@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 20 PE - Boards and Beyond
 
-<!-- PE, DVT pathogenesis. DVT diagnosis b:136623781239-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dJILINh.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DuCKOMw.jpg)
@@ -21,8 +19,6 @@ date: 2020-09-07
 
 # Symptoms
 
-<!-- PE symptoms, death 2 causes b:1329584557962-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUrZYd4.jpg)
 
 - worse with deep breath
@@ -31,8 +27,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/vLyliWq.jpg)
 
 # Diagnosis
-
-<!-- PE diagnosis, labs, imaging, EKG b:604307496567-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/irIn5VT.jpg)
 
@@ -71,8 +65,6 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- DVT/PE treatment and prevention b:905159313832-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nb5OfJu.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BKK1zf2.jpg)
@@ -83,8 +75,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/wZWec91.jpg)
 
 # Fat Embolism
-
-<!-- fat embolism pathogenesis and symptoms b:430158616919-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/UTDXGGQ.jpg)
 
@@ -98,8 +88,6 @@ date: 2020-09-07
 - pt after trauma present with dyspnea, confusion, petechiae
 
 # Amnionic Fluid Embolism
-
-<!-- amnionic fluid embolism pathogenesis, symptoms b:986421776218-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HUNoqGD.jpg)
 

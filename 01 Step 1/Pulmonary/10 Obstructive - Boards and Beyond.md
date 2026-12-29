@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # 10 Obstructive - Boards and Beyond
 
-<!-- obstructive disease FEV, FVC, FEV/FVC b:302565185263-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HylgFxz.jpg)
-
-<!-- obstructive lung disease causes b:1327786512396-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JVqt3kN.jpg)
 
@@ -16,13 +12,9 @@ date: 2020-09-07
 
 # Chronic Bronchitis
 
-<!-- chronic bronchitis diagnosis criteria and risks b:1435977368522-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/d3u4TL0.jpg)
 
 - completely arbitrary clinical definition
-
-<!-- chronic bronchitis pathogenesis, biopsy, symptoms, complications b:530681332709-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/d8SOpYe.jpg)
 
@@ -45,8 +37,6 @@ date: 2020-09-07
 
 # Emphysema
 
-<!-- emphysema 2 causes, differences, pathogenesis b:57841698872-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QcrxG9K.jpg)
 
 - think smoke rising up to upper lobe
@@ -63,34 +53,24 @@ date: 2020-09-07
 
 - bronchus collapse during exhalation
 
-<!-- emphysema biopsy, gross, xray b:955557225290-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pvojSGD.jpg)
 
 - big white space, thin septa (tissue dividing space)
 - left lower: black spots, evidence of centrilobular damage
-
-<!-- emphysema symptoms b:676850640010-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TiORQci.jpg)
 
 - hyperventilation: to get remaining functioning alveoli to do more work
 - hyperventilating = more work = weight loss
 
-<!-- emphysema lung and FRC volume graph b:1077262729986-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Lt7jE19.jpg)
 
 - emphysema: blue line shift to left, less elastic recoil
 - FRC shift up, higher volume at end of quiet breath, barrel chest
 
-<!-- chronic bronchitis vs emphysema b:344895633279-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OvQstGp.jpg)
 
 ## AAT
-
-<!-- AAT inheritance, pathogenesis, symptoms, classic case, age of onset, CI b:1521651861445-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/J2Ysqfu.jpg)
 
@@ -104,15 +84,11 @@ date: 2020-09-07
 
 # COPD
 
-<!-- COPD is, causes b:1113849984944-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KXbhpt8.jpg)
 
 - usually just include chronic bronchitis and emphysema; asthma has its own treatment
 
 # Asthma
-
-<!-- asthma pathogenesis, association b:316989265447-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mbQxqY.jpg)
 
@@ -120,8 +96,6 @@ date: 2020-09-07
 - overreact to stimulus and bronchorestrict
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1O2nTE.jpg)
-
-<!-- asthma triggers, aspirin trigger pathogenesis and treatment b:587609018070-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aZOmIPA.jpg)
 
@@ -140,16 +114,12 @@ date: 2020-09-07
 
 - ASA umpire grabbing Coach Cox: inhibition of COX shifts the AA metabolism to the LOX leukotriene pathway (exaggerated in aspirin-induced asthma)
 
-<!-- asthma symptoms, inspiration, expiration b:858409496656-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bVIqk2e.jpg)
 
 - normal I/E: 1 to 2
 - asthma: expiratory phase prolonged, longer for air to get out. 1/4 or 1/5
 - reduced peak flow (image). Highest velocity of air flow
 - status asthmaticus: severe, hypoxia
-
-<!-- asthma diagnosis, sputum findings, cardiac findings b:10710089254-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Qk2udSe.jpg)
 
@@ -164,25 +134,17 @@ date: 2020-09-07
 
 # Bronchiectasis
 
-<!-- bronchiectasis is, pathogenesis b:1318451508043-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uLjuQHF.jpg)
 
 - chronic inflammation causing permanently dilated airways
 - obstruction: small airways thickened
 
-<!-- bronchiectasis gross and CT b:457321984819-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q36hDLJ.jpg)
-
-<!-- bronchiectasis symptoms and complications b:384901125003-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8Waemls.jpg)
 
 - infection both cause and consequence
 - rare cause of amyloidosis: anything causes chronic inflammation can lead to secondary amyloidosis
-
-<!-- bronchiectasis causes b:270692946175-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2ALgRGQ.jpg)
 
@@ -193,8 +155,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1O2nTE.jpg)
 
 ## Ciliary Dyskinesia
-
-<!-- primary ciliary dyskinesia cause, symptoms, classic case b:382399240498-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OBKkeML.jpg)
 
@@ -212,8 +172,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1O2nTE.jpg)
 
 ## ABPA
-
-<!-- ABPA cause, pathogenesis, demographics, diagnosis, treatment b:1261582320564-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R20MEIF.jpg)
 

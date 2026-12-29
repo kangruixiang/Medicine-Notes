@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Diptheria
 
-<!-- diptheria age, cause, symptoms, diagnosis, treatment, complication b:524574068595-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191205161407684.png)
 
 This young patient who did not receive age-appropriate vaccinations has fever, sore throat, and pharyngeal grey patches coalescing into a pseudomembrane, suggesting **diphtheria** infection.

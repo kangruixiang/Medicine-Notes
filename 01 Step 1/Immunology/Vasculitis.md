@@ -4,18 +4,12 @@ date: 2020-09-07
 
 # Vasculitis
 
-<!-- vasculitis overview pathogenesis b:1057684159631-->
-
 ![](https://i.imgur.com/56HM9OE.jpg)
 
 - very rare in real life
 - organ specific symptoms because vessel lumen occludes
 
-<!-- 3 types of vasculitis, diseases b:1081905184217-->
-
 ![](https://i.imgur.com/reeeL9a.jpg)
-
-<!-- vasculiitis general skin symptoms, term b:648798184080-->
 
 ![](https://i.imgur.com/hMT7V9M.jpg)
 
@@ -25,19 +19,13 @@ date: 2020-09-07
 
 - see palpable purpura = vasculitis
 
-<!-- vasculitis treatment b:1598041964259-->
-
 ![](https://i.imgur.com/7MbLPWt.jpg)
 
 # Large Vessel
 
-<!-- large vessel vasculitis diseases b:1118212180461-->
-
 ![](https://i.imgur.com/Pxc50XZ.jpg)
 
 ## Temporal Arteritis
-
-<!-- temporal arteritis aka, cause, demographics, symptoms, feared result. Classic case and lab, treatment b:654362954746-->
 
 ![](https://i.imgur.com/vGa1NNL.jpg)
 
@@ -51,8 +39,6 @@ date: 2020-09-07
 - high IL6
 
 ## Takayasu
-
-<!-- takayasu's arteritis aka, cause, demographics, symptoms, classic imaging b:55574609039-->
 
 ![](https://i.imgur.com/ECwR2Nh.jpg)
 
@@ -69,8 +55,6 @@ date: 2020-09-07
 
 ## Kawasaki
 
-<!-- kawasaki cause, demographics, symptoms, feared result, treatment b:80760515852-->
-
 ![](https://i.imgur.com/rn2pTV6.jpg)
 
 ![](https://i.imgur.com/xJab6mq.jpg)
@@ -84,21 +68,15 @@ date: 2020-09-07
 
 ### Scarlet
 
-<!-- kawasaki vs scarlet fever b:906699661452-->
-
 ![](https://i.imgur.com/S8OgeXa.jpg)
 
 - scarlet fever: sore throat
 
 ### Reye
 
-<!-- reye syndrome cause, symptoms b:1549763670877-->
-
 ![](https://i.imgur.com/jlE8tdY.jpg)
 
 ## Buerger
-
-<!-- buerger's disease aka, demographics, cause, symptoms, treatment b:477027762943-->
 
 ![](https://i.imgur.com/7Tacug7.jpg)
 
@@ -109,8 +87,6 @@ date: 2020-09-07
 - characterized histologically by intraluminal thrombus and prominent inflammatory cell infiltrate with **relative sparing of the vessel wall.**
 
 ## PAN
-
-<!-- PAN is, cause, demographics, symptoms, classic imaging b:1009899006695-->
 
 ![](https://i.imgur.com/AGuZIyR.jpg)
 
@@ -130,8 +106,6 @@ date: 2020-09-07
 
 ## HS purpura
 
-<!-- HS purpura demographics, cause, symptoms, diagnosis, feared result b:881336816636-->
-
 ![](https://i.imgur.com/J9Gde87.jpg)
 
 - complement activated via alternative/lectin pathway. IgA does not fix complement
@@ -144,20 +118,14 @@ date: 2020-09-07
 
 ## ANCA
 
-<!-- ANCA diseases, similarity b:1130374169206-->
-
 ![](https://i.imgur.com/xmB2yZO.jpg)
 
 - pulmonary different for each; renal similar for all 3
 - lower right: negative IF, no Ig
 
-<!-- ANCAs are, 2 types, diseases for each type b:1620910332346-->
-
 ![](https://i.imgur.com/KtbIDBx.jpg)
 
 ## Churg Strauss
-
-<!-- churg-strauss classic case, labs b:837358180298-->
 
 ![](https://i.imgur.com/YwLBcAC.jpg)
 
@@ -166,34 +134,22 @@ date: 2020-09-07
 
 ## Wegener
 
-<!-- wegener aka, symptoms, labs b:4239586676-->
-
 ![](https://i.imgur.com/R7azSd4.jpg)
 
 - **saddle nose** due to ulcers
 
 ## Microscopic polyangitis
 
-<!-- microscopic polyangiitis symptoms, labs b:1134168397000-->
-
 ![](https://i.imgur.com/J76rqWV.jpg)
 
 ## Goodpasture
-
-<!-- goodpasture cause, symptoms, labs, classic case, difference from Wegener b:699240675876-->
 
 ![](https://i.imgur.com/bmQaFu9.jpg)
 
 - positive Ig stain
 
-<!-- high yield features of each vasculitis disease b:1457105603938-->
-
 ![](https://i.imgur.com/YotdR9h.jpg)
 
-<!-- treatment high yields of each vasculitis disease b:815336198734-->
-
 ![](https://i.imgur.com/DrCUb0K.jpg)
-
-<!-- blood test summaries of each vasculitis disease b:867419504679-->
 
 ![](https://i.imgur.com/cI1Z6Wm.jpg)

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 07 Wiggers and Venous
 
-<!-- Wigger's diagram, normal b:1632945125634-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kTgzrmh.jpg)
 
 - LA: lowest pressure of the three curves
@@ -29,27 +27,19 @@ date: 2020-09-07
 
 ## Pathologic
 
-<!-- Wigger's diagram, aortic stenosis b:661257825563-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/obMDsEa.jpg)
 
 - LV pressure rises very high, above aortic pressure, aortic stenosis
-
-<!-- Wigger's diagram mitral stenosis b:795809509968-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JKOz7kY.jpg)
 
 - LA pressure already higher than LV in all systole and diastole, mitral stenosis
 - LA pressure has to rise higher than usual to push through the valve
 
-<!-- Wigger's diagram, mitral regurg b:190445829913-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZMWy36F.jpg)
 
 - normally: LA pressure goes up a little during systole
 - diseased: LA pressure goes up very high during systole, filling atrium in systole, mitral regurg
-
-<!-- Wigger's diagram aortic regurg b:1235703119353-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ykJiHNE.jpg)
 
@@ -57,8 +47,6 @@ date: 2020-09-07
 - aortic regurg
 
 # Venous Tracing
-
-<!-- Venous tracing normal, TV open and close when, RV filling and contraction when. Corrsponding Wigger's diagram b:975929332182-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zGe41dd.jpg)
 
@@ -88,8 +76,6 @@ date: 2020-09-07
 - V wave just after S2 (closure of aortic valve)
 
 ## Pathologic
-
-<!-- pathologic venous tracing curves b:432260672294-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LLmd808.jpg)
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # cardiac resynchronization therapy
 
-<!-- biventricular pacemaker criteria b:681771199070-->
-
 In selected patients, **cardiac resynchronization therapy** with simultaneous pacing of the right and left ventricles (biventricular pacing) has been shown to improve exercise tolerance and NYHA functional class, and reduce the rate of recurrent hospitalization and overall mortality.
 
 Current guidelines recommend biventricular pacing devices for patients in sinus rhythm who meet **all of the following criteria:**

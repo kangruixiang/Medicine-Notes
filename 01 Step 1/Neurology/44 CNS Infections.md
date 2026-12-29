@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 44 CNS Infections
 
-<!-- CNS infections in HIV patients include.. b:627876888895-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X3VIjAi.jpg)
 
 # Cryptococcus
-
-<!-- cryptococcus is, transmission, virulence factor, demographics.. b:1261949457434-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xq86Z8d.jpg)
 
@@ -29,8 +25,6 @@ date: 2020-09-07
 - pigeons with droppings. Archaeologists coughing: Cryptococcus is inhaled from soil and/or pigeon droppings. Settles in lungs
 - cane: Immunocompromised (HIV)
 
-<!-- cryptococcus symptoms, treatment.. b:115662381479-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PHJvhfc.jpg)
 
 - different from bacterial (abrupt onset)
@@ -42,8 +36,6 @@ date: 2020-09-07
 - Neck brace: Can cause cryptococcosis, a fungal meningitis. Most common cause of fungal meningitis
 - sweating: fever
 - frogs, pinecone, with flute: flucytosine/amphoterecin B joint treatment with maintenaince fluconazole
-
-<!-- cryptococcus diagnosis.. b:651239780525-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/k37Euim.jpg)
 
@@ -63,7 +55,5 @@ date: 2020-09-07
 - soap bubbles on head: Causes "soap bubble" lesions in gray matter
 
 # PML
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Rcolq3t.jpg)

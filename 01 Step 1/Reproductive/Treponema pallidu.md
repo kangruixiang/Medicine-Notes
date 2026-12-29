@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Treponema pallidu
 
-<!-- *Treponema pallidum* morphology and disease b:772163525573-->
-
 **Microaerophilic spirochete** that causes **syphilis**.
 
 - microaerophilic: need oxygen but not too much
@@ -18,25 +16,15 @@ Spiral galaxy, dark microscope
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zF4HIUj.jpg)
 
-<!-- *Treponema pertenue* location and disease b:196366968077-->
-
 Mainly found in tropical areas and causes **yaws**, which manifest as **destructive lesions of skin and bones**.
-
-<!-- T. pallidum transmission b:1248573321493-->
 
 Transmission occurs via **contact (sexual or casual) with skin lesions containing the spirochete**, penetrating mucous membranes and causing systemic spread, or **transplacentally**.
 
 ## Primary syphilis
 
-<!-- Primary syphilis incubation period b:1031995777062-->
-
 Occurs after an average incubation period of two to three weeks.
 
-<!-- Primary syphilis symptoms b:506038178597-->
-
 characterized by a **painless ulcerating papule known as a chancre** on genitalia or _mouth (Foster)_
-
-<!-- Differentiate between primary syphilis, klebsiella granulomatis, and hemophilus ducreyi chancroid b:961004303893-->
 
 - syphilis: **painless, non-exudative, clean, hard base with indurated margins ("punched out base with rolled edges")**.
 - granuloma inguinale: **painless ulcer with a beefy red base and irregular borders**
@@ -47,11 +35,7 @@ characterized by a **painless ulcerating papule known as a chancre** on genital
 
 ## Secondary syphilis
 
-<!-- Secondary syphilis time b:739537552556-->
-
 Occurs from a **few weeks to months after primary syphilis**.
-
-<!-- Secondary syphilis symptoms b:762637557738-->
 
 Presents with a **non-specific systemic illness**, commonly referred to as the “**great imitator**.”
 
@@ -87,13 +71,9 @@ spirochetes seen on darkfield microscopy
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8LLn2x6.jpg)
 
-<!-- Condyloma accuminata vs latum appearance b:640034362369-->
-
 Contrast the **wet, raised, gray to white lesions** of condyloma lata (secondary syphilis) with condyloma accuminata (HPV infection), which is characterized by raised, **cauliflower-like, bulky, dry lesions** around genitalia.
 
 ## Tertiary syphilis
-
-<!-- Tertiary syphilis time and 3 main symptoms b:1093996890651-->
 
 Occurs years after untreated syphilis infection and can be divided into:
 
@@ -111,8 +91,6 @@ Damage to posterior columns of spinal cord
 
 ## Gummatous
 
-<!-- Gummatous tertiary syphilis symptoms b:1081344449288-->
-
 is characterized by a **gumma that can occur in the skin, bones, and internal organs**. On the skin, gummas present as **ulcers or granulomatous lesions with a round, irregular shape**. Visceral gummas may present as a **mass lesion**. Gummas are **usually absent of any causative organisms**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PjPvpM9.jpg)
@@ -123,8 +101,6 @@ Gumma:
 
 ## CV
 
-<!-- Cardiovascular tertiary syphilis symptoms b:1327603827230-->
-
 Classically affects the **ascending thoracic aorta**, manifesting as a **dilated aorta** and **aortic valve regurgitation**. The pathogenesis stems from a **proliferative endarteritis that affects the vasa vasorum** of the aorta, leading to medial necrosis and loss of elastic fibers.
 
 Tree branches. Destroys vasa vasorum. Tree barking appearance
@@ -132,8 +108,6 @@ Tree branches. Destroys vasa vasorum. Tree barking appearance
 ![](https://photos.thisispiggy.com/file/wikiFiles/8LLn2x6.jpg)
 
 ## CNS
-
-<!-- CNS tertiary syphilis symptoms b:188215024000-->
 
 can be asymptomatic early on or may present with **meningitis**. Late neurosyphilis can include general paresis and/or more typically dorsal column demyelination, a condition referred to as tabes dorsalis. The constellation of findings in tabes dorsalis includes:
 
@@ -153,21 +127,13 @@ pupil. Very accomodating but not reacting to light
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8LLn2x6.jpg)
 
-<!-- Tertiary syphilis association b:263269217296-->
-
 Tertiary syphillis was once strongly linked to **paroxysmal cold hemoglobinuria**
-
-<!-- Paroxysmal cold hemoglobinuria pathogenesis b:1660060621559-->
 
 **IgG cold antibody with bithermal activity (Donath-Landsteiner antibody)**. The antibody is directed against the **P blood group antigen on RBCs**. At cold temperatures, the **antibody binds to RBCs and fixes complement**. At warmer temperatures, the **antibody detaches from RBCs and activates complement, causing intravascular hemolysis**.
 
 ## Congenital syphilis
 
-<!-- Congenital syphilis transmission b:1041190056498-->
-
 Occurs when _T. pallidum_ is transmitted **transplacentally** from a pregnant woman to her fetus. _Foster: Test pregnant mothers for syphilis_
-
-<!-- Early congenital syphilis result b:1371804942153-->
 
 Maternal syphilis infections often result in stillbirth. If the neonate survives, clinical manifestations of early congenital syphilis include:
 
@@ -176,8 +142,6 @@ Maternal syphilis infections often result in stillbirth. If the neonate survives
 - **Maculopapular lesions** on the palms and soles.
 - **Generalized lymphadenopathy**
 - Hematologic abnormalities such as **anemia** and **thrombocytopenia**
-
-<!-- Late congenital syphilis result b:579267693997-->
 
 Late congenital syphilis occurs from scarring or persistent inflammation from early infection and is characterized by gumma formation in various tissues. These can include:
 
@@ -218,8 +182,6 @@ Interstitual keratitis:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RX4gbRC.jpg)
 
-<!-- Torch infections are b:271971675805-->
-
 Syphilis is part of the TORCH infections, a mnemonic used to remember the infectious agents, which may cross the placenta and cause congenital infection. The mnemonic is **ToRCHeS**:
 
 - **Toxoplasmosis**
@@ -228,8 +190,6 @@ Syphilis is part of the TORCH infections, a mnemonic used to remember the infect
 - **HIV**
 - **Herpes virus**
 - **Syphilis**
-
-<!-- Syphilis 2 ways of diagnosis b:1496817904869-->
 
 Diagnosis of syphilis is made via **direct visualization** using darkfield microscopy or direct fluorescent antibody testing, and via **serology**.
 
@@ -240,8 +200,6 @@ Darkfield telescope:
 Darkfield microscopy:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qkq956o.jpg)
-
-<!-- Syphilis serology b:1458424583359-->
 
 Serologic tests for primary syphilis includes a **screening test** with a nontreponemal test such as the **VDRL** (venereal disease research lab).
 
@@ -264,8 +222,6 @@ fluorescent test:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tPCMHXF.jpg)
 
-<!-- False positive syphilis test causes b:273529516820-->
-
 False positive VDRL may be a result of:
 
 - **Viruses** (**mononucleosis** and **hepatitis**)
@@ -276,15 +232,11 @@ False positive VDRL may be a result of:
 
   ![](https://photos.thisispiggy.com/file/wikiFiles/8LLn2x6.jpg)
 
-<!-- Syphilis treatment b:394055712703-->
-
 The treatment of choice for early syphilis is **intramuscular penicillin G benzathine**, which releases penicillin G slowly from the muscle. This results in antimicrobial plasma concentrations of penicillin G for 1 month.
 
 Pens everywhere:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8LLn2x6.jpg)
-
-<!-- Jarisch-Herxheimer reaction b:922386740355-->
 
 Administration of antibiotics for syphilis may lead to a response to the release of endotoxin-like factors from the lysis of T. pallidum organisms that manifests as fevers, chills, and myalgias.
 

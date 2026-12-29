@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 03 Gm negative cocci
 
-<!-- Neisseria species morphology b:166669591585-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/swA7xWX.jpg)
 
 - pink handcuff: Gram negative diplococci
 - blue ring: Oxidase positive
 - ferments glucose. Meningiditis also ferments maltose
-
-<!-- Neisseria species agar and plates b:1188635899309-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/swA7xWX.jpg)
 
@@ -22,14 +18,10 @@ date: 2020-09-07
 
 The commonly used antibiotics are **vancomycin** to inhibit gram-positive bacteria, **colistin** (i.e. polymyxin) to inhibit gram-negative bacteria (commensal _Neisseria_ species but not _N. meningitidis_ or _N. gonorrhoeae)_, **nystatin** to inhibit yeast, and **trimethoprim** to inhibit the _Proteus_ species.
 
-<!-- Neisseria species risk factor b:618789624032-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/swA7xWX.jpg)
 
 - Mac: Patients with C5-C9 deficiency are unable to form MAC complex, leading to increased infections
 - 5-9PM: C5-C9 deficiency
-
-<!-- Neisseria speices virulence factors and pili? b:665255516070-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/swA7xWX.jpg)
 
@@ -38,34 +30,24 @@ The commonly used antibiotics are **vancomycin** to inhibit gram-positive bacter
 
 # Neisseria Meningiditis
 
-<!-- Neisseria meningiditis risks and demographics b:1344955626477-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
 - Dorm room: Easily spread in close quarters like college dorms
 - Communist flag: Sickle cell and asplenic patients at higher risk of infection
-
-<!-- Neisseria meningiditis features b:851072186788-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
 - Malt liquor: Ferments maltose in addition to glucose. Compare with neisseria gonorrhea
 - plastic bags on floor: Polysaccharide capsule inhibits phagocytosis
 
-<!-- Neisseria meningiditis transmission and colonization b:1320975026819-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
 - Q tip: Colonizes nasopharynx first. Transmitted by respiratory secretions.
-
-<!-- Neisseria meningiditis vaccines, which type b:897974675913-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
 - Syringe, A, C, D: Vaccine contains polysaccharide capsule
 - No syringe: Type B capsule not included in vaccine
-
-<!-- Neisseria meningiditis pathogenesis and symptoms b:290092985953-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
@@ -77,8 +59,6 @@ The commonly used antibiotics are **vancomycin** to inhibit gram-positive bacter
 - Petechial rash from thrombocytopenia. Risk of DIC
 - Water house: Waterhouse-Friderichsen syndrome, characterized by hemorrhage of adrenals (adrenal insufficiency, low bp, shock, DIC)
 
-<!-- Neisseria meningiditis treatment and prophylaxis b:868415575738-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GAqq1fM.jpg)
 
 - Ceftriaxone treatment
@@ -86,14 +66,10 @@ The commonly used antibiotics are **vancomycin** to inhibit gram-positive bacter
 
 # Neisseria Gonorrhea
 
-<!-- Neisseria gonorrhea morphology b:637031519498-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6JzMXKy.jpg)
 
 - Red pillows in white chairs: Gram negative diplococci, facultative intracellular in PMNs
 - Broken glass: not encapsulated
-
-<!-- Neisseria gonorrhea results and symptoms b:710291918589-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6JzMXKy.jpg)
 
@@ -104,14 +80,10 @@ The commonly used antibiotics are **vancomycin** to inhibit gram-positive bacter
 - covering baby's eyes: Early onset conjunctivitis in newborns
 - cracked knee: Asymmetric arthritis, commonly in knee
 
-<!-- Neisseria gonorrhea treatment b:1378757269714-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6JzMXKy.jpg)
 
 - Ceftriaxone treatment
 - clam: Chlamydia coinfection, doxycyclinen and macrolide
-
-<!-- Neisseria gonorrhea transmission b:839521967977-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6JzMXKy.jpg)
 

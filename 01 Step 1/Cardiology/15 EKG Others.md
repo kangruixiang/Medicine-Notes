@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Pathogenesis
 
-<!-- AFIB pathogenesis, EKG.. b:661680973488-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pRnr5EZ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GrLagdz.jpg)
@@ -28,8 +26,6 @@ date: 2020-09-07
 
 ## Types and Symptoms
 
-<!-- 3 types of AFIB, symptoms, HR determined how.. b:170003059243-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CVD0WiP.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PHwaIna.jpg)
@@ -37,8 +33,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/DPlcZ5F.jpg)
 
 - young pts: healthy AV node, fast
-
-<!-- AFIB complications, worse in what patients, death how, valvular AFIB is.. b:75270756974-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/17rlNES.jpg)
 
@@ -67,8 +61,6 @@ date: 2020-09-07
 
 ## Risks
 
-<!-- AFIB risks, causes, triggers, diagnosis how.. b:223835553540-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MVzWSvD.jpg)
 
 - HF: high pressures in RA and RV
@@ -83,8 +75,6 @@ date: 2020-09-07
 
 ## Treatment
 
-<!-- AFIB treatment plan.. b:884110139956-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/NZxYHjR.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HYAEA8M.jpg)
@@ -94,8 +84,6 @@ date: 2020-09-07
 - surgery last resort
 
 ### Rate
-
-<!-- Afib rate control.. b:1011751267763-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gwMXKjn.jpg)
 
@@ -127,8 +115,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/R0a6ktG.jpg)
 
 ### Rhythm
-
-<!-- AFIB rhythm control, caution.. b:931573402565-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ye15v4X.jpg)
 
@@ -171,8 +157,6 @@ date: 2020-09-07
 
 ### Anticoagulation
 
-<!-- AFIB anticoagulation.. b:1161724023858-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/guxXcIf.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/SOQB1Z3.jpg)
@@ -192,15 +176,11 @@ date: 2020-09-07
 - even in sinus rhythm, not completely normal atria, some risk of stroke
 - can have short asymptomatic afib
 
-<!-- stroke risk prediction how, treatment.. b:382730771517-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YauUaFj.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bqmTK6F.jpg)
 
 ### Surgery
-
-<!-- AFIB surgery.. b:395756785669-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WkOWhc5.jpg)
 
@@ -212,8 +192,6 @@ date: 2020-09-07
 - treat afib by catheters that burn myocyte around PA, create small area of nonconducting scar
 
 # AFLUT
-
-<!-- AFLUT pathogenesis, EKG, symptoms, treatment.. b:669596970190-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0b57RCi.jpg)
 
@@ -233,8 +211,6 @@ date: 2020-09-07
 - much easier than AFIB ablation
 
 # AVNRT
-
-<!-- AVNRT pathogenesis, EKG.. b:1067753249253-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t04NKoI.jpg)
 
@@ -264,8 +240,6 @@ date: 2020-09-07
 - narrow QRS: still using AV
 - fast HR
 
-<!-- AVNRT symptoms, treatment.. b:773083325193-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/WpBUkav.jpg)
 
 - feel heart pounding
@@ -291,8 +265,6 @@ date: 2020-09-07
 - Illuminated **#1** top of heart: adenosine is a **first line agent** for acute treatment of supraventricular arrhythmias (e.g. PSVT)
 
 # WPW
-
-<!-- WPW pathogenesis, EKG, symptoms, treatment.. b:451652113212-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3wzT2u.jpg)
 
@@ -326,8 +298,6 @@ date: 2020-09-07
 
 - Illuminated top and bottom of heart: class IA antiarrhythmics treat supraventricular and ventricular arrhythmias
 - White wolf pack: class IA antiarrhythmics treat Wolff-Parkinson-White (WPW) syndrome (a type of SVT) (extra pathway stopped)
-
-<!-- WPW life threatening when, pathogenesis.. b:666909470164-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/THS5eKH.jpg)
 

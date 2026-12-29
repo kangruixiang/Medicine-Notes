@@ -8,8 +8,6 @@ date: 2021-02-13
 - tags: #literature #hemeonc
 ---
 
-<!-- TTP pathophysiology b:1580552937323-->
-
 This patient likely has **thrombotic thrombocytopenic purpura** (TTP), which is characterized by the formation of small-vessel, platelet-rich thrombi due to severe deficiency of the von Willebrand factor–cleaving protein ADAMTS13.  TTP can be associated with pregnancy due to the formation of autoantibodies (acquired) or the emergence of a previously unknown heredity case.
 
 ## Pathogenesis

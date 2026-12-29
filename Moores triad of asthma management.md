@@ -9,8 +9,6 @@ date: 2023-02-06
 
 ---
 
-<!-- asthma biologics mechanisms b:449304563662-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230206110117.png)
 
 - Dupixent: dupilumab

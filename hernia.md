@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # hernia
 
-<!-- children inguinal hernia management b:652509470563-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713173005963.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713173023479.png)

@@ -8,8 +8,6 @@ date: 2024-10-14
 - tags: #literature #pulmonology
 ---
 
-<!-- when to perform segmentectomy instead of lobectomy b:209949723603-->
-
 The results of two large controlled trials have shown ==equivalent 5-year relapse-free survival== in individuals with ==T1aN0M0== lung cancer treated with surgical resection via ==segmentectomy== or ==lobectomy== (choice C is correct).
 
 The extent of surgical resection for small, early stage lung cancers has been a matter of debate. In 1995, investigators in a controlled trial of lobectomy vs sublobar resection for tumors with a diameter of 3 cm or smaller without lymph node metastasis found a ==higher rate of local relapse== and a nonstatistically significant but ==lower overall survival== in those undergoing ==sublobar resection==. This led to ==lobectomy being the standard of care== for many years. Over time, increased use of CT imaging, improvements in the quality of CT imaging, and the implementation of CT imaging-based lung cancer screening led to the ==identification of more small lung cancers== and lung cancers with an indolent behavior (often subsolid in density). Results from observational studies suggested the possibility that subgroups exist who would have ==equivalent cancer treatment outcomes with a sublobar resection== or a lobectomy. These subgroups included individuals with ==subsolid lung nodules== (often adenocarcinoma in situ or minimally invasive adenocarcinoma), ==those older than 70 years==, those with ==complete lymph node sampling==, and those with ==tumors smaller than 2 cm== in diameter.

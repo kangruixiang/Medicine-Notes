@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 03 B Cells
 
-<!-- B cell function, histology b:1137691109237-->
-
 ![](https://i.imgur.com/A2zyFOR.jpg)
 
 # BCR
-
-<!-- BCR components b:1010701997395-->
 
 ![](https://i.imgur.com/1fwbEZG.jpg)
 
@@ -28,17 +24,11 @@ date: 2020-09-07
 
 ## Heavy chain
 
-<!-- BCR made how b:101769425578-->
-
 ![](https://i.imgur.com/y2z2gYH.jpg)
 
 # Activation
 
-<!-- 2 ways of B cell activation b:1684893122711-->
-
 ![](https://i.imgur.com/oxVfk7C.jpg)
-
-<!-- T Dependent B activation process b:253411220481-->
 
 ![](https://i.imgur.com/4cfprgr.jpg)
 
@@ -50,27 +40,19 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/i5b5QLG.jpg)
 
-<!-- T dependent B activation via macrophage process b:1363130490190-->
-
 ![](https://i.imgur.com/1JjQLH3.jpg)
 
 - macrophage antigen presenting instead
 
 ## T Independent
 
-<!-- T independent B activation process. Why is this process important. Comparison with T dependent b:340112415142-->
-
 ![](https://i.imgur.com/3akFi8f.jpg)
 
 - so many antigen on surface, B cell activated without T
 
-<!-- T dependent vs independent B activation b:611264508081-->
-
 ![](https://i.imgur.com/RrAh4pr.jpg)
 
 ## Conjugated Vaccine
-
-<!-- Conjugated vaccine why, examples b:1409163046915-->
 
 ![](https://i.imgur.com/DA4OSvs.jpg)
 
@@ -78,25 +60,17 @@ date: 2020-09-07
 
 # Surface Proteins
 
-<!-- B surface proteins, functions b:180584273016-->
-
 ![](https://i.imgur.com/lujcvb1.jpg)
 
 - CD21 receptor for complement, receptor for EBV
 
 # Antibody
 
-<!-- 3 different shapes of antibodies b:168386865382-->
-
 ![](https://i.imgur.com/RxxJjBn.jpg)
-
-<!-- Antibody 3 functions b:1589768425652-->
 
 ![](https://i.imgur.com/gCTQ0p5.jpg)
 
 ## Protein A
-
-<!-- Protein A bacteria, function b:217636585127-->
 
 ![](https://i.imgur.com/lRLA8sB.jpg)
 
@@ -105,8 +79,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/7sEsfpd.jpg)
 
 ## Class Switching
-
-<!-- B class switch process, triggers b:1095371147687-->
 
 ![](https://i.imgur.com/KtWItuK.jpg)
 
@@ -119,8 +91,6 @@ date: 2020-09-07
 
 ## IgM
 
-<!-- IgM functions, good for, bad for, complement? Cross placenta? b:51422523803-->
-
 ![](https://i.imgur.com/pBviPSN.jpg)
 
 - Classical pathway: 2 C1 molecules bind together to Fc of IgM; easy to bind because so many IgM Fc together
@@ -129,8 +99,6 @@ date: 2020-09-07
 
 ## IgG
 
-<!-- IgG function, good for, placenta? b:952551433680-->
-
 ![](https://i.imgur.com/bXte5WE.jpg)
 
 - macrophages bind to Fc very easily
@@ -138,8 +106,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/X1Hoj3l.jpg)
 
 ## IgA
-
-<!-- IgA function, monomer vs dimer when, complement? Why are they good for mucosal infections? b:1637991556796-->
 
 ![](https://i.imgur.com/NhdPoTh.jpg)
 
@@ -152,21 +118,15 @@ date: 2020-09-07
 
 ## IgA Protease
 
-<!-- IgA protease bacteria b:126148968348-->
-
 ![](https://i.imgur.com/BSs1OgZ.jpg)
 
 ## IgE
-
-<!-- IgE binds, complement? pathogenesis for allergy b:1186514371913-->
 
 ![](https://i.imgur.com/1TGHjRn.jpg)
 
 ![](https://i.imgur.com/rRbRPff.jpg)
 
 # Somatic Hypermutation
-
-<!-- somatic hypermutation is, process, when does it happen b:384889994887-->
 
 ![](https://i.imgur.com/11Zxg0l.jpg)
 
@@ -177,32 +137,22 @@ date: 2020-09-07
 
 # B Cell Fate
 
-<!-- B cell fate b:1393361540750-->
-
 ![](https://i.imgur.com/lfbpZzH.jpg)
 
 ![](https://i.imgur.com/Kbraux3.jpg)
 
 # Development Timeline
 
-<!-- B cell development timeline and location b:90465145158-->
-
 ![](https://i.imgur.com/gxWzpI1.jpg)
 
 # Vaccines
-
-<!-- 2 types of vaccines b:688055695251-->
 
 - active
 - passive
 
 ## Active
 
-<!-- Active vaccines function, types b:1724533368066-->
-
 ![](https://i.imgur.com/o1HPdOJ.jpg)
-
-<!-- live attenuated vs killed b:1215606559110-->
 
 ![](https://i.imgur.com/qFfnmuH.jpg)
 
@@ -210,13 +160,9 @@ date: 2020-09-07
 - Killed: antibodies against HA antigens of virus
 - Inactivated viral vaccines do not infect host cells and therefore do not enter the MHC class I antigen-processing pathway, which is normally required for the generation of a significant CD8+ cell-mediated immune response. In contrast, live-attenuated viral vaccines strongly stimulate the MHC class I antigen-processing pathway and can generate cytotoxic CD8+ T lymphocytes that kill infected cells.
 
-<!-- oral vs IM vaccines b:727693940755-->
-
 ![](https://i.imgur.com/0riB2l8.jpg)
 
 ## Passive
-
-<!-- passive vaccines are, time, memory, examples b:1571980095997-->
 
 ![](https://i.imgur.com/ozbdHnz.jpg)
 

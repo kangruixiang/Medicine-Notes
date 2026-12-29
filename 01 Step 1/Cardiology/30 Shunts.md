@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 30 Shunts
 
-<!-- different types of left to right shunts b:542117887128-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BKxZVnK.jpg)
 
 - ASD: RA and LA
@@ -17,8 +15,6 @@ date: 2020-09-07
 - nl pressure always higher in left
 - result: if there's connection, usually left to right flow
 
-<!-- left to right shunt at birth and years later b:316323102788-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4QK0oCU.jpg)
 
 - no cyanosis at birth
@@ -28,8 +24,6 @@ date: 2020-09-07
 - epo release
 
 # VSD
-
-<!-- VSD shunt murmur, small vs large b:529261144384-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pNkQwEQ.jpg)
 
@@ -41,8 +35,6 @@ date: 2020-09-07
 - large hole: not loud murmur but symptoms later in life
 
 # ASD
-
-<!-- ASD shunt murmur, Shunt run is. 2 types b:453461689840-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0wCLGTs.jpg)
 
@@ -79,8 +71,6 @@ date: 2020-09-07
 
 # PDA
 
-<!-- PDA is, cause, murmur, acute vs years, keep open and closed drug b:1589651190686-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UED4y3v.jpg)
 
 - constriction of smooth muscle closes
@@ -104,17 +94,11 @@ date: 2020-09-07
 
 # Others
 
-<!-- what is Qp Qs ratio b:1617884826846-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/loY77fa.jpg)
 
 - shunt: blood shunted from left to right
 
-<!-- fetal alcohol syndrome and congenital heart defect b:798132454828-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/zsT0Eth.jpg)
-
-<!-- PFO is, symptoms, complication b:806980069686-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ttg60oa.jpg)
 

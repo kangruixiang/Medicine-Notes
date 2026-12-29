@@ -10,8 +10,6 @@ date: 2024-10-17
 
 ## APML
 
-<!-- APML happens when? Treatment? b:302956495530-->
-
 ==APL==, a subtype of acute myeloid leukemia (AML), is characterized by a distinctive morphology of ==blast cells==, life-threatening ==coagulopathy==, and a ==t(15;17) translocation==—rearrangement of the PML and RARA genes (_PML-RARA_). APL, once a fatal disease, is now the most curable subtype of adult AML; however, the fatality rates remain high early in the disease. Early fatality has been attributed to spontaneous hemorrhage in the setting of severe coagulopathy or treatment-related complications.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814093816.png)
@@ -21,8 +19,6 @@ date: 2024-10-17
 - ATRA is treatment for good functioning pts, and arsenic for less good performant status patients[^1]
 
 ## Differentiation Syndrome
-
-<!-- differentiation syndrome develop when, causes. Presentation? Treatment? b:813284162650-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814094054.png)
 

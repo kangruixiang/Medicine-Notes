@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 16 Sleep Apnea - Boards and Beyond
 
-<!-- sleep apnea definition and symptoms b:1475755512742-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZiaAmVx.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XKcWdyZ.jpg)
 
 - woken up by apnea but not enough to regain consciousness
 - poor flow: loud snoring
-
-<!-- sleep apnea types, causes b:104376458983-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9Id8xUg.jpg)
 
@@ -43,8 +39,6 @@ Patients with CHF have **chronic hyperventilation with hypocapnia**, which induc
 
 # Complications
 
-<!-- sleep apnea complications b:387376815316-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0hJ1lTQ.jpg)
 
 - day time somnolence
@@ -58,11 +52,7 @@ Patients with CHF have **chronic hyperventilation with hypocapnia**, which induc
 
 # Diagnosis and Treatment
 
-<!-- sleep apnea diagnosis b:1655156416509-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/demBP0N.jpg)
-
-<!-- sleep apnea treatment b:95222451112-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fhWaI0Y.jpg)
 

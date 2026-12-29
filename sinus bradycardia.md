@@ -8,8 +8,6 @@ date: 2025-07-22
 - tags: #literature #cardiology
 ---
 
-<!-- sinus bradycardia causes b:1610176160744-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719073444.png)
 
 - basically anything can cause sinus bradycardia
@@ -29,8 +27,6 @@ date: 2025-07-22
 		- digoxin
 
 ## Vagal mediated sinus bradycardia
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719073721.png)
 

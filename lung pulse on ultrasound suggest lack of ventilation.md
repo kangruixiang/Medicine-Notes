@@ -8,8 +8,6 @@ date: 2025-09-28
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- what is lung pulse b:964900428280-->
-
 Ultrasound of the right lung (Video 2) demonstrates "==lung pulse==," which has 93% sensitivity and 100% specificity for ==apnea or lack of ventilation== of the visualized lung. It also indicates that the ==parietal and visceral pleura are in contact==. Among the choices provided, these conditions are most consistent with mucus plugging.
 
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/4ba6e878-d892-4ba5-bba9-b9d12ba71d22.mp4"></video>

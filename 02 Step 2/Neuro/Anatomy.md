@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Anatomy
 
-<!-- no cards made.. b:1058090785437-->
-
 The circle of Willis is an **anastomotic network of arteries** connecting the anterior and posterior pathways of cerebral blood.
 
 The circle of Willis consists of:

@@ -8,8 +8,6 @@ date: 2020-09-11
 - tags: #literature #pulmonology
 ---
 
-<!-- odds ratio vs relative risk b:740692966278-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241012131427.png)
 
 Two basic measures of association that you should be familiar with are ==relative risk== (or risk ratio) and ==odds ratio==. You should be able to both calculate and interpret them.

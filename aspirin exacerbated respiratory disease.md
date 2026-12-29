@@ -18,11 +18,9 @@ The reaction is not an IgE-mediated allergic response but is likely a shift in t
 
 Anti-IgE therapy is beneficial in IgE-mediated conditions such as moderate to severe asthma with perennial allergies.  However, AERD is not IgE mediated.
 
-Adding tiotropium can improve symptoms and lung function in uncontrolled asthmatics, but leukotriene antagonists are preferred in patients with AERD.[^2]
+Adding tiotropium can improve symptoms and lung function in uncontrolled asthmatics, but leukotriene antagonists are preferred in patients with AERD.[^1]
 
 ---
-
-<!-- aspirin exacerbated respiratory disease symptoms, diagnosis b:1694707218430-->
 
 This patient has ==nonsteroidal anti-inflammatory drug (NSAID)-exacerbated respiratory disease== (NERD), also referred to as ==_aspirin-exacerbated respiratory disease_== or ==_Samter triad_==, and the gold standard to confirm the diagnosis is an ==oral aspirin challenge== (choice C is correct). NERD is typically diagnosed clinically by a patient's history of ==asthma== and/or ==chronic rhinosinusitis== with ==nasal polyposis==, with ==symptoms exacerbated by NSAIDs== that preferentially inhibit the cyclooxygenase 1 enzyme, including ==aspirin and ibuprofen==. While this patient's medical history and constellation of symptoms suggest this diagnosis, there is ==significant phenotypic heterogeneity== of this syndrome, and presentation may vary. In addition, a study of 243 patients who thought they had NERD on the basis of symptoms reported 14% were negative for an oral aspirin challenge.
 
@@ -34,7 +32,7 @@ Treatment of NERD centers on ==NSAID/ASA avoidance==. Use of alternative agents 
 
 The sweat chloride test is part of the evaluation of a patient suspected to have cystic fibrosis. This diagnosis is reasonable to consider in a patient with persistent sinus symptoms suggesting nasal obstruction, though typically they are associated with recurrent infections. Furthermore, the diagnosis, while sometimes made in adults, is usually made early in life (choice B is incorrect). While asthma is a common comorbidity in cystic fibrosis patients, NSAID hypersensitivity does not generally occur.
 
-The nasal nitric oxide test is helpful in the diagnosis of primary ciliary dyskinesia, an autosomal recessive condition characterized by abnormal ciliary motion and associated with chronic sinus infections and recurrent pneumonia, that is also typically diagnosed early in life (choice D is incorrect).[^1]
+The nasal nitric oxide test is helpful in the diagnosis of primary ciliary dyskinesia, an autosomal recessive condition characterized by abnormal ciliary motion and associated with chronic sinus infections and recurrent pneumonia, that is also typically diagnosed early in life (choice D is incorrect).[^2]
 
-[^1]: [[SEEK Questionnaires]]
-[^2]: [[Uworld]]
+[^1]: [[Uworld]]
+[^2]: [[SEEK Questionnaires]]

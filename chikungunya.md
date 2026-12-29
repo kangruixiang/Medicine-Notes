@@ -5,9 +5,6 @@ date: 2020-10-31
 # chikungunya
 
 - related: [[zika]]
-
-<!-- chikungunya location, sx, dx, rx b:879950107797-->
-
 - Historically, chikungunya virus was limited to Southeast Asia and Africa but has recently emerged in the Americas, with outbreaks in Central and South America and the Caribbean. No vaccine is available.
 - Symptoms resemble dengue fever, including abrupt onset of fever (≥39.0 °C [102.2 °F]) and severe bilateral and symmetrical polyarthralgia, often involving the hands and feet.
 - A maculopapular rash on the limbs and trunk is common.

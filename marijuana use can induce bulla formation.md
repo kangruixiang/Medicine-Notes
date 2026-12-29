@@ -7,7 +7,6 @@ date: 2024-09-02
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- marijuana use and lung diseases b:824458989216-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240902091452.png)
 

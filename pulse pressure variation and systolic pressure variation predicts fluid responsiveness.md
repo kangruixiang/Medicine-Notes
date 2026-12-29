@@ -7,7 +7,6 @@ date: 2025-07-23
 - related: [[cardiogenic shock]]
 - tags: #literature #cardiology
 ---
-<!-- what's pulse pressure variation and limitation b:949980447429-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250723082144.png)
 

@@ -8,11 +8,7 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- c:1364833724655 -->
-
 ==1.thymoma::cancer==: ==3.myasthenia gravis most often, followed by red cell aplasia and Good syndrome::paraneoplastic syndrome associatiation==
-
-<!-- thymoma paraneoplastic syndromes b:122985048883-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241025161043.png)
 

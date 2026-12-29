@@ -5,9 +5,6 @@ date: 2020-09-07
 # tibial stress fracture
 
 - related: [[MSK]]
-
-<!-- tibial stress fx pt, cause, sx, dx, rx b:185391101190-->
-
 - pt: vigorous running regimen, runners, ballet dancers, military recruits, soccer/basketball players
 - cause: increase in tension/compression without adequate rest
 - sx:

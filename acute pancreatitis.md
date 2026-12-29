@@ -12,8 +12,6 @@ date: 2020-09-07
 
 ## Causes
 
-<!-- ignore -->
-
 Acute pancreatitis is **an inflammatory condition, which results in severe abdominal pain along with elevated pancreatic enzymes**. Though the exact pathogenesis is not well known, there are several etiologies that have been linked to acute attacks.
 
 Biliary tract disease (i.e. **gallstones**) and **chronic alcohol use** are the two most common causes of acute pancreatitis.
@@ -75,8 +73,6 @@ Once stones and a dilated common bile duct are detected on ultrasound, endoscopi
 
 ### Ranson's Criteria
 
-<!-- acute pancreatitis lab predictors b:24237670023-->
-
 Ranson's criteria are commonly used to **estimate the mortality of patients with pancreatitis** based on initial and 48 hour lab values. They include:
 
 On Admission:
@@ -118,15 +114,11 @@ Ursodeoxycholic acid treatment can be considered as a second-line option for pat
 
 ### Gallstone pancreatitis
 
-<!-- gallstone pancreatitis management b:467126508502-->
-
 The management of **gallstone pancreatitis** depends on its severity. Patients with **mild disease**, which is characterized by the lack of both organ failure and local or systemic complications (eg, acute necrotic collection, heart failure), should undergo **cholecystectomy within 7 days** of clinical improvement; this is usually performed during the same hospitalization (eg, this patient could be scheduled for surgery the next day). Patients who do not have their gallbladders removed have a 25%-30% risk of recurrent acute pancreatitis, cholecystitis, or cholangitis during the next 6-18 weeks.
 
 Delayed cholecystectomy should be considered for patients with severe GP, which is characterized by persistent failure of one or more organ systems (eg, hypotension not responsive to fluid resuscitation). Waiting allows for the resolution of active inflammation and complications (eg, walled-off necrosis), facilitating surgical management. In addition to having a cholecystectomy, patients should also undergo evaluation of the biliary system to ensure no gallstones remain. This can be performed through intraoperative cholangiogram in low-risk patients; alternatively, endoscopic retrograde cholangiopancreatography can be obtained prior to cholecystectomy in patients with evidence of persistent biliary obstruction (eg, elevated alkaline phosphatase, hyperbilirubinemia).
 
 ## Complications
-
-<!-- ignore -->
 
 The most high-yield complications of acute pancreatitis are:
 

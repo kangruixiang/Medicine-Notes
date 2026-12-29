@@ -8,8 +8,6 @@ date: 2024-09-18
 - tags: #literature #pulmonology
 ---
 
-<!-- c:491429526287 -->
-
 - disease: ==1.pulmonary lymphomatoid granulomatosis==
 - etiology: ==2.lymphoproliferative disease==
 - association: ==2.EBV==

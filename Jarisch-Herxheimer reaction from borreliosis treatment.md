@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #id
 ---
 
-<!-- what is jarisch-herxheimer reaction? When does it happen? b:1665478233875-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23080.jpg)
 
 The patient has a history and presentation consistent with a Jarisch-Herxheimer reaction complicating antibiotic therapy for ==borreliosis==, in this case most likely tick-borne relapsing fever. Although Jarisch-Herxheimer reactions are classically associated with ==antibiotic therapy for syphilis==, they may be associated with other spirochetal diseases, including ==borreliosis and leptospirosis==. Although doxycycline is the typical antibiotic treatment for borreliosis, β-lactams are also effective and commonly trigger a Jarisch-Herxheimer reaction in a patient with tick-borne relapsing fever. The pathophysiology of the Jarisch-Herxheimer reaction is thought to be the ==rapid killing of a high titer of spirochetes==, which are more immunogenic after cell death than before. Although Jarisch-Herxheimer reactions can be severe, they ==generally resolve quickly with usual supportive care== (eg, IV fluids, as in this case) and should not result in change in antibiotic therapy, as they are an indication that the therapy is effective (choice D is correct; choice A is incorrect).

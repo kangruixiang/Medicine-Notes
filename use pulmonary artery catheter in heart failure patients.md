@@ -8,8 +8,6 @@ date: 2025-10-14
 - tags: #literature #cardiology
 ---
 
-<!-- when to use PA catheter in heart failure? -->
-
 This patient has ==advanced heart failure== and is failing to respond to empiric therapy with ==continuous diuretic infusion and milrinone==. She has ==persistent hypotension== and ==worsening renal function==. Given that the patient has been refractory to initial challenge with inotropes and IV diuretics, the best next step would be to pursue ==pulmonary artery catheterization to characterize intravascular hemodynamics and to guide therapy==. This is also a necessary first step in an evaluation for advanced therapies, including durable left ventricular assist devices and cardiac transplantation (choice B is correct).
 
 The randomized ==ESCAPE trial== is often cited as providing evidence that pulmonary artery catheterization ==does not change outcomes== in patients with heart failure, but that trial ==excluded patients with recent inotropic therapy== and so would not apply in cases such as this. In fact, several prospective series have reported ==improved outcomes when pulmonary artery catheters== are used in patients with ==cardiogenic shock==. ==Failure to respond to empiric inotropic therapy== and ==uncertainty about intravascular volume status== are very good reasons to consider invasive hemodynamic assessment, as it might allow ==titration of diuretics== and vasoactive agents to maximize cardiac output ==while minimizing arrhythmias and myocardial oxygen consumption==. Measurement of mixed venous oxygen saturation, which can be done only with a catheter in the pulmonary artery, can also inform the adequacy of cardiac output.

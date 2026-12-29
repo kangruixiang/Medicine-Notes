@@ -6,8 +6,6 @@ date: 2020-09-06
 
 - related: [[Hematology]]
 
-<!-- ITP management b:1131961357193-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200906125013_.png)
 
 - Patients with asymptomatic mild thrombocytopenia (platelets >30,000/µL without bleeding) can generally be observed without treatment.

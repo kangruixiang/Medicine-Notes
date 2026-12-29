@@ -14,8 +14,6 @@ date: 2020-09-07
 
 - Abrysvo only one approved for pregnant patient
 
-<!-- bronchiolitis cause, symptoms, diagnosis, treatment, complications b:431300910-->
-
 This patient's clinical presentation is most consistent with **bronchiolitis**, an infection that occurs in the winter and is most commonly caused by **respiratory syncytial virus (RSV)**. Patients typically have nasal congestion, rhinorrhea, coarse breath sounds, and **wheezing** with or without **crackles**. Other common features include a low-grade fever, increased work of breathing with accessory muscle use (eg, retractions), nasal flaring, and grunting. Respiratory symptoms may interfere with feeding and increase the risk of dehydration.
 
 **Bronchiolitis** is generally **diagnosed clinically**. Classic features include an upper respiratory prodrome of rhinorrhea, nasal congestion, and cough, followed 2-3 days later by lower airway signs of wheezing and increased work of breathing. Antigen testing of nasal or pulmonary secretions **(Choice A)** or nucleic acid amplification testing is used to detect breakthrough respiratory syncytial virus (RSV) infection among infants who receive palivizumab prophylaxis.

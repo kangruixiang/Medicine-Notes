@@ -8,8 +8,6 @@ date: 2025-10-06
 - tags: #literature #endocrine #nephrology
 ---
 
-<!-- DKA pts with NAGMA cause? -->
-
 The patient presents with ==diabetic ketoacidosis== (DKA), evidenced by metabolic acidosis with increased anion gap (AG), increased serum glucose level, and increased β-hydroxybutyrate level. With volume and insulin infusions, the AG closes, but the patient now has a normal AG (NAG) metabolic acidosis, also called a _nongap metabolic acidosis_, owing to ==loss of bicarbonate== bound to ==ketoacid anions in the urine==. This progression is common in the resuscitation for DKA, especially when ==0.9% saline== is used as the principal fluid for volume resuscitation.
 
 Insulin deficiency in DKA results in lipolysis and generation of the ketoacids acetoacetic acid and β-hydroxybutyric acid, as well as acetone. The AG is increased on an equimolar basis with the presence of ketoacids in the serum. The ==protons from these ketoacids== also titrate ==bicarbonate== on an equimolar basis so that the delta AG-delta bicarbonate ratio is 1:1. Insulin infusion results in the functional ==metabolism of ketoacids to bicarbonate==. If all of these ketoacid ions remained within the bloodstream, then the bicarbonate lost during DKA would be completely regenerated. Because the ==ketoacid anions== are filtered but not reabsorbed, large amounts of them ==are lost in the urine==, so the serum bicarbonate cannot be completely repleted by the metabolism of the ketoacid ions that remain. Even when all the ketones have been metabolized to bicarbonate and the AG has closed, the ==bicarbonate level remains low==, with the result being continued acidosis. If ketone clearance was incomplete, the AG would persist; the normal AG in this case rules out incomplete ketone clearance. 

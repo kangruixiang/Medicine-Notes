@@ -11,8 +11,6 @@ date: 2020-09-07
 
 # Heart Murmurs
 
-<!-- general rules to heart murmurs b:545039869986-->
-
 - General rules
 	- Most murmurs increase in sound with increase preload
 	- Forward murmurs (stenosis) decrease with increase afterload

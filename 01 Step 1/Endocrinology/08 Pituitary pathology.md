@@ -6,19 +6,13 @@ date: 2020-09-07
 
 ## Pituitary Adenoma
 
-<!-- anterior pituitary adenoma are b:1190915487165-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bVXTqGu.jpg)..
-
-<!-- Nonfunctional anterior pituitary adenoma symptoms b:1538284910049-->
 
 Symptoms
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUOMTUT.jpg).
 
 ### Bitemporal hemianopsia
-
-<!-- Bitemporal hemianopsia pathogenesis b:595981055677-->
 
 Pathogenesis:
 
@@ -27,8 +21,6 @@ Pathogenesis:
 - Pituitary is next to optic chiasm. Enlargement of pituitary can cause vision problems.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7DSnF27.jpg)
-
-<!-- anterior pituitary adenomas include b:683525033839-->
 
 Include:
 
@@ -39,31 +31,21 @@ Include:
 
 ### Prolactinoma
 
-<!-- Prolactinoma is, symptoms b:1611187900530-->
-
 - Benign tumor of lactotroph. Inhibits GnRH, thus LH/FSH
 - Male: no breast lobular unit for milk
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/K4SoVlK.jpg).
 
-<!-- Prolactinoma drug cause b:1124388040010-->
-
 Dopamine antagonists such as the antipsychotic **risperidone** and **haloperidol**. Antiemetics, **metoclopramide**. All of these block D2 receptors..
-
-<!-- Prolactinoma treatment b:1006734496699-->
 
 Treatment
 
 - Dopamine agonists: **bromocriptine or cabergoline** to shrink tumor
 - Surgery.
 
-<!-- bromocriptine, carbergoline are b:1640682598839-->
-
 Dopamine agonists drugs.
 
 ### GH Excess
-
-<!-- GH excess causes b:454291981175-->
 
 Causes are usually due to tumor. Presentation can be different depending on where the tumor is. If the tumor secretes GHRH and is in the **hypothalamus** or **the sytem**, there would be a high GHRH level. If the tumor is in the **anterior pituitary**, there would be a **low GHRH and high somatostatin** level.
 
@@ -71,23 +53,17 @@ Causes are usually due to tumor. Presentation can be different depending on wher
 
 .
 
-<!-- GH excess symptoms b:1605550806151-->
-
 Symptoms
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XgWcqMs.jpg)
 
 .
 
-<!-- GH Excess diagnosis b:1001737615218-->
-
 Diagnosis
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/y9E7Frh.jpg)
 
 .
-
-<!-- GH Excess Treatment b:1329047212696-->
 
 Treatment
 
@@ -96,8 +72,6 @@ Treatment
 ![](https://photos.thisispiggy.com/file/wikiFiles/GehNtNq.jpg)..
 
 ### Acromegaly
-
-<!-- Acromegaly symptoms b:1663263696193-->
 
 - Insidious onset, 12 yrs average: difficult to diagnose
 - Enlarged features
@@ -119,11 +93,7 @@ Treatment
 
 # Hypopituitarism
 
-<!-- Hypopituitarism is b:531056704771-->
-
 Describes the **insufficient secretion of pituitary hormones resulting from diseases of the hypothalamus or the pituitary**. .
-
-<!-- Hypopituitarism causes b:194657458732-->
 
 The majority of cases are secondary to destructive processes directly involving the anterior pituitary.  This includes:
 
@@ -135,15 +105,11 @@ The majority of cases are secondary to destructive processes directly involving 
 - **Empty sella syndrome** (presence of an enlarged, empty sella turcica due to a condition that partially or totally destroys the pituitary gland; classically affects obese women with a history of multiple pregnancies).
   ![](https://photos.thisispiggy.com/file/wikiFiles/9A3yz68.jpg)..
 
-<!-- Hypopituitarism symptoms b:859467699008-->
-
 The clinical manifestation of hypopituitarism depends on the _specific hormone(s) that are lacking_.  For example, a deficiency of melanocyte stimulating hormone (MSH) may manifest as **hypopigmentation, due to MSH's stimulatory effects on melanocytes**. 
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5Y6Bgge.jpg)
 
 Aldosterone part of RAAS system, not adrenal system…
-
-<!-- Hypopituitarism treatment b:725338795552-->
 
 The treatment for hypopituitarism includes hormone replacement therapy, including:
 
@@ -155,21 +121,15 @@ The treatment for hypopituitarism includes hormone replacement therapy, includin
 
 ## Empty Sella Syndrome
 
-<!-- Empty Sella Pathogenesis b:489445334336-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xeZZoD3.jpg)
 
 - Arachnid and dura matter around sella. Pia matter around pituitary
 - Herniation of arachnoid and CSF into sella compresses and destroys pituitary: hypopituitarism
 - Sella filled with CSF, which is clear on imaging..
 
-<!-- Empty Sella Syndrome Demographics b:134399780314-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Uck4pd4.jpg).
 
 ## Pituitary Apoplexy
-
-<!-- Pituitary Apoplexy is, risk, symptoms b:843484877745-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/04dzGzp.jpg)
 
@@ -177,11 +137,7 @@ The treatment for hypopituitarism includes hormone replacement therapy, includin
 
 ## Sheehan's Syndrome
 
-<!-- Sheehan's syndrome pathogenesis b:1590724090931-->
-
 Pituitary gland enlarged in preglancy as result of increased prolactin. However, the blood supply is not increased. In postpartum hemorrhage, pituitary is at risk of infarct from hypotension…
-
-<!-- Sheehan's syndrome symptoms b:1304692719708-->
 
 Can present as shock after delivery from low cortisol levels if severe. If not severe, present as failure to lactate from loss of prolactin
 
@@ -201,14 +157,10 @@ Other symptoms:
 
 ## DI
 
-<!-- Diabetes insipidus 2 types b:654061059094-->
-
 Is due to:
 
 - Central DI:  a **lack of antidiuretic hormone** (ADH)
 - Nephrogenic DI:  a \*\*lack of ADH functionality \*\*in the collecting tubules..
-
-<!-- Diabetes Insipidus b:1379872913782-->
 
 Is characterized by:
 
@@ -216,23 +168,17 @@ Is characterized by:
 - **Intense thirst**
 - **Polyuria**.
 
-<!-- DI labs b:812626508778-->
-
 Labs:
 
 - hypernatremia
 - **Urine specific gravity < 1.006**
 - **Serum osmolarity > 290 mOsm/L**..
 
-<!-- DI diagnosis b:196114222255-->
-
 A water restriction test is used to diagnose central and nephrogenc DI:
 
 1. Water intake is restricted for 2-3 hours, and urine volume, urine osmolality, plasma Na+ concentration, and plasma osmolality are measured hourly.
 2. In healthy individuals, water deprivation leads to a urine osmolality 2-4 times greater than plasma osmolality.
 3. In patients with central or nephrogenic DI, **urine osmolality will be less than 300 mOsm/kg after water deprivation**..
-
-<!-- Differentiate between central and nephrogenic DI b:960224107116-->
 
 - Central: low ADH
 - Nephrogenic: high ADH
@@ -244,21 +190,15 @@ DDAVP (desmopressin, an ADH analog) is administered to differentiate between ce
 
 ## Central Diabetes Insipidus
 
-<!-- Central Diabetes Insipidus cause b:553555197905-->
-
 - radiation, surgery, trauma
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZPWwYkA.jpg)
 
 .
 
-<!-- Central DI treatment b:812291685704-->
-
 Treatment: Desmopressin.
 
 ## Nephrogenic Diabetes
-
-<!-- Nephrogenic DI causes b:1507736317271-->
 
 Is due to the inability of the kidney to respond to ADH.  This may be due to an **inherited mutation in the V2 receptor** or secondary to:
 
@@ -267,8 +207,6 @@ Is due to the inability of the kidney to respond to ADH.  This may be due to a
 - **Hypercalcemia** (causes natriuresis and water loss)
 - **Hypokalemia** (decreases responsiveness of kidney tubules to ADH)
 - **Sickle cell disease** (impairs renal response to ADH)..
-
-<!-- Nephrogenic DI treatment b:787088062231-->
 
 Treatment involves:
 
@@ -280,8 +218,6 @@ Treatment involves:
 _Why treat a water-wasting disease with a thiazide diuretic?_ Thiazides increase renal Na+ excretion, which leads to extracellular fluid volume contraction.  This decreased volume will decrease GFR, and increase proximal tubular reabsorption of water and Na+.  Therefore, ultimately less water and Na+ are lost as urine.
 
 ## SIADH
-
-<!-- Syndrome of Inappropriate ADH cause b:217795304298-->
 
 Occurs when too much ADH is secreted by the posterior pituitary. Common CNS causes of SIADH include:
 
@@ -296,11 +232,7 @@ Non-CNS causes of SIADH include:
 - Ectopic production by lung tumors (**especially small cell carcinoma**)
 - Pulmonary infection (viral, bacterial or tuberculous pneumonia)..
 
-<!-- SIADH symptoms b:922133819248-->
-
 Patients will generally present with euvolemic hyponatremia. Total body water is increased, but near-normal blood volume is maintained due to the body's compensatory response (decreased thirst, suppressed aldosterone release). Peripheral edema does not develop.
-
-<!-- SIADH treatment b:1460551880130-->
 
 If asymptomatic, the treatment of SIADH is free water restriction.
 
@@ -312,10 +244,6 @@ Treatment of SIADH includes:
 
 It is important that hyponatremia be corrected slowly. A rapid correction of hyponatremia can lead to **central pontine myelinolysis (aka osmotic demyelination syndrome)**..
 
-<!-- Central pontine myleinolysis pathogenesis b:608905763030-->
-
 Damage to the myelin sheath of the pons leads to the patient becoming "locked in", with intact cognitive function but total muscle paralysis, with the exception of eye blinking..
-
-<!-- SIADH urine vs serum osmolarity b:1577755141858-->
 
 In SIADH, urine osmolarity is greater than serum osmolarity..

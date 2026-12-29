@@ -8,8 +8,6 @@ date: 2025-09-12
 - tags: #literature #cardiology
 ---
 
-<!-- ventricular arrythmias following STEMI timing, management b:586721225981-->
-
 Ventricular arrhythmias, including isolated premature ventricular complexes, couplets, and NSVT, are ==common within the first 48 h== of a myocardial infarction (MI), which is considered the immediate postinfarction period. More serious arrhythmias, such as sustained ventricular tachycardia and ventricular fibrillation, are less common, but arrhythmias within this time period are not felt to worsen long-term prognosis, as most of them are believed to be reperfusion arrhythmias. ==Late ventricular tachycardia and ventricular fibrillation are more ominous== and are associated with increased mortality.
 
 As such, ==antiarrhythmic therapy is not indicated== for asymptomatic NSVT without hemodynamic compromise within 48 h of MI, as in this case (choice A is incorrect), nor is placement of an implantable defibrillator for secondary prevention (choices B and D are incorrect).

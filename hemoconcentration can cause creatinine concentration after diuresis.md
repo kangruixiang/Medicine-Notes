@@ -8,8 +8,6 @@ date: 2025-10-01
 - tags: #literature #nephrology
 ---
 
-<!-- why does creatinine increase after diuresis? -->
-
 The case in this stem sounds all too familiar. This patient presented with an acute exacerbation of chronic heart failure. He has massive volume overload, and his treatment team begins aggressive diuresis. After diuresis of 16 L, the patient's creatinine concentration has increased from 2.2 to 2.8 mg/dL (194.48-247.52 μmol/L).
 
 ==Hemoconcentration== is a common reason why creatinine concentration increases with diuresis, as the volume of distribution of creatinine is the total body water. It follows, then, that as body water decreases, creatinine concentration will increase. If we assume that 60% to 70% of this patient's total body weight was water, then on admission, his total body water was between 66 and 77 L. After 16 L of diuresis, his total body water would have decreased to approximately 50 to 61 L. We can solve for his predicted postdiuresis creatinine concentration by using the following equation:

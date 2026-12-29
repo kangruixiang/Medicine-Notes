@@ -16,8 +16,6 @@ date: 2025-07-28
 
 ## Physiology
 
-<!-- RV ventricular physiology. How is it perfused? How does it differ from LV with preload/afterload resposne? b:923798779249-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728092118.png)
 
 - RV is princess ventricle: very fragile
@@ -27,13 +25,9 @@ date: 2025-07-28
 
 ## Diagnosis
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728092252.png)
 
 ## Causes in ICU
-
-<!-- RV failure inpatient and ICU causes? b:885296598104-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728092357.png)
 
@@ -41,13 +35,12 @@ date: 2025-07-28
 - reduced lusitropy: reduced relaxation
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728092443.png)
+
 - extracardiac AV shunt: aneurysmal dialysis shunt with lots of return flow
 - PPV: positive pressure ventilation
 - mechanical support can cause RV failure
 
 ## Management Overview
-
-<!-- RV failure overall management? Pressors? Vasodilators? Mechanical support? b:291399762931-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728092953.png)
 
@@ -56,20 +49,21 @@ date: 2025-07-28
 - elevated CO2 can cause further pulmonary vasoconstriction
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728093314.png)
+
 - epi used after cardiac surgery for RV
 - no real literature support
 - vasopressin most ideal, elevated SVR without increase PVR
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728093424.png)
+
 - inhaled NO and Epoprostenol are typically used for high RV afterload but also sometimes used for patients with refractory severe hypoxemia
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728093600.png)
+
 - RVAD cannot handle high afterload in pulmonary circulation
 - RVAD can be used in RV failure related to LV failure or post cardiac surgery RV failure => normal or close to normal PVR
 
 ## Intubations
-
-<!-- RV failure intubation. Why is it bad and tips? b:139107000110-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250728093836.png)
 

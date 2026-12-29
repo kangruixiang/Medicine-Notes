@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # neisseria meningitis
 
-<!-- neisseria meningitidis who receives chemoprophylaxis b:103485988482-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823061818700.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823062007323.png)

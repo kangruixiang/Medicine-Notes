@@ -8,8 +8,6 @@ date: 2024-12-15
 - tags: #permanent #pulmonology
 ---
 
-<!-- pulmonary cavitary lesions differentials b:640312203098-->
-
 - infectious
 	- TB/non TB
 		- [[mycobactrium avium MAC]]

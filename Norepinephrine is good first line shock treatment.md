@@ -12,8 +12,6 @@ date: 2025-07-21
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729092820.png)
 
-<!-- levo vs dopamine in shock trial b:1067369573070-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729092832.png)
 
 - debacker study
@@ -21,8 +19,6 @@ date: 2025-07-21
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729092842.png)
 
 - dopamine had doubling of arrythmia and increased mortality in subgroup analysis
-
-<!-- levo vs vasopressin vs epi in shock trials b:399323651337-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729092908.png)
 

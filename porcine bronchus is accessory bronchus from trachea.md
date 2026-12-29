@@ -8,8 +8,6 @@ date: 2024-12-18
 - tags: #literature #pulmonology
 ---
 
-<!-- what's porcine bronchus b:1023283725904-->
-
 - aka tracheal bronchus
 - anatomical variant
 - bronchus originates from supracarinal trachea

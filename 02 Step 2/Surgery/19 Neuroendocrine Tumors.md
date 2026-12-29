@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 19 Neuroendocrine Tumors
 
-<!-- neuroendocrine tumors includes.. b:879126239882-->
-
 | Location  | Cancer                                   |
 | --------- | ---------------------------------------- |
 | Thyroid   | Medullary                                |
@@ -17,8 +15,6 @@ date: 2020-09-07
 | Inherited | MEN1, 2, NF1, TS, VHL                    |
 
 # Carcinoid Tumors
-
-<!-- ignore.. b:484659855054-->
 
 Carcinoid tumors are the most common tumors of **neuroendocrine origin**, and are derived from primitive stem cells in the gut wall.
 
@@ -72,8 +68,6 @@ Complications of carcinoid tumor may include:
 
 ## Treatment
 
-<!-- carcinoid tumor treatment.. b:661864660398-->
-
 For tumors that are not metastatic, **resection of the primary tumor** is curative.
 
 Pharmacologic therapy with **octreotide** (a somatostatin analogue) is useful for pre-operative symptom management, and in patients with tumors that are non-operable.
@@ -84,8 +78,6 @@ Patients with completely resected localized disease have an excellent prognosis.
 
 # VIPoma
 
-<!-- ignore.. b:697649705779-->
-
 A VIPoma is a rare neuroendocrine tumor that primarily appears within the pancreas and secretes vasoactive intestinal peptide (VIP). VIP causes **excess fluid secretion within the intestinal lumen**, resulting in severe diarrhea.
 
 The peak incidence occurs within the fifth decade of life and has an association with **multiple endocrine neoplasia (MEN) type 1**.
@@ -94,15 +86,11 @@ The classic presentation is **severe watery diarrhea despite not eating**. Patie
 
 VIPomas may eventually result in **severe dehydration**, **acute kidney injury**, and **heart arrhythmias**.
 
-<!-- vipoma diagnosis.. b:251683452018-->
-
 A diagnosis of VIPoma can be made in the presence of unexplained high volume diarrhea along with a **serum VIP level exceeding 75 pg/mL**.
 
 Other helpful laboratory tests in management include measuring serum potassium (will be low due to the diarrhea) and renal function (BUN/Cr elevated due to dehydration from diarrhea).
 
 **Helical-contrast CT** is the best imaging modality in localizing VIPomas.
-
-<!-- ignore.. b:1498912646932-->
 
 The best initial treatment of a VIPoma is **replacement of fluid loss** and **correction of electrolyte abnormalities**.
 
@@ -118,23 +106,17 @@ A **glucagonoma** is a rare neuroendocrine tumor of the pancreas, which is chara
 
 The exact etiology of glucagonomas is still unknown, but there is an association with multiple endocrine neoplasia **(MEN) type 1**.
 
-<!-- glucagonoma symptoms.. b:1073630187620-->
-
 Patients classically present with necrolytic migratory erythema (most common), **weight loss** (thin habitus), diabetes mellitus, cheilitis, psychiatric problems, and deep venous thrombosis (DVT).
 
 Necrolytic migratory erythema (NME) typically occurs in **high friction areas** such as the hands, feet, legs, buttock, and perineum. Skin lesions begin as erythematous plaques, which enlarge and coalesce over a period of 7-14 days. As the lesions begin to heal, central clearing occurs, and they become indurated and bronze-colored in the center, with blistering and scaling at the borders.
 
 A glucagonoma may result in **secondary skin infections**, **scarring**, **diabetes**, **deep vein thrombosis**, and **pulmonary embolism**.
 
-<!-- glucagonoma diagnosis.. b:414524126333-->
-
 The best diagnostic test for glucagonoma is a **serum glucagon level** (>500 pg/mL is highly suggestive, > 1000 pg/mL is diagnostic).
 
 **Necrolytic migratory erythema**(**NME**) is the most common physical exam finding in patients with a glucagonoma. Since DVTs can be a problem in these patients, it is good to make sure they do not have calf pain with a dorsiflexed foot (Homan’s sign).
 
 **Contrast CT** and **MRI** are the best imaging modalities in localizing tumor locations.
-
-<!-- ignore.. b:1241508819575-->
 
 If the patient does not present with metastasis, then **surgical resection** is the treatment of choice as it can offer a complete cure. When metastatic disease is present, **somatostatin analogs** such as octreotide are first-line, which inhibit hormone production.
 
@@ -150,15 +132,11 @@ Patients typically present with complaints of **abdominal pain**, **diarrhea**, 
 
 ZES may result in complications such as **gastric and intestinal ulcers**, **perforation**, **strictures**, **blood loss**, and **weight loss**.
 
-<!-- gastrinoma diagnosis.. b:58483384099-->
-
 The best initial screening test is a **fasting** **serum gastrin concentration** (>1000 pg/mL is diagnostic).
 
 **Somatostatin receptor scintography** (SRS) is the best imaging modality for localizing both primary and metastatic lesions in Zollinger-Ellison Syndrome.
 
 Intestinal ulcers manifest similarly to those with sporadic peptic ulcer disease, with often solitary ulcers less than 1 cm in diameter. They can be found in the first part of the duodenum (75%), distal duodenum (14%), and in the jejunum (11%). Post-bulbar or jejunal ulcers are often pathognomic for **Zollinger-Ellison syndrome.**
-
-<!-- ignore.. b:440202521578-->
 
 The primary management of ZES is controlling the acid secretion with **proton pump inhibitors (PPI)**. When PPIs are unable to control the acid secretion, somatostatin analogs such as **octreotide** are incorporated, which **directly inhibit gastrin secretion**.
 
@@ -235,12 +213,8 @@ There is currently no way to establish the diagnosis of malignancy in pheochromo
 
 Pheochromocytoma is associated with neurofibromatosis-1 which may present with skin neurofi bromas (rubberlike discolored skin lesions) and cataracts.
 
-<!-- pheochromocytoma vs paraganglioma.. b:1274676765986-->
-
 Paragangliomas arise from extra-adrenal chromaffin tissue, with the most common location being in the **abdomen** (organ of Zuckerkandl). They are essentially **identical on a cellular level** to intra-adrenal pheochromocytomas. However, they are more likely to have a **hereditary** basis (30–50% of cases) and to be **malignant** (15–35%). The diagnosis is made by biochemical analysis followed by imaging localization. It is particularly important to consider a whole body functional scan due to the higher propensity for multifocal and metastatic disease.
 
 # Paraneoplastic Syndrome
-
-<!-- EPO paraneoplastic syndrome association.. b:1686652144430-->
 
 This paraneoplastic syndrome, termed polycythemia vera, is classically associated with pheochromocytoma, renal cell carcinoma, hepatocellular carcinoma, and hemangioblastoma.

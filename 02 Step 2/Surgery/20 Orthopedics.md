@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Axial Skeleton Fracture
 
-<!-- ignore.. b:1483583362314-->
-
 ## Pathogenesis
 
 Rib fractures include fractures of **any of the 10 pairs of non-floating ribs**.
@@ -44,13 +42,9 @@ Fractures of the middle third of the clavicle, which account for most clavicular
 
 ## Forearm
 
-<!-- forearm fractures, mechanisms, locations.. b:1099156082197-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1D3C820C-A5C3-4217-91A2-561FA97D1F31.jpg)
 
 ## Colles
-
-<!-- Colle's fracture is, happens how, symptoms, treatment b:1158671088657-->
 
 A **dorsally displaced distal radius fracture**
 
@@ -74,8 +68,6 @@ Treatment of a Colles’ fracture consists of:
 
 ## Smith
 
-<!-- smith's fracture is, happens how, symptoms, treatment b:313263704980-->
-
 A **volar displaced distal radius fracture**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E4D1861C-AF85-4875-B693-9A350047FEA5.jpg)
@@ -95,8 +87,6 @@ Treatment of a Smith’s fracture consists of:
 - Open reduction with internal fixation if unstable
 
 ## Scaphoid
-
-<!-- scaphoid fracture is, happens how, symptoms, treatment, complications.. b:413340749891-->
 
 Scaphoid fractures are the **most common fracture amongst all of the carpal bones**.
 
@@ -120,8 +110,6 @@ case: Physical examination shows mild swelling at the dorsum of the right wrist.
 
 ## Boxer
 
-<!-- Boxer fractures are, happens how, symptoms, treatment b:713352444151-->
-
 The **most common metacarpal fracture**, involving the **distal 5th metacarpal** (specifically the neck).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/78FEB26F-6923-4973-8618-BEB92F2764F4.jpg)
@@ -138,8 +126,6 @@ Boxer fractures that are actual fight wounds may involve skin penetration by ano
 
 ## Humerus
 
-<!-- humerus fractures are, happens how, locations, symptoms, treatment.. b:1016125158389-->
-
 Humerus fractures are a common long bone fracture and are generally the result of a **direct trauma to the humerus**.
 
 A humerus fracture can have a varied presentation, but any displacement is dependent on **the relativity of muscle attachment sites to the specific fracture location**. This also affects the stability of the fracture. Proximal fractures are more stable due to the distal attachment of shoulder muscles, while the opposite can be said of distal fractures.
@@ -155,8 +141,6 @@ Limb length discrepancy is a complication of proximal humerus and distal forearm
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18499.jpg)
 
 ## Monteggia
-
-<!-- Monteggia fractures are, happens how, symptoms, treatment, complications b:1096961995275-->
 
 Forearm injury involving a **fracture of the proximal third of the ulna with concurrent radial head dislocation**, which is more common in children than adults.
 
@@ -175,8 +159,6 @@ Most Monteggia fractures in **children are treated with a cast,** but most **adu
 A major complication of Monteggia fractures is **compartment syndrome**, which is a rise in intracompartmental pressure that impedes blood flow.
 
 ## Galeazzi
-
-<!-- Galeazzi fractures are, happens how, symptoms, treatment, complications b:1670407457979-->
 
 Forearm injury involving **fracture of the distal third of the radial shaft with concurrent disruption of the distal radioulnar ligament**.
 
@@ -198,8 +180,6 @@ As with Monteggia fractures, the traumatic nature of this fracture puts patients
 
 ## Hip
 
-<!-- hip fracture locations, cause, symptoms, treatment, complications.. b:577755605845-->
-
 Hip fractures include fractures of the femoral head or neck, but **femoral neck fractures are much more common**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A3D6ABDA-562D-4347-8A2B-AC996ADA13CA.jpg)
@@ -216,13 +196,9 @@ Femoral neck fractures are **high risk for avascular necrosis**, as well as **DV
 
 ## Hip Dislocations
 
-<!-- hip dislocaiton direction, cause.. b:1043759064306-->
-
 90% of hip dislocations occur in the **posterior direction** and are usually associated with a high-energy athletic event or trauma (e.g. motor vehicle accident).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E327C9BB-E5EF-4D04-B422-0845EBA6E272.jpg)
-
-<!-- hip dislocation anterior/posterior presentations.. b:818066041784-->
 
 Posterior hip dislocations present with legs that appear **shortened, internally rotated, and adducted**.
 
@@ -234,13 +210,9 @@ Anterior hip dislocations can be either superior or inferior. Superior hip dislo
 
 Many hip dislocations are associated with **acetabular fractures** and less often with fractures of the **femoral head**.
 
-<!-- hip dislocation diagnosis.. b:1525584415075-->
-
 **Plain film radiography** should be used in the initial assessment of suspected pelvic and hip injury.
 
 MRI is used to determine extent of ligamentous injury and is the **gold standard imaging study in ruling out avascular necrosis of the femoral head**. It is recommended that patients receive MRI 3-4 weeks post reduction to rule out any complications from avascular necrosis.
-
-<!-- hip dislocation management, complications.. b:998797940458-->
 
 Isolated hip dislocation can be life-threatening and require emergent reduction. A closed reduction should be performed as soon as possible to decrease the risk of **avascular necrosis** and **sciatic nerve damage.**
 
@@ -252,8 +224,6 @@ Long term complications of hip dislocation include:
 - **Recurrent dislocation**
 
 ## Pelvic
-
-<!-- pelvic fractures cause, symptoms, management.. b:580059340222-->
 
 Pelvic fracture generally refers to a **fracture of the acetabulum** that occurs due to high-energy trauma in younger patients or a fall in older patients.
 
@@ -273,8 +243,6 @@ If there are signs of active pelvic bleeding, **pelvic arteriography** should be
 
 ## Femur
 
-<!-- femur fracture cause, treatment, complications.. b:514956876928-->
-
 Femur fractures involve the shaft of the femur and are considered an **orthopedic emergency**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0C1A46D2-8FA1-4933-BA51-4FE69888A75F.jpg)
@@ -286,8 +254,6 @@ Femoral shaft fractures are treated **surgically**, which can include intramedul
 These patients are at risk for **significant blood loss**,**compartment syndrome**, and **fat embolism**.
 
 ## Tibia
-
-<!-- tibia fracture cause, symptoms, treatment, complications.. b:926823652299-->
 
 Tibial shaft fractures are the most common lower extremity long bone fracture and typically involve a **concurrent fibular fracture**.
 
@@ -302,8 +268,6 @@ Treatment of a tibial shaft fracture includes **casting for nondisplaced** fract
 Tibial shaft fractures are at an increased risk for developing **compartment syndrome**, which requires a fasciotomy to salvage the limb.
 
 ## Ankle
-
-<!-- ankle fracture locations, causes, treatment.. b:636478606536-->
 
 Ankle fractures include fractures of the **medial, lateral, and/or posterior malleoli**.
 
@@ -323,19 +287,13 @@ These fractures commonly occur **in athletes and as a result of trauma**.
 
 ## Shin Splints
 
-<!-- shin splint is, demographics, cause, symptoms.. b:635853355566-->
-
 Medial tibial stress syndrome (shin splints) causes anterior leg pain resembling that of a stress fracture. It is usually seen in casual runners and is characterized by a diffuse area of tenderness (not point tenderness, as seen in this patient). Shin splints are more common in overweight than underweight individuals.
 
 # Hip Pain
 
-<!-- trochanteric bursitis is, pathogenesis, symptoms.. b:1531278979163-->
-
 The differential diagnosis for unilateral hip pain in a middle-aged adult is broad, and includes infection, trauma, arthritis, bursitis, and radiculopathy. This particular patient’s presentation is most consistent with trochanteric bursitis. Trochanteric bursitis is inflammation of the bursa surrounding the insertion of the gluteus medius onto the femur’s greater trochanter. Excessive frictional forces secondary to overuse, trauma, joint crystals, or infection are responsible. Patients with this condition complain of hip pain when pressure is applied (as when sleeping) and with external rotation or resisted abduction.
 
 # Compartment Syndrome
-
-<!-- compartment syndrome is, pathogenesis.. b:45280440989-->
 
 **Compartment syndrome** is a condition where **increased pressure in a confined space compromises circulation** within that space, **resulting in ischemia**.
 
@@ -344,8 +302,6 @@ Post-ischemic compartment syndrome results from the **reintroduction of oxygenat
 Post-ischemic compartment syndrome results from a biphasic ischemia-reperfusion injury.
 
 Incidence of limb compartment syndrome varies by location with **closed tibial fractures** being the most common.
-
-<!-- 2 types of compartment syndrome, causes.. b:476592871812-->
 
 Compartment syndrome is broadly categorized as either limb or abdominal compartment syndrome.
 
@@ -362,8 +318,6 @@ Limb compartment syndrome starts with a **traumatic or hemorrhagic event that ca
 case: A 29-year-old woman comes to the emergency department after spilling hot coffee on her left forearm. Medications include a daily oral contraceptive, and the patient has no other medical issues. Evaluation shows a full-thickness burn, and she is discharged with analgesics, topical antibiotics, and wound care instructions. Three days later, the patient returns due to worsening pain and swelling of the left hand. She describes the pain in her hand as severe and aching. Repeat examination shows previous burn injury healing with a circumferential eschar formation. Her left hand is tense and tender. Which of the following is the most likely cause of this patient's condition?
 
 ## Symptoms
-
-<!-- compartment sydndrome symptoms.. b:855980990691-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18179.jpg)
 
@@ -389,17 +343,11 @@ The **eschar** that results from a **circumferential**, **full-thickness (third 
 
 case: A 29-year-old woman comes to the emergency department after spilling hot coffee on her left forearm. Medications include a daily oral contraceptive, and the patient has no other medical issues. Evaluation shows a full-thickness burn, and she is discharged with analgesics, topical antibiotics, and wound care instructions. Three days later, the patient returns due to worsening pain and swelling of the left hand. She describes the pain in her hand as severe and aching. Repeat examination shows previous burn injury healing with a circumferential eschar formation. Her left hand is tense and tender. Which of the following is the most likely cause of this patient's condition?
 
-<!-- compartment syndrome vs DVT.. b:573633861709-->
-
 Like CS, DVT may also present with increasing pain and swelling, but symptoms are more insidious in onset and less severe. The presence of neurologic symptoms makes CS more likely, especially in a patient who is predisposed.
-
-<!-- compartment syndrome vs embolism.. b:1008112256013-->
 
 Recurrent embolism may produce features similar to CS (severe pain, paresthesias). Embolic occlusion can be differentiated from CS by absent pulses, pallor of the affected limb, and lack of local swelling.
 
 ## Diagnosis
-
-<!-- compartment syndrome limb and abdominal diagnosis.. b:677831636275-->
 
 Compartment syndrome diagnosis differs between limb and abdominal compartments.
 
@@ -411,8 +359,6 @@ Intra-abdominal pressure may be elevated in critically ill patients with recent 
 
 ## Treatment
 
-<!-- compartment syndrome treatment.. b:993530595058-->
-
 Treating compartment syndrome involves **relieving the increased compartment pressure** to maintain perfusion.
 
 Limb compartment syndrome can be relieved by **fasciotomy and hyperbaric oxygen**.
@@ -420,8 +366,6 @@ Limb compartment syndrome can be relieved by **fasciotomy and hyperbaric oxygen*
 Abdominal compartment syndrome can be eased by **fluid resuscitation to help maintain abdominal perfusion**. Other strategies include **changing body position**, **evacuation of intra-abdominal contents, and neuromuscular blockade**. **Surgical decompression via laparotomy is indicated when other treatments fail**.
 
 ## Complications
-
-<!-- Compartment syndrome complications.. b:216075965449-->
 
 Limb compartment syndrome local complications include:
 
@@ -444,13 +388,9 @@ Abdominal compartment syndrome can cause **multisystem failure and death**.
 
 # Meniscus Tears
 
-<!-- meniscus tears causes.. b:492145495685-->
-
 **Meniscus tears** can occur in both the lateral and/or medial menisci of the knee and typically result from **degeneration or forceful trauma**.
 
 Meniscal tears related to **degeneration are more common in the medial meniscus**, whereas in **acute sports injuries the lateral meniscus** is more commonly injured.
-
-<!-- meniscus tears symptoms, PE, imaging.. b:1582703170302-->
 
 The clinical presentation of meniscal tears includes **pain localizing to the side of the tear** with the addition of **locking and clicking with use of the knee**.
 
@@ -477,8 +417,6 @@ Physical exam findings in meniscal tears include **joint line tenderness** and a
 
 MRI is used to **detect or confirm the presence of a meniscal tear**.
 
-<!-- meniscal tears treatment, complications.. b:108872751931-->
-
 Conservative treatment for meniscal tears includes **NSAIDs, physical therapy, and knee arthroscopy**. **NSAIDs and physical therapy are indicated as first line** in degenerative meniscal tears.
 
 Knee arthroscopy provides the greatest patient satisfaction, but it is associated with a **slightly accelerated development of osteoarthritis**.
@@ -488,8 +426,6 @@ The main complication with meniscal tears is the **accelerated development of os
 # Joint
 
 # Fat Embolism
-
-<!-- ignore.. b:1178014447192-->
 
 | **Fat embolism syndrome**  |                                          |
 | -------------------------- | ---------------------------------------- |

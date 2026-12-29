@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 17 Cystic Fibrosis - Boards and Beyond
 
-<!-- Cystic fibrosis inheritance, protein mutated, function, mutation b:1236528278272-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dHQwNmz.jpg)
 
 - name from fibrous cyst found in pancreas
@@ -23,8 +21,6 @@ date: 2020-09-07
 
 # Symptoms
 
-<!-- CF neonate symptoms b:633311795791-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YvxbdGO.jpg)
 
 - testing for recurrent infections leads to CF diagnosis
@@ -34,8 +30,6 @@ date: 2020-09-07
 
 - no bowel movement in first few days
 - air fluid: when bowel obstructed, fluid backs up in obstruction, mix up with air = air fluid levels
-
-<!-- CF pathogenesis and symptoms, lung, GI, liver, reproductive, others b:1316571566399-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oqIGgrt.jpg)
 
@@ -65,8 +59,6 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- CF diagnosis b:161337469521-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Hce0gLH.jpg)
 
 - iontophoresis: electric field for test
@@ -77,8 +69,6 @@ date: 2020-09-07
 - nasal potential difference: **Na** abnormality, not Cl abnormality
 
 # Treatment
-
-<!-- CF treatment, prognosis, screening b:69625617945-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NwCk9Jo.jpg)
 

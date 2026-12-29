@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # cerebral venous sinus thrombosis
 
-<!-- cerebral venous sinus thrombosis is, cause, sx, dx, rx b:224164777962-->
-
 **Cerebral venous sinus thrombosis** (CVST) is a rare, potentially life-threatening condition characterized by the formation of a blood clot within the dural sinuses. Most cases are associated with **pregnancy**, combination estrogen-progestin contraception, malignancy, infection, or head trauma.
 
 As the dural sinuses drain cerebrospinal fluid and venous blood from the brain, obstruction usually causes:

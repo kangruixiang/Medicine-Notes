@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Giardia
 
-<!-- Giardia demographics, transmission, which form b:146841612252-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sd1xMpF.jpg)
 
 - backpack: Associated with campers
@@ -15,13 +13,9 @@ date: 2020-09-07
 - cysts downstream: Transmitted by cysts
 - water bottle: Transmitted through poorly filtered drinking water
 
-<!-- Giardia treatment b:1077589698885-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sd1xMpF.jpg)
 
 - metro train: Metronidazole treatment
-
-<!-- Giardia diagnosis b:1229035994283-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sd1xMpF.jpg)
 
@@ -32,15 +26,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BaQR52i.jpg)
 
-<!-- Giardia symptoms b:828951865483-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sd1xMpF.jpg)
 
 - yellow stool: Causes steatorrhea, or fatty stool (lactose intolerance due to border enzyme deficiency)
 
 ## Entameoba Histolytica
-
-<!-- entameoba histolytica 2 forms, transmission, demographics b:1168383757105-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/X5PZrsU.jpg)
 
@@ -53,8 +43,6 @@ date: 2020-09-07
 - holding hands: Associated with men who have sex with men. Found to be related to **anal oral** transmission
 - Red cups in amoeba: **trophozoites**, invade colon and spread elsewhere
 
-<!-- entamoeba histolytica symptoms b:1044410231480-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X5PZrsU.jpg)
 
 - liver map and tomb on right: Right lobe of liver is most common involved site of amoebic liver abscess
@@ -64,8 +52,6 @@ date: 2020-09-07
 - red stool: Intestinal amebiasis: bloody diarrhea
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NVykTl1.jpg)
-
-<!-- entamoeba histolytica diagnosis b:1348229480861-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/X5PZrsU.jpg)
 
@@ -79,8 +65,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XxOli4D.jpg)
 
-<!-- entamoeba histolytica treatment b:124143445345-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X5PZrsU.jpg)
 
 - Metronidazole drug of choice treatment
@@ -89,30 +73,21 @@ date: 2020-09-07
 
 ## Cryptosporidium
 
-<!-- cryptosporidium demographics, transmission b:213459623811-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/K1Y0MxZ.jpg)
 
 - cane: Severe diarrhea in HIV patients
 - Cryptosporidium outbreaks have been associated with **drinking water supplies, swimming pools**, and **recreational water facilities**.
 
-<!-- cryptosporidium 2 phases, pathogenesis, transmission b:1293977828693-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/K1Y0MxZ.jpg)
 
 - bubbles: Infectious cysts passed through stool
 - pipe: Sporozoites attach to intestinal wall, cause diarrhea and small intestine damage
-
-<!-- cryptosporidium stain and histology b:1601832258656-->
-
 - crystals: Cysts composed of 4 motile trophozoites
 - cape: Stains **acid fast**
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OAqgBgK.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JmyOtTe.jpg)
-
-<!-- Cryptosporidium treatment b:1170740554531-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/K1Y0MxZ.jpg)
 
@@ -124,8 +99,6 @@ date: 2020-09-07
 
 ## Toxoplasmosis
 
-<!-- toxoplasmosis transmission and demographics b:1112614819220-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/38yA3eW.jpg)
 
 - cane: Immunocompromised at risk; immunocompetent asymptomatic
@@ -134,8 +107,6 @@ date: 2020-09-07
 - litter box and poop: T. gondii can be transmitted by cat feces
 - bird eggs in poops: Oocysts in feces
 
-<!-- toxoplasmosis adult symptoms and diagnosis b:1163781535931-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/38yA3eW.jpg)
 
 - extra lenses: Brain abscesses. **Multiple** ring enhancing lesions on CT or MRI
@@ -143,8 +114,6 @@ date: 2020-09-07
 - ping sticking out turban: Brain biopsy to differentiate from CNS lymphoma
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mezVwSY.jpg)
-
-<!-- toxoplasmosis congenital symptoms b:439031918219-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/38yA3eW.jpg)
 
@@ -158,8 +127,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/axyhPMA.jpg)
 
-<!-- toxoplasmosis treatment and prophylaxis b:46111385666-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/38yA3eW.jpg)
 
 - dyed sulfa eggs: Sulfadiazine
@@ -170,8 +137,6 @@ date: 2020-09-07
 
 ## Trypanosoma brucei
 
-<!-- trypanosoma bruceii features, motility b:1574469826482-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSFCcPA.jpg)
 
 - multi colored tent: Variable surface glycoprotein coats, undergoing constant antigenic variation, thus recurrent fevers
@@ -179,15 +144,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iuYiX6y.jpg)
 
-<!-- traypanosoma brucei causes, transmission, 2 species b:13028764296-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSFCcPA.jpg)
 
 - Sleeping beauty: African sleeping sickness
 - Tea fly: Tsetse fly vector, bite
 - map with pins: Gambiense, Rhodesiense
-
-<!-- trypanosoma bruceii symptoms b:833183987768-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSFCcPA.jpg)
 
@@ -196,15 +157,11 @@ date: 2020-09-07
 - cloth: Axillary lymphadenopathy
 - undulating hills: Recurrent fevers
 
-<!-- trypanosoma bruceii diagnosis b:857149149686-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSFCcPA.jpg)
 
 - blood on finger and goat: Trypomastigotes seen on blood smear
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iuYiX6y.jpg)
-
-<!-- trypanosoma bruceii treatment b:1117884439548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cSFCcPA.jpg)
 
@@ -213,11 +170,7 @@ date: 2020-09-07
 
 ## Naegleria fowleri
 
-<!-- Naegleria fowleri causes b:997867129862-->
-
 - brain eating amoeba disease: primary amoebic meningoencephalitis
-
-<!-- Naegleria fowleri demographics, geography, transmission b:1640973829145-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/N3kvHfg.jpg)
 
@@ -226,15 +179,11 @@ date: 2020-09-07
 - wind surfing dude: Associated with patients involved in water-sports
 - water bottles: Associated with nasal irrigation systems and contact lens solution
 
-<!-- Naegleria fowleri pathogenesis, symptoms b:1583857191434-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/N3kvHfg.jpg)
 
 - cribs: Enters CNS via cribiform plate
 - neck brace, red turban: primary amoebic Meningoencephalitis, inflammation of brain/meninges. Fever, neck stiffness, headache
 - head on rock: Rapidly fatal, poor prognosis
-
-<!-- Naegleria fowleri diagnosis, treatment b:60913686250-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/N3kvHfg.jpg)
 
@@ -249,13 +198,9 @@ date: 2020-09-07
 
 ## Trypanosoma cruzi
 
-<!-- trypanosoma cruzi causes b:529599777186-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3Jr23b.jpg)
 
 - Che Guevara. Che's Gas: Chagas disease, South and Central America, like Che
-
-<!-- trypanosoma cruzi transmission b:1601083099577-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3Jr23b.jpg)
 
@@ -264,8 +209,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ub5UZJm.jpg)
 
-<!-- trypanosoma cruzi symptoms b:1257108265290-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3Jr23b.jpg)
 
 - asympatomatic acutely. Symptoms several years later
@@ -273,8 +216,6 @@ date: 2020-09-07
 - Tunneled up mole: Burrows into endocardium
 - floppy heart on bike: Dilated cardiomyopathy
 - snake with dilated snake: Mega-esophagus
-
-<!-- typanosoma cruzi diagnosis b:377546103214-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3Jr23b.jpg)
 
@@ -287,22 +228,16 @@ cardiac biopsy:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QFlmaeU.jpg)
 
-<!-- trypanosoma cruzi treatment b:42058577356-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O3Jr23b.jpg)
 
 - Furry, knee high moccasin boots: Nifurtimox treatment
 
 ## Babesia
 
-<!-- babesia causes b:1131764273910-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wrjqqx2.jpg)
 
 - Vampire babes: Babesiosis
 - Blood-related symptoms
-
-<!-- babesia geography, demographics, transmission b:775911752244-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wrjqqx2.jpg)
 
@@ -313,16 +248,12 @@ cardiac biopsy:
 - sickle: Higher risk of severe disease in sickle cell disease
 - hole in robin's shirt: Higher risk of severe disease in asplenia
 
-<!-- babesia symptoms b:904583071863-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wrjqqx2.jpg)
 
 - cracked blood stained windows: Hemolytic anemia
 - yellow babe: Jaundice
 - Sweating robin: fever
 - torn robin shirt: Irregularly cycling fevers
-
-<!-- babesia diagnosis b:758804888617-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wrjqqx2.jpg)
 
@@ -333,8 +264,6 @@ cardiac biopsy:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hMrhzbh.jpg)
 
-<!-- babesiosis treatment b:1011850436408-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wrjqqx2.jpg)
 
 - crows: ma-crow-lide: azithromycin treatment
@@ -342,13 +271,9 @@ cardiac biopsy:
 
 ## Plasmodium
 
-<!-- Plasmodium causes b:9278984794-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
 - Malaria, especially in Africa
-
-<!-- plasmodium different species, symptoms, and infect b:1628498229232-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
@@ -373,13 +298,9 @@ False mask: Plasmodium flaciparum
 - gold belt: Parasitized RBC's occlude vessels to kidneys
 - gold chest plate: Parasitized RBC's occlude vessels to lungs, pulmonary edema
 
-<!-- plasmodium diseases protective against b:695414142608-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
 - sickle: Sickle cell, thalassemia, G6PD deficiency disease is protective against P. falciparum
-
-<!-- Plasmodium general treatment, treatment for resistant species, prophylaxis b:1177021039154-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
@@ -397,8 +318,6 @@ Primaquine has limited therapeutic activity against the erythrocytic forms of pl
 
 No antimalarial agent specifically acts to prevent hemolysis. Primaquine is contraindicated in patients with glucose-6-phosphate dehydrogenase deficiency as the medication can cause hemolysis.
 
-<!-- Plasmodium backup treatment for severe infections, given how b:748896560973-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
 - artist: Use artemisins for severe P. falciparum infections
@@ -406,13 +325,9 @@ No antimalarial agent specifically acts to prevent hemolysis. Primaquine is cont
 - "Dining queen" - quinidine; backup
 - Ivy: Artesunate and quinidine are delivered IV for severe malaria
 
-<!-- quinidine se b:1629605882981-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
 - tin cans: Side effect of quinidine is cinchonism, including tinnitus/headaches
-
-<!-- plasmodium life cycle b:664130940147-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
@@ -430,8 +345,6 @@ In RBCs, **merozoites develop into trophozoites**, which divide and eventually *
 In addition, trophozoites in infected RBCs can **mature into schizonts, which rupture the RBC membrane**, releasing merozoites that go on to infect other RBCs.
 
 To complete the cycle, some **merozoites turn into gametocytes**, which are **ingested by female mosquitoes**. In the mosquito, gametocytes fuse forming a diploid zygote, which generates haploid sporozoites that are stored in mosquito salivary glands.
-
-<!-- plasmodium stain, histology shows b:1231044342992-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jEybmas.jpg)
 
@@ -454,14 +367,10 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## Leishmaniasis
 
-<!-- Leishmaniasis host and transmission b:249940772491-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aFf0WYE.jpg)
 
 - undeed brazilian man with brazillian flag: Leishmania Braziliensis - vertebrates are host
 - sand flies around zombie: Sandfly vector
-
-<!-- leishmaniasis cutaneous cause, symptoms, histology, treatment b:1685436509761-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aFf0WYE.jpg)
 
@@ -474,8 +383,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 - amastigote in macrophages:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Unayq9M.jpg)
-
-<!-- leishmaniasis visceral cause, symptoms, treatment b:1648707513872-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aFf0WYE.jpg)
 
@@ -490,8 +397,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## Enterobius vermicularis
 
-<!-- enterobius vermicularis aka, cause, pathogenesis, diagnosis, treatment b:544768076760-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bjpdnss.jpg)
 
 - Vermin lady: Enterobius vermicularis, pin worm
@@ -505,8 +410,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 ![](https://photos.thisispiggy.com/file/wikiFiles/ADfTAJd.jpg)
 
 ## Ancyclostoma duodenale and necator
-
-<!-- hookworms are, transmission, pathogenesis, symptoms, labs, treatment b:392251334867-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bjpdnss.jpg)
 
@@ -526,8 +429,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## A. Lumbricoides
 
-<!-- Ascaris lumbricoides aka, transmission, pathoenesis, symptoms, diagnosis, treatment b:679484279475-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bjpdnss.jpg)
 
 - lumber man: Ascaris lumbricoides, large round worm
@@ -545,8 +446,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## Strongyloides
 
-<!-- strongyloides transmission, pathogenesis, diagnosis, treatment b:1697426085741-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bjpdnss.jpg)
 
 - Strong guy: Strongyloides stercoralis
@@ -563,8 +462,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 ![](https://photos.thisispiggy.com/file/wikiFiles/zV8M3nM.jpg)
 
 ## Trichinella
-
-<!-- trichinella transmission, pathogenesis, symptoms, diagnosis, treatment b:673318898316-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bjpdnss.jpg)
 
@@ -586,8 +483,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## Dracunculus Medinensis
 
-<!-- dracunculus medinensis transmission, symptoms, treatment b:18320789467-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YDuUPhO.jpg)
 
 - Dracula: Dracunculus medinensis
@@ -603,8 +498,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## Onchocerca Volvulus
 
-<!-- onchocerca volvulus causes, transmission, symptoms, diagnosis, treatment b:1274419247740-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YDuUPhO.jpg)
 
 - Onchocerca volvulus, river blindness
@@ -619,8 +512,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 ![](https://photos.thisispiggy.com/file/wikiFiles/8fUd612.jpg)
 
 ## Wuchereria bancrofti
-
-<!-- wuchereria bancrofti transmission, symptoms, diagnosis, treatment b:285500411725-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YDuUPhO.jpg)
 
@@ -639,8 +530,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 
 ## T. Canis
 
-<!-- T. canis aka, transmission, symptoms, treatment b:367356433283-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/YDuUPhO.jpg)
 
 - wolfman: Toxocara canis
@@ -654,8 +543,6 @@ To complete the cycle, some **merozoites turn into gametocytes**, which are **in
 ![](https://photos.thisispiggy.com/file/wikiFiles/oSxeVXV.jpg)
 
 ## Loa Loa
-
-<!-- loa loa symptoms, diagnosis, treatment b:741315524696-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YDuUPhO.jpg)
 

@@ -7,7 +7,6 @@ date: 2024-10-17
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- osler weber rendu pathophysiology, sx, screening, treatment b:1506835557004-->
 
 The patient has HHT, formerly known as ==Osler-Weber-Rendu==, on the basis of positive genetic test results. HHT is an autosomal dominant disease associated with ==vascular malformations== that may occur in numerous organ systems. The vascular lesions include ==telangiectasias==, which are small dilated blood vessels, and ==arteriovenous malformations== (AVMs), which are vascular structures with direct communication between the arteries and veins. Telangiectasias occur on the ==skin and mucous membranes== and result in ==epistaxis and GI bleeding== with consequent anemia. AVMs most commonly occur in the ==lung, liver, and brain==. Pulmonary AVMs may result in ==embolization of clot== or ==bacteria from right-to-left shunt== to the cerebral circulation, with ==cerebral vascular accidents== and ==cerebral abscesses== as a result.
 
@@ -30,9 +29,11 @@ The patient had an abnormal transthoracic contrast echocardiogram showing a righ
 - Figure 3
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017104058.png)
+
 - Figure 4
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017104112.png)
+
 - Figure 5
 
 [^1]: [[SEEK Questionnaires]]

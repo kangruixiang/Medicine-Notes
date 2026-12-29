@@ -20,4 +20,5 @@ date: 2025-07-29
 - study published 14 years after EGDT study so may be practice is different
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729091212.png)
+
 - less central line and less fluid with usual care

@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology
 ---
 
-<!-- what is byssinosis b:206642324062-->
-
 - exposure to unprocessed, raw cotton
 - sx includes chest tightness and dyspnea that's worse on day one and gradually subsides
 - PFT shows obstruction[^1]

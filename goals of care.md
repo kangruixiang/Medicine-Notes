@@ -14,8 +14,6 @@ sr-ease: 296
 
 ## Quick Overview
 
-<!-- overview goals of care discussion practice b:729932976533-->
-
 - Introduction
 	- introduce yourself and the team
 	- Make sure burning questions to be answered
@@ -59,8 +57,6 @@ sr-ease: 296
 
 ## Assess Understanding
 
-<!-- ignore -->
-
   ![](https://photos.thisispiggy.com/file/wikiFiles/20211124140809.png)
 
 - prognosis drives perspective
@@ -90,8 +86,6 @@ Trying something for a defined period of time with a preferred outcome:
 
 ## Urgent Decisions
 
-<!-- words to use for urgent ICU decisions on someone who's dying b:1051270314087-->
-
 - To get answer for the near future:
 	- We are worried your ___ is getting sicker. There may come a time when he/she need to be moved to the ICU and even may require mechanical support.
 - Patient may die soon:
@@ -100,8 +94,6 @@ Trying something for a defined period of time with a preferred outcome:
 		- Some people would want to be comfortable in that case and allow them to pass away peacefully
 
 ## Advanced Care Planning Full Conversation
-
-<!-- ignore -->
 
 - setting
 	- introduce a purpose, prepare for decisions

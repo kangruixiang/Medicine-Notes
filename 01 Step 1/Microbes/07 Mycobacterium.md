@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 07 Mycobacterium
 
-<!-- TB stain, features, agar, aerobe/anaerobe b:1519765765642-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - Mycobacterium cowboy: acid-fast gunslinger
@@ -14,23 +12,17 @@ date: 2020-09-07
 - lowenstein general store: TB grows on Lowenstein-Jenses medium
 - air bellow: Obligate aerobe
 
-<!-- TB 3 results b:1366627509870-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - latent
 - miliary and systemic, multiorgan failure
 - reactivation
 
-<!-- primary TB infects what. Term for lesion b:261400723292-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - Primary TB: infects middle or lower lobe of lung
 - Primary TB: Hilar lymph node calcification
 - cactus with holes in middle lobe and hilar involvement, gun complex: Ghon complex: Hilar lymphadenopathy + peripheral granulomatous lesion in middle or lower lung lobe
-
-<!-- TB pathogenesis b:1570300966716-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
@@ -39,28 +31,20 @@ date: 2020-09-07
 - spur and clouds: Sulfatides (spurs), phagosome and lysosome unable to fuse
 - broken down carts: Necrotic macrophages, caseating granulomas
 
-<!-- latent infection result b:187358271075-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - sleeping kid: Latent infection common after primary infection kids
 - sleeping kid with sac: Fibrosis
 - shovel: Positive PPD test
 
-<!-- PPD false positive test cause b:716927011409-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - BCG vaccine can cause a false positive skin test
-
-<!-- miliary TB results b:1028744273472-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - Millet seeds everywhere: Miliary TB
 - cow skull: Miliary TB can be lethal
-
-<!-- reactivation cause, symptoms. Which lobe b:354852348427-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
@@ -70,14 +54,10 @@ date: 2020-09-07
 - wasting from TNF alpha
 - 2nd cactus: Reactivated TB: affects upper lung lobes
 
-<!-- Extrapulmonary TB reactivation symptoms b:984082501122-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
 - bullet in hat: CNS involvement with cavitary lesion or tuberculoma
 - pots damaged: Pott's disease, multiple vertebrae affected, demineralization of bone, soft tissue swelling
-
-<!-- TB treatment and prophylaxis b:1012346885060-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uQoaX1J.jpg)
 
@@ -86,11 +66,7 @@ date: 2020-09-07
 
 # Mycobacterium Leprosy
 
-<!-- leprosy aka b:481290090233-->
-
 aka Hansen's disease.
-
-<!-- mycobacterium leprosy morphology, stains, cell wall components b:766718266265-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 
@@ -98,21 +74,15 @@ aka Hansen's disease.
 - Mycobacterium cowboy: Acid-fast gunslinger
 - gun: Carbol fuchsin stain
 
-<!-- leprosy reservoir and season b:657847245285-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 
 - armadillo jail and armadillo: Armadillo is main reservoir in United States
 - Winter scene: Thrives in cool temperatures: predilection for extremities
 
-<!-- leprosy 2 types b:1318801576269-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 
 - tuberculoid
 - lepromatous
-
-<!-- tuberculoid leprosy immunity response, symptoms, treatment b:768830740244-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 
@@ -123,13 +93,9 @@ aka Hansen's disease.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/W44b45h.jpg)
 
-<!-- tuberculoid leprosy diagnosis test b:1349006599767-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 
 - shovel in dirt: Tuberculoid leprosy: positive Lepromin skin test, good cell mediated response
-
-<!-- lepromatous leprosy immune response, transmission, symptoms, treatment b:405566180525-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPPovHD.jpg)
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Uworld 2
 
-<!-- non-megaloblastic causes for macrocytic anemia.. b:791489253096-->
-
 - Myelodysplastic syndromes
 - Acute myeloid leukemias
 - Drug-induced (eg, hydroxyurea, zidovudine, chemotherapy agents)
@@ -14,8 +12,6 @@ date: 2020-09-07
 - Hypothyroidism
 
 ## Pancreatic cancer
-
-<!-- pancreatic adenocarcinoma risks, symptoms, diagnosis.. b:1402471621145-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16909.jpg)
 
@@ -26,15 +22,11 @@ Classic manifestations include **weight loss** and insidious onset of gnawing **
 
 ## Ventricular aneurysm
 
-<!-- ventricular aneurysm ECG.. b:1587840556574-->
-
 - persistent deep Q and ST elevation
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L859.jpg)
 
 ## DKA
-
-<!-- DKA management fluids, insulin, K, bicarb, phosphate.. b:482206806480-->
 
 | DKA             |                                                              |
 | --------------- | ------------------------------------------------------------ |
@@ -46,8 +38,6 @@ Classic manifestations include **weight loss** and insidious onset of gnawing **
 
 ## Lower back pain
 
-<!-- lower back pain management.. b:835235599726-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29754.png)
 
 This patient has uncomplicated chronic (>12 weeks) **low back pain (LBP)**. Patients with **acute** (<4 weeks) LBP should be advised to maintain **moderate activity** with short courses of **acetaminophen or nonsteroidal anti-inflammatory drugs**(NSAIDs) to provide pain relief. Most patients will have resolution without any additional intervention. However, those with subacute (4-12 weeks) or chronic LBP are more likely to continue to have recurrent or persistent pain.
@@ -56,15 +46,11 @@ In patients with **chronic** LBP, **exercise** has proven to be beneficial in re
 
 ## Fluoroquinolone
 
-<!-- fluoroquinolone and tendinopathy.. b:523157736418-->
-
 This patient's presentation suggests Achilles tendinopathy likely due to recent fluoroquinolone use. Continued use of this medication can lead to rupture of the tendon. Risk factors include age >60, female, normal body mass index, concurrent oral corticosteroid use, and history of organ transplant. Tendinopathy most commonly involves the Achilles tendon but can also occur in the rotator cuff, hand, biceps, thumb, and other tendon sites.
 
 Pain/tenderness is present 2-6 cm above the posterior calcaneus in Achilles tendinopathy. Drug manufacturers are required to include a boxed warning notifying patients of the increased risk of tendinopathy and tendon rupture associated with fluoroquinolones. Patients should stop the drug at the onset of symptoms, avoid exercise and/or use of the affected area, and seek medical care for symptom evaluation and changing to a non-fluoroquinolone antibiotic.
 
 ## Behcet
-
-<!-- behcet syndrome cause, symptoms, diagnosis.. b:1155145861311-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28097.jpg)
 
@@ -78,8 +64,6 @@ Pathergy:
 
 ## Felty Syndrome
 
-<!-- felty syndrome symptoms, diagnosis.. b:420583030458-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L10038.jpg)
 
 This patient has **inflammatory arthritis, splenomegaly, and neutropenia**. This triad of clinical findings is characteristic of **Felty syndrome** (FS). FS is most common in patients with long-established **rheumatoid arthritis** (RA) but occasionally precedes the diagnosis. Patients with FS typically have severe, seropositive RA with increased risk for extra-articular manifestations (eg, vasculitis, skin ulcers). The neutropenia of FS may be detected incidentally but increases the risk for recurring bacterial infections.
@@ -88,13 +72,9 @@ FS is more common in women, with a peak incidence in the fourth and fifth decade
 
 ## Cervical spondylosis
 
-<!-- cervical spondylosis symptoms, imaging.. b:697053198668-->
-
 This patient is most likely suffering from cervical spondylosis. It is estimated that cervical spondylosis affects 10% of people older than 50 years of age. The history of chronic neck pain is typical. Limited neck rotation and lateral bending is due to osteoarthritis and secondary muscle spasm. Sensory deficit is due to osteophyte-induced radiculopathy and isolated sensory abnormalities are associated with good prognosis. Typical radiographic findings include bony spurs and sclerotic facet joints. Interestingly, such 'osteoarthritic' changes are common in asymptomatic patients older than 50 years of age; therefore, specificity of these findings are low. Other findings during cervical spondylosis may include narrowing of the disk spaces and hypertrophic vertebral bodies
 
 ## Epidermal cyst
-
-<!-- epidermal cyst vs lipoma.. b:805396254263-->
 
 This patient has an **epidermal inclusion cyst** (EIC), also known as an epidermal cyst, a discrete benign nodule lined with squamous epithelium that contains a semisolid core of keratin and lipid. An EIC occurs when the epidermis becomes lodged in the dermis due to trauma or comedones, or it can arise _de novo_. EICs can be seen anywhere on the body, but are most common on the face, neck, scalp, or trunk. The lesion can gradually increase in size and may intermittently produce a cheesy white discharge. Some patients may develop significant inflammation with rupture and involvement of surrounding tissue. An EIC will usually resolve spontaneously but can recur.
 
@@ -106,8 +86,6 @@ Lipomas are benign, painless subcutaneous masses with normal overlying epidermis
 
 ## Tinea Corporis
 
-<!-- tinea corporis risks, symptoms, diagnosis, treatment.. b:1155473929313-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28051.jpg)
 
 This patient has a **pruritic** rash with a scaly, erythematous border and **central clearing** consistent with **tinea corporis** (ringworm). Patches of tinea corporis are typically round or ovoid but may become confluent to form a "flower petal" shape. Skin contact, especially in warm and humid environments, is a common risk factor. Any species of dermatophyte may cause this condition, but _Trichophyton rubrum_ is the most frequent culprit. Tinea corporis is often more extensive in patients with immunocompromising conditions (eg, HIV, diabetes mellitus).
@@ -118,23 +96,17 @@ The diagnosis is confirmed using **potassium hydroxide** (KOH) preparation of sk
 
 ## Pityriasis Rosea
 
-<!-- pityriasis rosea image.. b:150348989408-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U28976.jpg)
 
 Pityriasis rosea is characterized by numerous oval, scaly plaques that follow the cleavage lines of the trunk. It often presents with an initial lesion called a herald patch, which is much larger than the later lesions.
 
 ## Asbestosis
 
-<!-- asbestosis and bronchogenic carcinoma symptoms and diagnosis.. b:30547685729-->
-
 **Asbestosis** and bronchogenic carcinoma can present similarly, with most patients developing progressive dyspnea. However, patients with asbestosis can be asymptomatic for up to 20-30 years after asbestos exposure. Cough, sputum production, and wheezing are not typically present (unless there is concurrent chronic obstructive pulmonary disease). Physical examination frequently shows bibasilar, end-inspiratory crackles and fingernail clubbing as the disease progresses. Chest x-ray can show bibasilar reticulonodular infiltrates, honeycombing (cystic areas surrounded by interstitial infiltrates), and bilateral pleural thickening. High-resolution chest computed tomography typically shows subpleural linear densities and parenchymal fibrosis. Almost 50% of patients have pleural plaques, which can help differentiate asbestosis from other causes of pulmonary fibrosis. Imaging studies may also show signs of bronchogenic carcinoma.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16386.jpg)
 
 ## Arsenic Poisoning
-
-<!-- arsenic poisoning pathogenesis, cause, symptoms, diagnosis, treatment. Vs lead poisoning.. b:473611828656-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L26091.jpg)
 
@@ -148,8 +120,6 @@ Chronic lead poisoning can lead to sensorimotor neuropathy in a stocking-glove d
 
 ## Transfusions
 
-<!-- types of transfusions, when.. b:1210342787895-->
-
 - Whole blood transfusion, which includes PRBCs in addition to plasma, may be used in patients with severe hemorrhage (eg, major trauma) requiring massive blood transfusions to assist in volume expansion.
 - Platelet transfusions are typically given for a platelet count <10,000/mm3 (increased risk of spontaneous hemorrhage) or for a platelet count <50,000/mm3 with active bleeding.
 - Fresh frozen plasma contains all clotting factors and plasma proteins from one unit of blood. It is usually indicated for severe coagulopathy (eg, liver disease, disseminated intravascular coagulation) with active bleeding. Fresh frozen plasma is generally not needed to correct a minimally abnormal INR (<1.6), which is a common finding in gastrointestinal bleeding.
@@ -157,16 +127,12 @@ Chronic lead poisoning can lead to sensorimotor neuropathy in a stocking-glove d
 
 ## Diabetes
 
-<!-- diabetes larve vs small neuropathy.. b:1610445177455-->
-
 Symmetric distal **sensorimotor polyneuropathy** is the most common neuropathy in patients with diabetes, and clinical features depend on the type of nerve fibers involved.
 
 - **Small fiber** injury is characterized by predominance of **positive symptoms** (eg, pain, paresthesias, allodynia).
 - **Large fiber** involvement is characterized by predominance of **negative symptoms** (eg, numbness, loss of proprioception and vibration sense, diminished ankle reflexes).
 
 ## Lead toxicity
-
-<!-- lead toxicity cause, symptoms, diagnosis.. b:1085058770079-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13484.jpg)
 
@@ -182,8 +148,6 @@ Lead is primarily absorbed via the respiratory tract in adults but may otherwise
 
 ## PCV
 
-<!-- PCV vaccine types, given when.. b:455386124905-->
-
 Two types of vaccines are currently available for use in the United States:
 
 1. **Pneumococcal polysaccharide vaccine** (PPSV23) contains capsular material from 23 serotypes that have historically been responsible for the majority of pneumococcal infections. Because polysaccharides alone cannot be presented to T cells, the vaccine induces a relatively T-cell-independent B-cell response that is less effective in young children and the elderly.
@@ -193,8 +157,6 @@ Routine administration of the PCV13 is recommended for **all infants and young c
 
 ## Leprosy
 
-<!-- leprosy cause, symptoms, diagnosis, treatment.. b:1396677741278-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30439.png)
 
 **Leprosy** is a chronic granulomatous disease of the skin and peripheral nerves caused by the acid-fast bacillus **\*Mycobacterium leprae\***. Transmission is thought to occur via respiratory droplets, although cases are occasionally linked to close contact with a nine-banded armadillo. Infections are rare in the United States and occur primarily in **immigrants** or travelers to endemic regions (eg, Asia, Africa, South America).
@@ -203,13 +165,9 @@ Manifestations include >1 **chronic**, **anesthetic**, macular (often hypopigmen
 
 ## Hydroxychloroqine
 
-<!-- hydroxychloroquine side effect.. b:539212210773-->
-
 - Retinopathy
 
 ## PCP
-
-<!-- PCP treatment, SE.. b:1430150339031-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12839.jpg)
 
@@ -217,21 +175,15 @@ Manifestations include >1 **chronic**, **anesthetic**, macular (often hypopigmen
 
 ## ABG
 
-<!-- HF vs COPD ABG.. b:1563229699063-->
-
 HF: The blood gas findings show hypoxia, hypocapnia, and respiratory alkalosis
 
 In COPD exacerbation, examination typically shows widespread bilateral wheezes, and ABG findings include respiratory acidosis and hypoxia.
 
 ## Gastric outlet
 
-<!-- abdominal succussion splash PE is used for.. b:843910235638-->
-
 This physical examination maneuver is known as the abdominal succussion splash, which is elicited by placing the stethoscope over the upper abdomen and rocking the patient back and forth at the hips. Retained gastric material >3 hours after a meal will generate a splash sound, indicating the presence of a hollow viscus filled with fluid and gas. Although the test has modest sensitivity and specificity for diagnosing gastric outlet obstruction (GOO), it may suggest the need for more definitive evaluations. Initial management of GOO includes nasogastric suctioning to decompress the stomach, intravenous hydration, and endoscopy for definitive diagnosis.
 
 ## Asthma
-
-<!-- asthma entubate when.. b:511361203345-->
 
 An **elevated or even normal PaCO2**, as seen in this patient, suggests an inability to meet increased respiratory demands (likely due to respiratory muscle fatigue) and impending respiratory failure. Other clinical signs or symptoms of impending respiratory failure include:
 
@@ -242,13 +194,9 @@ An **elevated or even normal PaCO2**, as seen in this patient, suggests an inabi
 
 ## Farmer's lung
 
-<!-- bird fancier's lung cause, symptoms, imaging, treatment.. b:102236713855-->
-
 This patient is most likely suffering from bird fancier's lung, a form of hypersensitivity pneumonitis (HP). HP is caused by repeated inhalation of an inciting antigen, which leads to alveolar inflammation. Common responsible antigens include aerosolized bird droppings ("bird fancier's lung") and molds associated with farming ("farmer's lung"). HP can vary significantly in its clinical presentation and severity. A history of antigen exposure in the setting of compatible symptoms is highly suggestive. Acute episodes may present with cough, breathlessness, fever and malaise that occur 4-6 hours after antigen exposure. With chronic exposure, patients may develop pulmonary fibrosis and a restrictive pattern on lung spirometry. Classic radiographic findings include ground glass opacity, or "haziness," of the lower lung fields. Studies have shown that the best treatment for HP is avoidance of antigen exposure. In many patients, this produces complete remission. Continued exposure risks disease progression.
 
 ## Aortic Stenosis
-
-<!-- aortic stenosis PE.. b:544507638707-->
 
 Some physical examination findings suggestive of **severe** AS include:
 
@@ -260,8 +208,6 @@ Thickening and calcification of the aortic leaflets leads to reduced mobility an
 
 ## Erysipelas
 
-<!-- erysipelas, cellulitis bugs, symptoms.. b:1315916188041-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18890.jpg)
 
 **Erysipelas** is a skin infection of the **upper dermis** and superficial lymphatic system most commonly caused by **group A** _Streptococcus_. Infections take hold in areas of skin disruption, often due to minor trauma, inflammation, concurrent infection, or edema. Patients **rapidly** develop systemic symptoms (fever, chills), regional lymphadenitis, and a warm, tender, erythematous **rash** notable for **raised**, sharply demarcated borders. Involvement of the **external ear** is particularly suggestive of erysipelas as this skin lacks a lower dermis level (making cellulitis, a deeper skin infection, unlikely).
@@ -272,8 +218,6 @@ The diagnosis of erysipelas is usually based on clinical findings, but **blood c
 
 ## Hep B
 
-<!-- hep B antigen, antibody timeline. Hep B DNA done when.. b:1085605689976-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15838.jpg)
 
 This patient's new-onset symptoms (eg, fatigue, nausea/abdominal pain, dark urine) and abnormal liver function tests (eg, elevated serum transaminases, hyperbilirubinemia) in the setting of unprotected sex with multiple partners is concerning for **acute hepatitis B infection**. The first serologic marker to appear in the serum with acute hepatitis B is HBsAg, which appears usually 4-8 weeks after infection. IgM anti-HBc appears shortly thereafter, which is around the time clinical symptoms occur and patients develop elevations in hepatic aminotransferase levels (often >25 times the normal limit).
@@ -283,8 +227,6 @@ There can be a time lag (weeks to months) between the disappearance of HBsAg and
 **Hepatitis B virus DNA** is obtained in patients with chronic hepatitis B to determine candidacy for antiviral therapy or monitor response to treatment.
 
 ## HIV vaccines
-
-<!-- HIV vaccines indication.. b:29611409147-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9564.jpg)
 
@@ -299,13 +241,9 @@ Patients with HIV should receive the following additional vaccines due to elevat
 
 ## Post op endophthalmitis
 
-<!-- postop endophthalmitis cause, symptoms, treatment.. b:644379698762-->
-
 Postoperative endophthalmitis is the most common form of endophthalmitis. It usually occurs within six weeks of surgery. It is an infection within the eye, particularly the vitreous. Patients usually present with pain and decreased visual acuity. Examination reveals swollen eyelids and conjunctiva, hypopyon, corneal edema and infection. The vitreous can be sent for Gram stain and culture. Based on the severity, intravitreal antibiotic injection or vitrectomy is done.
 
 ## Warfarin
-
-<!-- warfarin and CYP inhibitor/inducers.. b:439105716825-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13453.jpg)
 
@@ -315,13 +253,9 @@ Brussels sprouts and spinach are excellent sources of vitamin K and decrease the
 
 ## Type 2 DM
 
-<!-- type 2 diabetes therapy guidelines.. b:369808126787-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L32107.jpg)
 
 ## BP
-
-<!-- lifestyle BP modification best to worse.. b:777410302960-->
 
 - weight loss
 - dash diet
@@ -331,23 +265,17 @@ Brussels sprouts and spinach are excellent sources of vitamin K and decrease the
 
 ## Gout Xray
 
-<!-- gout xray.. b:1719379926853-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6283.jpg)
 
 Gout causes an inflammatory effusion and needle-shaped, negatively birefringent crystals; x-rays characteristically show punched-out erosions with a rim of cortical bone.
 
 ## Paget
 
-<!-- Paget xray b:561987277265-->
-
 Typical findings on imaging include cortical thickening and osteolytic or mixed lytic/sclerotic lesions on x-ray as well as focally increased radiotracer uptake on bone scan.,
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-201803181503277.png)
 
 ## Ichthyosis Vulgaris
-
-<!-- ichthyosis vulgaris pathogenesis, symptoms, treatment.. b:952865896789-->
 
 This patient has **ichthyosis vulgaris**, a chronic, inherited skin disorder characterized by diffuse dermal scaling. It is caused by mutations in the filaggrin gene and is significantly worse in individuals who are homozygous. The skin appears dry and rough with horny plates resembling fish or reptile **scales** ("ikhthýs" is Greek for "fish"). Ichthyosis is a lifelong condition, but symptoms in early life are frequently mild and may be attributed to simple dryness. However, the condition often worsens later in life, leading to the diagnosis.
 
@@ -357,13 +285,9 @@ Ichthyosis often worsens in the winter due to decreased ambient humidity. If sim
 
 ## Raynaud
 
-<!-- Raynaud's symptoms, management.. b:308641026985-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9600.jpg)
 
 ## Chronic Prostatitis
-
-<!-- chronic prostatitis symptoms, diagnosis, treatment. Vs. bacterial prostatitis.. b:846462713634-->
 
 **Chronic prostatitis/chronic pelvic pain syndrome** (CP/CPPS), typically defined as chronic **pelvic pain** (including pain in the perineum and testes, which can radiate to the back) for >3 **months** without an identifiable cause, can present as voiding difficulties, **irritative voiding symptoms** (eg, frequency, urgency, hesitancy), pain with **ejaculation**, or blood in the semen. Patients are generally afebrile and have little or no prostate tenderness (despite the term "prostatitis"), with a normal urinalysis and **negative** urine culture results. Prostate-specific antigen levels are often normal. There is usually no history of urinary tract infection. CP/CPPS can be categorized as inflammatory or noninflammatory based on the presence of leukocytes in urine and prostatic secretions, but this distinction has uncertain clinical significance. The exact etiology of CP/CPPS is unclear, but it is thought to be due to**noninfectious chronic prostate inflammation**.
 
@@ -373,33 +297,23 @@ Chronic bacterial prostatitis (not to be confused with CP/CPPS) presents with dy
 
 ## FAP
 
-<!-- FAP surveillance and when to do colectomy.. b:396581467720-->
-
 Guidelines generally recommend annual screening sigmoidoscopies for children starting at age 10-12, followed by **annual colonoscopies** once colorectal adenomas are detected or if the patient is age >50. Patients with the attenuated version of FAP can have a delayed start of screening (age 25) and longer screening intervals (1-2 years). In addition to colonoscopies, patients with FAP should also undergo regular screening for upper gastrointestinal tract tumors.
 
 Proctocolectomy should be performed in patients who initially present with CRC or adenomas with high-grade dysplasia. Other indications for colorectal surgery include severe symptoms from colonic neoplasia (eg, hemorrhage) or a significant increase in polyp number during the screening interval. In patients with classic FAP who do not have any of the above findings, surgery does not need to be performed urgently and may be delayed until early twenties
 
 ## RA
 
-<!-- RA therapy steps.. b:426496374416-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8909.jpg)
 
 ## Macular Degen
-
-<!-- vertical grid line test is, used for.. b:1370483338079-->
 
 One of the earliest findings in macular degeneration is distortion of straight lines such that they appear wavy. The grid test described above is frequently used to screen for patients with macular degeneration.
 
 ## SBP
 
-<!-- SBP pathogenesis.. b:1168982662231-->
-
 SBP is most likely due to either intestinal bacterial translocation directly into the ascitic fluid or hematogenous spread to the liver and ascitic fluid (due to other bacterial infections).
 
 ## Solitary Pulmonary Nodules
-
-<!-- solitary pulmonary nodules low, intermediate, high risks. Management.. b:1353961641846-->
 
 A solitary pulmonary nodule (SPN) is defined by the following features:
 
@@ -414,21 +328,15 @@ A solitary pulmonary nodule (SPN) is defined by the following features:
 
 ## MM
 
-<!-- MM symptoms and labs.. b:170845785559-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29019.jpg)
 
 This patient with constipation, back pain, and laboratory evidence of anemia, renal insufficiency, and hypercalcemia likely has **multiple myeloma** (MM). MM is a plasma cell neoplasm that commonly presents with manifestations related to bone marrow infiltration (bone pain, fractures, hypercalcemia, anemia) or elevations in serum monoclonal protein (**renal insufficiency**). At the time of diagnosis, approximately 25% of patients with MM have **hypercalcemia**. Typically, this is a result of osteolytic bone destruction by the neoplastic plasma cells. Although hypercalcemia may be asymptomatic with a calcium level <12 mg/dL, fatigue,**constipation**, and depression are common. This patient's constipation is likely a result of hypercalcemia.
 
 ## HPV
 
-<!-- HPV screening.. b:796860021351-->
-
 HPV vaccination is recommended for both male and female patients at age 11-12 and may be considered as early as age 9. For patients who did not receive the initial vaccine series, it is recommended through age 26 for women and through age 21 for men.
 
 ## Acute Limb Ischemia
-
-<!-- acute limb ischemia management.. b:331439006405-->
 
 The patient has the classic clinical presentation of **acute arterial occlusion** of the left lower extremity (**acute limb ischemia**): **p**ain, **p**allor, **p**oikilothermia (cool extremity), **p**aresthesia, **p**ulselessness, and **p**aralysis (6 **P**s). This is most likely due to **thromboembolic occlusion** from left atrial thrombus due to **atrial fibrillation**(irregular heartbeat) in a patient with preexisting peripheral vascular disease (multiple risk factors, intermittent claudication, diminished pulses).
 
@@ -440,8 +348,6 @@ Arterial Doppler study or duplex ultrasonography can identify the presence and l
 
 ## HIV retinitis
 
-<!-- HSV vs CMV retinitis.. b:702448997904-->
-
 In an immunocompromised individual, HSV retinitis may be characterized by rapidly progressing bilateral necrotizing retinitis (referred to as the "acute retinal necrosis syndrome"). This patient's clinical presentation is suggestive of acute retinal necrosis most likely due to HSV. The initial symptoms are keratitis and conjunctivitis with eye pain, followed by rapidly progressive visual loss. Funduscopy reveals widespread, pale, peripheral lesions and central necrosis of the retina.
 
 HSV infection of the eye is the most common cause of corneal blindness in the United States.
@@ -449,8 +355,6 @@ HSV infection of the eye is the most common cause of corneal blindness in the Un
 CMV retinitis is the most common serious ocular complication of HIV-positive patients; however, it is typically painless, and funduscopy shows fluffy or granular retinal lesions located near the retinal vessels and associated hemorrhages. It does not usually cause initial conjunctivitis or keratitis, as in this patient.
 
 ## Epidydimidis
-
-<!-- acute epididymitis causes, symptoms, diagnosis, treatment.. b:278421017030-->
 
 | Epididymitis     |                                                              |
 | ---------------- | ------------------------------------------------------------ |
@@ -461,8 +365,6 @@ CMV retinitis is the most common serious ocular complication of HIV-positive pat
 
 ## Pyelo
 
-<!-- acute pyelonephritis treatment.. b:331384929744-->
-
 | **Acute pyelonephritis** |                                                              |
 | ------------------------ | ------------------------------------------------------------ |
 | **Uncomplicated**        | **Otherwise healthy**, nonpregnant<br/>Primarily **Escherichia coli**<br/>**Oral fluoroquinolone**, trimethoprim-sulfamethoxazole<br/>Intravenous antibiotics if vomiting, elderly, septic |
@@ -470,13 +372,9 @@ CMV retinitis is the most common serious ocular complication of HIV-positive pat
 
 ## Osteomyelitis
 
-<!-- pucture wound with shoes osteomyelitis bug.. b:416463523780-->
-
 _Pseudomonas_ infections are particularly prevalent after puncture wounds through the **sole of a shoe** as the warm, moist environment is quite hospitable to this microorganism.
 
 ## Malaria
-
-<!-- malaria prophylaxis.. b:1256192542814-->
 
 The effective prevention of **malaria** relies on a thorough understanding of endemic strains, antimicrobial resistance, and relative risk of infection. **Travelers** new to an endemic region or those returning after a long absence are at high risk of clinical illness and require **chemoprophylaxis**. India is a malaria endemic country with a high prevalence of both _Plasmodium falciparum_ and _P vivax_. **Chloroquine resistance is common**; therefore, travelers are usually given chemoprophylaxis with atovaquone-proguanil, doxycycline, or **mefloquine**. Mefloquine treatment should begin >2 weeks prior to travel, continued during the stay, and discontinued **4 weeks after returning**. Neuropsychiatric side effects (eg, anxiety, depression, restlessness) occur in approximately 5% of patients and should prompt a change to an alternate medication.
 
@@ -484,13 +382,9 @@ In addition to chemoprophylaxis, travelers are advised to prevent mosquito bites
 
 ## Gerd
 
-<!-- gerd management.. b:1585831185475-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13232.jpg)
 
 ## Chest Pain
-
-<!-- chest pain evaluation and management according to risks and classifications.. b:1668780996612-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12395.jpg)
 
@@ -504,8 +398,6 @@ In addition to chemoprophylaxis, travelers are advised to prevent mosquito bites
 
 ## Ingestion
 
-<!-- chemical ingestion management.. b:430854657610-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16582.jpg)
 
 This patient's presentation is consistent with a likely suicide attempt by ingestion of sodium hydroxide (lye), a strongly caustic alkaline solution. The severity of caustic esophageal injury depends on the ingested substance's corrosive properties, amount and concentration, and duration of contact with the mucosa. Patients typically develop vomiting with occasional hematemesis, dysphagia/odynophagia, retrosternal or epigastric pain, and hypersalivation. Absence of oral injury does not rule out significant esophageal damage.
@@ -516,13 +408,9 @@ In the absence of perforation or severe respiratory distress, early endoscopic e
 
 ## Pleural Effusion
 
-<!-- pleural effusion exudative vs transudative pH.. b:1072199537000-->
-
 Normal pleural fluid pH is approximately 7.60. Transudative fluid is usually due to systemic factors (eg, increased hydrostatic pressure or hypoalbuminemia) and has a pleural fluid pH of 7.4-7.55. Exudate is usually due to inflammation with a pleural fluid pH of 7.30-7.45. Pleural fluid pH <7.30 (with normal arterial pH and low pleural glucose) is usually due to increased acid production by pleural fluid cells and bacteria (eg, empyema) or decreased hydrogen ion efflux from the pleural space (eg, pleuritis, tumor, pleural fibrosis).
 
 ## DVT/PE
-
-<!-- DVT to PE locations.. b:1434367016794-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29406.jpg)
 
@@ -532,8 +420,6 @@ The finding of a thrombus in the right pulmonary artery on CT angiogram is diagn
 - Distal/calf: These are less likely to embolize and more likely to spontaneously resolve.
 
 ## Effect Modification
-
-<!-- counfounding vs effect modification.. b:1573078253813-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12636.jpg)
 
@@ -546,25 +432,17 @@ The finding of a thrombus in the right pulmonary artery on CT angiogram is diagn
 
 ## Claudication
 
-<!-- neurogenic vs vascular claudication.. b:758198939536-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17429.jpg)
 
 ## Spider angioma
-
-<!-- sjpider angioma and palmar erythema pathogenesis.. b:1319318120825-->
 
 In patients with cirrhosis, **spider angioma** and **palmar erythema** both arise from **hyperestrinism** due to impaired hepatic metabolism of circulating estrogens, a process that begins in the cytochrome P450 system. Circulating estrogens affect vascular wall dilation. Spider angioma consists of a central, dilated arteriole surrounded by smaller radiating vessels. Palmar erythema is a result of increased normal speckling of the palm due to increased vasodilation, especially at the thenar and hypothenar eminences. Other manifestations of hyperestrinism in patients with cirrhosis include gynecomastia, testicular atrophy, and decreased body hair in males.
 
 ## Factorial Design
 
-<!-- factorial design study is.. b:503203338611-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Patients_Randomized_Chart.jpg)
 
 ## HTN and Hypokalemia
-
-<!-- hypertension and hypokalemia workup.. b:801023879771-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8891.jpg)
 
@@ -572,19 +450,13 @@ The best screening test is early-morning plasma aldosterone concentration (PAC) 
 
 ## Marijuana
 
-<!-- marijuana intoxication symptoms.. b:97541880178-->
-
 This patient's clinical presentation and examination findings are most consistent with acute **cannabis (marijuana) intoxication**. Signs of marijuana intoxication include **tachycardia, tachypnea, hypertension, dry mouth, conjunctival injection,** and **increased appetite**. Marijuana **slows reaction time**; causes slurred speech; and impairs coordination, attention, concentration, and short-term memory. Impairment of cognition, judgment, and coordination can last much longer than the acute euphoric effect, affecting the ability to operate automobiles and increasing the risk of motor vehicle collisions. Patients with cannabis intoxication are managed supportively.
 
 ## Blood rectum
 
-<!-- bright red blood per rectum evaluation.. b:916651086590-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23000.jpg)
 
 ## Dermatofibroma
-
-<!-- dermatofibroma cause, symptoms, diagnosis, treatment.. b:447287196654-->
 
 This patient's skin lesion is consistent with a **dermatofibroma (DF)**, which is due to fibroblast proliferation causing isolated or multiple lesions, most commonly on the lower extremities. The etiology is unknown, but some patients may develop lesions after trauma or insect bites. Typical lesions are nontender and appear as discrete, firm, hyperpigmented nodules that are usually <1 cm in diameter. The lesions have a fibrous component that may cause dimpling in the center when the area is pinched ("dimple" or "buttonhole" sign).
 
@@ -594,15 +466,11 @@ Diagnosis of DF is made clinically based on the appearance of the lesion. Treatm
 
 ## Pyogenic granuloma
 
-<!-- pyogenic granuloma symptoms.. b:1177338217747-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U10673.jpg)
 
 Pyogenic granuloma is a benign vascular skin tumor that presents as a small red papule that grows rapidly over weeks or months to a pedunculated or sessile shiny mass. The lesions most commonly occur on the lip and oral mucosa and can bleed with minor trauma.
 
 ## Cholesterol emboli
-
-<!-- cholesterol emboli cause, symptoms, treatment.. b:547585625416-->
 
 This patient most likely has atheroembolism (cholesterol embolism) caused by recent cardiac catheterization. Atheroembolism occurs when an atherosclerotic plaque is disrupted and cholesterol crystals and debris are showered into the circulation. This leads to partial or total occlusion of arterioles with resultant tissue or organ ischemia. Risk factors for atheroembolism are advanced age, obesity, smoking, hypercholesterolemia, hypertension, and diabetes. Atheroembolism is most commonly seen as a complication of cardiac catheterization and other vascular procedures.
 
@@ -616,28 +484,20 @@ Treatment of atheroembolism is primarily supportive. Atheroembolism also reinfor
 
 ## Prostate mets
 
-<!-- prostate cancer mets management.. b:1715315534773-->
-
 - Flutamide is a non-steroidal anti-androgen which provides androgen blockade by competitively binding to dihydrotestosterone receptors. This drug, when combined with a LHRH agonist, prolongs the survival of patients with limited disease. However, there have been no demonstrable benefits in patients who underwent orchiectomy, as in this patient.
 - Radiation therapy is the most appropriate for the management of progressive pain in a patient with prostate cancer and bony metastases after androgen ablation (orchiectomy).
 
 ## Malignant Hypertension
 
-<!-- malignant hypertension findings.. b:352851351279-->
-
 **Malignant hypertension** is usually seen in patients with long-standing and uncontrolled hypertension. It is associated with retinal hemorrhages, exudates, and/or **papilledema**. Patients also can develop malignant nephrosclerosis (acute renal failure, hematuria, and proteinuria). However, renal findings are not always present and are not required for the diagnosis of malignant hypertension
 
 ## Pill Esophagitis
-
-<!-- pill esophagitis cause, symptoms, treatment.. b:935947102652-->
 
 This patient has abrupt-onset retrosternal pain and severe odynophagia, suggestive of **medication-induced esophagitis** (pill esophagitis). Pill esophagitis is due to a **direct effect** of certain medications on esophageal mucosa. Mucosal injury in pill esophagitis can be due to acid effect (eg, tetracyclines), osmotic tissue injury (eg, potassium chloride), or disruption of normal gastroesophageal protection (eg, nonsteroidal anti-inflammatory drugs). Patients usually do not have prior esophageal disease, although pill esophagitis can be worse in those with concurrent gastroesophageal reflux.
 
 Typical symptoms of pill esophagitis include **sudden-onset** odynophagia and retrosternal pain that can sometimes cause difficulty swallowing. It is most common in the mid-esophagus due to compression by the aortic arch or an enlarged left atrium. The diagnosis is usually made clinically but can be confirmed on endoscopy, which shows discrete ulcers with relatively normal-appearing surrounding mucosa. Treatment includes primarily stopping the offending medication to prevent future injury.
 
 ## Septic Emboli
-
-<!-- septic emboli bug, symptoms, imaging.. b:1661817142772-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L8655.jpg)
 
@@ -647,13 +507,9 @@ IE diagnosis in IVDU can be difficult and requires a high degree of suspicion. S
 
 ## Acne
 
-<!-- acne step up treatment.. b:542322826447-->
-
 Initial management for inflammatory acne includes topical retinoids and benzoyl peroxide. However, most patients with moderate or moderate-to-severe inflammatory acne require topical antibiotics (eg, erythromycin, clindamycin). Oral antibiotics (eg, tetracyclines) are reserved for patients with severe or nodular acne and for moderate acne unresponsive to topical antibiotics. Oral antibiotics are also considered in patients with widespread acne (eg, on the back or upper arms) that makes topical therapy impractical.
 
 ## HS
-
-<!-- hidradenitis suppurativa cause, locations, symptoms.. b:1123378164829-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U12077.jpg)
 
@@ -663,8 +519,6 @@ HS initially presents as solitary, painful, **inflamed nodules** that can last f
 
 ## Dysphagia
 
-<!-- esophageal dysphagia evaluation.. b:1164793166489-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17638.jpg)
 
 Dysphagia can be classified as oropharyngeal or esophageal. **Oropharyngeal dysphagia** presents with difficulty **initiating swallowing** due to inability to properly transfer food from the mouth to the pharynx. Underlying etiologies for oropharyngeal dysphagia can include stroke, advanced dementia, oropharyngeal malignancy, or neuromuscular disorders (eg, myasthenia gravis).
@@ -672,8 +526,6 @@ Dysphagia can be classified as oropharyngeal or esophageal. **Oropharyngeal dysp
 Patients with oropharyngeal dysphagia can also have associated coughing, choking, or nasal regurgitation on swallowing. Other complications can include **aspiration pneumonia** and weight loss. This patient's history of stroke with coughing and choking on swallowing suggests oropharyngeal dysphagia. Recurrent right lower lobe pneumonia suggests likely aspiration pneumonia. **Videofluoroscopic modified barium swallow study** is preferred initially in these patients to evaluate swallowing mechanics, degree of dysfunction, and severity of aspiration.
 
 ## Crystalline Nephropathy
-
-<!-- crystal-induced AKI drugs, labs.. b:331243180501-->
 
 Drugs: acyclovir, methotrexate, sulfonamides, protease inhibitors, uric acid (tumor lysis), ethlyene glycol
 
@@ -683,29 +535,19 @@ Risk factors for crystal-induced AKI include underlying volume depletion or chro
 
 ## Tourniquet test
 
-<!-- tourniquet test diagnoses.. b:1669708930688-->
-
 dengue fever
 
 ## Hyperkalemia
-
-<!-- hyperkalemia EKG progression.. b:1378878215262-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6019.jpg)
 
 ## PML
 
-<!-- PML symptoms and imaging.. b:379337195628-->
-
 Symptoms include altered mental status, motor deficits, ataxia, and vision abnormalities (eg, diplopia). CT of the brain with contrast usually reveals **nonenhancing**, hypodense white matter lesions with **no surrounding edema**. Diagnosis requires lumbar puncture with cerebral spinal fluid evidence of JC virus (by PCR). Brain biopsy is occasionally required. Patients with AIDS are treated with**antiretroviral therapy**; this may prevent death, but significant neurologic impairment often remains.
-
-<!-- HIV associated dementia symptoms and imaging.. b:1382411662536-->
 
 HIV-associated dementia usually affects deep gray matter structures and causes subacute cognitive, behavioral, and motor deficits. Imaging reveals cerebral atrophy with ventricular enlargement.
 
 ## Episcleritis vs Uveitis
-
-<!-- episcleritis vs uveitis.. b:11469240809-->
 
 **Anterior uveitis** (iritis) is the most common extraarticular manifestation of AS and occurs in 25%-40% of patients. It is characterized by inflammation of the uveal tract (iris, ciliary body, and choroid). Anterior uveitis typically presents with intense **pain and photophobia** in one eye.
 
@@ -717,15 +559,11 @@ Episcleritis is characterized by inflammation seen at the white of the eye, with
 
 ## Pseudoachalasia
 
-<!-- pseudoachalasia cause, symptoms, evaluation.. b:162924331080-->
-
 This patient's presentation, with dysphagia to solids and liquids and a dilated esophagus with smooth tapering of the distal esophagus, suggests either primary achalasia (ie, loss of peristalsis in the distal esophagus with lack of lower esophageal sphincter relaxation) or **pseudoachalasia** due to esophageal cancer. Several clues point to pseudoachalasia (eg, narrowing of distal esophagus not due to denervation) caused by malignancy.
 
 **Tobacco** use is a major risk factor for esophageal adenocarcinoma and squamous cell carcinoma; alcohol use is also an important risk factor for esophageal squamous cell carcinoma. **Significant weight loss**, **rapid** symptom **onset** (less than 6 months), and presentation at **age >60** all increase the likelihood of malignancy (by comparison, patients with achalasia have symptoms for approximately 5 years before receiving a diagnosis, and they typically only have mild weight loss). Tumor metastasis (eg, mediastinal lymph nodes) or local involvement may give a radiologic appearance similar to that seen with a widened mediastinum. **Endoscopic evaluation** can differentiate between achalasia and pseudoachalasia. In achalasia, this evaluation usually shows normal-appearing esophageal mucosa and a dilated esophagus with possible residual material; in addition, it is generally possible to easily pass the endoscope through the lower esophageal sphincter (unlike in malignancy).
 
 ## Thyroid
-
-<!-- levothyroxine interactions.. b:1422476485341-->
 
 | **Major drug interactions**      |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |
@@ -736,21 +574,15 @@ This patient's presentation, with dysphagia to solids and liquids and a dilated 
 
 ## Amyloidosis
 
-<!-- secondary amyloidosis causes, symptoms, diagnosis, treatment.. b:1000583219714-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13228.jpg)
 
 This patient's clinical presentation of facial swelling, bilateral lower-extremity edema, and massive proteinuria are consistent with nephrotic syndrome. The presence of nephrotic syndrome with palpable kidneys, hepatomegaly, and ventricular hypertrophy (suggested by an audible fourth heart sound) in the setting of chronic inflammatory disease (recurrent pulmonary infections, bronchiectasis) is suggestive of secondary amyloidosis (AA) as a common unifying diagnosis. Treatment is usually directed at the underlying inflammatory disease. Colchicine is approved for both the treatment and prophylaxis of AA.
 
 ## RA complications
 
-<!-- elderly RA complications.. b:739768418659-->
-
 Increased levels of proinflammatory cytokines, corticosteroid therapy, and lack of physical activity may contribute to **local (around inflamed joints) or generalized loss of bone mass** in RA patients. There is an increased risk of osteopenia,**osteoporosis**, and bone fractures, especially if other risk factors (eg, low body weight, female sex, family history of osteoporosis, cigarette smoking, postmenopausal state, excessive alcohol use, other comorbidities) are present. The degree of bone loss generally correlates with **disease activity**. Strategies to prevent bone loss (adequate physical activity, optimization of vitamin D and calcium intake, minimization of glucocorticoid dose) should be implemented. Most experts suggest a low threshold for starting **bisphosphonate** therapy in RA patients.
 
 ## Scrotal cancer
-
-<!-- testicular mass management.. b:1550334551618-->
 
 After the diagnosis of a solid testicular mass has been made, (a painless hard mass in testicle + suggestive ultrasound), the initial management is removal of the testis and its associated cord, orchiectomy. This is done through a small inguinal incision. The procedure is called high inguinal orchiectomy. The testis and abnormal tissue present is then examined under the microscope to determine the type of cancer. Depending on the cell type of the cancer present other therapies, i.e. additional surgery, radiation therapy, or possibly chemotherapy may be indicated.
 
@@ -760,15 +592,11 @@ FNAC, or transscrotal biopsy, is contraindicated because of the risk of spillage
 
 ## Central retinal vein occlusion
 
-<!-- central retinal vein occlusion fundoscopy.. b:756386305203-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11993.jpg)
 
 This patient with acute, unilateral, **painless loss of vision** has findings suggestive of central retinal vein occlusion (CRVO).
 
 ## Diarrhea
-
-<!-- bacterial causes of diarrhea.. b:927563353368-->
 
 | **Bacterial causes of diarrhea** |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |

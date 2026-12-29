@@ -27,8 +27,6 @@ The diagnosis of CBP should be suspected in men with ==persistent or recurrent L
 
 Benign prostatic hyperplasia can cause chronic LUTS, but obstructive voiding symptoms (eg, dribbling, decreased force of stream) are usually more prominent, and this patient's pyuria and dysuria are more consistent with CBP.
 
-<!-- bacterial prostatitis sx, dx, rx. Acute vs chronic vs UTI b:1320786506486-->
-
 - Sx: fever, dysuria, frequency, pyuria, bacteriuria
 - Ddx: **UTI with cystitis** vs **acute bacterial prostatitis**
 	- UTI: usually with structural problem, **BPH** or recent instrument

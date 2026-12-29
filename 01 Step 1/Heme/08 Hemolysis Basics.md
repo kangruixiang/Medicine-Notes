@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 08 Hemolysis Basics
 
-<!-- Hemolysis is.. b:553591707636-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/FVnEcbh.jpg)
 
 - fewer red cells but same shape
-
-<!-- normocytic anemias causes. Extrinsic vs intrinsic hemolysis.. b:1588042294963-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1KwdMym.jpg)
 
@@ -19,8 +15,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/kHZTvM6.jpg)
 
 # Reticulocytes
-
-<!-- hemolytic and nonhemolytic anemia reticulocyte count, calculated how, corrected RC.. b:1481250695663-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yOKk2r9.jpg)
 
@@ -39,8 +33,6 @@ date: 2020-09-07
 
 # Intravascular and Extravascular
 
-<!-- intravascular vs extravascular hemolysis, causes.. b:1593757999732-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xk3PwrC.jpg)
 
 - location of hemolysis
@@ -55,8 +47,6 @@ date: 2020-09-07
 
 ## Haptoglobin
 
-<!-- haptoglobin is, function, made where, changes in hemolysis. Other function.. b:534714746574-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sH1jIRx.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1F0mpuo.jpg)
@@ -66,8 +56,6 @@ date: 2020-09-07
 # Labs
 
 ## LDH, Bilirubin
-
-<!-- hemolysis LDH and bilirubin, moa, result.. b:822012877284-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fPHd5NO.jpg)
 
@@ -85,8 +73,6 @@ date: 2020-09-07
 
 ## Urine
 
-<!-- hemolysis, urine findings.. b:1289067199044-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HlzyFeE.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3ssjk8F.jpg)
@@ -98,13 +84,9 @@ date: 2020-09-07
 - dipstick changes color in both hemoglobin/myoglobin
 - no RBC + Hgb: either hemolysis or rhabdomyolysis
 
-<!-- hemolysis classic lab findings.. b:1014596528023-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6YSQCRa.jpg)
 
 # B19
-
-<!-- B19 pathogenesis and result in normal pts. Aplastic crisis. Reticulocyte counts.. b:950038658779-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/erYe27J.jpg)
 
@@ -117,8 +99,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/hTzxyRn.jpg)
 
 - low corrected reticulocyte count: not a problem with hemolysis but production
-
-<!-- hemolysis and pain moa.. b:1147776517955-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NFsZKbs.jpg)
 

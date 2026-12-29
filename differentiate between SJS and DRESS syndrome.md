@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #permanent #icu
 ---
 
-<!-- how to differentiate between SJS and DRESS? -->
-
 SJS and DRESS have similar medication causes
 
 - [[steven johnson syndrome causes include seizure medications]]

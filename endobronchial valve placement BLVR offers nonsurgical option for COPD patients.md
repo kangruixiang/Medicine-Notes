@@ -8,8 +8,6 @@ date: 2023-05-23
 - tags: #literature #pulmonology
 ---
 
-<!-- BLVR favorable characterstics, benefit b:1132975988903-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230523101532.png)
 
 [^1]

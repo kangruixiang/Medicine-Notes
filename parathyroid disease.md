@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # parathyroid disease
 
-<!-- tertiary hyperparathyroidism parathyroidectomy indication b:54774013943-->
-
 Indications for **parathyroidectomy** in tertiary hyperparathyroidism include:
 
 - Persistently elevated calcium (eg, >10.5 mg/dL), phosphorus, or PTH (eg, >800 pg/mL) levels

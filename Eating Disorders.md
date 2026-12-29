@@ -8,11 +8,7 @@ date: 2020-09-07
 
 ---
 
-<!-- anorexia vs bulimia b:1218250925624-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220613140350.png)
-
-<!-- anorexia is, BMI criteria.. b:211057867923-->
 
 ==Anorexia nervosa== is an eating disorder characterized by **restriction of food intake** due to a ==fear of gaining weight== and ==disturbance of one's perception== of one's body. It may be divided into 2 subtypes:
 
@@ -20,8 +16,6 @@ date: 2020-09-07
 - Binge-eating/purging: Periods of food intake are compensated by self-induced vomiting, laxative or diuretic abuse, and/or excessive exercise.
 
 Patients with **anorexia** are commonly known to be "perfectionists". Suspect anorexia if a question stem describes a ==young patient== who is ==extremely competitive== and high-achieving with a ==low BMI== (particularly BMI < 18.5).
-
-<!-- anorexia treatment.. b:180766727733-->
 
 Treatment of anorexia involves **psychotherapy.** Consider addressing **maladaptive** **family dynamics** leading to feelings of inadequacy in the patient, as these life stressors could exacerbate the condition. Hospitalization may be necessary in cases of crisis, whether medical (arrhythmia) or psychiatric (suicide).
 
@@ -32,8 +26,6 @@ Treatment of anorexia involves **psychotherapy.** Consider addressing **maladapt
 Low-dose atypical antipsychotics such as ==olanzapine== may be used to promote weight gain in **anorexia**. Other sedative psychoactive medications such as mirtazapine may have a role as well.
 
 Note that such pharmacotherapy has no value in bulimics, who typically have normal or above normal body weight.
-
-<!-- anorexia association, complications death from.. b:536678650833-->
 
 Anorexia nervosa most commonly coexists with **depression**.
 
@@ -51,8 +43,6 @@ Patients with anorexia have **at-risk pregnancies**: IUGR, prematurity, and smal
 
 # Bulimia
 
-<!-- bulimia is, BMI b:332478261167-->
-
 Bulimia nervosa is characterized by **binge eating** followed by **compensatory behavior** such as vomiting or excessive exercise. There are two subcategories of bulimia, depending on the type of compensatory behavior utilized:
 
 - **Purging type:** Involves vomiting, laxatives, diuretics, etc.
@@ -62,29 +52,21 @@ In contrast to patients with anorexia, **patients with bulimia are ==normal weig
 
 **Signs of bulimia may include hypotension, tachycardia, dry skin, and menstrual irregularities.**
 
-<!-- bulemia treatment.. b:913721736745-->
-
 The 1st line pharmacological treatment for bulimia nervosa is a **SSRI** (e.g. **==fluoxetine==**). Psychotherapy is also useful.
 
 **Bupropion** is contraindicated in patients with anorexia or bulimia since it can cause seizures in this population.
 
 # Bingeeating disorder
 
-<!-- binge-eating disorder is, treatment.. b:1350838916518-->
-
 Binge-eating disorder is characterized by episodes of **overeating** **_without_ compensatory behavior**. It is essentially an eating disorder that does not fit the qualifications of bulimia nervosa, due to lack of compensatory vomiting or exercising.
 
 Treatment of binge-eating disorder centers around **psychotherapy**.
-
-<!-- anorexia vs bulimia vs binge-eating.. b:1283858073778-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24660.jpg)
 
 Signs of bulimia may include hypotension, tachycardia, dry skin, and menstrual irregularities.
 
 # Repeated vomiting
-
-<!-- repeated vomiting complications.. b:1501614335822-->
 
 There are several complications of repeated vomiting in patients with eating disorders. Note that these can be seen in **both anorexia and bulimia**, depending on what subtype of each eating disorder the patient has.
 
@@ -96,8 +78,6 @@ Dorsal hand calluses (Russell's sign) can form from **induced vomiting**.
 
 # Euthyroid Sick Syndrome
 
-<!-- euthyroid sick syndrome is, pathogenesis, pt, difference from hypothyroidism.. b:670169685212-->
-
 **Euthyroid sick syndrome** is a spurious thyroid function abnormality seen in anorexia nervosa (and other chronic systemic illnesses). Starvation in anorexia can decrease thyroid-binding globulin levels and produce a picture of euthyroid hypothyroxinemia. This becomes relevant because anorexic patients can have symptoms similar to hypothyroidism (e.g. hair loss, fatigue, cold sensitivity, etc.), while simultaneously having misleadingly low thyroxine levels due to euthyroid sick syndrome.
 
 Thyroid function test findings in euthyroid sick syndrome are differentiated from true hypothyroidism by a pattern of low T3 and/or T4, but **normal or slightly decreased TSH** (contrasted to the elevated TSH in true hypothyroidism).
@@ -108,8 +88,6 @@ Thyroid function test findings in euthyroid sick syndrome are differentiated fro
 Checking rT3 in critically ill patient will tell whether patient has central hypothyroidism or sick euthyroid syndrome.
 
 # Refeeding Syndrome
-
-<!-- refeeding syndrome patho, results.. b:891965612869-->
 
 _Refeeding syndrome_ may occur in anorexia nervosa when significant amounts of food are suddenly introduced into the diet of a patient who has been starving. It is caused by a **sudden surge of insulin** **which causes electrolyte imbalances by shifting electrolytes intracellularly.** Arrhythmias, respiratory failure, delirium, and seizures may occur.
 

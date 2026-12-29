@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 01 Coagulation
 
-<!-- Bleeding defense mechanisms. Thrombus formation 2 ways b:1565320868361-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/mApO483.jpg)
 
 - occurs before any thrombus formation
@@ -15,8 +13,6 @@ date: 2020-09-07
 - coagulation = fibrin formation into clot to stop blood loss
 
 # Coagulation Factors
-
-<!-- coagulation factors are, made where, function b:883536392053-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1VzIV3q.jpg)
 
@@ -31,8 +27,6 @@ date: 2020-09-07
 # Coagulation Cascade
 
 ## Main
-
-<!-- coagulation cascade. Hemophilia cause. Von willebrand factor b:302760168733-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rnzWs7J.jpg)
 
@@ -78,8 +72,6 @@ date: 2020-09-07
 
 ## Factor 13
 
-<!-- factor 13 function, co enzyme, activation, deficiency b:1665680049082-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sn7Cnbr.jpg)
 
 - formed but not crosslinked
@@ -88,15 +80,11 @@ date: 2020-09-07
 
 ## Factor 12
 
-<!-- factor 12 aka, function, moa b:281960083715-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZKcAtkI.jpg)
 
 - activate coagulation system when exposed to silica
 
 # Extrinsic and Intrinsic
-
-<!-- intrinsic and extrinsic pathway. PT, PTT. Cofactors b:157529542594-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/82L0pp4.jpg)
 
@@ -117,8 +105,6 @@ date: 2020-09-07
 
 ## Calcium
 
-<!-- Calcium uses in coagulation. Blood sample stop coagulation how b:76030249018-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1KRppu1.jpg)
 
 - needed in both pathways
@@ -130,8 +116,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/UADjqtN.jpg)
 
 ## Kinin
-
-<!-- kinin is, function, moa, example, diseases b:502709599653-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/dBDvfxZ.jpg)
 
@@ -156,8 +140,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/iTzrXfW.jpg)
 
 # Coagulation Inhibitors
-
-<!-- coagulation inhibitors include, moa b:1587684115586-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aaLsV0t.jpg)
 
@@ -187,8 +169,6 @@ date: 2020-09-07
 
 # Plaminogen
 
-<!-- plasminogen is, made where, function, activators include b:1610028228992-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/j1vUqvE.jpg)
 
 - break down fibrin
@@ -197,8 +177,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/mSTTyDO.jpg)
 
 - break up thrombus
-
-<!-- fibrin break down result. Clot break down vs primary fibrinolysis b:225788583730-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Y4FF7GA.jpg)
 
@@ -225,13 +203,9 @@ date: 2020-09-07
 
 # Vitamin K
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QcJ8CYp.jpg)
 
 # ESR
-
-<!-- ESR is, increased when b:1611019448543-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/42WBNQa.jpg)
 

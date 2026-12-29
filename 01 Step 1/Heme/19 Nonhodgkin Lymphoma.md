@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 19 Nonhodgkin Lymphoma
 
-<!-- nonhodgkin types.. b:331563100485-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vdlmE5f.jpg)
 
 - classified in many ways
@@ -22,8 +20,6 @@ date: 2020-09-07
 - marginal zone: outside mantle, marginal zone lymphoma
 
 # Diffuse Large B
-
-<!-- diffuse large B epidemiology, markers, histology, demographics, treatment.. b:1713110005446-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OYe9pVW.jpg)
 
@@ -46,8 +42,6 @@ date: 2020-09-07
 
 # Follicular
 
-<!-- follicular lymphoma markers, genes, demographics, prognosis, histology.. b:93868114798-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SgAfQVF.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/giahUsp.jpg)
@@ -67,8 +61,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7gfrnDy.jpg)
 
-<!-- follicular lymphoma vs reactive lymphadenopathy.. b:733663817731-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XFBRxUl.jpg)
 
 - presence of macrophages seen in reactive lymphadenopathy
@@ -78,8 +70,6 @@ date: 2020-09-07
 - reactive: some develop more than others
 
 # Mantle Cell
-
-<!-- mantle cell lymphoma marker, demographics, prognosis, gene.. b:1169270487106-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/p2ntWeW.jpg)
 
@@ -96,8 +86,6 @@ date: 2020-09-07
 
 # Marginal Zone
 
-<!-- marginal zone lymphoma type of cell, symptoms.. b:329912848129-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/p2ntWeW.jpg)
 
 - different in different places of lymph nodes
@@ -112,15 +100,11 @@ date: 2020-09-07
 
 # Small
 
-<!-- SLL vs mantle cell vs CLL.. b:1456849787417-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JUhZQc5.jpg)
 
 - can present with swollen lymph nodes and very high WBC count, like leukemia
 
 # Burkitt
-
-<!-- burkitt's lymphoma markers, prognosis, 2 forms and symptoms, histology, association, gene.. b:499468714297-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zuEVst5.jpg)
 
@@ -148,8 +132,6 @@ date: 2020-09-07
 
 # T Cell leukemia/lymphoma
 
-<!-- T cell leukemia lymphoma demographics, symptoms, diagnosis, prognosis.. b:324477339762-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tDlmRH9.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rgwIwQ9.jpg)
@@ -160,8 +142,6 @@ date: 2020-09-07
 - MM: no LAD, skin lesions, lymphocytosis, endemic location
 
 # Cutaneous T
-
-<!-- Cutaneous T lymphoma symptoms, histology.. b:1232268418776-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ywxLgRi.jpg)
 

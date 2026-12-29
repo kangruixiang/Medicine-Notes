@@ -8,7 +8,6 @@ date: 2023-02-12
 - tags:
 - source:
 ---
-<!-- time to event analysis b:1554148260103-->
 
 Time-to-event data analysis is becoming more and more popular for analyzing follow-up studies and clinical trials. This type of analysis is called _'survival analysis'_. A simple data layout for survival analysis is shown in Question #1. Rows are arranged by time intervals. In each row, data on the number of subjects who were present at the beginning of the time interval and the number who died during the interval are provided. Therefore probabilities of mortality/survival can be calculated for each time interval. For example, the probability for a patient to survive one additional month once he/she already survived the first two months of chemotherapy would be taken from the row for 2-3 months and calculated as 93% given that 7% of patients died during that interval (alternately, this result can be obtained by calculating the number of patients alive at the end of the interval, 170 - 12 = 158, and dividing that value by the number of patients alive at the beginning of the interval: 158/170 = 0.93 or 93%). Cumulative probability can be calculated by multiplying individual probabilities. For example, the probability that a patient on the new regimen would survive at least 3 months is the product of three probabilities obtained from the first three rows: 0.90_0.94_0.93 (given that 100% – 10% = 90% for 0-1 months, 100% – 5.6% = ~94% for 1-2 months, and 100% – 7% = 93% for 2-3 months).
 

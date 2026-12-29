@@ -8,8 +8,6 @@ date: 2024-10-14
 - tags: #literature #pulmonology
 ---
 
-<!-- paragangliomas cause, sx, treatment b:134744978962-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241014103424.png)
 
 The mediastinal windows of the chest CT scan with contrast show an ==enhancing mass in the middle mediastinum==. ==Paragangliomas== can ==diffusely enhance on CT imaging== while none of the other conditions listed do so (hodgkin lymphoma, bronchogenic cyst).

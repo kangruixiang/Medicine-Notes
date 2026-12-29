@@ -8,8 +8,6 @@ date: 2024-10-26
 - tags: #literature #pulmonology
 ---
 
-<!-- fat containing mediastinal masses b:350718848932-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026095337.png)
 
 The differential diagnosis of a ==mediastinal lesion with fat attenuation in an adult==, in addition to a ==liposarcoma==, includes ==lipomas, teratomas, thymolipomas, and thymoliposarcomas==.

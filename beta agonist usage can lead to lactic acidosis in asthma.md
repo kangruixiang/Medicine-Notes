@@ -8,8 +8,6 @@ date: 2025-09-28
 - tags: #literature #icu
 ---
 
-<!-- albuterol and lactic acidosis in asthma patients b:1664182955138-->
-
 In some patients with asthma, ==adrenergic therapy== can produce type B lactic acidosis. β2-adrenergic receptor ==activation directly impacts glycolysis, gluconeogenesis, pyruvate metabolism, and free fatty acid production==, leading to elevated lactic acid and pyruvate levels. β-agonist-induced lactic acidosis is well-described in asthma treatment but has also been seen when ritodrine (a β2-agonist) is infused to prevent premature labor. Although pyruvate levels are not often measured clinically (being reserved for research studies), they provide insight into biochemical mechanisms.
 
 Patients with status asthmaticus are also at risk of experiencing type A lactic acidosis related to hypoxemia, circulatory compromise (due to autoPEEP, barotrauma, or other), hepatic congestion (due to autoPEEP), or excessive respiratory muscle activity. This patient's hemodynamic values, normal oxygenation level, modest autoPEEP, and therapeutic paralysis argue against type A lactic acidosis.[^1][^2][^3][^4]

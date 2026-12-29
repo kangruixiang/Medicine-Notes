@@ -8,8 +8,6 @@ date: 2025-07-24
 - tags: #literature #cardiology #icu
 ---
 
-<!-- what does damping look like for pulmonary artery catheter b:996456927495-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724081945.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724082025.png)

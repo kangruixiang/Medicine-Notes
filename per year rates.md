@@ -18,6 +18,4 @@ Some specific measures of disease occurrence are explained below:
 
 ## Standardized incidence ratio
 
-<!-- standardized incidence ratio is b:1249417674612-->
-
 The **standardized incidence ratio (SIR)** is a measure used to determine if the **occurrence of cancer** in a small population is high or low **relative to an expected value** derived from a larger comparison population. It is calculated by dividing observed cases (OC) by the expected cases (EC); the formula is SIR = OC / EC. EC is calculated based on age/sex-adjusted incidence rates of disease in a control population that is usually much larger (eg, population of the state). SIR = 1 implies that the observed incidence of cancer is equal to the expected value; SIR >1 implies a higher observed incidence than expected (eg, SIR = 1.5 means a 50% higher observed incidence).

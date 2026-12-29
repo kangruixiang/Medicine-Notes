@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- ,steroid myopathy in cancer patients -->
-
 As a ==paraneoplastic endocrine syndrome== resulting from the ==adrenocorticotropic hormone production== by his lung cancer, ==cortisol-induced myopathy== can occur and present several features consistent with the myopathy that occurs with exogenous intake of corticosteroids. Because the injury caused by steroids is to type 2 and type 4 collagen, the tempo of ==steroid-induced myopathy== is usually ==weeks to months==, which would be consistent with this patient’s time course. The myopathy is painless, and muscle enzyme levels are not elevated. Most notable in this patient is the normal alveolar-arterial (A-a) gradient (A-a gradient = PAO2 = FIO2 (PB [barometric pressure] − PH2O [water vapor pressure]) − PaCO2/R [respiratory quotient] = 21%(760 − 47) −72/0.8 = 60 − 58 = 2), which is consistent with a neuromuscular process as the cause of his respiratory dysfunction.
 
 Because of the tumor size at initial presentation, with the resultant postobstructive pneumonia, there is the potential for recurrence of this infectious process on the basis of expansion of the tumor size. If hypoxemia were to occur owing to such a problem, the A-a gradient should be abnormal. The stability of the chest radiograph also argues against the recurrence of a postobstructive process.

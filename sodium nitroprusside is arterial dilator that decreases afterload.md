@@ -8,8 +8,6 @@ date: 2025-07-21
 - tags: #literature #cardiology
 ---
 
-<!-- how does sodium nitroprusside affect cardiac hemodynamics b:753513227652-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250721075654.png)
 
 - decreasing PVR and SVR decreases afterload

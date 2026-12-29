@@ -21,8 +21,6 @@ date: 2020-09-07
 
 ## Symptoms and Clues to Diagnosis
 
-<!-- methemoglobinemia symptoms and clues to diagnosis b:93269274288-->
-
 The fact that ==low SpO2== remains low despite maximum high-flow nasal oxygen raises concerns for right-left shunt and methemoglobinemia. Measurement of ==PaO2 of 280 mm Hg== excludes sufficient shunting to produce SpO2 of 84%. The high oxygen saturation gap (>5%) between calculated blood oxygen saturation (99% for PaO2, 280 mm Hg in this case) vs oxygen saturation via pulse oximetry (84% in this case) raises concern regarding presence of a dyshemoglobinemia, which can be detected by using cooximetry of arterial blood. In contrast to measuring only light wavelength corresponding to oxyhemoglobin and deoxyhemoglobin with pulse oximetry, cooximetry uses four or more light wavelengths to calculate percentages of methemoglobin, carboxyhemoglobin, oxyhemoglobin, and deoxyhemoglobin in arterial blood.
 
 Patients typically have **==cyanosis==** and **==dark chocolate-colored blood==**. **Standard pulse oximetry readings** are **low** (85%) due to the absorption spectrum of methemoglobin and do not represent the true oxygen saturation.
@@ -36,8 +34,6 @@ Confirmation of the diagnosis requires a **==co-oximeter==**, which is a device 
 ## Diagnosis
 
 ## Treatment
-
-<!-- what is methemoglobin, methemoglobinemia cause, diagnosis, treatment b:204160101683-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220531135929.png)
 

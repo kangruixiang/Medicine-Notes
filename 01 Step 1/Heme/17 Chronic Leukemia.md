@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 17 Chronic Leukemia
 
-<!-- CML pathogenesis, histology, symptoms.. b:904181765866-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XV1Bgit.jpg)
 
 - granulocytes: CML, leukemia since WBC
@@ -26,16 +24,12 @@ date: 2020-09-07
 - number of phases
 - chronic: nonspecific phase
 
-<!-- CML vs infection response.. b:995008625753-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VQRVJIY.jpg)
 
 - important to distinguish AML from left shift
 - must exclude left shift to diagnose CML
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/79bFjl7.jpg)
-
-<!-- CML gene mutation, treatment.. b:551027825549-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FHHFXEF.jpg)
 
@@ -47,8 +41,6 @@ date: 2020-09-07
 - oral pills
 
 # CLL
-
-<!-- CLL pathogenesis, markers, age, symptoms, histology. Feared result.. b:691159665003-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0KAsnGN.jpg)
 
@@ -70,8 +62,6 @@ date: 2020-09-07
 
 - feared complication
 
-<!-- SLL is.. b:934850571915-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Wk0YGee.jpg)
 
 - related to CLL
@@ -79,8 +69,6 @@ date: 2020-09-07
 - SLL, lymphoma: swollen lymph nodes with mild lymphocytosis
 
 # Hairy Cell
-
-<!-- hairy cell leukemia marker, histology, symptoms, treatment.. b:593605291389-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3GmDTFh.jpg)
 

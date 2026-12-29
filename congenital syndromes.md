@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # congenital syndromes
 
-<!-- tuberous sclerosis pathophysiology, sx, imaging, death causes b:1512827542477-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200119202642946.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200119202704082.png)

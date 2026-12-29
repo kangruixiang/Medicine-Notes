@@ -7,7 +7,6 @@ date: 2025-07-29
 - related: [[shock in icu]]
 - tags: #literature #icu
 ---
-<!-- what are the types of shock and common etiologies? b:1465383624175-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250729085418.png)
 

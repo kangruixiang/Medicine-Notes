@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[Endocrinology]]
 
-<!-- thyroid nodules management b:639147046511-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220702100135.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220806110023.png)

@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- refractory MAC definition, treatment b:421830803925-->
-
 - refractory MAC is defined as positive culture after 6 months of treatment
 - ALIS (amikacin liposomal inhalation suspension) is used for refractory diseas
 - [[CONVERT study found ALIS improved outcome in MAC patients after failed 6 months triple abx]]

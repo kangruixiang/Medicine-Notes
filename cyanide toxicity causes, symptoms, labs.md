@@ -8,8 +8,6 @@ date: 2025-10-20
 - tags: #literature #icu
 ---
 
-<!-- cyanide toxicity cause, symptoms, labs? b:1000420071832-->
-
 When a patient presents with ==altered mental status== and unexplained ==metabolic acidosis==, cyanide poisoning should be considered.
 
 Cyanide avidly binds the ferric ion (Fe3+) of cytochrome oxidase a3, inhibiting its enzymatic activity in the mitochondrial cytochrome complex and uncoupling oxidative phosphorylation.

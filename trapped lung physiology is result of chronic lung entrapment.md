@@ -8,8 +8,6 @@ date: 2023-03-05
 - tags: #permanent #pulmonology
 ---
 
-<!-- difference between trapped lung and lung entrapment. 3 types of lung elastance curves b:72108196533-->
-
 Acutely with infection or effusion, ==lungs can be entrapped==. The effusion is usually exudative. If it is not resolved, this can leads to ==trapped lung==, which is a chronic finding. With trapped lung, the inflammation has resolved, but there is scarring along pleural surface causing un-expandable lung. The effusion now becomes transudative. In both cases, the lungs are unexpandable.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240918135832.png)

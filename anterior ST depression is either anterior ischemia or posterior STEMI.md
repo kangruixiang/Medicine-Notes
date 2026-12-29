@@ -8,8 +8,6 @@ date: 2025-07-18
 - tags: #literature #cardiology
 ---
 
-<!-- what does infero-postero-lateral STEMI looks like b:770841605287-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250718070628.png)
 
 - anterior ST depression is actually posterior elevation

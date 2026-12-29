@@ -12,8 +12,6 @@ sr-ease: 270
 
 ---
 
-<!-- osmolar gap calculation b:611125802244-->
-
 The plasma osmolal gap is the difference between the measured and calculated plasma osmolality. The calculated plasma osmolality is determined as follows:
 
 $$

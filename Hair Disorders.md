@@ -31,8 +31,6 @@ Well-demarcated, smooth, oval patches of hair loss. Note the smooth scalp and sh
 
 ==Traumatic alopecia== includes traction alopecia, trichotillomania, and iatrogenic damage from ==chemicals and heat==. Traumatic alopecia can begin as nonscarring; however, with continuing trauma, the alopecia can become permanent and scarring.
 
-<!-- patterned baldness cause, sx, treatment b:1408950210602-->
-
 ==Androgenic alopecia==, or ==patterned baldness==, is due to the postpubertal terminal hair replacement, first with miniaturized follicles and eventually with ==atrophic follicles==. It is seen in both men and women. Prevalence varies by populations studied. In comparison to white persons, pattern baldness is less common in Chinese, Japanese, and American Indians. The onset begins after puberty and can be gradual. In men, it presents as ==bitemporal hairline recession followed by vertex baldness== (**[Figure 136](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f136)**). In women, it more often presents as generalized thinning rather than baldness and is often first recognized as widening of the part on the crown (**[Figure 137](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f137)**).
 
 In properly selected patients, finasteride is used to treat androgenic alopecia. Dihydrotestosterone (DHT) binds to androgen receptors in hair follicles, transforming terminal hair follicles to miniaturized hair follicles. Finasteride inhibits the conversion of testosterone to DHT and slows the process of androgenic alopecia. In androgenic alopecia the pattern of hair loss reflects the sensitivity of the hair follicle to DHT.
@@ -41,13 +39,9 @@ Finasteride is contraindicated (FDA category X) in pregnant women because it is 
 
 Topical minoxidil can be used for male or female patterned hair loss. Minoxidil prolongs the duration of anagen, shortens telogen, and enlarges miniaturized follicles. Like finasteride, minoxidil is ineffective (and unnecessary) in hair loss caused by telogen effluvium.
 
-<!-- pregnancy hair loss b:847049650408-->
-
 ==Telogen effluvium== is caused by a ==traumatic event== (emotionally or physiologically) that ==disrupts the natural hair cycle== resulting in diffuse hair shedding. The hairs on the scalp are all in different stages of the hair cycle, mostly anagen (growing) and telogen (resting). After a traumatic event, the hairs in the anagen phase are prematurely converted into the telogen phase. ==Hair shedding occurs about 3 months== after the inciting event. This is most commonly seen in ==women in the postpartum period==. In most cases, telogen effluvium is self-limiting with resumption of normal hair growth with resolution of the inciting factor. No specific therapy is required, and most cases will resolve spontaneously in about 6 to 12 months. Prognosis is especially good if the event causing the alopecia is identifiable.
 
 ### Scarring Localized and Generalized Alopecia
-
-<!-- ignore -->
 
 Discoid lupus erythematous on the scalp can result in scarring localized alopecia. It presents as multiple pink, scaling hypoand hyperpigmented scarring plaques (**[Figure 138](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f138)**) (see [Common Rashes](https://mksap18.acponline.org/app/topics/dm/mk18_a_dm_s3/mk18_a_dm_s3_1_7)).
 

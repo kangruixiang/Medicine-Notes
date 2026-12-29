@@ -10,8 +10,6 @@ date: 2025-09-10
 
 Because of return of blood flow from ECMO circuit, LV afterload can increase with increased retrograde aortic flow. This can lead to pulmonary edema, decreased pulsatility, failure of aortic valve to open.[^1]
 
-<!-- how does overdistension of LV happen in ECMO patients. Complications from this? What to do? b:1359646947478-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250910074437.png)
 
 This patient is in cardiogenic shock. The echocardiogram shows severe left ventricular (LV) dysfunction and LV enlargement. A key additional finding is that the aortic valve fails to open during systole, meaning that the entire systemic blood flow derives from the ECMO circuit. ==The LV does not eject because it cannot develop sufficient pressure to overcome the pressure in the aortic root==. This has several deleterious consequences. First, stasis in the LV outflow tract (notice the spontaneous echo contrast in the LV outflow tract) and proximal aorta risks ==thrombosis== and ==systemic embolism==. Second, despite not ejecting, the LV continues to fill through the pulmonary and Thebesian veins, ==raising LV and pulmonary vascular pressures==. Ventricular overdistention produces ==pulmonary edema== and may delay LV recovery. (_If heart doesn't pump at all, then flow from pump will make heart more distended over time_).

@@ -10,14 +10,10 @@ date: 2025-08-15
 
 - [[use ICE score for ICANS]]
 
-<!-- what is cytokine release syndrome? In which cancer and when does it happen? Presentation? b:880755305629-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814094421.png)
 
 - host immune system activated to attack underlying cancer
 - ICANS: CNS mediated inflammatory response
-
-<!-- cytokine release syndrome grading and treatment b:86616922338-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250814094550.png)
 

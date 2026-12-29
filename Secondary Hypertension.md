@@ -6,8 +6,6 @@ date: 2020-09-10
 
 ### Causes
 
-<!-- secondary HTN causes b:686302393677-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200822051326501.png)
 
 Often these patients have a history of hypertension refractory to the maximal dosage of several drugs.
@@ -34,8 +32,6 @@ To remember some common medications which cause elevations in blood pressure, it
 - **Antidepressants** (particularly SNRIs)
 - **Decongestants** (pseudoephedrine)
 - **Stimulants** (methylphenidate, amphetamines)
-
-<!-- secondary HTN treatment b:538581916372-->
 
 | Secondary hypertension treatment depends on etiology.  Cause | Treatment                                |
 | ---------------------------------------- | ---------------------------------------- |

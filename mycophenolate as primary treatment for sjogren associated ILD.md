@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- systemic sclerosis or scleroderma with ILD treatment b:653779661912-->
-
 The patient has ==systemic sclerosis or scleroderma== by American College of Rheumatology criteria (skin thickening proximal to the metacarpal phalangeal joints), with ==associated interstitial lung disease== on the basis of crackles on lung examination, restriction on pulmonary function testing, and chest CT imaging compatible with ==nonspecific interstitial pneumonia type interstitial lung disease== (bilateral basilar predominant ground-glass opacities with traction bronchiectasis but no honeycombing and extreme peripheral sparing as seen in Figure 2). The preferred initial treatment for such a patient would be with ==mycophenolate mofetil== (choice B is correct).
 
 Up to ==80% of patients with systemic sclerosis have interstitial lung disease==, which is now the leading cause of mortality in systemic sclerosis. Both diffuse systemic sclerosis, which is defined by the skin thickening beyond the metacarpal phalangeal joints, and a ==positive Scl-70 antibody== are associated with increased risk of interstitial lung disease.

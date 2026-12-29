@@ -8,13 +8,9 @@ date: 2020-11-20
 
 ## Demographics
 
-<!-- ignore -->
-
 People that suffer migraines are often **10-30 years of age**; **females** are more commonly affected than males.
 
 The pathophysiology of migraines is poorly understood, but it is **thought to be due to neuronal dysfunction**.
-
-<!-- migraine headache triggers b:1301868441580-->
 
 Factors that can precipitate migraines include:
 
@@ -25,8 +21,6 @@ Factors that can precipitate migraines include:
 - **Foods containing tyramine or nitrates** (chocolate, cheese, processed meats)
 
 ## Symptoms
-
-<!-- migraine sx, without aura vs with aura b:945029059189-->
 
 **Migraine without aura** (a.k.a. common migraine) are severe headaches that are not preceded by an aura. Most cases of migraines do not involve an aura. Need to meet following criteria:
 
@@ -42,15 +36,9 @@ Factors that can precipitate migraines include:
 
 **Migraine with aura** (a.k.a. classic migraine) are severe headaches preceded by a visual change such as bright or flashing lights, dark spots occluding areas of vision (**scotomas**), visual field changes, and even reversible focal neurological deficits such as hemiparesis lasting 5-30 min. Auras typically last for 10-20 minutes.
 
-<!-- migraine headache in children sx b:1510922754122-->
-
 **Migraines in children are often bifrontal and shorter in duration.**
 
-<!-- basilar migraines symptoms b:663127967120-->
-
 Basilar migraines occur due to **cerebral vasospasm involving the brainstem**. Patients typically have **basilar aura** symptoms (eg, vertigo, dysarthria, tinnitus, diplopia) **without motor weakness, followed by a migraine-type headache**.
-
-<!-- migraine vs tension headache b:18012675390-->
 
 - [[tension headache]] can also present similar like migraine but **does not cause nausea**, and have at least 2 of following:
 	- bilateral
@@ -59,8 +47,6 @@ Basilar migraines occur due to **cerebral vasospasm involving the brainstem**. P
 	- do not interfere with daily activities
 
 ## Imaging
-
-<!-- imaging for migraines b:452712228842-->
 
 - not warranted with sx and normal physical exam
 - considered for following:
@@ -89,8 +75,6 @@ Basilar migraines occur due to **cerebral vasospasm involving the brainstem**. P
 
 ## Treatment
 
-<!-- migraine abortive treatment b:1053274720741-->
-
 Treatment is based on severity.
 
 - Mild to moderate severity with infrequency (<8 per month), use abortive therapy:
@@ -100,9 +84,6 @@ Treatment is based on severity.
 		- SQ sumitriptan 6mg NNT 2.3, much quicker, $500 / 6 syringes
 		- Oral rizatriptan 10mg NNT 3
 	- antiemetics: metoclopramide, domeperidone
-
-<!-- migraine ppx when, b:1577724248688-->
-
 - ppx considered when:
 	- > 3 days/month headache, not responding to abortive
 	- > 8 days/month headaches
@@ -135,8 +116,6 @@ Migraine prophylaxis includes the use of:
 - **Anticonvulsants** (e.g. valproate, topiramate)
 
 ## Complications
-
-<!-- ignore -->
 
 - women with active migraine with aura has increased ischemic CV disease and stroke. People without aura do not have increased events.
 - Men with migraine have higher risk for CV events

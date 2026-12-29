@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## SGA
 
-<!-- SGA definition, risks, complications.. b:1640440698454-->
-
 Infants are labeled small for gestational age (SGA) when their birth weight is below the **10th percentile** for gestational age. Both maternal and fetal factors can lead to abnormal fetal growth. **Maternal factors include preeclampsia, malnutrition, placental insufficiency, multiparity, or drug use. Fetal factors include genetic factors, chromosomal abnormalities, congenital infections, or inborn errors of metabolism.** These low birth weight infants usually have intrauterine growth restriction, which can be symmetrical (height, weight, and head circumference are all equally affected) or asymmetrical (weight is affected more than height and head circumference).
 
 Infants who are small for gestational age are at risk for several complications due to their size, including **hypoxia, perinatal asphyxia, meconium aspiration, hypothermia, hypoglycemia, hypocalcemia, and polycythemia**. The polycythemia results from increased erythropoietin secretion in response to fetal hypoxia.
@@ -22,11 +20,7 @@ Most SGA infants have hypocalcemia, which is thought to be caused by a decreased
 
 # Congenital Toxoplasmosis
 
-<!-- 1 day old boy presenting with macrocephaly, jaundice, intracranial calcification, hepatosplenomegaly, hydrocephalus. Born to mother who traveled to Zimbabwe in first trimester.. b:415615608446-->
-
 toxoplasmosis
-
-<!-- congenital toxoplasmosis risks, symptoms, diagnosis, treatment.. b:1090913256756-->
 
 | **Congenital toxoplasmosis** |                                                              |
 | ---------------------------- | ------------------------------------------------------------ |
@@ -45,8 +39,6 @@ Diagnosis is made by serology; the presence of infant IgM or IgA is confirmatory
 
 # Fetal Alcohol Syndrome
 
-<!-- fetal alcohol syndrome symptoms.. b:733360725757-->
-
 Fetal alcohol syndrome (FAS) is one of the leading preventable causes of birth defects and neurodevelopmental problems. Although in utero alcohol exposure may result in no apparent sequelae for some fetuses, others may suffer from FAS or be stillborn. Women who are pregnant or trying to conceive should be advised to abstain completely from alcohol as there is **no known safe amount of prenatal alcohol consumption**.
 
 FAS is characterized by 3 pathognomonic facial dysmorphisms:
@@ -59,27 +51,17 @@ FAS is characterized by 3 pathognomonic facial dysmorphisms:
 
 Height and/or weight **growth is compromised** with percentiles <10th for age and sex. Microcephaly is often present, and these children suffer from cognitive and behavioral disorders. The phenotypic range of neurodevelopmental problems is wide and includes intellectual disability, attention-deficit hyperactivity disorder, **social withdrawal**, and **delays in motor and language milestones**. This child has appropriate gross motor skills for a 3-year-old, but his language is comparable to that of an 18-month-old. He also has socialization problems resembling autism spectrum disorder. Early diagnosis is critical for affected children to benefit from aggressive speech, physical, and occupational therapies.
 
-<!-- feal alcohol syndrome vs down vs fragile x.. b:379602498881-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12226.jpg)
-
-<!-- phenytoin in utero exposure symptoms and management.. b:1415581346773-->
 
 Hypoplastic fingers/nails and cleft lip/palate are classic physical findings in fetal hydantoin syndrome.  Pregnant women on phenytoin during their last trimester often receive prophylactic vitamin K to prevent neonatal bleeding as phenytoin may increase the rate of fetal vitamin K degradation.  Phenytoin is not associated with the dysmorphic facies seen in this patient.
 
 # Septic Arthritis
 
-<!-- 5 yo boy s/p strep pharyngitis 2 weeks ago treated with amoxicillin presented with 2 day hx fever, right knee swelling and pain, refusal to bear weight, increased ESR/CRP, leukocytosis.. b:1146745816084-->
-
 septic arthritis
-
-<!-- septic arthritis organisms and treatment.. b:394527615888-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9940.jpg)
 
 # Precocious Puberty
-
-<!-- precocious puberty evaluation and ddx.. b:316210048513-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17403.jpg)
 
@@ -94,8 +76,6 @@ Patients with CPP require MRI of the brain to evaluate for a hypothalamic or pit
 
 # UTI
 
-<!-- Pediatric UTI risks. Suspect UTI when. Diagnosis and management.. b:588307966001-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18208.jpg)
 
 Urinary tract infections (UTIs) in infants and toddlers must be diagnosed and treated promptly as they usually involve the kidneys (pyelonephritis). Risk factors include girls at any age (short urethra), uncircumcised boys age <1, and underlying renal anomaly (eg, vesicoureteral reflux, posterior urethral valves). During infancy, symptoms are nonspecific and vague (eg, fever, fussiness, decreased urine output); abdomen/flank pain and dysuria can be difficult to recognize as infants are nonverbal. The presence of **fever >39 C (102.2 F)** in any child age <3 should prompt evaluation for occult UTI.
@@ -106,11 +86,7 @@ A mid-stream clean-catch **(Choice B)** urine specimen is appropriate testing fo
 
 # Tinea Corporis
 
-<!-- 12 yo girl with worsening rash on leg that has been increasing in size for last 4 days. She returned from gymnastic meeting yesterday in Conneticut. Another girl also had the rash last week. PE shows scaly, round, erythematous rash.. b:1476680761576-->
-
 tinea coporis
-
-<!-- tinea corporis risks, symptoms.. b:57773199162-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28051.jpg)
 
@@ -122,8 +98,6 @@ Tinea lesions initially present as scaly, erythematous, pruritic patches that sp
 
 # McCune Albright
 
-<!-- mcCune Albright syndrome pathogenesis, symptoms.. b:1182833736833-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L39185.jpg)
 
 This child has early breast and pubic hair development consistent with **precocious puberty**, the onset of secondary sexual characteristics in girls age <8 or boys age <9. Central precocious puberty is due to early activation of the hypothalamic-pituitary-gonadal axis. Peripheral precocity is attributed to premature secretion of sex hormones independent of GnRH.
@@ -131,8 +105,6 @@ This child has early breast and pubic hair development consistent with **precoci
 In addition to precocious puberty, this patient has \*\*irregular café-au-lait macules \*\*confined to one side of the body and recurrent fractures due to **polyostotic fibrous dysplasia**, characteristic of **McCune-Albright syndrome** (MAS). MAS is a rare cause of precocious puberty due to a mutation in the _GNAS_ gene, which results in constant G protein activation and overproduction of pituitary hormones. Therefore, in addition to **GnRH-independent (ie, peripheral)** precocious puberty (FSH, LH), MAS can also lead to thyrotoxicosis (TSH), acromegaly (GH), and Cushing syndrome (ACTH).
 
 # Seborrheic Dermatitis
-
-<!-- seborrheic dermatitis symptoms, locations, treatment.. b:1481706892654-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28399.jpg)
 
@@ -146,19 +118,13 @@ The diagnosis of SD is based on characteristic examination findings of **erythem
 
 # Neonatal respiratory diseases
 
-<!-- neonatal respiratory distress ddx, pathophys, symptoms, xray.. b:38605981260-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16996.jpg)
 
 Persistent pulmonary hypertension of the newborn should be suspected in all term and post-term neonates with cyanosis.  High pulmonary vascular resistance results in right-to-left shunting of deoxygenated blood through the foramen ovale and ductus arteriosus, resulting in hypoxia.  The diagnosis is rare in very low birth weight infants.  In addition, the x-ray findings in this patient are very typical of RDS.
 
-<!-- meconium aspiration syndrome cause, symptoms, xray.. b:985359722661-->
-
 Meconium aspiration syndrome occurs **in term or post-term** infants born through meconium-stained fluid.  Meconium obstructs the airways and causes respiratory distress.  X-ray would show **patchy infiltrates, coarse streaking of both lung fields, and flattening of the diaphragm**.  This patient's history of prematurity and clear amniotic fluid makes this diagnosis unlikely.
 
 # Congenital Torticollis
-
-<!-- congenital torticollis symptoms, risks, management.. b:1623544874970-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9745.jpg)
 
@@ -168,8 +134,6 @@ Risk factors for CMT are related to **crowding in the uterus**, such as multiple
 
 # RTA
 
-<!-- RTA types, cause, uring pH, serum potassium.. b:402144002786-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L19565.jpg)
 
 This infant has evidence of a **normal anion gap acidosis** and **failure to thrive**. In the absence of an anion gap, a renal or gastrointestinal etiology of the acidosis is most likely. This child has no diarrhea but does have markedly alkalotic urine. These findings are suggestive of **renal tubular acidosis (RTA)**. RTA is caused by a defect in the ability of the renal tubules to reabsorb bicarbonate (type 2 RTA) or excrete hydrogen (type 1 RTA). Type 1 RTA is often a genetic disorder and is commonly associated with nephrolithiasis. Type 2 RTA may be isolated but is more commonly a component of **Fanconi syndrome** (glucosuria, aminoaciduria, and phosphaturia are also present). Type 4 RTA is caused by a defect in the sodium/potassium exchange in the distal tubule, which results in hyperkalemic, hyperchloremic metabolic acidosis. In children, obstructive uropathy and aldosterone insufficiency are common causes.
@@ -177,8 +141,6 @@ This infant has evidence of a **normal anion gap acidosis** and **failure to thr
 All types of RTA can present as **growth failure** (due to poor cellular growth and division in acidic conditions). Screening laboratory results will show a **low serum bicarbonate** level and hyperchloremia, which lead to a normal anion gap metabolic acidosis. Evaluation of urine pH and urine electrolytes can help distinguish between the types of RTA. Given the markedly alkalotic urine in this patient, type 1 RTA is the most likely diagnosis. Treatment consists of oral sodium bicarbonate to normalize the serum bicarbonate levels.
 
 # Turner
-
-<!-- turner syndrome symptoms.. b:1348687099147-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14170.jpg)
 
@@ -188,8 +150,6 @@ Patients with TS typically have **ovarian dysgenesis**, leading to "streak ovari
 
 # Migraine
 
-<!-- pediatric migraines symptoms, management, when to do imaging.. b:764246089750-->
-
 Unlike migraine headaches in adults, migraines in children are often bifrontal and of shorter duration. Although migraines in children may be bifrontal, occipital headaches are extremely rare and, if present, should raise concern for a structural lesion.
 
 First-line treatment of acute migraine headaches in children age <12 consists of supportive management (lying in a dark, quiet room with a cool cloth on the forehead) and administration of acetaminophen or a nonsteroidal anti-inflammatory agent such as ibuprofen. If the headache does not subside with these measures, oral, intranasal, or injectable triptans may be tried.
@@ -198,13 +158,9 @@ Indications for neuroimaging in a child with a headache include history of coord
 
 # Hypothyroidism
 
-<!-- congenital hypothyroidism most common cause.. b:202116695161-->
-
 This clinical case is characteristic of congenital hypothyroidism, which may be familial or sporadic.  The most common cause is **thyroid dysgenesis** (i.e. aplasia, hypoplasia, or ectopic gland), which has been incriminated in 85% of cases.  Other causes include inborn errors of thyroxin synthesis (10%), and transplacental maternal thyrotropin-receptor blocking antibodies (5%).  Infants initially appear normal at birth, but gradually develop apathy, weakness, hypotonia, large tongue, sluggish movement, abdominal bloating, and an umbilical hernia.  Other signs include pathologic jaundice, difficult breathing, noisy respiration, hypothermia, and refractory macrocytic anemia.  Infants initially appear normal due to the presence of moderate amounts of maternal hormones in the infant's circulation.  For this reason, screening is mandated in all states at birth to allow for the early detection, treatment, and consequent improvement of the prognosis.  Screening is done by measuring serum T4 and TSH levels.  The treatment is levothyroxine (initial dose of 10 mcg/kg, then titrated accordingly).
 
 # Eczema Herpeticum
-
-<!-- eczema herpeticum is, symptoms.. b:903507951132-->
 
 **Eczema herpeticum** is a complication caused by a superimposed primary **herpes simplex virus** (HSV) infection (usually type 1).  An open area that is exposed to HSV type 1 can develop **painful vesicles** with an erythematous base that evolve to "punched-out" erosions with hemorrhagic crusting.  The lesions can be localized or disseminated, and fever, irritability, and lymphadenopathy are typical.  The infection may be life-threatening in infants; systemic acyclovir treatment should be initiated as soon as possible.
 
@@ -214,8 +170,6 @@ Physical examination shows an uncomfortable-appearing child with numerous painfu
 
 # Edward Syndrome
 
-<!-- edward syndrome symptoms.. b:357161797194-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L27965.jpg)
 
 This patient's microcephaly, micrognathia, **overlapping fingers**, absent palmar creases, and **rocker-bottom feet** are consistent with **trisomy 18** (Edwards syndrome). Congenital heart disease occurs in more than half of affected patients, with ventricular septal defect (VSD) being the most common abnormality. As pulmonary vascular resistance decreases after birth, VSD presents as a **holosystolic murmur** that is best heard at the **left lower sternal border**. Central cyanosis, which typically affects the trunk and mucous membranes, is not usually present with an isolated VSD, as evidenced by this infant's pink oral mucosa. This patient does have acrocyanosis, or peripheral cyanosis, which affects the hands and feet and is present in most healthy newborns.
@@ -224,8 +178,6 @@ The prognosis for trisomy 18 is very poor as most affected children die in the f
 
 # Varicella Exposure
 
-<!-- varicella post exposure management.. b:1159357674404-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12692.jpg)
 
 This child has been exposed to **varicella-zoster virus** (VZV) and should not be considered to have immunity (ie, 2 doses of vaccine or prior infection) since he did not receive his second VZV vaccine at age 4 years. Varicella is transmitted via airborne particles and is extremely infectious. Up to 90% of susceptible individuals will develop varicella after exposure to an infected person. Varicella is usually self-limited and mild, but serious complications include pneumonia, central nervous system disease (eg, cerebellar ataxia), and aggressive skin infections. These complications are more common in adolescents and adults, particularly those who are immunocompromised or pregnant.
@@ -233,8 +185,6 @@ This child has been exposed to **varicella-zoster virus** (VZV) and should not b
 Immunity to varicella is acquired by prior infection or by receiving **2 doses** of **VZV vaccine** (at ages 1 and 4 years). **Postexposure prophylaxis** with VZV **vaccine** is indicated for this incompletely immunized child age >1 year who was exposed within the preceding 5 days. For susceptible individuals who cannot receive live-virus vaccines (eg, immunocompromised or pregnant patients), postexposure prophylaxis can be provided using **varicella immunoglobulin**. Infants (age <1 year) outside the neonatal period are not eligible for VZV vaccine and do not require immunoglobulin as they are at lower risk than neonates or older children.
 
 # Centor
-
-<!-- centor management.. b:1142143939527-->
 
 FRONT
 
@@ -245,15 +195,11 @@ FRONT
 
 # Acute Leukemia
 
-<!-- acute leukemia stains.. b:896178613409-->
-
 Lymphoblasts lack peroxidase positive granules but often contain cytoplasmic aggregates of **periodic acid Schiff (PAS) positive material.** Immunostaining for terminal deoxynucleotidyltransferase (**TdT**) is positive in more than 95% of patients. TdT is expressed only by pre B and pre T lymphoblasts.
 
 Myeloblasts on the other hand contain **peroxidase positive material.**
 
 # Eosinophilia causes
-
-<!-- eosinophilia causes.. b:1691595177061-->
 
 - Neoplasm
 - Adrenal insufficiency
@@ -263,8 +209,6 @@ Myeloblasts on the other hand contain **peroxidase positive material.**
 
 # Growing Pains
 
-<!-- growing pains symptoms.. b:11298990011-->
-
 Growing pains are a common musculoskeletal complaint in children, occurring in approximately 10%-30% of children age 2-12 years. The etiology of growing pains is unknown, but they are unrelated to growth, despite their name. The diagnosis of growing pains can be made clinically (Table) in the absence of systemic symptoms and abnormal examination findings. Laboratory studies and radiographs are not necessary.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14415.jpg)
@@ -273,15 +217,11 @@ Treatment of growing pains consists of parental education and reassurance along 
 
 # SCFE
 
-<!-- scfe population, risks, treatment.. b:1513722833236-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L1452.jpg)
 
 This patient has slipped capital femoral epiphysis (SCFE), displacement of the capital femoral epiphysis from the femoral neck. This typically presents in **obese** children age 10-16 years. **Adolescent** boys are affected slightly more often than girls. Additional risk factors include endocrinopathies (eg, hypothyroidism, growth hormone deficiency), renal failure, and radiation history. Children with endocrinopathies almost always have bilateral disease and present at an earlier age. Patients classically present with an insidious onset of dull hip or referred knee pain and altered gait with no preceding trauma. Minor trauma, as in this patient, can sometimes exacerbate the pain and bring the patient to medical attention. On examination, patients tend to hold the affected hip in passive external rotation and exhibit decreased internal rotation, abduction, and flexion. Diagnosis is made with plain radiographs of the hip (anteroposterior and frog-leg lateral views), which show the posteriorly and inferiorly displaced femoral head. Both hips should be imaged for comparison and to assess for contralateral displacement. The gold standard treatment is **immediate surgical screw fixation** at the current degree of slippage to avoid the risk of avascular necrosis (AVN).
 
 # Impetigo
-
-<!-- impetigo non bullous vs bullous, micribiology, symptoms, treatment.. b:358959382351-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18712.jpg)
 
@@ -293,8 +233,6 @@ Antibiotics are indicated to reduce transmission and recovery time. **Topical an
 
 # Toxic
 
-<!-- toxic ingestion treatments.. b:1417024556677-->
-
 - deferoximine: iron
 - calcium EDTA: severe lead
 - oral succimer: mild/moderate lead
@@ -302,8 +240,6 @@ Antibiotics are indicated to reduce transmission and recovery time. **Topical an
 - penicillamine: copper
 
 # Wilson Disease
-
-<!-- Wilson disease pathogenesis, symptoms, diagnosis, treatment.. b:367038809915-->
 
 | **Wilson disease**    |                                                              |
 | --------------------- | ------------------------------------------------------------ |
@@ -318,13 +254,9 @@ Wilson disease results in **copper accumulation**, most notably in the liver, br
 
 # Ig levels
 
-<!-- hyper IgM, CVID, Job syndrome, IgA def, X linked agamma B cell count and Ig levels.. b:452604769240-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28011.jpg)
 
 # Friedreich Ataxia
-
-<!-- Friedreich ataxia cause, symptoms, treatment.. b:1362801760010-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L25967.jpg)
 
@@ -334,21 +266,15 @@ Neurologic findings include dysarthria, limb weakness, loss of deep tendon refle
 
 Management is supportive (eg, physical therapy, psychological support), as no disease-modifying therapies are available **(Choice D)**. Prenatal genetic testing and counseling are available for future pregnancies for confirmed cases in siblings or if both parents are known carriers.
 
-<!-- 14 yo girl present with 3 wk hx of progressive weakness in lower extremities, high plantar arch, scoliosis, wide based gait, 2/5 strength in lower extremities, decreased vibration and position sense in lower extremities.. b:1441835284594-->
-
 Friedreich ataxia
 
 # Osteosarcoma
-
-<!-- osteosarcoma symptoms, imaging.. b:174887721298-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11408.jpg)
 
 The patient most likely has osteosarcoma, the most common primary bone tumor affecting children and young adults. Boys between ages 13 and 16 years are at higher risk. In children, the tumor occurs most frequently at the metaphyses of long bones such as the distal femur, proximal tibia, and proximal humerus. Constitutional symptoms such as fever, weight loss, and malaise are usually absent. On physical examination, the most important finding is a tender soft-tissue mass. Characteristic x-ray findings include a spiculated "sunburst" pattern (yellow arrow) and periosteal elevation known as the Codman triangle (red arrow). Alkaline phosphatase and lactate dehydrogenase are elevated from turnover of damaged osteocytes; high levels may correlate with adverse prognosis. Increased erythrocyte sedimentation rate is a non-specific marker of inflammation. Treatment includes tumor excision and chemotherapy.
 
 # Anemia of Prematurity
-
-<!-- anemia of prematurity cause, labs, treatment.. b:631669624485-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L24772.jpg)
 
@@ -360,21 +286,15 @@ Treatment includes minimizing blood draws and ensuring adequate iron intake. RBC
 
 # Sickle Cell
 
-<!-- sickle cell bacteremia, osteomyelitis organism.. b:463297003677-->
-
 Despite vaccination, **\*S pneumoniae\*** remains by far the most common cause of sepsis in patients with SCD, usually from **non-vaccine serotypes**.  Therefore, patients with SCD should receive prophylactic **penicillin** until at least age 5.  Unfortunately, this patient was not taking penicillin.
 
 _Salmonella_ species and _Staphylococcus aureus_ are the 2 most common causes of osteomyelitis in patients with SCD.
 
 # CHARGE
 
-<!-- charge syndrome.. b:1285491239898-->
-
 CHARGE syndrome: **C**oloboma, **H**eart Defects, **A**tresia choanae, **R**etardation of growth/development, **G**enito-urinary anomalies, and **E**ar abnormalities/deafness).
 
 # Primary Amenorrhea
-
-<!-- primary amenorrhea evaluation.. b:1550371775159-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L6785.jpg)
 
@@ -382,17 +302,11 @@ CHARGE syndrome: **C**oloboma, **H**eart Defects, **A**tresia choanae, **R**
 
 # Celiac
 
-<!-- 14 yo boy present with red vesicular rash on extensor of elbows and knees, weight loss, normocytic anemia with low ferritin.. b:671933555510-->
-
 celiac disease
-
-<!-- celiac disease symptoms.. b:3428624639-->
 
 Classic celiac disease presents with gastrointestinal symptoms of abdominal pain, nausea, vomiting, diarrhea, and/or **weight loss**.  Adolescents and adults may have extraintestinal symptoms such as fatigue, **iron deficiency anemia** (microcytic anemia, low ferritin), and dermatitis herpetiformis, as in this patient.  Iron deficiency anemia in celiac disease is attributed to poor iron absorption secondary to duodenal villous atrophy.  Iron supplementation **(Choice E)** can be considered after an underlying cause is confirmed and would likely improve anemia in celiac disease after initiation of a gluten-free diet.  Dermatitis herpetiformis, a pruritic papular or vesicular rash associated with celiac disease, is located on the knees, elbows, forearms, and buttocks.
 
 # DDH
-
-<!-- developmental dysplasia of the hip imaging, management.. b:258594402094-->
 
 - Age <4 months: Hip ultrasound
 - Age >4 months: Hip radiograph
@@ -402,13 +316,9 @@ Classic celiac disease presents with gastrointestinal symptoms of abdominal pain
 
 # Bilious Vomiting
 
-<!-- bilious vomiting evaluation.. b:1092253008053-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12284.jpg)
 
 # Trendelenburg sign
-
-<!-- trendelenburg sign muscles.. b:1064019377748-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TrendelenburgSign.gif)
 
@@ -418,13 +328,9 @@ Normally, the gluteus medius and gluteus minimus muscles, which are both innerva
 
 # DTAP
 
-<!-- Dtap CI.. b:1465128130881-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16647.jpg)
 
 # Mumps
-
-<!-- mumps 3 symptoms/complications.. b:610646569174-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29018.jpg)
 
@@ -432,13 +338,9 @@ In general, mumps is a self-limited condition, but serious complications are pos
 
 # Perianal Dermatoses
 
-<!-- perianal dermatitis is, cause, symptoms, treatment.. b:761805494879-->
-
 This patient's presentation is most consistent with **streptococcal perianal dermatitis**, which is a superficial infection of _Streptococcus pyogenes_ (group A _Streptococcus_) in the perianal region. This condition presents in infants and young children with **bright, sharply demarcated**, confluent **erythema** in the perianal or perineal region. Associated features include perianal **pruritus** and pain, particularly with stooling. In some patients, perirectal fissures and blood-streaked stools may occur. Due to **pain** while stooling, patients may also have constipation from withholding. Although patients often do not have concomitant streptococcal pharyngitis, there may be a close contact with recent streptococcal infection (eg, cellulitis, pharyngitis).
 
 This condition can be suspected based on clinical features alone, and the diagnosis can be confirmed with a perianal bacterial culture. Treatment is with oral beta-lactam antibiotics (eg, penicillin, amoxicillin).
-
-<!-- perinanal strep vs candida vs contact.. b:1536047826287-->
 
 | **Perianal dermatoses** |                                   |                                                           |                                                              |
 | ----------------------- | --------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------ |
@@ -448,8 +350,6 @@ This condition can be suspected based on clinical features alone, and the diagno
 | **Treatment**           | Topical barrier ointment or paste | Topical antifungal therapy                                | Oral antibiotics                                             |
 
 # Pediatric Stroke
-
-<!-- pediatric stroke causes.. b:192824510380-->
 
 | **Common etiologies of pediatric stroke**                    |
 | ------------------------------------------------------------ |
@@ -461,25 +361,17 @@ Chronic vasoocclusion can result in endothelial damage, intimal proliferation, a
 
 # Vit A Def
 
-<!-- vit a def symptoms.. b:602157035433-->
-
 This child's presentation is classic for Vitamin A deficiency.  The condition usually manifests in the second or third year of life as impaired adaptation to darkness (which may progress to night blindness), photophobia, dry scaly skin, dry conjunctiva (xerosis conjunctiva), dry cornea (xerosis cornea) and a wrinkled, cloudy cornea (keratomalacia).  Bitot spots (dry, silver-gray plaques on the bulbar conjunctiva) and follicular hyperkeratosis of the shoulders, buttocks, and extensor surfaces are less common findings.
 
 # Dry and Wet Beri Beri
-
-<!-- dry/wet beri beri symptoms.. b:523263366179-->
 
 Thiamine deficiency is associated with infantile and adult beriberi, as well as Wernicke-Korsakoff syndrome in alcoholics.  Manifestations of infantile beriberi appear between the ages of two and three months and include a fulminant cardiac syndrome with cardiomegaly, tachycardia, cyanosis, dyspnea, and vomiting.  Adult beriberi is categorized as dry or wet.  Dry beriberi describes a symmetrical peripheral neuropathy accompanied by sensory and motor impairments, especially of the distal extremities.  Wet beriberi includes this neuropathy in addition to cardiac involvement (eg, cardiomegaly, cardiomyopathy, congestive heart failure, peripheral edema, tachycardia).
 
 # G6PD
 
-<!-- Glucose 6 phosphatase deficiency symptoms.. b:27605853216-->
-
 **Glucose-6-phosphatase deficiency** (type I glycogen storage disease, von Gierke disease) is caused by deficient glucose-6-phosphatase in the liver, kidneys, and intestinal mucosa.  This results in impaired conversion of glycogen to glucose, leading to **glycogen accumulation** in the affected organs.  Patients typically present at age 3-4 months with **hypoglycemia** (often resulting in **seizures**) and **lactic acidosis** (due to buildup in the liver).  Other laboratory findings include **hyperuricemia** and hyperlipidemia.  Physical examination demonstrates a **doll-like**face with rounded cheeks, thin extremities, short stature, and a protuberant abdomen due to **hepatomegaly**.  The spleen and heart are not involved.
 
 # PKU
-
-<!-- PKU patho, symptoms, diagnosis, treatment.. b:221592149583-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13548.jpg)
 
@@ -490,8 +382,6 @@ The clinical signs and family history of this patient are very suggestive of phe
 Phenylalanine is an essential amino acid, and small amounts are necessary for growth and development. Treatment consists of a **low-phenylalanine diet**. Cereals, starches, fruits, vegetables, and phenylalanine-free milk formulas are recommended. High-protein foods should be avoided. Early diagnosis and treatment improve the prognosis, with most treated patients having normal mental development and a normal life span.
 
 # Dermatitis
-
-<!-- atopic dermatitis symptoms, treatment.. b:74662333675-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18469.jpg)
 
@@ -504,8 +394,6 @@ Treatment includes trigger avoidance, frequent application of thick bland **emol
 **(Choice A)** Contact dermatitis is also characterized by an itchy red rash. In contrast to atopic dermatitis, lesions have indistinct margins and occur only in areas of direct allergen contact. It is common in older children and adults after sensitization to an allergen (eg, poison ivy resin, nickel, neomycin/bacitracin).
 
 # OI
-
-<!-- osteogenesis imperfecta symptoms.. b:1346076923675-->
 
 | **Osteogenesis imperfecta** |                                                              |
 | --------------------------- | ------------------------------------------------------------ |
@@ -522,8 +410,6 @@ Due to defective collagen in osteoid (extracellular bone matrix), patients often
 
 # Atlanto
 
-<!-- atlantoaxial instability is, symptoms.. b:327612850092-->
-
 **Atlantoaxial instability** is a malformation seen in 10%-15% of patients with **Down syndrome**, and most commonly occurs due to excessive laxity in the posterior transverse ligament, which causes increased mobility between the atlas (C1) and the axis (C2). Fortunately, only 1%-2% of Down syndrome patients with atlantoaxial instability are symptomatic. Symptoms usually progress over several weeks and result from **compression of the spinal cord**.
 
 Presenting signs and symptoms include torticollis, urinary incontinence, and vertebrobasilar symptoms such as dizziness, vertigo, and diplopia, all of which may manifest as behavioral changes (as in this patient who is refusing to do usual activities). On examination, **upper motor neuron findings** such as leg spasticity, hyperreflexia, a Babinski sign, and clonus are often present. Patients with Down syndrome are normally hypotonic, and they may remain hypotonic or have increased tone with symptomatic atlantoaxial instability.
@@ -531,8 +417,6 @@ Presenting signs and symptoms include torticollis, urinary incontinence, and ver
 Atlantoaxial instability is suspected on physical examination and diagnosed with lateral radiographs of the cervical spine in flexion, extension, and in a neutral position. Open mouth radiographs can also be helpful in visualizing the odontoid. Treatment consists of surgical fusion of the first cervical vertebrae (C1) to the second (C2).
 
 # Croup
-
-<!-- croup vs epiglottitis vs bronchiolitis.. b:1087298382387-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L29400.png)
 
@@ -544,15 +428,11 @@ Croup is typically a clinical diagnosis. If the diagnosis is unclear, anteropost
 
 # Bacterial sinusitis
 
-<!-- acute bacterial rhinosinusitis symptoms, bacteria.. b:1066977520138-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11591.jpg)
 
 The duration of this patient's symptoms is consistent with acute bacterial rhinosinusitis.  _Streptococcus pneumoniae_ (30%), nontypeable _Haemophilus influenzae_ (30%), and _Moraxella catarrhalis_ (10%) are the most commonly implicated organisms.  Due to increasing rates of beta-lactamase resistance, the treatment of choice is amoxicillin-clavulanic acid.  Patients with asthma may experience exacerbations (eg, wheezing, coughing) triggered by concurrent upper respiratory infection.
 
 # Beckwith-Wiedmann
-
-<!-- beckwith-wiedemann pathogenesis, symptoms, complications, surveillance.. b:1414448600680-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14166.jpg)
 
@@ -564,15 +444,11 @@ Patients with isolated hemihyperplasia are also at increased risk for Wilms tumo
 
 # Digeorge
 
-<!-- digeorge symptoms.. b:693004013541-->
-
 CATCH 22
 
 conotruncal heart, abnormal faces, thymus aplasia, cleft palate, hypocalcemia
 
 # Cervical Lymphadenitis
-
-<!-- cervical lymphadenopathy in children bacteria, symptoms.. b:788229928558-->
 
 Cervical lymphadenopathy is common in children.  Lymphadenitis is diagnosed when the lymph node becomes tender and erythematous in addition to being enlarged.  Although there are multiple causes for lymphadenopathy in children, the differential diagnosis can be narrowed by determining if the lymphadenopathy is acute or subacute/chronic, and if it is unilateral or bilateral.  Acute, unilateral lymphadenitis in children is usually caused by bacterial infection.  _Staphylococcus aureus_ is the most common pathogen isolated, followed by group A streptococcus_._  Patients with bacterial lymphadenitis are usually less than 5 years old and nontoxic appearing.  The affected lymph node is tender, warm, erythematous, and usually 3 to 6 cm in size.  In some cases, the infection can progress to induration and fluctuance.
 
@@ -582,21 +458,15 @@ Nontuberculous mycobacteria (most commonly _Mycobacterium avium-intracellulare_
 
 # Eosinophilic Esophagitis
 
-<!-- eosinophilic esophagitis symptoms, endoscopy shows, biopsy shows, treatment.. b:1554070100110-->
-
 This patient has abdominal pain that is related to eating and that does not respond to acid suppression (eg, proton-pump inhibitor), which is consistent with **eosinophilic esophagitis**. Symptoms are due to esophageal inflammation triggered by food allergens, and patients frequently have eczema (as seen in this patient) or other allergic conditions (eg, asthma, rhinitis). Presentation typically includes **dysphagia** (ie, difficulty swallowing), mid-chest and **epigastric pain**, **vomiting**, and **food impaction**. Food refusal or a preference for soft foods is common in children. These symptoms can lead to weight loss.
 
 In patients in whom eosinophilic esophagitis is suspected, a 2-month trial of proton-pump inhibitor therapy is considered part of the diagnostic evaluation; if there is no symptom improvement following this trial, **endoscopy** with **esophageal biopsy** is performed. Circular rings and esophageal furrows are nonspecific findings that may be present on endoscopy; diagnosis is confirmed by ≥15 **eosinophils** per high-power field on histology. First-line treatment is **dietary modification** to avoid potential food triggers. Pharmacologic management can include topical (eg, swallowed) fluticasone.
 
 # Cefotaxime
 
-<!-- cefotaxime vs ceftriaxone in neonates.. b:622942481116-->
-
 Third-generation cephalosporins (eg, **ceftriaxone** or **cefotaxime**) are effective against most strains of _S pneumoniae_ and _N meningitidis_; **vancomycin** is given due to increasing prevalence of resistant strains of _S pneumoniae_.  In neonates (age <28 days), who often have physiologic hyperbilirubinemia, cefotaxime should be used as ceftriaxone displaces bilirubin from albumin and increases the risk of kernicterus.
 
 # Osteomyelitis
-
-<!-- children osteomyelitis bacteria and treatment.. b:493519159819-->
 
 | **Osteomyelitis in children**     |                                              |                                                              |
 | --------------------------------- | -------------------------------------------- | ------------------------------------------------------------ |
@@ -607,8 +477,6 @@ Third-generation cephalosporins (eg, **ceftriaxone** or **cefotaxime**) are e
 Group B _Streptococcus_ and _Escherichia coli_ are common causes of osteomyelitis and septic arthritis in infants age <2 months but are extremely uncommon causes in older children.
 
 # Marfan
-
-<!-- marfan syndrome symptoms.. b:150314070824-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15169.jpg)
 
@@ -622,19 +490,13 @@ The most life-threatening finding in Marfan syndrome is aortic root dilation. Th
 
 # Homocystinuria
 
-<!-- homocystinuria cause, symptoms, vs Marfan.. b:1717759228033-->
-
 Homocystinuria is an autosomal recessive disorder that results from deficiency of cystathionine synthase, an enzyme involved in the metabolism of methionine.  These patients share many features of Marfan syndrome (eg, pectus deformity, tall stature, arachnodactyly).  However, they usually have a fair complexion, thromboembolic events, and intellectual disability.  The other main differentiating feature is lens dislocation in homocystinuria that is downward rather than upward.
 
 # Ehlers Danlos
 
-<!-- Ehlers Danlos cause, symptoms, vs Marfan.. b:511647870417-->
-
 Ehlers-Danlos syndrome is a collagen disorder characterized by scoliosis, joint laxity, and aortic dilation.  Patients with this disorder do not have the disproportionately tall stature, lens dislocation, or pectus carinatum seen in Marfan syndrome.
 
 # Wilims
-
-<!-- wilms tumor age, symptoms, management, vs neuroblastoma.. b:80597465553-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14084.jpg)
 
@@ -648,8 +510,6 @@ Neuroblastoma can arise anywhere in the sympathetic nervous system but typically
 
 # Hyposthenuria
 
-<!-- hyposthenuria is, cause.. b:1626844908379-->
-
 This patient has a **low urine specific gravity** consistent with **hyposthenuria**, the inability of the kidneys to concentrate urine. **Sickle cell trait** (SCT) is the most likely cause of this patient's hyposthenuria.
 
 Hyposthenuria is common in patients with SCD and may also develop in those with SCT. In response to hypoxic, hyperosmolar conditions of the renal medulla, red blood cells sickle in the vasa recta, impairing free water reabsorption and countercurrent exchange. Patients typically have **polyuria** and nocturia despite fluid restriction. Urine osmolality is low; however, **normal serum sodium** is maintained due to intact antidiuretic hormone (ADH). Urinary diluting capacity is also intact as it is a function of the superficial loop of Henle, which is not supplied by the vasa recta.
@@ -658,19 +518,13 @@ Typically, mild hyposthenuria due to SCT requires no treatment. In patients with
 
 # Murmur
 
-<!-- benign vs pathologic murmur.. b:180829083535-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L22720.jpg)
 
 # Reye Syndrome
 
-<!-- reye syndrome symptoms.. b:521542653233-->
-
 Presenting signs include vomiting and abnormal behavior, which progress rapidly to seizures and lethargy.  Characteristic laboratory findings of hepatic injury include marked elevations in aminotransferases, hyperammonemia, and prolonged PT.  Hypoglycemia may result from depletion of glucose stores and increased use.  Despite the degree of liver involvement, total bilirubin is usually normal or minimally elevated, and icterus is unusual.  Treatment is supportive.  Elevated intracranial pressure is a major cause of death in Reye syndrome.
 
 # Patau
-
-<!-- Patau features.. b:1719617461436-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L27964.jpg)
 
@@ -678,15 +532,11 @@ Cutis aplasia (absence of epidermis over the skull) and microphthalmia are both 
 
 # Muscular Dystrophies
 
-<!-- duchenne, becker, myotonic muscular dystrophies symptoms, prognosis.. b:235917503082-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17405.jpg)
 
 **Myotonia** (delayed muscle relaxation) is most notable when the patient is unable to release the hand after a handshake (grip myotonia).  Skeletal muscle weakness is prominent in the face, forearms, hands, and ankle dorsiflexors (eg, bilateral foot drop).  **Dysphagia**, the most dangerous smooth muscle manifestation, significantly increases the risk of aspiration pneumonia.  Cardiac involvement includes **conduction problems** and arrhythmias.  Other manifestations include cataracts, testicular atrophy/infertility, frontal baldness, and insulin resistance.
 
 # Achondroplasia
-
-<!-- achondroplasia features.. b:1012750224364-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L27548.jpg)
 
@@ -694,15 +544,11 @@ Achondroplasia is caused by a fibroblast growth factor receptor 3 (_FGFR3_) gen
 
 # Pyloric Stenosis
 
-<!-- pyloric stenosis diagnosis.. b:633278444499-->
-
 When the diagnosis is suspected based on clinical presentation, the best next step in management is **abdominal ultrasonography**.  The presence of a thick and elongated pylorus confirms the diagnosis.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14564.jpg)
 
 # Homocysteinuria
-
-<!-- homocysteinuria vs marfan.. b:701208079347-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18268.jpg)
 
@@ -712,8 +558,6 @@ The diagnosis of homocystinuria is made based on elevated homocysteine and methi
 
 # Rheumatic Fever
 
-<!-- rheumatic fever treatment.. b:1559182409993-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L11697.jpg)
 
 This patient's history and examination findings are suggestive of rheumatic fever with persistent valvular disease (mitral stenosis with loud first heart sound and mid-diastolic rumble). Mitral stenosis almost always is due to rheumatic fever. Rheumatic fever occurs as a complication of pharyngeal infection with group A beta-hemolytic _Streptococcus_ (GAS). **All patients with an initial diagnosis of rheumatic fever should be treated with antibiotic therapy to eradicate GAS regardless of the presence or absence of pharyngitis at the time of diagnosis.**
@@ -721,8 +565,6 @@ This patient's history and examination findings are suggestive of rheumatic feve
 Patients with a history of rheumatic fever are at high risk for recurrence and progression of rheumatic heart disease with repeated episodes of GAS pharyngitis. All such patients should receive **continuous antibiotic prophylaxis** to prevent recurrent GAS pharyngitis. The preferred regimen is administration of intramuscular benzathine penicillin G every 4 weeks. The total duration of antibiotic prophylaxis depends on the severity of the disease (Table).
 
 # Cox vs Herpes
-
-<!-- cox herpangina vs herpes.. b:736030721247-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18131.jpg)
 
@@ -738,8 +580,6 @@ This patient's clinical presentation in the summer (prior to school entry) is co
 
 # Pityriasis
 
-<!-- pityriasis rosea symptoms, management.. b:626155052134-->
-
 | **Pityriasis rosea**  |                                                              |
 | --------------------- | ------------------------------------------------------------ |
 | **Clinical features** | ± **Viral prodrome**<br/>Annular, pink herald patch on trunk<br/>Oval lesions in "Christmas tree" pattern<br/>Pruritus |
@@ -753,15 +593,11 @@ Pityriasis rosea is **self-limited** and spontaneously resolves within weeks to 
 
 # Emergency Contraception
 
-<!-- emergency contraceptions.. b:550337002826-->
-
 - copper IUD
 - ulipristal
 - oral lenonorgesterol
 
 # Lead toxicity
-
-<!-- lead toxicity diagnosis, treatment.. b:1322436372149-->
 
 - fingerstick capillary specimen
 - confirm with venous measurement
@@ -769,13 +605,9 @@ Pityriasis rosea is **self-limited** and spontaneously resolves within weeks to 
 
 # Bone Tumor Location
 
-<!-- bone tumor location.. b:253694401980-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L13546.jpg)
 
 # Ewing
-
-<!-- Ewing sarcoma xray.. b:1338475616196-->
 
 Imaging of Ewing sarcoma classically reveals a lamellated periosteal reaction in which a central, poorly defined lytic lesion is surrounded by concentric layers of new bone (**"onion skinning"**).  A **"moth-eaten"** or mottled appearance can also occur with extension into soft tissue.  Codman triangle is a nonspecific radiographic finding that represents the displacement/elevation of periosteum by underlying tumor and can also be seen in osteosarcoma.  Treatment includes chemotherapy as well as surgical resection ± radiation.
 
@@ -784,21 +616,15 @@ Imaging of Ewing sarcoma classically reveals a lamellated periosteal reaction 
 - "Moth-eaten" appearance
 - Periosteal elevation (Codman triangle)
 
-<!-- giant cell tumor xray.. b:1120421509351-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12997.jpg)
 
 # Multiple Myeloma
-
-<!-- multiple myeloma xray.. b:754065541438-->
 
 Extensive, **punched-out lytic lesions**, severe osteopenia, and pathologic fractures are common x-ray findings.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L7293.jpg)
 
 # Cerebral Palsy
-
-<!-- cerebral palsy risks, symptoms, management.. b:1518320801566-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16636.jpg)
 
@@ -807,8 +633,6 @@ Cerebral palsy (CP) is a group of clinical syndromes characterized primarily by 
 Many patients with CP suffer from vision, hearing, speech, or other impairments (Table). Approximately 50% of patients also have **intellectual disability**. Management involves multidisciplinary therapies and anti-spastic medications to prevent and improve contractures.
 
 # Volvulus
-
-<!-- pediatric volvulus and malrotation imaging.. b:1667831999780-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L220.jpg)
 

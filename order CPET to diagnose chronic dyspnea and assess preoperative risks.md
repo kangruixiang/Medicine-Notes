@@ -11,8 +11,6 @@ date: 2024-07-08
 - assess chronic dyspnea[^1]
 - evaluate preoperative risk for lung cancer[^2]
 
-<!-- preop evaluation for lung resection using CPET b:1230885724861-->
-
 During preoperative evaluation for lung resection, a cardiopulmonary exercise test (CPET) is recommended when the predicted postoperative (PPO) FEV1 or DLCO is less than 30% (choice B is correct).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241023105139.png)

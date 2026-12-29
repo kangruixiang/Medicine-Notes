@@ -15,8 +15,6 @@ Stroke is the leading cause of serious disability among adults and the fifth lea
 
 ## Diagnosis of Stroke
 
-<!-- stroke overview imaging b:1285491952424-->
-
 Stroke is a clinical diagnosis supported by neuroimaging. The clinical manifestations of stroke are highly variable. Although most strokes commonly manifest as rapid onset of specific neurologic symptoms, such as weakness, aphasia, dysphagia, and sensory changes, stroke also may present with more nonspecific symptoms, such as ==dizziness, altered mental status, or sudden unexplained coma==. Examination will often show focal neurologic deficits. In the acute setting, rapid assessment is required to inform treatment, and validated scales, such as the National Institutes of Health Stroke Scale (NIHSS), are commonly used (**[Table 23](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t23)**). The neurologic examination, however, is not reliable enough to distinguish ischemic from hemorrhagic stroke, and neuroimaging is required before initiation of treatment. ==Noncontrast head CT is the most widely used test==, given its rapid acquisition, low cost, wide availability, and high sensitivity for diagnosing hemorrhagic stroke (**[Figure 10](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f10)**). In ischemic stroke, the ==initial noncontrast head CT scan is often normal==, especially in patients seen within 3 hours of symptom onset (although some patients with larger deficits can exhibit early findings) (**[Figure 11](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f11)**). Even 24 hours after onset, a noncontrast head CT scan may not show evidence of infarction, given the poor resolution of small infarcts and those located in the brainstem. CT of the head with contrast rarely is indicated in the initial evaluation of a patient with stroke. ==CT angiography (CTA) of the head and neck, however, may be performed acutely== if endovascular therapy is considered or in otherwise unexplained acute coma to rule out basilar artery thrombosis.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327095701.png)
@@ -41,8 +39,6 @@ Results of the physical and neurologic examination most likely will suggest the 
 
 #### Large Artery Atherosclerosis
 
-<!-- large artery atherosclerosis evaluation b:1465140090284-->
-
 The main mechanism of stroke due to large-artery atherosclerosis is ==plaque rupture== with artery-to-artery embolism. The ==extracranial carotid artery== is frequently involved; the intracranial arteries most commonly affected are the intracranial ICA, middle cerebral arteries, vertebral-basilar arterial junction, and midbasilar artery. Patients with stenoses of the extracranial ICA and the intracranial arteries are at high short-term risk for recurrent stroke and require prompt evaluation. As with TIAs, the extracranial carotid arteries are best evaluated with ==duplex ultrasonography==. ==Magnetic resonance angiography (MRA) and CTA== are both appropriate ==confirmatory tests== after ultrasonography to inform intervention or if duplex examination is not available (**[Figure 13](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f13)**). ==Transcranial Doppler ultrasonography== may help diagnose large-vessel intracranial atherosclerosis, although MRA and CTA are more sensitive tests and can help confirm the diagnosis. Catheter-based angiography is rarely used to diagnose either extracranial or intracranial vessel disease and is associated with a small risk of stroke.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327100032.png)
@@ -50,8 +46,6 @@ The main mechanism of stroke due to large-artery atherosclerosis is ==plaque rup
 Diagnostic imaging modalities in a patient with a symptomatic extracranial internal carotid artery atherosclerotic plaque and associated 90% stenosis. The CT angiogram (_left panel_) and magnetic resonance angiogram (_middle panel_) show high grade stenosis at the origin of the internal carotid artery (_arrows_). Carotid ultrasounds (_right panel_) of the extracranial proximal internal carotid artery show a large plaque at the origin (_arrow_) of the artery, with associated elevated systolic (3.33 m/s) and diastolic (1.23 m/s) velocities consistent with 80% to 99% stenosis.
 
 #### Cardioembolic Stroke
-
-<!-- ignore -->
 
 A cardioembolic cause is suggested by clinical and radiologic factors, including ==infarcts that occur in multiple arterial territories== or are located near the cortical surface of the brain with normal arterial imaging. ==Atrial fibrillation== is the most common cardioembolic cause of stroke. Other potential cardioembolic sources include ==new ventricular thrombus after myocardial infarction== and severe ==valvular disease== (for example, rheumatic disease, infective endocarditis, and bioprosthetic and mechanical heart valves).
 
@@ -107,8 +101,6 @@ Stroke within 30 days of surgery, regardless of cause, increases the risk of per
 
 #### Thrombolysis and Endovascular Therapy
 
-<!-- stroke TPA timing, exclusion criteria, how to use b:1384995079713-->
-
 Intravenous recombinant ==tissue plasminogen activator== (alteplase) is the only thrombolytic agent approved for use in acute ischemic stroke. Alteplase is most effective when administered early, and treatment ==within 3 hours== of ischemic stroke onset with disabling symptoms is associated with a significant reduction in disability at 3 months. In patients with acute ischemic stroke who ==awake with stroke symptoms or have unclear time of onset > 4.5 hours== from baseline state, ==MRI== to identify diffusion-positive FLAIR-negative lesions can be useful for selecting those who can benefit from IV alteplase administration within 4.5 hours of stroke symptom recognition. Because of the associated delays, obtaining advanced imaging or laboratory values should be avoided before treatment unless coagulopathy or thrombocytopenia is suspected. Treatment should start within 60 minutes of arrival at the emergency department or detection of in-hospital stroke, with best practices recommending treatment within 45 minutes. Contraindications for treatment with alteplase have evolved over the years, with the latest guidelines clarifying relative exclusion criteria and defining nondisabling symptoms (**[Table 26](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t26)**).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327101257.png)
@@ -117,8 +109,6 @@ The main complication of alteplase treatment is symptomatic ICH, which can prese
 
 After treatment with alteplase, frequent monitoring of neurologic status and vital signs is required in the first 24 hours. Neurologic worsening should prompt urgent neuroimaging. Blood pressure should be maintained below 180/105 mm Hg, and ==both antiplatelet and anticoagulant agents should be held== for the first 24 hours after alteplase administration. After 24 hours, ==antiplatelet agents for stroke prevention and anticoagulant agents for deep venous thrombosis prevention can be started if hemorrhage is absent on imaging==.
 
-<!-- stroke when to use endovascular therapy b:1136750704823-->
-
 Endovascular therapy (primarily with intra-arterial mechanical thrombectomy) ==within 24 hours of stroke onset== can be considered for select patients with a clinically suspected ==large-vessel occlusion== and specific examination and radiologic findings, such as a measurable neurologic deficit and small but radiographically evident ischemic changes. In patients for whom endovascular therapy is considered, prompt ==noninvasive vessel imaging with CTA or MRA== is recommended. The evaluation for endovascular stroke therapy with vessel imaging, however, should not replace or delay the administration of alteplase in otherwise eligible patients. A treatment algorithm for stroke within 6 hours of onset is provided in **[Figure 14](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f14)**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220327101444.png)
@@ -126,8 +116,6 @@ Endovascular therapy (primarily with intra-arterial mechanical thrombectomy) ==w
 Proposed pathway for the evaluation and treatment of an acute stroke within 6 hours of onset.
 
 #### Antiplatelet Therapy, Anticoagulation, and Medical Management
-
-<!-- ischemic stroke medical management b:653423188944-->
 
 For the many patients with acute ischemic stroke who are not eligible for thrombolysis or endovascular stroke therapy, antiplatelet therapy is the mainstay of acute treatment. When administered either orally or rectally ==within 48 hours of stoke==, aspirin reduces the short-term risk of recurrent stroke, and its use in the acute setting is a stroke-specific quality-of-care core measure. Monotherapy with clopidogrel, however, has no established benefit in the acute stroke setting.
 
@@ -145,8 +133,6 @@ A 2018 systematic review found that ==supplemental oxygen== in patients with nor
 
 #### Intracerebral Hemorrhage Treatment
 
-<!-- intracerebral hemorrhage treatment b:1352122690049-->
-
 Treatment of acute ICH is centered on preventing hematoma expansion. The ==primary predictor of early hematoma expansion is elevated blood pressure==. Treatment of blood pressure is recommended for patients with ICH who have a systolic blood pressure greater than 180 mm Hg, although the most appropriate agent for the blood pressure control in this circumstance is not well established. Parenteral medications delivered by intravenous infusion with frequent blood pressure monitoring have the benefit of close titration to the intended target. ==Intravenous nitrates== (such as nitroglycerin) and ==nitroprusside== may raise intracranial pressure and reduce blood flow to the ischemic region and ==should be avoided in patients with ICH==. Guidelines for the treatment of ICH indicate that acutely treating the systolic blood pressure in a specialized intensive care unit until it is 140 mm Hg is reasonable if the presenting systolic pressure is 150 to 220 mm Hg.
 
 A recently completed trial compared a goal systolic blood pressure of 110 to 140 mm Hg with one of 140 to 180 mm Hg in patients with a systolic blood pressure of greater than 180 mm Hg who were seen within 4.5 hours of ICH onset. The more intensive control arm achieved a mean systolic blood pressure of 128 mm Hg versus 141 mm Hg in the usual care arm. No difference in mortality or neurologic outcomes was seen, but a significantly higher rate of adverse renal events occurred with intensive control. Treating systolic blood pressure if greater than 180 mm Hg is still advised but should be performed cautiously, and systolic blood pressure goals of less 140 mm Hg should be avoided.
@@ -158,8 +144,6 @@ Another source of neurologic decline in patients with ICH is ==nonconvulsive sta
 Elevated intracranial pressure is a major determinant of morbidity and mortality in ICH. ==Osmotherapy with mannitol or hypertonic saline== may temporarily reduce intracranial pressure in ICH; glucocorticoids are ineffective in reducing cerebral edema in ICH and should not be routinely administered. ==External ventricular drainage== is indicated with hydrocephalus and impaired consciousness; other surgical measures are not routinely indicated unless as life-saving measures in rapidly deteriorating patients. ==Cerebellar hemorrhages greater than 3 centimeters== in diameter are the exception because early surgical evacuation is necessary to prevent hydrocephalus, brainstem compression, and neurologic deterioration.
 
 #### Subarachnoid Hemorrhage Treatment
-
-<!-- SAH treatment b:426954167363-->
 
 SAH has a mortality rate of nearly 10% before patients reach the hospital and 25% within the first 24 hours of presentation.  ==Rebleeding is the major cause of death within the first 24 hours==, particularly within the first 6 hours.  The initial step in managing suspected SAH is ==conventional angiogram== as soon as possible with an endovascular approach (eg, coiling and/or stenting) to ==stabilize the aneurysm==.
 
@@ -173,8 +157,6 @@ Medical complications are a significant source of morbidity and mortality in pat
 
 ### Primary Prevention
 
-<!-- stroke primary prevention b:1245226413421-->
-
 [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s3/mk18_b_gm_s3_6) provides information on the treatment of cardiovascular risk factors related to primary prevention of stroke. Patients with ==asymptomatic ICA stenosis== require primary prevention strategies similar to those used for patients with asymptomatic atherosclerotic disease. Contemporary best medical therapy, including ==high-intensity statin== therapy, is associated with a low risk of first stroke, likely less than 2% per year. ==ICA revascularization== may reduce the risk of stroke further, but the ==risk of the procedure itself must be weighed against the potential benefit==. ICA revascularization for primary prevention is ==not warranted unless== high-risk stroke features are present, such as ==stenosis greater than 80% or rapid progression of stenosis==. For patients with high-risk predictors, the decision to refer for revascularization should be made on an individual basis. Ongoing clinical trials may provide more information on the relative advantages of revascularization and medical therapy.
 
 The main modifiable risk factors for ==intracranial arterial aneurysm growth and rupture== are ==hypertension== and ==active tobacco use==. Treatment of both is indicated. ==Surgical treatment== of aneurysms with either endovascular therapy or craniotomy is associated with sufficiently high neurologic morbidity that treatment ==is reserved for patients at high risk of rupture and low surgical risk==. The location and size of the aneurysm are the primary determinants of rupture risk, and both MRA and CTA can show these features noninvasively. Aneurysms ==less than 7 millimeters== in diameter in the ==posterior circulation== and ==less than 12 millimeters in the anterior circulation== have a low risk of rupture and can be ==managed conservatively==. Patients with these aneurysms should undergo annual noninvasive imaging because aneurysmal growth is a risk factor for rupture and may be an indication for surgery. Patients with two or more relatives with intracranial aneurysms or SAH also should be offered screening with noninvasive neuroimaging. Other predictors of aneurysmal rupture that should prompt surgical consideration include a previous aneurysmal SAH or the presence of cranial nerve palsy.
@@ -182,8 +164,6 @@ The main modifiable risk factors for ==intracranial arterial aneurysm growth and
 ### Secondary Prevention
 
 #### Lifestyle Modifications and Medical Management
-
-<!-- stroke secondary prevention b:802750052204-->
 
 The risk factors for a second stroke are similar to those for ischemic heart disease and other atherosclerotic disease. Patients with stroke ==benefit from diet and exercise changes== to maintain cardiometabolic health. ==Patients with ICH are at high risk for recurrent stroke due to hypertension==; after the acute in-hospital setting, a ==target blood pressure of less than 130/80 mm Hg== is advised. Similarly, patients with small subcortical infarcts in whom hypertension is the primary risk factor may also benefit from a systolic blood pressure of less than 130 mm Hg. ==High-intensity statin therapy== to achieve an LDL cholesterol reduction of 50% or greater lowers the risk of stroke among patients with ischemic stroke or TIA presumed to be of atherosclerotic origin. See [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s9/mk18_b_gm_s9_2_2) for more information.
 
@@ -195,8 +175,6 @@ Whether to start antithrombotic agents after hemorrhagic stroke has not been as 
 
 #### Surgical Management
 
-<!-- surgical secondary stroke prevention b:1372356293099-->
-
 - extracranial ICA >70%: stent or endarterectomy
 - intracranial ICA >70%: lipitor
 
@@ -205,8 +183,6 @@ The use of surgical approaches for secondary stroke prevention has been examined
 ==Symptomatic intracranial arterial stenosis of greater than 70==% is associated with a high risk of recurrent stroke and should be treated with a statin. ==Stenting== of the affected artery, however, is associated with a high risk of procedural stroke and ==should be avoided==. ==Endovascular closure of a PFO== for secondary stroke prevention may be considered in select patients (see [MKSAP 18 Cardiovascular Medicine](https://mksap18.acponline.org/app/topics/cv/mk18_a_cv_s9/mk18_a_cv_s9_2)).
 
 ## Standardized Discharge Orders
-
-<!-- ignore -->
 
 Adherence to secondary stroke prevention guidelines is inconsistent after hospital discharge. Standardized discharge orders, aligned with recommended core measures for patients with ischemic stroke, can reduce the risk of both hospital readmission and recurrent stroke. These standardized orders ensure that appropriate antiplatelet or anticoagulation agents and high-intensity statin therapy are started on hospital discharge. They include the essential component of patient education about diet, exercise, smoking cessation, and other healthy lifestyle choices to reduce the risk of recurrent events. Lastly, these discharge orders allow for stroke-specific education regarding typical stroke symptoms and the importance of rapid return to care if symptoms occur so that acute stroke therapeutics can be initiated.
 

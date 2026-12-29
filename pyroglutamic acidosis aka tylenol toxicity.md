@@ -9,8 +9,6 @@ date: 2022-01-03
 
 ---
 
-<!-- tylenol causes for AGMA clinical features -->
-
 The most likely diagnosis is pyroglutamic acidosis. Pyroglutamic acidosis, which presents with ==mental status changes and an increased anion gap== (without osmolar gap increase), occurs in selected patients receiving therapeutic doses of acetaminophen on a chronic basis. Susceptible patients are those with critical illness, poor nutrition, liver disease, or chronic kidney disease, as well as those on a strict vegetarian diet. In this context, acetaminophen leads to depletion of glutathione, altering the γ-glutamyl cycle to overproduce pyroglutamic acid (also known as 5-oxoproline). Diagnosis can be confirmed by measuring urine levels of pyroglutamic acid.
 
 A ==high anion gap metabolic acidosis== is often encountered in critically ill patients and is most often associated with diabetic, alcoholic, or starvation ketoacidosis and with lactic acidosis. This finding can also be seen with the accumulation of organic acids such as ==5-oxoproline==, an increasingly recognized etiology of severe, persistent acidosis as seen in this case.

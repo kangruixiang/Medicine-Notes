@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # contraceptions
 
-<!-- effectiveness of different contraceptions b:321084739856-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200901073051.png)
 
 - **progestin subdermal implant** is the **most effective contraceptive method** with a **>99% efficacy rate**.
@@ -15,7 +13,5 @@ date: 2020-09-07
 	- SE: unscheduled bleed, weight gain, headache
 	- Contraindication: **progesterone receptor+ breast cancer**
 	- After removal: fertility returns within a month
-
-  <!-- ignore -->
 
 [[phenytoin toxicity]] can cause failure in contraception with OCP by enhancing the metabolism of oral contraceptive pills through the induction of hepatic enzymes.

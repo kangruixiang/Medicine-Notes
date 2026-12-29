@@ -8,8 +8,6 @@ date: 2024-09-17
 - tags: #literature #pulmonology
 ---
 
-<!-- dilated coronary sinus ddx b:1546532080462-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240917095918.png)
 
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/f170e0ef-9a93-4c41-83d5-d3f60a4f6cae.mp4"></video>

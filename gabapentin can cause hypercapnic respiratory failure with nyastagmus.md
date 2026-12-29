@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #icu
 ---
 
-<!-- differentiate gabapentin vs opioid in overdose b:1572269537733-->
-
 Because this patient has chronic kidney disease, she is at high risk for adverse reactions from drugs that are cleared by the kidney. Gabapentinoids are antiepileptic drugs commonly used as adjuncts in the treatment of chronic pain. Gabapentinoid-related hypercapnic respiratory failure has been increasingly reported, especially among patients with impaired renal function. This patient's ==dilated pupils== and ==horizontal nystagmus== are also characteristic. The concomitant use of CNS depressants such as opioids, anxiolytics, antidepressants, or antihistamines further increase this risk.
 
 Opioids, including those prescribed for legitimate reasons, are the most common cause of drug overdose death. Approximately 25% of patients who are prescribed opioids will use them inappropriately. This patient is at risk for opioid-induced respiratory depression. However, her lack of response to a large dose of naloxone, her ==midrange pupils==, and her ==horizontal nystagmus== would be unusual features for opioid intoxication.

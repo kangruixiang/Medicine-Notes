@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Cervical Insufficiency
 
-<!-- cervical insufficiency risks, sx, management, prognosis b:351926730559-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200601202633882.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200821065148038.png)

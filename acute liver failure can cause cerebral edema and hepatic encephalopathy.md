@@ -8,11 +8,7 @@ date: 2025-07-31
 - tags: #literature #icu #GI
 ---
 
-<!-- most common cause of death for patients with acute liver failure in the ICU? b:964878122784-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092116.png)
-
-<!-- how to look out for cerebral edema in acute liver failure in patients in the ICU besides images? b:1323551746569-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092135.png)
 
@@ -23,8 +19,6 @@ date: 2025-07-31
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092219.png)
 
 - grade 3 and 4 have higher risk of cerebral edema
-
-<!-- acute liver failure encephalopathy and cerebral edema pathophysiology, when does it happen the most, treatment? b:393019684109-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092240.png)
 
@@ -40,8 +34,6 @@ date: 2025-07-31
 
 - lactulose with bowel distension risk
 - acute only liver failure: lactulose does not improve survival
-
-<!-- when do you place ICP monitoring for acute liver failure with cerebral edema? What are you targeting? b:1559735161905-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731092401.png)
 

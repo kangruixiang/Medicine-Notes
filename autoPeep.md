@@ -15,6 +15,4 @@ In a mechanically ventilated patient, positive end-expiratory pressure (PEEP) ca
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220525132127.png)
 
-<!-- autopeep strategy b:673670798139-->
-
 On ventilatory waveforms, this phenomenon is demonstrated by air flow that does not return to zero before the next breath initiates.  Auto-PEEP causes alveolar distension, increasing the risk for ventilator-associated lung injury.  Strategies for correcting auto-PEEP include **reducing minute ventilation** (reduction in tidal volume or respiratory rate), **increasing expiratory time**, and using bronchodilators and inhaled corticosteroids to relieve airway obstruction.  In addition, increasing the extrinsic PEEP can be helpful in treating auto-PEEP by reducing the pressure threshold for initiating a new breath and better distributing inspired air.

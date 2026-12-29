@@ -12,8 +12,6 @@ date: 2025-09-18
 
 - wide, regular, monomorphic
 
-<!-- differentiate between VT and SVT, pathophys, ECG characteristics b:875663537073-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250720081209.png)
 
 - SVT with aberrancy: conducted with bundle branch block

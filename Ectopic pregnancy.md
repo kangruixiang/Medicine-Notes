@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Ectopic pregnancy
 
-<!-- ectopic pregnancy risks, sx, dx, management b:556855564907-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220805094842.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200203202000036.png)

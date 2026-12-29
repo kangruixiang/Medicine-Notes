@@ -8,8 +8,6 @@ date: 2025-10-31
 - tags: #literature #icu
 ---
 
-<!-- when to administer anti venom in snake bites -->
-
 Snakebites cause significant morbidity and mortality, especially in the developing world. There are hundreds of species of venomous snakes, with the majority belonging to two families, Viperidae (subfamily Crotalidae) and Elapidae. The Crotalidae are pit vipers that include rattlesnakes, moccasins, and copperheads, and the Elapidae include coral snakes, cobras, and mambas. Crotalidae account for 99% of the envenomations in North America. The identification of a snake species solely based on a victim's description is unreliable, but the geographic location of the patient when he was bitten suggests that it might have been a water moccasin, a type of pit viper found in the wetlands of the southeastern United States. Pit vipers are capable of controlling the amount of venom released during a bite, depending on whether the bite is defensive or predatory. During a "dry bite," no venom is released, and a victim may experience no symptoms at all. At the other extreme, a large envenomation has the potential to cause extensive tissue necrosis or even be lethal.
 
 Pit viper antivenom is produced by hyperimmunizing sheep or horses with snake venom. The hyperimmune serum is then purified into specific IgG Fab fragments that bind and neutralize the numerous peptides and proteins that constitute snake venom. Because it has potential side effects, antivenom is reserved for serious envenomations. Guidelines for its use are based on the severity of signs and symptoms. A simple snakebite severity scale is shown in Figure 3.

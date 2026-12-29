@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- myopathy ddx, sx, ESR/CK b:625726925950-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718072208984.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813143453.png)
@@ -20,12 +18,8 @@ date: 2020-09-07
 
 ## Muscle Weakness
 
-<!-- neuromuscular weakness locations, causes b:1584053542798-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191224100642416.png)
 
 ## Spinal Myelopathy
-
-<!-- spinal myelopathy evaluation b:327517942090-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200823061159693.png)

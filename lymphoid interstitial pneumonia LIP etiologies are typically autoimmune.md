@@ -7,7 +7,6 @@ date: 2024-09-02
 - related: [[LIP lymphoid interstitial pneumonia]]
 - tags: #literature #pulmonology
 ---
-<!-- LIP patient population, associations b:722792244510-->
 
 ---
 

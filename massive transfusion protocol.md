@@ -8,8 +8,6 @@ date: 2022-02-08
 - tags: #hemeonc #literature
 ---
 
-<!-- what to give in massive transfusion -->
-
 - Ratio 1:1:1:1: pRBC, FFP, plt, cryo
 - [[hypocalcemia is common abnormality after massive transfusion]]
 

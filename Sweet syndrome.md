@@ -23,8 +23,6 @@ date: 2020-11-04
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20210829210949.png)
 
-<!-- sweet syndrome is, sx b:1076016274893-->
-
 mimics cellulitis
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20201105205124.png)

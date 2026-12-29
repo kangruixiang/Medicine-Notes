@@ -8,8 +8,6 @@ date: 2025-09-27
 - tags: #literature #id
 ---
 
-<!-- west nile virus regions, sx, diagnosis, treatment b:166099662038-->
-
 Based on the epidemiological and clinical features, the most likely cause of this patient's presentation among the available options is ==West Nile (WN) virus==.
 
 Since its initial identification in the United States in 1999, WN virus has become the leading cause of arboviral disease in the continental United States. The virus has been identified in all US states, but the highest incidence is reported in ==Arizona, Texas, Colorado== (as in this patient's case), ==California==, and ==Nebraska==. Infection also follows a seasonal pattern, with the vast majority of cases occurring between ==June and October==, with a peak in late August and early September.

@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Methotrexate
 
-<!-- purine vs pyrimidine nucleotides.. b:1031924602186-->
-
 **Pure As Gold**:
 
 Purines Adenine and Guanine
@@ -18,20 +16,14 @@ Cytosine, Uracil, Thymine
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ugpqh8y.jpg)
 
-<!-- methotrexate, 5-FU, hydroxyurea overall MOA.. b:1329884268828-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Hexagonal pyrimidine (T, C, U) shape: methotrexate, 5-fluorouracil, and hydroxyurea block synthesis of thymidine (pyrimidine nucleoside)
 - Blocking DNA: inhibition of thymidine synthesis (by MTX, 5-FU, and hydroxyurea) inhibits DNA synthesis
 
-<!-- methotrexate, 5-FU, hydroxyurea cell cycle phase.. b:549542022251-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Sushi phase: antimetabolites (e.g. MTX and 5-FU) and hydroxyurea block the S phase of the cell cycle (DNA synthesis)
-
-<!-- dUMP converted to dTMP how. Cycle and enzymes.. b:962874201193-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
@@ -46,14 +38,10 @@ Cytosine, Uracil, Thymine
 
 ### Methotrexate
 
-<!-- methotrexate MOA. What is it chemically.. b:1419509134394-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Blocked leaf chef: MTX irreversibly blocks dihydrofolate reductase (inhibits synthesis of THF)
 - Meat stix: methotrexate (MTX - cytotoxic folate analog)
-
-<!-- methotrexate treats.. b:953078495546-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
@@ -64,8 +52,6 @@ Cytosine, Uracil, Thymine
 - Silvery scale kneepads: MTX treats psoriasis
 - Rheumatoid lantern with flame for inflammation: MTX is a first line treatment for rheumatoid arthritis (disease modifying antirheumatic drug - DMARD)
 - Torn antibody: MTX is useful for immunosuppressive therapy (e.g. treatment of IBD, SLE, vasculitis, dermatomyositis)
-
-<!-- methotrexate SE.. b:1598298336007-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
@@ -81,28 +67,20 @@ Cytosine, Uracil, Thymine
 
 ### Leucovorin
 
-<!-- leucovorin rescue MOA.. b:544763103923-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Lucky feline: leucovorin (folinic acid) therapy can reverse the toxic effects of MTX ("leucovorin rescue"). Same as THF, does not require DHF reductase, replaces methotrexate inside cells
 
 ### 5-FU
 
-<!-- 5-FU MOA. What is it chemically.. b:1662410709337-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Full guy: 5-fluorouracil (5-FU - a cytotoxic pyrimidine analog)
 - Full guy binding carbon donator: 5-FU complexes with THF and inhibits thymidylate synthase (block thymidine production from dUMP to dTMP)]
 
-<!-- 5-FU treats.. b:636296251767-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Cracked cancer crab: 5-FU has activity against many solid tumors (e.g. **colorectal**, breast, head and neck, liver, pancreas, and basal cell cancers)
-
-<!-- 5-FU SE. Leucovorin rescue?.. b:198823727527-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
@@ -115,29 +93,21 @@ Cytosine, Uracil, Thymine
 
 ### Hydroxyurea
 
-<!-- pyrimidine nucleosides precursor. Enzyme that converts it to DNA nucleoside.. b:1319808880360-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - U-D-P: uridine diphosphate (UDP - precursor to pyrimidine nucleosides)
 - Crossed out OXY: ribonucleotide reductase (converts UDP -> deoxy-UDP), then converted to dUMP
-
-<!-- hydroxyurea moa.. b:452387779820-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Hydro-rock area: hydroxyurea (ribonucleotide reductase inhibitor)
 - Inhibited wait list waitress: hydroxyurea inhibits ribonucleotide reductase (blocked thymidine synthesis)
 
-<!-- hydroxyurea treats.. b:177172833513-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
 - Cracked crab: hydroxyurea has activity against solid and hematologic malignancies (e.g. AML, CML, and head and neck cancer)
 - Zen sickle: hydroxyurea reduces veno-occlusive crises in sickle cell anemia
 - Raised baby with hemoglobin coin: hydroxyurea increases fetal hemoglobin (HbF) levels (protects against polymerization of mutated HbS)
-
-<!-- hydroxyurea SE.. b:446027949887-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iaUH29G.jpg)
 
@@ -146,8 +116,6 @@ Cytosine, Uracil, Thymine
 
 ## Azathioprine
 
-<!-- purine synthesis pathway and enzymes.. b:831698960375-->
-
 ![](https://i.imgur.com/o3CsVia.jpg)
 
 - Pentagon pedestal with 3 P hammers: phosphoribosyl pyrophosphate (PRPP) (5 point ribose sugar with 3 phosphate) → precursor to IMP
@@ -155,8 +123,6 @@ Cytosine, Uracil, Thymine
 - “Pure As Gold”: AMP and GMP are purine nucleotides
 - GruMPy statue: guanosine monophosphate (GMP - purine nucleotide)
 - grAMPs statue: adenosine monophosphate (AMP - purine nucleotide)
-
-<!-- azathioprine activated how, active form, MOA, which phase of cell cycle.. b:1120223316494-->
 
 ![](https://i.imgur.com/o3CsVia.jpg)
 
@@ -167,16 +133,12 @@ Cytosine, Uracil, Thymine
 - Captive toppling imp: AZA/6-MP blocks synthesis of IMP → decreased purine nucleotide synthesis → blocked DNA and RNA synthesis
 - “Stairs out”: AZA/6-MP blocks the S phase of the cell cycle (DNA synthesis)
 
-<!-- azathioprine treats.. b:622661885775-->
-
 ![](https://i.imgur.com/o3CsVia.jpg)
 
 - Cracked antibody archers and T knights: 6-MP treats hematologic malignancies (e.g. ALL)
 - Torn antibody: AZA/6-MP is useful for immunosuppressive therapy (e.g. treatment of graft rejection, SLE, autoimmune hemolytic anemia)
 - Rheumatoid lantern: AZA/6-MP can be used to treat refractory rheumatoid arthritis (disease modifying antirheumatic drug - DMARD)
 - Inflamed colonic lanterns: AZA/6-MP can be used to treat inflammatory bowel disease (i.e. crohn's disease, ulcerative colitis)
-
-<!-- azathioprine SE.. b:860333640436-->
 
 ![](https://i.imgur.com/o3CsVia.jpg)
 
@@ -185,15 +147,11 @@ Cytosine, Uracil, Thymine
 - Squeezed pancreas sponge: AZA/6-MP can cause pancreatitis
 - Liver stain: AZA/6-MP can cause hepatitis
 
-<!-- azathioprine drug interaction.. b:609437715027-->
-
 ![](https://i.imgur.com/o3CsVia.jpg)
 
 - Pure nuns: allopurinol is a xanthine oxidase (XO) inhibitor
 - XO breaks down 6-MP
 - Collection of purine beads: inhibition of XO increases levels of purine analogs (e.g. 6-MP) → increased risk of side effects
-
-<!-- mycophenolate MOA uses.. b:566665974701-->
 
 ![](https://i.imgur.com/o3CsVia.jpg)
 
@@ -201,8 +159,6 @@ Cytosine, Uracil, Thymine
 - Quasi-mofetil topples GruMPy statue: mycophenolate inhibits IMP dehydrogenase → decreased GMP synthesis → decreased lymphocyte proliferation
 - Torn antibody: mycophenolate is useful for immunosuppressive therapy (e.g. treatment of graft rejection, SLE, myasthenia gravis)
 - Rheumatoid lantern: mycophenolate can be used to treat rheumatoid arthritis (disease modifying antirheumatic drug - DMARD)
-
-<!-- mycophenolate SE.. b:602089923706-->
 
 ![](https://i.imgur.com/o3CsVia.jpg)
 
@@ -212,8 +168,6 @@ Cytosine, Uracil, Thymine
 
 ## Cladribine
 
-<!-- cladribine MOA, which phase of cell cycle.. b:304090615877-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
 - Clad in bearskins: cladribine (cytotoxic purine analog)
@@ -221,20 +175,14 @@ Cytosine, Uracil, Thymine
 - Cracked replication fork: cladribine, cytarabine, and gemcitabine inhibit DNA polymerase
 - Stone Phase: antimetabolites (e.g. cladribine, cytarabine, gemcitabine) inhibit the S phase of the cell cycle (DNA synthesis)
 
-<!-- cladribine treats.. b:947633827631-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
 - Hairy caveman: cladribine treats hairy cell leukemia
-
-<!-- cladribine, gemcitabine, cytarabine SE.. b:1560532520434-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
 - Broken marrow: cladribine, cytarabine, and gemcitabine can cause myelosuppression
 - Immunosuppressed cane: cladribine, cytarabine, and gemcitabine can cause immunosuppression and increased risk of infection
-
-<!-- cytarabine MOA.. b:217500322398-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
@@ -243,8 +191,6 @@ Cytosine, Uracil, Thymine
 - Cracked replication fork: cladribine, cytarabine, and gemcitabine inhibit DNA polymerase
 - Stone Phase: antimetabolites (e.g. cladribine, cytarabine, gemcitabine) inhibit the S phase of the cell cycle (DNA synthesis)
 
-<!-- gemcitabine MOA.. b:50199246788-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
 - Gems inside geode: gemcitabine (cytotoxic pyrimidine analog)
@@ -252,13 +198,9 @@ Cytosine, Uracil, Thymine
 - Cracked replication fork: cladribine, cytarabine, and gemcitabine inhibit DNA polymerase
 - Stone Phase: antimetabolites (e.g. cladribine, cytarabine, gemcitabine) inhibit the S phase of the cell cycle (DNA synthesis)
 
-<!-- cytarabine treats.. b:631295903810-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
 - Scratched out antibody archers and T-cell swordsmen: cytarabine is only active against hematologic malignancies (e.g. AML, non-Hodgkin lymphoma)
-
-<!-- gemcitabine treats.. b:841589629506-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VfRsLHp.jpg)
 
@@ -268,22 +210,16 @@ Cytosine, Uracil, Thymine
 
 ## Cyclophosphamide, busulfan, nitrosoureas
 
-<!-- cyclophosphamide MOA.. b:1406991217410-->
-
 ![](https://i.imgur.com/bizBioe.jpg)
 
 - alkylating odyssy
 - Cyclops polyphemus: cyclophosphamide (cytotoxic alkylating agent)
 - Cross-linking ankle chains: alkylating agents donate an alkyl group → DNA cross-links (cell cycle NONspecific), N7
 
-<!-- cyclophosphamide uses.. b:835031780979-->
-
 ![](https://i.imgur.com/bizBioe.jpg)
 
 - Torn cancer crab: cyclophosphamide treats many hematologic and solid malignancies (e.g. leukemias and lymphomas, breast cancer, ovarian cancer)
 - Torn antibody: cyclophosphamide is a potent immunosuppressive therapy (e.g. treatment of nephrotic syndrome, nephritic syndrome, vasculitis, autoimmune hemolytic anemia)
-
-<!-- cyclophosphamide SE.. b:1721934471693-->
 
 ![](https://i.imgur.com/bizBioe.jpg)
 
@@ -295,16 +231,12 @@ Cytosine, Uracil, Thymine
 - Inappropriately wet head: cyclophosphamide can cause hyponatremia due to SIADH
 - Dried up fruit tree: cyclophosphamide can cause infertility and premature menopause
 
-<!-- busulfan MOA, uses, SE.. b:1635076594717-->
-
 ![](https://i.imgur.com/bizBioe.jpg)
 
 - Beautiful sirens: busulfan (cytotoxic alkylating agent)
 - Severely depleted marrow: busulfan is useful as a conditioning agent prior to bone marrow transplantation
 - Fibrotic lung pattern: busulfan can cause lung toxicity (e.g. acute lung injury, interstitial fibrosis, alveolar hemorrhage)
 - Beautiful TAN sirens: busulfan can cause a hyperpigmentation reaction (“busulfan tan”)
-
-<!-- nitrosoureaus MOA, includes, uses, SE.. b:908651268638-->
 
 ![](https://i.imgur.com/bizBioe.jpg)
 
@@ -316,15 +248,11 @@ Cytosine, Uracil, Thymine
 
 ## Cisplatin
 
-<!-- platinum antineoplastics include, moa, treat.. b:1596245523376-->
-
 ![](https://i.imgur.com/KlWZSCt.jpg)
 
 - Platinum: cisplatin, carboplatin, oxaliplatin (cytotoxic platinum analogs)
 - Cross-linked helix necklace: platinum analogs bind DNA and form intrastrand and interstrand cross-links, N7
 - Crumpled crab: platinum analogs treat various solid malignancies (e.g. non-small cell lung cancer, small cell lung cancer, testicular cancer, ovarian cancer, bladder cancer)
-
-<!-- platinum antineoplastic SE.. b:512481350096-->
 
 ![](https://i.imgur.com/KlWZSCt.jpg)
 
@@ -340,8 +268,6 @@ Cytosine, Uracil, Thymine
 
 ## Bleomycin
 
-<!-- bleomycin is, moa, cell cycle, treats.. b:1531040274596-->
-
 ![](https://i.imgur.com/9DKVw07.jpg)
 
 - Beluga whale: bleomycin (antitumor antibiotic)
@@ -350,16 +276,12 @@ Cytosine, Uracil, Thymine
 - Galleon: bleomycin blocks the G2 phase of the cell cycle
 - Cracked anticancer crab: bleomycin treats many hematologic and solid malignancies (e.g. Hodgkin and Non-hodgkin lymphoma, germ cell tumors, squamous cell carcinoma of the skin, cervix, and vulva)
 
-<!-- bleomycin SE.. b:272256902305-->
-
 ![](https://i.imgur.com/9DKVw07.jpg)
 
 - Lung coral: bleomycin can cause pulmonary toxicity (e.g. pneumonitis, pulmonary infiltrates)
 - Hyperpigmented striae: bleomycin can cause skin toxicity (e.g. rash, exfoliation, hyperpigmentation, atrophic striae)
 - Poking mouth: bleomycin (and anthracyclines) can cause mucositis and stomatitis
 - Bald beluga: bleomycin can cause alopecia
-
-<!-- anthracyclins include, moa, treats.. b:543053044702-->
 
 ![](https://i.imgur.com/9DKVw07.jpg)
 
@@ -369,8 +291,6 @@ Cytosine, Uracil, Thymine
 - Rubies inserting into helical seaweed: anthracyclines (e.g. doxorubicin) intercalate in DNA → block DNA and RNA synthesis
 - Cracked cancer crab: anthracyclines (e.g. doxorubicin) treats a broad range of solid and hematologic malignancies
 
-<!-- anthracyclins SE, prevention.. b:734750105-->
-
 ![](https://i.imgur.com/9DKVw07.jpg)
 
 - Dilated heart ruby sacks: anthracyclines (e.g. doxorubicin) can cause cardiotoxicity (e.g. dilated cardiomyopathy). Free radicals
@@ -378,8 +298,6 @@ Cytosine, Uracil, Thymine
 - Up on deck with razor: dexrazoxane (iron chelator)
 - Depleted bone chest: anthracyclines (e.g. doxorubicin) and actinomycin D can cause myelosuppression
 - Bald pirate: anthracyclines (e.g. doxorubicin) can cause alopecia
-
-<!-- actinomycin moa, treats, SE.. b:1665573986922-->
 
 ![](https://i.imgur.com/9DKVw07.jpg)
 
@@ -389,8 +307,6 @@ Cytosine, Uracil, Thymine
 - Bald doll: actinomycin D can cause alopecia
 
 ## Etoposides
-
-<!-- etoposides include, moa, cell cycle, treats.. b:1654135932663-->
 
 ![](https://i.imgur.com/mgHsPWz.jpg)
 
@@ -402,15 +318,11 @@ Cytosine, Uracil, Thymine
 - “Gone 2 forest”: topoisomerase inhibitors block the G2 phase of the cell cycle (double check and repair)
 - Ripped cancer crab: etoposide and teniposide treat many solid and hematological malignancies (e.g. testicular cancer, small cell lung cancer, Hodgkin and non-Hodgkin lymphoma)
 
-<!-- etoposides SE.. b:1066824820523-->
-
 ![](https://i.imgur.com/mgHsPWz.jpg)
 
 - Spilling bone luggage: topoisomerase inhibitors can cause myelosuppression
 - Immunosuppressed cane: topoisomerase inhibitors can cause immunosuppression
 - Losing hair: topoisomerase inhibitors can cause alopecia
-
-<!-- topotecan and irinotecan moa, treats, se.. b:368018018707-->
 
 ![](https://i.imgur.com/mgHsPWz.jpg)
 
@@ -422,8 +334,6 @@ Cytosine, Uracil, Thymine
 
 ## Vincristine
 
-<!-- alkaloid antineoplastics include, moa, se.. b:139576810084-->
-
 ![](https://i.imgur.com/qgVTbZo.jpg)
 
 - Christine in vines: vincristine (cytotoxic vinca alkaloid)
@@ -432,8 +342,6 @@ Cytosine, Uracil, Thymine
 - “M” shape in vines: drugs that affect microtubule function (e.g. vinca alkaloids, taxanes) block the M phase of the cell cycle (mitosis)
 - Tarzan: taxanes (e.g. paclitaxel, docetaxel, cabazitaxel - cytotoxic plant alkaloids)
 - Stabilizing the vine: taxanes enhance microtubule production and prevent their degradation → improper mitotic spindle function
-
-<!-- alkaloid antineoplastic treats and se.. b:1197288443775-->
 
 ![](https://i.imgur.com/qgVTbZo.jpg)
 
@@ -447,8 +355,6 @@ Cytosine, Uracil, Thymine
 
 # Kinase Inhibitors and Antibodies
 
-<!-- small molecule kinase inhibitors include, treats.. b:1348107812266-->
-
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
 - Broken nib: “-nib” suffix of small molecule kinase inhibitors (e.g. imatinib, erlotinib, vemurafenib)
@@ -460,8 +366,6 @@ Cytosine, Uracil, Thymine
 - Venom: vemurafenib (a small molecule kinase inhibitor)
 - Cracked crab: small molecule kinase inhibitors treat a variety of hematologic and solid malignancies (e.g. imatinib treats CML)
 
-<!-- imatnib treats, moa.. b:678025063462-->
-
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
 - Imitating: imatinib (small molecule tyrosine kinase inhibitor)
@@ -472,13 +376,9 @@ Cytosine, Uracil, Thymine
 - Congress kit: imatinib blocks the c-kit tyrosine kinase (in GIST)
 - Crab buttons on belly: c-kit tyrosine kinase is found in gastrointestinal stromal tumors (GIST)
 
-<!-- imatnib se.. b:245479091159-->
-
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
 - Baggy pantaloons: imatinib can cause fluid retention → ankle and periorbital edema
-
-<!-- erlotnib moa, treats, se.. b:584280501650-->
 
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
@@ -487,8 +387,6 @@ Cytosine, Uracil, Thymine
 - Big lapel with crab badge: erlotinib treats solid tumors with EGFR overexpression (e.g. non-small cell lung cancer - NSCLC)
 - Spotty rash: erlotinib can cause a papulopustular acneiform rash
 - Muddy pantaloons: erlotinib can cause diarrhea
-
-<!-- sunitinib, sorafenib moa, treats, se.. b:1615849572672-->
 
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
@@ -501,8 +399,6 @@ Cytosine, Uracil, Thymine
 - Bleeding wound: VEGF-targeted therapies (e.g. sunitinib, sorafenib) are associated with
   an increased risk of hemorrhage
 
-<!-- vemurafenib moa, treats.. b:196889388270-->
-
 ![](https://i.imgur.com/UhGhJnT.jpg)
 
 - Venom: vemurafenib (a small molecule kinase inhibitor)
@@ -510,8 +406,6 @@ Cytosine, Uracil, Thymine
 - Disseminated ink: vemurafenib treats V600E BRAF positive malignant melanoma
 
 ## Rituximab
-
-<!-- monoclonal antibody suffix, types, include.. b:367668873795-->
 
 ![](https://i.imgur.com/AARLX54.jpg)
 
@@ -524,8 +418,6 @@ Cytosine, Uracil, Thymine
 - Alms: alemtuzumab (monoclonal antitumor antibody)
 - Tapestry weaver: trastuzumab (monoclonal antitumor antibody)
 
-<!-- rituximab moa, treats.. b:1091768865703-->
-
 ![](https://i.imgur.com/AARLX54.jpg)
 
 - Coronation ritual: rituximab (antitumor monoclonal antibody)
@@ -536,16 +428,12 @@ Cytosine, Uracil, Thymine
 - Rheumatic lantern: rituximab treats rheumatoid arthritis (disease modifying antirheumatic drug - DMARD)
 - Torn antibody: Rituximab is useful for immunosuppressive therapy (e.g. microscopic polyangiitis, Wegener’s granulomatosis)
 
-<!-- rituximab se.. b:1071819190294-->
-
 ![](https://i.imgur.com/AARLX54.jpg)
 
 - Immunosuppressed cane: Rituximab can cause immunosuppression, neutropenia, and increased risk of infection
 - White laurel leaves: rituximab may be associated with a higher risk of progressive multifocal leukoencephalopathy (PML)
 - Swollen cherub with ivy: monoclonal antibodies can cause an infusion reaction (e.g. headache, fever, skin rash, pruritus, dyspnea, hypotension) (cytokine release from B cells)
 - Delayed onset poisoning: chimeric antibodies (e.g. rituximab) can cause serum sickness (e.g. fever, rash, arthralgia within 7-10 days) (deposition of immune complex, type 3) (immune system targeting mouse of antibody)
-
-<!-- cetuximab moa, treats, se.. b:580899754236-->
 
 ![](https://i.imgur.com/AARLX54.jpg)
 
@@ -556,8 +444,6 @@ Cytosine, Uracil, Thymine
 - Cracked crab: cetuximab treats solid tumors (e.g. colorectal cancer, squamous cell carcinoma)
 - Red spots: cetuximab can cause a papulopustular acneiform rash (EGFR expressed on skin)
 - Delayed onset poisoning: chimeric antibodies (rarely cetuximab) can cause serum sickness (e.g. fever, rash, arthralgia within 7-10 days)
-
-<!-- bevacizumab moa, treats, se.. b:562398140805-->
 
 ![](https://i.imgur.com/AARLX54.jpg)
 
@@ -570,16 +456,12 @@ Cytosine, Uracil, Thymine
 - Ice clots: bevacizumab increases the risk for thrombotic events, TIA, strokes, angina
 - Perforating colon bag: bevacizumab can cause GI perforation (sudden abdominal pain)
 
-<!-- alemtuzumab moa, treats.. b:317538351786-->
-
 ![](https://i.imgur.com/AARLX54.jpg)
 
 - Alms: alemtuzumab (monoclonal antitumor antibody)
 - Pulling down antibody archer and T knight: alemtuzumab depletes B and T cells (binds CD52)
 - 52 pattern: alemtuzumab binds CD52 on B and T cells, ADCC
 - Chronic tapestry with antibody archers and T knights: alemtuzumab treats chronic lymphocytic leukemia (CLL)
-
-<!-- trastuzumab moa, treats, se.. b:1233557762445-->
 
 ![](https://i.imgur.com/AARLX54.jpg)
 

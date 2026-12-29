@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # 23 Porphyrias
 
-<!-- porphyrins are. Porphyrias are. Symptoms from.. b:1266606383415-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/IUBM17b.jpg)
-
-<!-- heme production, location, pathways.. b:1177122401212-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/o0sKWrq.jpg)
 
@@ -24,15 +20,11 @@ date: 2020-09-07
 
 # Porphyria
 
-<!-- 2 types of porphyrias. Anemia?.. b:587356125143-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/kBUTU4e.jpg)
 
 - two common ones are hepatic porphyria: heme synthesis affected in liver
 
 ## PCT
-
-<!-- porphyria cutanea tarda pathogenesis, symptoms, worsened how, treatment.. b:945809635776-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/IYci69H.jpg)
 
@@ -77,8 +69,6 @@ date: 2020-09-07
 - consume heme/blood, inhibit heme synthesis
 
 ## Acute Intermittent
-
-<!-- acute intermittent porphyria inheritance, pathogenesis, symptoms, triggers, diagnosis, treatment.. b:277717113348-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hklcFo1.jpg)
 

@@ -14,13 +14,9 @@ sr-ease: 270
 
 ## Pathophysiology
 
-<!-- hepatorenal syndrome causes and pathogenesis b:1175972892816-->
-
 - important complication of end stage liver disease
 - liver: cirrhosis => increased intrahepatic vascular resistance => portal HTN => increase NO, vasodilators => **splanchnic arterial dilation** (celiac, superior mesenteric, and inferior mesenteric arteries) => hypotension
 - kidney: decrease in renal perfusion => activates RAAS/vasopressin => **renal vasoconstriction** with **decreased** perfusion and **glomerular filtration**.
-
-<!-- hepatorenal syndrome triggers b:367338981666-->
 
 Triggers:
 
@@ -31,8 +27,6 @@ Triggers:
 - SBP
 
 ## Diagnosis
-
-<!-- hepatorenal syndrome diagnosis b:1305484965870-->
 
 - decreased renal perfusion (decrease in GFR) without another clear cause
 	- Cr > 1.5
@@ -47,8 +41,6 @@ Triggers:
 - look for triggers: **paracentesis** if has ascites
 
 ## Treatment
-
-<!-- hepatorenal syndrome treatment b:940617708752-->
 
 - Goal: increase MAP > 82 (raise map by 10)
 - Address triggers (hypovolemia, anemia, infection)

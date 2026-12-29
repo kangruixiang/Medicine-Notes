@@ -8,8 +8,6 @@ date: 2024-10-26
 - tags: #literature #pulmonology
 ---
 
-<!-- mediastinal liposarcoma CT finding b:655374846395-->
-
 This patient has a ==mediastinal liposarcoma== (ML) (choice A is correct). Although liposarcomas are one of the most common soft-tissue malignancies in adults, they are ==typically found in the retroperitoneum and extremities==. ==Primary ML is considered rare==, although it has been observed in most mediastinal compartments, with a variety of histological types. ==Well-differentiated tumors== appear to be the most common and typically grow slowly and ==along tissue planes==, producing symptoms only when they are large enough to compress local structures, as was the case here. ==Metastatic potential of this histological grade is generally low==. CT scans reveal a ==heterogeneous mass with adipose tissue attenuation== (Figures 2 and 3), with a lesser amount of fat seen in the higher grades of ML.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026095619.png)

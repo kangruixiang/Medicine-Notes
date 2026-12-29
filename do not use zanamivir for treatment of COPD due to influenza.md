@@ -8,8 +8,6 @@ date: 2024-10-10
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- c:1565000744840 -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010103428.png)
 
 - ==zanamivir== is inhaled and can cause bronchospasm and thus is not recommended for treatment of COPD exacerbation due to flu

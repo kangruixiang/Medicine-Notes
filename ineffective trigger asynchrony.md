@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- what does ineffective trigger asynchrony look like b:714378662204-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250922173515.png)
 
 Ventilator graphics including pressure vs time (top), flow vs time (second from top), volume vs time (next to bottom), and electrical activity of the diaphragm vs time using a NAVA catheter (bottom) that demonstrates ==multiple episodes of ineffective trigger asynchrony== (arrows).

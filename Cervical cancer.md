@@ -10,8 +10,6 @@ The most appropriate screening strategy is to obtain the results of the patient'
 
 Cervical cytology, high-risk HPV testing, or co-testing with cervical cytology and high-risk HPV testing may all be reasonable methods to screen for cervical cancer in this patient, but reviewing the adequacy of previous screening remains the first step in management.
 
-<!-- cervical cancer screening in HIV, immunocompromised patients. Routine screening ages b:1471525127407-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200305194856686.png)
 
 **Cervical cancer** is caused by persistent infection with high-risk strains (eg, type 16, 18) of human papillomavirus (HPV).  Risk factors include early onset of sexual activity, multiple sex partners, tobacco use, and immunosuppression.  Screening identifies patients with abnormal cytology/premalignancy and prevents progression to malignancy.  Current screening guidelines include initiation of cervical cancer screening at age 21 irrespective of sexual activity **(Choice A)**.  In women age 21-29, screening is with Pap testing every 3 years.  In women age 30-65, screening options include:

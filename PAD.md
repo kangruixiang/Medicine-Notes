@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[Cardiology and Hemodynamics]]
 
-<!-- PAD rx b:1048404647591-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200303161603821.png)
 
 - manage risks: e.g. smoking cessation
@@ -20,8 +18,6 @@ date: 2020-09-07
 - revascularization via stent or bypass reserved for **critical limb ischemia**
 
 ## Limb Ischemia
-
-<!-- limb ischemia types, deficit, doppler, management b:754425665005-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200118103823130.png)
 

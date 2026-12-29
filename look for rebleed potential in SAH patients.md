@@ -8,8 +8,6 @@ date: 2025-09-30
 - tags: #icu #literature
 ---
 
-<!-- SAH how to look for potential sources of rebleed -->
-
 Subarachnoid hemorrhage (SAH) is a common neurological entity in the ICU. The diagnosis of ==SAH== is classically made by a patient history of ==acute-onset severe headache== ("worst headache of my life") and ==neck stiffness== plus a ==noncontrast CT scan== showing evidence of ==blood in the subarachnoid space==. Lumbar puncture (LP) is reserved for patients who present with a convincing symptom complex for SAH but no evidence of blood on CT scans.
 
 In this patient, the CT scan shows ==bright signal in the cerebrospinal fluid spaces== around the brain parenchyma (the subarachnoid space), which represents blood outside of blood vessels (Figure 2, white arrows).

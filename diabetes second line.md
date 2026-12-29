@@ -5,9 +5,6 @@ date: 2021-02-03
 # diabetes second line
 
 - related: [[Endocrinology]]
-
-<!-- diabetes when to initiate second agent b:966424790455-->
-
 - advance to dual therapy when A1C > 9% after 3 months of metformin
 
 Liraglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, is an appropriate adjunctive agent with metformin in this patient as it will improve glycemic control and contribute to desired weight loss. There are potential concerns for development of pancreatitis and medullary thyroid carcinoma with GLP-1 receptor agonists. The patient does not have a personal or family history of these abnormalities to preclude use of liraglutide.

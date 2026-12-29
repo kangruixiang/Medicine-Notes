@@ -8,8 +8,6 @@ date: 2024-12-18
 - tags: #literature #pulmonology
 ---
 
-<!-- difference between emphysema and cyst on CT chest b:1346593721893-->
-
 - emphysema: vessels transverse
 - cyst: vessels go around
 

@@ -7,7 +7,6 @@ date: 2024-10-01
 - related: [[lung mass and cancer]]
 - tags: #literature #pulmonology
 ---
-<!-- non-small cell lung cancer overview chemotherapy b:1412515217766-->
 
 The selection of treatment for advanced stage non-small cell lung cancer is contingent on ==accurate molecular characterization== of the cancer. ==EBUS-guided bronchoscopy== has been shown to be able to provide enough tissue for molecular testing.
 

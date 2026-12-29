@@ -8,8 +8,6 @@ date: 2025-11-01
 - tags: #literature #neuro
 ---
 
-<!-- IVH management -->
-
 Intracerebral hemorrhage with predominant ==intraventricular hemorrhage== (IVH) has been a challenging disease because the expectations of providers and the real outcomes are often discordant. Because IVH ==affects a fluid-filled space== ==as opposed to the parenchyma== of the brain, the expectation is that the patient should recover without significant sequelae. This is clearly not the case; a study using the control populations of other studies with EVD placement and BP control showed mortality rates of 56%. In practice, the ==reasons for the increased mortality include poor consciousness== due to the intracerebral hemorrhage component, ==recurrent complications== from hydrocephalus in ventricular fluid diversion, and ==complications of ICU care==. Studies using ==fibrinolytics to remove blood== have shown improvement in mortality. 
 
 Until these studies, ==no strategy for management of external ventricular drainage had been shown to improve mortality after IVH==.

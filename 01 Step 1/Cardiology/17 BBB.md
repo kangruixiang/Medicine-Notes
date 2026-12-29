@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 17 BBB
 
-<!-- AV Block pathogenesis, symptoms, 2 causes, comparison b:182851316197-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/THL3MFA.jpg)
 
 - AP can only go from SA to ventricle from AV node
@@ -28,15 +26,11 @@ date: 2020-09-07
 
 - AV node: fewer dropped beats, less bradycardia, improve with exertion (increased sympathetic activity)
 
-<!-- 3 types of AV blocks b:412905052741-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/d3GF0dy.jpg)
 
 - type 1: no dropped beats
 
 # 1st Degree
-
-<!-- 1st degree AV block EKG characteristics, causes, symptoms b:353680707683-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/d3GF0dy.jpg)
 
@@ -57,8 +51,6 @@ date: 2020-09-07
 # 2nd Degree
 
 ## Mobitz 1
-
-<!-- Mobtiz 1 AV block aka, ekg, causes, symptoms b:720339444240-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FQcrUg1.jpg)
 
@@ -87,8 +79,6 @@ date: 2020-09-07
 
 ## Mobitz II
 
-<!-- Mobitz II ekg, causes, symptoms b:795503732059-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xJtLupC.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JGsTA4I.jpg)
@@ -101,8 +91,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/KDF8d1k.jpg)
 
 # 3rd Degree
-
-<!-- 3rd degree AV block EKG, causes, symptoms b:799758478509-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4DdeQom.jpg)
 
@@ -127,15 +115,11 @@ stage 2:
 
 # AV Dissociation
 
-<!-- AV dissociation vs heart block, example b:870066554614-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5C7oy1h.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/UT8a6KO.jpg)
 
 - AV dissociation but still has P, not caused by AV block
-
-<!-- what is escape rhythm. Significance b:1106139596028-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YOWGKKR.jpg)
 
@@ -146,13 +130,9 @@ stage 2:
 
 # Pacemaker
 
-<!-- pacemaker when b:822546491358-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gNeVT3u.jpg)
 
 # BBB
-
-<!-- BBB pathogenesis, EKG, left vs right b:1563977478645-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sEL0yWQ.jpg)
 
@@ -182,8 +162,6 @@ stage 2:
 ![](https://photos.thisispiggy.com/file/wikiFiles/EJjHbEc.jpg)
 
 - rSR': rabbit ears
-
-<!-- BBB symptoms, complications, causes b:519622358344-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bL5QrpU.jpg)
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Seizures
 
-<!-- ignore.. b:1608208105940-->
-
 A **seizure** occurs due to a **focal or generalized abnormal discharge of electrical activity in the brain.**
 
 Causes of seizures include:
@@ -21,51 +19,31 @@ Seizures can be categorized into **focal (with or without impairment in consciou
 
 ## Workup
 
-<!-- first time seizure workup.. b:1418380443442-->
-
 The initial diagnostic evaluation of a **first-time seizure** in an **adult** is aimed at excluding metabolic (eg, hypoglycemia, electrolyte disturbances) and toxic (eg, amphetamine use, benzodiazepine/alcohol withdrawal) causes. **Basic laboratory tests** typically include serum electrolytes, glucose, calcium, magnesium, complete blood count, renal function tests, liver function tests, and a **toxicology screen**. In addition to laboratory screening, ECG should be obtained in patients with loss of consciousness to evaluate for possible underlying arrhythmia.
 
 Once metabolic and toxic etiologies are excluded as the cause of seizure, most patients require neuroimaging (eg, brain MRI or CT scan) to evaluate for structural brain abnormalities (eg, tumor, stroke, mesial temporal sclerosis) that may serve as a seizure focus. Lumbar puncture can be considered after neuroimaging has ruled out a space-occupying lesion, but it is typically reserved for patients with suspected meningitis (eg, fever, headache, nuchal rigidity).
 
 # Generalized
 
-<!-- types of generalized seizures.. b:1121060388715-->
-
 Generalized seizures **involve disruptions of electrical activity within the entire brain**. Generalized seizures are characterized by a **loss of consciousness**. Generalized seizures **include tonic-clonic (grand mal) seizure and absence seizure.**
 
 ## Absence
 
-<!-- ignore.. b:1142473972253-->
-
 An absence seizure is a **generalized seizure that typically occurs in school age children and is associated with impairment of consciousness but no loss of postural tone**. Typically described as a blank stare and **often misinterpreted as daydreaming**.
-
-<!-- absence seizure region of brain.. b:1451355844398-->
 
 Data suggests involvement of the **frontal and somatosensory cortex followed by rapid spread to other regions of the cerebral cortex**.
 
-<!-- absence seizure triggers b:1126065005729-->
-
 Can be triggered by **hyperventilation**.,
-
-<!-- absence seizures association.. b:1128683798777-->
 
 Children with absence seizures often have psychiatric comorbidities, most often **ADHD** and **anxiety disorders**.
 
-<!-- ignore.. b:1345441374111-->
-
 Common electroencephalogram (EEG) findings in **absence seizures** include **3 Hz spike and wave** discharges.
-
-<!-- absence seizures prognosis.. b:402471019445-->
 
 Children tend to **grow out of their absence seizures** as they get older.
 
 ## Grand Mal
 
-<!-- ignore.. b:533739095133-->
-
 Tonic-clonic (Grand Mal) seizures are **characterized by a sudden loss of consciousness and periods of tonic phases and clonic phases**. Post-ictal confusion can last for several hours after the event.
-
-<!-- tonic clonic seizure symptoms.. b:1116850780642-->
 
 In the **tonic phase the patient becomes rigid with limb extension**. This phase is often associated with apnea. The **clonic phase is characterized by muscular jerking**.
 
@@ -73,13 +51,9 @@ In the **tonic phase the patient becomes rigid with limb extension**. This phase
 
 The postictal period may involve **headaches, confusion, sleepiness and Todd’s paralysis.**
 
-<!-- tonic clonic seizure EEG.. b:580695808346-->
-
 The electroencephalogram (EEG) finding seen in tonic clonic seizures includes **10-Hz activity during the tonic phase and slow waves during the clonic phase.**
 
 ## Seizure Diagnosis
-
-<!-- seizure diagnosis, workup.. b:931620264995-->
 
 - Diagnosis of seizures involves **patient recollection, talking to witnesses, clinical manifestations and laboratory/ imaging workups.**
 - A laboratory workup of seizures **includes electrolytes, BUN/ creatinine and medication levels.**
@@ -88,8 +62,6 @@ The electroencephalogram (EEG) finding seen in tonic clonic seizures includes **
 - **If patient is febrile** a lumbar puncture is indicated to rule out infection.
 
 ## Treatment
-
-<!-- Seizure treatment.. b:264513111413-->
 
 Obeservation unless status.
 
@@ -105,25 +77,17 @@ Antiepileptic drug choice is **dependent on the type of seizure, side effects, m
 
 **Ethosuximide** is the first line antiepileptic in absence seizures.
 
-<!-- refractory seizure treatment.. b:5455739987-->
-
 Surgical resection may be an option for patients who have **medication refractory seizures or anatomic lesion causing the seizures.**
 
 In vagus nerve stimulation therapy, a **surgically implanted device sends electrical impulses along the vagus nerve to stimulate certain areas of the brain.**
 
 # Partial Seizure
 
-<!-- ignore.. b:1185751174132-->
-
 Focal (formerly partial) seizures **begin in one part of the brain and produce symptoms associated with that area of the brain.**
-
-<!-- epilepsy most common type of seizure.. b:37832090929-->
 
 **Focal seizures** account for 70% of patients with epilepsy who are older than 18 years of age.
 
 ## Symptoms
-
-<!-- focal seizure 2 types, different symptoms.. b:149500795020-->
 
 Focal seizures can be characterized based on the impairment of consciousness. When consciousness is maintained, the seizure is described as a **focal seizure without impairment of consciousness**. When consciousness is not maintained, the seizure is described as **focal seizure with impaired consciousness**.
 
@@ -143,13 +107,9 @@ Simple partial seizures may evolve into **focal seizure with impaired consciousn
 
 ## Todd's
 
-<!-- Todd's paralysis is.. b:1038452639535-->
-
 Todd’s paralysis is a **focal weakness in a part of the body after a seizure**, a phenomenon that may be seen after a focal seizure without impairment of consciousness or other types of seizures.
 
 # Status Epilepticus
-
-<!-- ignore.. b:1125408572401-->
 
 **Status epilepticus** is a **sustained unconsciousness with persistent convulsive activity** in a seizing patient.
 
@@ -163,13 +123,9 @@ Most common causes of status epilepticus include:
 - **Seizure disorder**
 - **Metabolic abnormalities**
 
-<!-- status epilepticus generalized vs focal symptoms.. b:163046300126-->
-
 Patients with convulsive status epilepticus present with characteristic motor manifestations that vary according to the seizure type. Generalized convulsive status epilepticus **always has impaired consciousness** and **bilateral tonic muscle stiffening, followed by rhythmic jerking of the limbs** (clonus) that is usually symmetric.
 
 Focal status epilepticus presentation depends on the location of the epileptogenic brain area. Focal motor status epilepticus may have **progression of focal jerking activity of a limb usually without impaired consciousness.**
-
-<!-- ignore.. b:963740913015-->
 
 Status epilepticus is a **clinical diagnosis** made based on the presentation of the patient and history of the current seizure. A detailed history and neurologic examination is important to determine the underlying cause of status epilepticus.
 
@@ -179,8 +135,6 @@ Treatment of status epilepticus first revolves around maintaining airway, breath
 
 # Seizure Syndromes
 
-<!-- ignore.. b:1000984819524-->
-
 **Status Epilepticus** is a continuous unremitting seizure lasting longer than 5-10 minutes OR recurrent seizures without a return to normal baseline lasting for 30 minutes or more.
 
 Treatment consists of airway stabilization (possibly requiring intubation), administration of IV benzodiazepine (lorazepam or diazepam) and loading dose of fosphenytoin, and phenobarbital (if seizures not controlled by prior measures).
@@ -188,8 +142,6 @@ Treatment consists of airway stabilization (possibly requiring intubation), admi
 Status epilepticus is a medical emergency.
 
 ## EPC
-
-<!-- epilepsia partialis continua is, symptoms, management b:540357058742-->
 
 A rare disorder in which continuous focal motor seizure activity is present (can be thought of as a FOCAL status epilepticus).,
 
@@ -203,8 +155,6 @@ Treatment of EPC may involve anti-seizure medications after first ruling out mor
 
 ## Febrile
 
-<!-- ignore.. b:59740900902-->
-
 **Febrile convulsions** is a seizure associated with an increase in body temperature (fever), often associated with a viral illness (like an upper respiratory infection).
 
 Febrile convulsions normally occur in children ages 6 months to 6 years.
@@ -216,8 +166,6 @@ Most patients with febrile convulsions do not require treatment (in some cases a
 Children experiencing a febrile seizure may exhibit twitching in their extremities, a loss of consciousness, and irregular breathing.
 
 ## West syndrome
-
-<!-- west syndrome is, aka, causes, symptoms, EEG, treatment b:1393374971993-->
 
 **infantile spasms** is a type of generalized seizure disorder that occurs in infants (usually within 6 months of age).,
 
@@ -232,8 +180,6 @@ Treatment consists of administration of ACTH (hormone), prednisone, anti-seizure
 This condition is difficult to treat; prognosis is highly variable and dependent on response to therapy as well as treatment of underlying conditions (if one is present).
 
 ## Lennox-Gastaut
-
-<!-- Lennox-gastaut syndrome is, symptoms, EEG, management b:1389928241303-->
 
 A type of epilepsy manifesting in childhood (usually around ages 2-6).,
 

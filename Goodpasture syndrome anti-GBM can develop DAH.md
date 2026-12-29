@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- Goodpasture syndrome pulmonary manifestions -->
-
 This patient is presenting with a ==pulmonary–renal syndrome==, and the serology points toward ==anti-glomerular basement membrane (anti-GBM) antibody== disease (also called =="Goodpasture syndrome"==) as the likely etiology. ==Treatment consists of corticosteroids==, ==cyclophosphamide==, and ==plasmapheresis==. Anti-GBM disease is a renal–pulmonary syndrome causing diffuse alveolar hemorrhage ==(DAH)== and rapidly progressive glomerulonephritis ==(RPGN)== and renal failure. It is a ==small-vessel vasculitis== resulting from circulating autoantibodies against an antigen component of the basement membrane of the glomerulus and alveoli. It is relatively rare and is seen in young adults ==usually <30 years old==, with a slight ==male predominance==. Some series also report a less common older bimodal incidence of the disease. The antibodies target the NC1 domain of the alpha-3 chain of type 4 collagen. The onset may be unprovoked, but there may be a trigger related to infection, smoking, or exposure to inhaled hydrocarbons.
 
 Renal manifestations as the initial clinical finding of anti-GBM disease are most common and are present in 90% of cases; 25% to 60% of patients have both pulmonary and renal findings, and a smaller percentage have solely pulmonary findings. The renal manifestations include hematuria, proteinuria, and casts progressing to renal insufficiency and on biopsy an RPGN/capillaritis with crescent formation. Pulmonary manifestations range from ==mild hemoptysis== to significant ==alveolar hemorrhage==. Imaging may show patchy or diffuse alveolar infiltrates and ground-glass opacities (Figure 1).

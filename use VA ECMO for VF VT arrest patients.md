@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #cardiology #icu
 ---
 
-<!-- ecmo for arrest patients, outcomes, criteria?-->
-
 This patient is a good candidate for extracorporeal CPR ==(eCPR)==, which entails initiation of ==venoarterial (VA) ECMO== in the setting of ==cardiac arrest== (choice D is correct).
 
 The open-label, single-center ==ARREST trial== showed ==improved outcomes== with eCPR compared with standard advanced cardiovascular life support (ACLS) in patients with ==out-of-hospital cardiac arrest== (OHCA) and ==VF==, with ==survival rates of 43% vs 7%== and ==favorable neurologic outcomes== in survivors. ==The Prague OHCA trial== showed improved survival at 30 days (31% vs 18%) but failed to show benefit in the primary outcome of 6-month survival with good neurologic status (32% vs 22%, _P_ = 0.09). The ==INCEPTION trial== showed no difference in either the primary outcome of 30-day survival with good neurologic status (20% vs 16%) or the secondary outcome of survival with favorable neurologic status at 6 months. These trials had different inclusion criteria, complicating their interpretation. In particular, the Prague OHCA did not require a shockable rhythm at presentation, and the INCEPTION trial allowed time from the 911 call to ECMO initiation to exceed their target of 60 min, with a mean time of 75 min, longer than the average time of 59 min used in the ARREST trial.

@@ -8,8 +8,6 @@ date: 2024-10-25
 - tags: #literature #pulmonology
 ---
 
-<!-- what is thoracic endometriosis syndrome, symptoms, images, diagnosis, treatment b:1379397527592-->
-
 The most likely diagnosis in this patient is ==thoracic endometriosis syndrome== (TES) (choice A is correct). TES includes four well-recognized clinical entities: ==catamenial pneumothorax==, ==catamenial hemoptysis==, ==catamenial hemothorax==, and ==lung and pleural nodules==. This patient presented with a catamenial hemothorax and was found to have lung and pleural nodules on CT scanning (Figure 4). Additionally, the pleural biopsy shows findings compatible with endometriosis of the pleura (Figure 5). Endometriosis refers to the presence of endometrial tissue outside the uterine cavity and myometrium. It has been identified in virtually all tissues and organs in the female body with the exception of the spleen, which seems to resist implantation of endometrial tissue. ==Endometriosis is rare before menarche and after menopause==, when women are deficient in estrogen. The distribution of endometrial implant through the diaphragm seems to be ==asymmetric==, with the ==right being affected more than the left==. As seen in this case, the diffusion of endometrial cells through fenestrations is evident in the literature because of an identical preponderance of right-sided lesions of both the diaphragm and pleura.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241025202414.png)

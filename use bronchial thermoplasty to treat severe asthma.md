@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- what is bronchial thermoplasty, when can you use it, contraindications b:1450613490173-->
-
 Clinical trials have shown ==bronchial thermoplasty== (BT) to be a safe add-on treatment for selected patients with severe asthma in stable condition and on optimal medical therapy consisting at least of high-dose inhaled steroids and a long-acting beta agonist, with evidence of poor asthma control (choice D is correct). These trials ==excluded patients under the age of 18== or those with ==three or more exacerbations per year== (choice A is incorrect), an ==FEV1 <60% of predicted== (choice B is incorrect), and those with ==chronic sinus disease==, so the safety and efficacy of BT in these patient populations are unknown. The Chinese consensus statement on BT lists absolute contraindications that includes the presence of an ==active implantable electronic device==, ==acute myocardial infarction== in the prior 6 weeks, sensitivity to anesthetics required to perform bronchoscopy, coagulation dysfunction, and patients ==previously treated with BT== (choice C is incorrect). It is important to state that prior to referral, all patients should be evaluated for medical adherence, inhaler technique, and alternative diagnoses or comorbid conditions.
 
 BT treatment involves delivering ==radiofrequency-generated heat to medium-sized and large airways== via a bronchoscope, with the primary goal of ==reducing smooth muscle mass==, which is commonly enlarged in patients were severe asthma.

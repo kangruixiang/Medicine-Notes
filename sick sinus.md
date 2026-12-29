@@ -9,8 +9,6 @@ date: 2020-09-09
 
 ---
 
-<!-- sick sinus syndrome sx, pathophysiology, rx b:435549741423-->
-
 - pt: elderly
 - cause: inability of SA node to generate heart rate
 - pathogenesis:

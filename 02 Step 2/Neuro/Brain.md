@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Cerebral Palsy
 
-<!-- cerebral palsy is, acquired how, types of motor deficits.. b:161685713511-->
-
 **Cerebral palsy** is a heterogeneous set of disorders **characterized by motor deficits and postural dysfunction caused by cerebral motor deficits** that are **acquired during development before the age of 2 or 3** (depending on source).
 
 Can be early prenatal, perinatal, or postnatal injury due to vascular insufficiency; toxins or infections; or the pathophysiologic risks of prematurity.
@@ -23,8 +21,6 @@ Prevalence of cerebral palsy is **2:1000 births** with increased prevalence amon
 
 ## Risks
 
-<!-- cerebral palsy risks.. b:967163537391-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L16636.jpg)
 
 Risk factors for having a baby with cerebral palsy:
@@ -37,8 +33,6 @@ Risk factors for having a baby with cerebral palsy:
 - **Intrauterine infection**
 
 ## Symptoms
-
-<!-- cerebral palsy symptoms.. b:220712151732-->
 
 Cerebral palsy presents differently **depending on which type** the patient has. However, despite each type having their own associated symptoms, **some patients may present with symptoms of both spastic and dyskinetic motor deficit.**
 
@@ -55,23 +49,17 @@ Patients with dyskinetic type present with **choreoathetoid and ataxic movements
 
 ## Diagnosis
 
-<!-- cerebral palsy diagnosis.. b:374548086027-->
-
 **Cerebral palsy is a diagnosis of exclusion**. One must exclude all neurodegenerative disorders, inborn metabolic errors, neoplasms, seizures/epilepsy, and neuromuscular disorders.
 
 MRI may be useful in **determining causative lesions** of cerebral palsy.
 
 ## Treatment
 
-<!-- cerebral palsy treatment.. b:187177738534-->
-
 Treatment and prognosis vary greatly from patient to patient and treatment plans are tailored to each patient's condition. Pharmacologic therapy, such as **botulinum toxin, dantrolene, baclofen and benzodiazepines, can decrease spasticity in the patient.** Physical therapy can be used to alleviate symptoms and improve function.
 
 # Friedreich's ataxia
 
 ## Pathogenesis
-
-<!-- friedreich's ataxia pathogenesis.. b:1238737520577-->
 
 Friedreich’s ataxia is a hereditary ataxia resulting in motor incoordination due to **cerebellar dysfunction**.
 
@@ -82,8 +70,6 @@ Frataxin is a mitochondrial protein responsible for many interactions with iron.
 The severity of manifestations correlates with an **increasing number of trinucleotide repeats**.
 
 ## Symptoms
-
-<!-- Friedreich's ataxia symptoms, PE.. b:440350805984-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ataxia.jpg)
 
@@ -97,31 +83,21 @@ The severity of manifestations correlates with an **increasing number of trinucl
 
 ## Diagnosis
 
-<!-- ignore.. b:999096640230-->
-
 Friedreich’s ataxia is diagnosed based on **clinical findings and genetic testing**.
 
 ## Management
 
-<!-- friedreich's ataxia management.. b:1567063561699-->
-
 Patients with Friedreich’s ataxia can be treated with **beta-blockers** in order to reduce the **symptoms associated with hypertrophic cardiomyopathy**, and **antioxidants** (such as coenzyme Q10) to decrease markers of oxidative injury. However, **no treatment has been found to reduce the progression of the neurological symptoms**.
-
-<!-- friedreich's ataxia cause of death.. b:488898425340-->
 
 The most common cause of death for patients with Friedreich’s ataxia is **congestive heart failure or dysrhythmia**.
 
 # Multiple Sclerosis
-
-<!-- ignore.. b:202622252365-->
 
 **Multiple Sclerosis (MS)** is a **chronic neurologic condition of white matter lesions** separated by time (acute and past symptoms) and space (different parts of the CNS affected), marked by **unpredictable relapses with long asymptomatic remissions.**
 
 It begins most commonly in young adulthood, **affecting women twice as often as men** with a peak incidence between **20 and 30 years of age.**
 
 ## Pathogenesis
-
-<!-- 4 subtypes of MS.. b:1565410490454-->
 
 There are 4 subtypes of multiple sclerosis:
 
@@ -132,23 +108,15 @@ There are 4 subtypes of multiple sclerosis:
 
 ![](https://i.imgur.com/cIk2L2O.jpg)
 
-<!-- MS pathogenesis.. b:289445011870-->
-
 While the cause is unknown, multiple sclerosis is **characterized by autoimmune demyelination of oligodendrocytes in the CNS**, histologically characterized by sharply defined area of myelin loss with relative preservation of axons. **Peripheral nerves are NOT affected, only the CNS** (note: the optic nerve is an extension of the CNS, not a true peripheral nerve).
-
-<!-- MS gene, geographical association.. b:1100522556148-->
 
 The risk of developing MS is associated with certain alleles of the major histocompatibility complex (MHC), particularly the **HLA-DRB1** locus.
 
 Multiple sclerosis is more common in **northern latitudes**. Those who move from a low-risk to a high-risk geographic region before the age of 15 adopt the risk associated with their new home, while those who migrate after 15 retain risk of childhood home.
 
-<!-- pregnancy and MS symptoms.. b:1066830472699-->
-
 Pregnancy is associated with **decreased relapse frequency**, especially during the 3rd trimester.
 
 ## Symptoms
-
-<!-- MS symptoms.. b:988365873900-->
 
 **Multiple sclerosis** typically presents in a **young adult** with a clinically isolated syndrome suggestive of MS such as **optic neuritis, spinal cord** (eg.sensory sensation and motor function) and **brainstem syndrome** (eg, internuclear ophthalmoplegia).
 
@@ -173,13 +141,9 @@ Pregnancy is associated with **decreased relapse frequency**, especially during 
 
 **Symptoms may worsen with heat** (e.g. bath, warm weather) because heat slows rate of conduction of electrical activity through demyelinated nerves even more. This is called Uhthoff's phenomenon.
 
-<!-- MS and trigeminal neuralgia.. b:1580022753342-->
-
 **Multiple sclerosis** (MS), an autoimmune demyelinating central nervous system disorder, is one of the few conditions that may present with trigeminal neuralgia **bilaterally**. This occurs due to **demyelination of the nucleus** of the trigeminal nerve or the nerve root, which leads to improper signaling of the nerve and paroxysms of severe pain. This patient's episode of right hand numbness that lasted 2 weeks and spontaneously improved was likely her first symptom of MS.
 
 ## Diagnosis
-
-<!-- MS diagnosis.. b:1722596768906-->
 
 Multiple sclerosis is a **clinically based diagnosis** supported by imaging and CSF analysis.
 
@@ -190,8 +154,6 @@ The detection of **oligoclonal IgG bands with isoelectric focusing** is the most
 An **elevated CSF IgG index** is also supportive of MS.
 
 ## Treatment
-
-<!-- MS treatment.. b:243824406468-->
 
 Treatment for MS falls into three categories: **acute therapies for relapses** (e.g. corticosteroids), **chronic therapies that treat the underlying disease process** (e.g. β Interferon), and **symptomatic therapies** (e.g. baclofen, an anti-spasmodic).
 
@@ -213,31 +175,21 @@ Symptomatic control of multiple sclerosis is accomplished with:
 
 # Neuromyelitis optica
 
-<!-- neuromyelitis optica is, aka, vs MS.. b:1235035424502-->
-
 Neuromyelitis optica (also called Devic disease) is an inflammatory disorder **similar in presentation to multiple sclerosis** that is characterized by **immune-mediated demyelination of the optic nerves** (resulting in vision loss and eye pain exacerbated by eye movement) **and spinal cord** (resulting in limb weakness, bladder dysfunction, and sensory impairment).
 
 Neuromyelitis optica can be distinguished from multiple sclerosis by the presence of **aquaporin-4 (AQP4) autoantibodies** (also known as NMO-IgG) in the serum and CSF patients with neuromyelitis optica.
 
 # Normal Pressure Hydrocephalus
 
-<!-- ignore.. b:640226158256-->
-
 Normal pressure hydrocephalus is a **collection of excess cerebrospinal fluid in the cerebral ventricles and spinal cord without an increase in intracranial pressure.**
-
-<!-- normal pressure hydrocephalus causes.. b:417674648553-->
 
 Causes of normal pressure hydrocephalus can include **subarachnoid hemorrhage, chronic meningitis, or any other cause of impaired CSF resorption.**
 
 ## Symptoms
 
-<!-- ignore.. b:1335702965801-->
-
 To remember the symptoms of **normal pressure hydrocephalus**, use the mnemonic **wacky** (cognitive impairment), **wobbly** (gait abnormalities), and **wet** (incontinence).
 
 ## Diagnosis and Management
-
-<!-- normal pressure hydrocephalus diagnosis and management.. b:1568697863574-->
 
 A levodopa challenge can be administered in normal pressure hydrocephalus in order to rule out **idiopathic parkinsonism** as patients with NPH have no significant response.
 
@@ -249,11 +201,7 @@ The treatment of normal pressure hydrocephalus involves **ventriculoperitoneal s
 
 # Dyslexia
 
-<!-- Dyslexia is.. b:1337575759891-->
-
 **Dyslexia** is a **learning disability** secondary to neurological disorders in children with normal vision and intelligence that manifests as a reading difficulty.
-
-<!-- dyslexia pathogenesis and risk factors.. b:441484974260-->
 
 Research has shown a **genetic component** to dyslexia, as it tends to run in families. Other risk factors for dyslexia include:
 
@@ -264,8 +212,6 @@ Research has shown a **genetic component** to dyslexia, as it tends to run in fa
 
 ## Symptoms
 
-<!-- dyslexia symptoms.. b:1037829990195-->
-
 It is **characterized by difficulties with accurate and/or fluent word recognition and by poor spelling and decoding abilities.**
 
 Dyslexia will present as a **child with normal to high IQ who starts having difficulty with reading assignments in kindergarten/elementary school**. As school progresses, children with reading disability may present with a decline in school performance or difficulty keeping up.
@@ -274,19 +220,13 @@ Children who have a reading disability may have associated deficits in **attenti
 
 ## Diagnosis and management
 
-<!-- dyslexia diagnosis and management.. b:298329148771-->
-
 **Dyslexia is a clinical diagnosis**. It is important to exclude any vision, hearing or cognitive impairments prior to making the diagnosis.
 
 Management of reading disability may **involve educators, psychologists, and pediatric clinicians.** Interventions are usually provided by educators within the school system and by private tutors.
 
 # BPPV
 
-<!-- ignore.. b:1605325389469-->
-
 **Benign paroxysmal positional vertigo** is the most common cause of vertigo.
-
-<!-- BPPV pathogenesis, demographics.. b:1462903235883-->
 
 Benign paroxysmal positional vertigo is most commonly caused by the **movement of otoconia** (calcium carbonate crystals) **within the semicircular canals due to changes in head position**. The presence of otoconia within the semicircular canal is known as **canalithiasis**.
 
@@ -295,8 +235,6 @@ The movement of the otoconia within the semicircular canal causes transient vert
 Benign paroxysmal positional vertigo is most common in **women over age 50**.
 
 ## Symptoms
-
-<!-- BPPV symptoms, vs Meniere.. b:402286058863-->
 
 Benign paroxysmal positional vertigo is elicited by **changes in head position relative to gravity**, such as:
 
@@ -314,21 +252,15 @@ In contrast to Ménière disease, **hearing loss** and **tinnitus**are absent in
 
 ## Diagnosis
 
-<!-- BPPV diagnosis.. b:1204594813152-->
-
 A **Dix-Hallpike maneuver** will be positive during physical exam of patients with benign paroxysmal positional vertigo, which is where turning the patient’s head side to side while quickly moving from sitting to supine induces both vertigo and horizontal nystagmus.
 
 If clinical findings are not sufficient for the diagnosis of paroxysmal positional vertigo, normal **TSH levels can rule out thyroid pathology and a CT or MRI helps rule out intracranial lesions.**
 
 ## Treatment
 
-<!-- BPPV treatment.. b:69417406250-->
-
 Treatment of benign paroxysmal positional vertigo is aimed at **reducing recurrent episodes and involves the use of physical maneuvers to free otolith crystals from the posterior semicircular canal**. These treatments are called **Epley and Semont maneuvers**. Home or self exercises are called Brandt-Daroff exercises but are generally less effective than Epley and Semont maneuvers.
 
 # Meniere Disease
-
-<!-- Meniere disease is, pathogenesis, demographics.. b:845129747913-->
 
 Meniere disease is a **condition of the inner ear that causes distension of the endolymphatic sac** (endolymphatic hydrops).
 
@@ -337,8 +269,6 @@ Distension of the endolymphatic sac in Meniere disease is thought to occur **due
 Meniere disease has a median age of onset of **50 years of age**.
 
 ## Symptoms
-
-<!-- Meniere disease symptoms, PE.. b:1414046663673-->
 
 It results in **episodic bursts of vertigo and tinnitus**.
 
@@ -354,8 +284,6 @@ Physical exam findings in Meniere’s disease include a **negative Dix-Hallpike 
 
 ## Diagnosis
 
-<!-- Meniere disease diagnosis, rule out.. b:1359072891585-->
-
 Audiometry shows **low-frequency hearing loss** early in the course of Meniere disease.
 
 When working-up Meniere disease, make sure to rule out:
@@ -366,8 +294,6 @@ When working-up Meniere disease, make sure to rule out:
 - **Hyperand hypothyroidism**
 
 ## Treatment
-
-<!-- Meniere disease management.. b:572467481708-->
 
 Patients with Meniere disease should be encouraged to **limit intake of salt**, **caffeine**, **nicotine**, and **alcohol**.
 
@@ -385,7 +311,5 @@ Patients with Meniere disease that do not respond to dietary modifications can b
 _Recall that aminoglycosides are toxic to vestibular hair cells_.
 
 ## Complications
-
-<!-- Meniere disease complications.. b:1007549190540-->
 
 The most common complication of Meniere’s disease is a **progressive hearing loss at all frequencies**.

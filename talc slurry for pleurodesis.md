@@ -8,8 +8,6 @@ date: 2025-02-15
 - tags: #permanent #pulmonology
 ---
 
-<!-- what is talc and how to use it for pleurodesis b:411228598490-->
-
 ## Methods
 
 - use 4g Talc and 50cc saline

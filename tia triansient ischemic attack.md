@@ -9,8 +9,6 @@ date: 2022-08-08
 
 ---
 
-<!-- TIA evaluations b:888555608823-->
-
 TIA is characterized by a temporary focal neurologic deficit with an absence of infarction on neurologic imaging. Similar to those of acute ischemic stroke, symptoms of TIA include hemiparesis, mono-ocular or visual field loss, dysarthria, aphasia, and sensory loss. The presence of ==paresthesia, isolated dizziness or vertigo, or memory loss== is more consistent with migraine or seizure. Patients with TIA are at high risk of stroke within the first 48 hours after symptom onset and should be evaluated promptly.
 
 Several post-TIA stroke prediction scoring systems have been developed, with the most widely used being the ==ABCD2 score==, which is based on Age, Blood pressure, Clinical presentation, Duration of symptoms, and the presence of Diabetes mellitus (**[Table 24](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t24)**). TIA scoring systems, however, do not identify with sufficient sensitivity the highest-risk patients for whom treatment can ameliorate the risk of stroke.

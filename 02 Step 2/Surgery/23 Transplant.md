@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 23 Transplant
 
-<!-- heart transplant indications.. b:1640860761142-->
-
 Heart transplantation is performed on patients with end-stage heart failure or severe coronary artery disease. Indications for heart transplant include:
 
 - **Severe cardiac disability on maximal medical therapy**
 - **Symptomatic ischemia or recurrent ventricular arrhythmia on maximum medical therapy, with left ventricular ejection fraction less than 30%**
 - **Unstable angina and not a candidate for CABG or percutaneous transluminal coronary angioplasty**
-
-<!-- heart transplant matching depends on, CI.. b:1369417654865-->
 
 Donor matching is based on several donor-recipient compatibilities including:
 
@@ -26,13 +22,9 @@ Contraindications for heart transplantation include:
 - **Smoking tobacco within six months**
 - **COPD**
 
-<!-- heart transplant type of rejection, diagnosis how.. b:1287966862706-->
-
 **Acute rejection** is the most common form of rejection following heart transplantation.
 
 Rejection is diagnosed and conﬁrmed by **endomyocardial biopsy via the right internal jugular vein.**
-
-<!-- heart transplant complications.. b:974818644408-->
 
 The complications of heart transplantation include:
 
@@ -42,8 +34,6 @@ The complications of heart transplantation include:
 
 # Lung Transplant
 
-<!-- ignore.. b:1507642373755-->
-
 Lung transplantation is performed on patients with **end-stage lung disease who are refractory to all other available medical treatments, most commonly secondary to:**
 
 - **COPD**
@@ -51,8 +41,6 @@ Lung transplantation is performed on patients with **end-stage lung disease who 
 - **Cystic fibrosis**
 - **Primary pulmonary hypertension**
 - **α1-antitrypsin deficiency**
-
-<!-- lung transplant compatibility, CI.. b:1122076050284-->
 
 Donor-recipient compatibility for lung transplantation is based upon several criteria:
 
@@ -68,8 +56,6 @@ Contraindications for lung transplantation include:
 - **HIV**
 - **Terminal illness**
 
-<!-- lung transplant type of rejection, diagnosis how.. b:1031289226275-->
-
 **Chronic rejection** is the most common form of rejection following lung transplantation.
 
 Rejection is **confirmed by biopsy through bronchoscopy** and has several findings including:
@@ -79,8 +65,6 @@ Rejection is **confirmed by biopsy through bronchoscopy** and has several findin
 - **Decreased PaO2**
 - **Decreased FEV1**
 - **Chest x-ray demonstrating interstitial infiltrate**
-
-<!-- ignore.. b:1656698123464-->
 
 Complications following lung transplantation include:
 
@@ -138,23 +122,17 @@ Existing kidneys are NOT removed due to increased rates of surgical morbidity. T
 
 **Left kidney** is preferred as a donor because it has a longer renal vein (remember the inferior vena cava is on the right side of the body, so the left kidney needs a longer vein).
 
-<!-- kidney transplant early, late complications.. b:1456901705450-->
-
 Early complications of kidney transplant include oliguria or anuria that may result from **graft thrombosis** or **urine leak.**
 
 Late complications of kidney transplant include **ureteral stricture (↑ creatinine)** and **arteriosclerosis of the renal artery**.
 
 # Pancreas Transplant
 
-<!-- pancreas transplant when, CI.. b:326614966404-->
-
 Pancreas transplantation is performed on individuals with **type 1 diabetes with end-stage renal disease** (majority of these are simultaneous pancreas-kidney transplantations).
 
 **Type II diabetes** is a contraindication to pancreas transplantation.
 
 # Liver Transplant
-
-<!-- ignore.. b:480639642702-->
 
 There are multiple causes of liver failure that are indications for transplantation:
 
@@ -163,8 +141,6 @@ There are multiple causes of liver failure that are indications for transplantat
 - **Alcoholic sclerosis**
 - **Biliary disease** - primary sclerosing cholangitis, primary biliary cirrhosis, biliary atresia
 - **Wilson disease**
-
-<!-- liver transplant CI.. b:1116615495450-->
 
 Absolute contraindications for liver transplantation include:
 
@@ -177,8 +153,6 @@ Absolute contraindications for liver transplantation include:
 
 # Transplant Selections
 
-<!-- organ donors selection, compatibility selection.. b:757794442586-->
-
 Organ transplant donors are most commonly **brain-dead or living voluntary donors without cancer, sepsis, or organ insufficiency**. HIV is no longer an absolute contraindication for transplantation; patients with a well-controlled HIV infection are eligible.
 
 Selection of organ transplant donors is based on the following criteria:
@@ -189,13 +163,9 @@ Selection of organ transplant donors is based on the following criteria:
 
 HLA antigen matching is **more significant** for **pancreas** and **kidney** transplants and less significant for **heart** and **liver**.
 
-<!-- organs with infection can be transplanted?.. b:1496366748260-->
-
 Organs from individuals with a specific infection (e.g. hepatitis) with **no significant organ damage** may be transplanted into a **recipient with the same infection**.
 
 # Transplant Rejection
-
-<!-- 3 types of transplant rejection, time, pathogenesis, treatment.. b:354914014333-->
 
 The three types of transplant rejection are:
 

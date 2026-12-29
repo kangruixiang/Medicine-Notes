@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- Anti-D antibody administration when b:174327142619-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200215204407890.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200215203349326.png)

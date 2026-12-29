@@ -8,8 +8,6 @@ date: 2024-09-18
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- what is multi system inflammatory syndrome? b:152803802495-->
-
 This patient presents with ==symptoms 3 weeks after a COVID-19 infection== after initial resolution of symptoms. He has a ==rash, conjunctivitis, hypotension, and severely reduced left ventricular function== at point-of-care ultrasonography; a ==markedly elevated C-reactive protein level==; elevated lactate dehydrogenase, troponin, and lactate levels; and a normal chest radiograph and ECG. Clinicians should consider a diagnosis of ==multisystem inflammatory syndrome (MIS)== among persons with hyperinflammatory illness and severe extrapulmonary multiorgan dysfunction, particularly cardiovascular, occurring within 2 to 5 weeks of antecedent COVID-19 infection (choice B is correct).
 
 MIS is a severe ==hyperinflammatory condition occurring weeks after initial infection== with many different disease phenotypes, including COVID-19 infection. Initially reported in children (MIS-C), it has also been described in adults (MIS-A), primarily affecting young, otherwise healthy persons. In the United States, male, ==Black, and Hispanic== persons have been overrepresented among reported cases. MIS-A poses a greater diagnostic challenge than MIS-C does because of greater phenotypic overlap with acute COVID-19 and the presence of chronic medical conditions and therefore is likely significantly underrecognized.

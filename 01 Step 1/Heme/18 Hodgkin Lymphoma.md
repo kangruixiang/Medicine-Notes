@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 18 Hodgkin Lymphoma
 
-<!-- lymphoma is, location, symptoms. 2 types.. b:474284959557-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nb7mrOD.jpg)
 
 - lymphocytes form mass: oma
@@ -20,8 +18,6 @@ date: 2020-09-07
 
 # Reed-Sternberg
 
-<!-- reedsternberg cell, type of cell, marker, indication.. b:141978843052-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iD6MBss.jpg)
 
 - Hodgkins
@@ -29,8 +25,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/AFlnjVQ.jpg)
 
 # Hodgkin Lymphoma
-
-<!-- hodgkin demographics, risks, biopsy shows, symptoms.. b:582738374663-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hRLny7Q.jpg)
 
@@ -49,8 +43,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/jfhFv17.jpg)
 
 - spread from 1 set of nodes to another, very predictable
-
-<!-- Hodgkin classification, characteristics.. b:1181404009767-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HuYNznP.jpg)
 
@@ -71,15 +63,11 @@ date: 2020-09-07
 - mixed cellularity: lots of eosinophils
 - more the lymphocytes, better prognosis
 
-<!-- Hodgkin vs non hodgkin.. b:1386242672346-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EYm4TLQ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hQ1MO35.jpg)
 
 - enlargement often in nonhodgkin
-
-<!-- hodgkin treatment b:626671366865-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TXWA5YF.jpg)
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Bacterial endocarditis prophylaxis
 
-<!-- bacterial endocarditis prophylaxis when b:1005727053040-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200717142229373.png)
 
 Current guidelines for the prevention of bacterial infective endocarditis (IE) recommend **antibiotic prophylaxis** for dental procedures only in patients with cardiac conditions that are associated with the **highest risk** for adverse outcomes from IE. These conditions include:

@@ -31,8 +31,6 @@ Initial MRI of the spinal cord at the suspected region of injury is the preferre
 
 ### Treatment
 
-<!-- spinal cord compression treatment b:1247698825969-->
-
 ==Surgical decompression== is typically required to treat spinal cord compression, but medical therapies can complement surgical treatment, depending on the underlying cause. Emergent treatment usually is indicated because the most important indicator of long-term neurologic function is the neurologic function at the time of decompression. Neurologic function is rarely regained as a result of therapy, but further deterioration may be prevented.
 
 ==Adjunctive therapy== is important; an epidural hematoma may first require management of the bleeding diathesis, and cord compression caused by ==epidural abscess requires antibiotics==. The use of ==glucocorticoids== in traumatic spinal cord compression is controversial. They ==generally are not indicated with hematoma and abscess==. A joint panel of the American Association of Neurological Surgeons and the Congress of Neurological Surgeons has argued against the use of high-dose glucocorticoids in acute spinal cord trauma, given the lack of definitive evidence of benefit and some evidence of potential harm. Despite these recommendations, this issue remains controversial, and many physicians still offer glucocorticoid treatment for this select patient population because of the lack of alternative beneficial strategies.
@@ -42,8 +40,6 @@ Spinal cord compression from metastatic disease requires emergent use of ==high-
 For chronic cervical or lumbar stenosis or acute disk herniation, symptomatic management can control symptoms in most patients. Surgical decompression may be required for patients with myelopathy refractory to medical management. See [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s8/mk18_b_gm_s8_1_2) for more information about treating musculoskeletal pain.
 
 ## Noncompressive Myelopathy
-
-<!-- ignore -->
 
 Noncompressive myelopathy can be caused by many inflammatory, infectious, metabolic, vascular, and genetic disorders. Inflammatory causes are most common, including multiple sclerosis (see [Multiple Sclerosis](https://mksap18.acponline.org/app/topics/nr/mk18_a_nr_s7)), neuromyelitis optica, and sarcoidosis.
 

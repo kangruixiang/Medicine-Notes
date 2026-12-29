@@ -7,7 +7,6 @@ date: 2024-10-13
 - related: [[Biostats and Study Design]]
 - tags: #literature #biostat
 ---
-<!-- what is power and confidence of research b:1140575312648-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241013110327.png)
 

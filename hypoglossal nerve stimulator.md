@@ -8,8 +8,6 @@ date: 2023-08-19
 - tags: #permanent
 ---
 
-<!-- INSPIRE hypoglossal nerve stimulator criteria b:1610141387063-->
-
 - INSPIRE device
 - stimulates medial hypoglossal nerve and C1 nerve
 - tongue stiffening and protrusion during sleep at end of expiration

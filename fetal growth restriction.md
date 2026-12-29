@@ -5,9 +5,6 @@ date: 2020-09-06
 # fetal growth restriction
 
 - related: [[OBGYN]]
-
-<!-- fetal growth restriction pt, symmetric vs asymmetric, sx, management b:828470457107-->
-
 - pt: ultrasound-estimated fetal weight <10th percentile for gestational age
 - cause: increased umbilical artery resistance
 	- symmetric:

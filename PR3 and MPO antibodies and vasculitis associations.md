@@ -8,8 +8,6 @@ date: 2023-02-06
 - tags: #literature #rheumatology
 ---
 
-<!-- c:564394744128 -->
-
 Antibody, antigen, disease
 
 - ==1.C-ANCA==, ==2.PR3== antigen, ==3.Wegener, granulomatosis with polyangiitis==

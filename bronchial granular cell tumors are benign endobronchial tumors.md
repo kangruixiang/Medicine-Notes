@@ -8,8 +8,6 @@ date: 2024-10-15
 - tags: #literature #pulmonology
 ---
 
-<!-- bronchial granular cell tumors etiology, histology, sx, treatment b:1312687320788-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241015104958.png)
 
 Ninety percent of ==tracheobronchial tumors== in adults are malignant. ==Bronchial granular cell tumors== (GCT) are rare and are mostly benign.

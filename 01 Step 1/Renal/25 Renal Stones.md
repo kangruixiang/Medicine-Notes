@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 25 Renal Stones
 
-<!-- types of renal stones and overall symptoms b:1009323267232-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O5VjTDR.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iTEpqLc.jpg)
-
-<!-- renal stone risks b:472591154375-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TUuSHl4.jpg)
 
@@ -27,13 +23,9 @@ date: 2020-09-07
 - too much vit C
 - Crohn's: Under normal circumstances, calcium binds oxalate in the gut and prevents its absorption. In patients with fat malabsorption, calcium is preferentially bound by fat leaving oxalate unbound and free to be absorbed into the bloodstream. Failure to adequately absorb bile salts in states of fat malabsorption also cause decreased bile salt reabsorption in the small intestine.
 
-<!-- Na and Ca stones b:120152318815-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CTHgB4f.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/o82CPqX.jpg)
-
-<!-- Ca stone treatment b:697618018301-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lJ8a4aN.jpg)
 
@@ -44,8 +36,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/qOvZSfn.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fV1GIvc.jpg)
-
-<!-- struvite stones symptoms and treatment b:621206290091-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Pk95zDx.jpg)
 
@@ -58,8 +48,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/2timll2.jpg)
 
 - DCT, CD common site for uric acid formation
-
-<!-- uric acid stones risks, symptoms, treatment b:372705377038-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ir4zaSg.jpg)
 

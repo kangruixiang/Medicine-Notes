@@ -31,8 +31,6 @@ sr-ease: 294
 
 A wide-complex tachycardia is any tachycardia with a QRS complex of 120 ms or greater. Differential diagnoses include SVT with aberrancy, preexcited tachycardia (antidromic tachycardia), ventricular paced rhythm, and VT.
 
-<!-- wide complex tachycardia differential diagnosis b:381275969192-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250720081113.png)
 
 - [[differentiating between VT and SVT with aberrancy]]
@@ -46,8 +44,6 @@ A wide-complex tachycardia is any tachycardia with a QRS complex of 120 ms or gr
 - [[use double sequential external defib in persistent vfib arrest]]
 - [[use propranolol for refractory VT]]
 
-<!-- ignore -->
-
 ## Tachycardia
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250604104110.png)
@@ -60,8 +56,6 @@ A wide-complex tachycardia is any tachycardia with a QRS complex of 120 ms or gr
 - code: use amiodarone 300
 
 ## Inherited Arrhythmia Syndromes
-
-<!-- ignore -->
 
 Patients younger than age 40 years with ==unexplained SCD==, unexplained near drowning, or recurrent exertional ==syncope==, who do not have ischemic or other structural heart disease, should be evaluated for inherited arrhythmia syndromes. Additionally, unexplained premature death (age <35 years) or sudden death in a ==first-degree family member== (age <40 years) should raise suspicion for an inherited arrhythmia syndrome and prompt referral to a cardiovascular specialist, with genetic counseling and genetic testing as indicated by clinical findings. The diagnosis of inherited arrhythmia syndromes can be complicated because of variable penetrance and expressivity of these disorders. Characteristic findings and treatments for these syndromes are reviewed in **[Table 20](https://mksap18.acponline.org/app/topics/cv/tables/mk18_a_cv_t20)**.
 

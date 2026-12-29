@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # PTSD
 
-<!-- PTSD vs acute stress disorder b:548356317296-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200831080644959.png)
 
 Post-traumatic stress disorder is a stress response to a generally catastrophic experience, which is **life threatening or otherwise traumatic**.

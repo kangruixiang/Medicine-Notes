@@ -8,8 +8,6 @@ date: 2024-09-03
 - tags: #literature #pulmonology
 ---
 
-<!-- traumatic pulmonary pseudocysts imaging, management b:996894852080-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240903102945.png)
 
 - well rounded, thin wall, maybe air/fluid, usually content is hemorrhagic and thus can be hyperattenuating (whiter) on CT.

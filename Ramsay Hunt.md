@@ -5,9 +5,6 @@ date: 2020-10-31
 # Ramsay Hunt
 
 - related: [[shingles]]
-
-<!-- Ramsay Hunt syndrome is, sx, dx, rx b:261503873468-->
-
 - VZV reactivation presents with pain or paresthesias in a specific dermatome; the characteristic rash develops several days later. In order of frequency, the thoracic, trigeminal, lumbar, and cervical cutaneous dermatomes are most often involved. More than 50% of cases occur in persons older than 60 years; immunocompromised patients are also at risk.
 - Involvement of the geniculate ganglion may cause herpes zoster oticus, also known as the **Ramsay Hunt syndrome**
 - characterized by pain and vesicles in the **external ear canal**, **ipsilateral peripheral facial palsy**, and **altered or absent taste**. Patients may also experience hearing loss, tinnitus, and altered lacrimation.

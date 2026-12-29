@@ -8,8 +8,6 @@ date: 2024-10-15
 - tags: #literature #pulmonology
 ---
 
-<!-- hut lung disease aka, sx, chest imaging finding b:447425082498-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241015100927.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241015100939.png)

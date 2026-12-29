@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 19 MPGN
 
-<!-- MPGN overview, symptoms b:230009684097-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qPUs2I1.jpg)
 
 - some element of renal failure (increase in BUN/Cr), hematuria, proteinuria
 
 # Type 1
-
-<!-- MPGN type 1 association, finding b:56706339130-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nIVNRhe.jpg)
 
@@ -40,8 +36,6 @@ date: 2020-09-07
 - symptoms range from mild hematuria to full blown RF
 
 # Type 2
-
-<!-- MPGN type 2 demographics, prognosis, findings b:1305326924989-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eruz65J.jpg)
 

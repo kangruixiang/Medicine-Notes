@@ -7,7 +7,6 @@ date: 2025-07-24
 - related: [[Cardiology and Hemodynamics]], [[ICU intensive care unit]]
 - tags: #literature #cardiology #icu
 ---
-<!-- how is stroke volume estimated with arterial waveform? b:223279714185-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250724074130.png)
 

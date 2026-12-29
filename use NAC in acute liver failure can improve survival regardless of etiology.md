@@ -8,8 +8,6 @@ date: 2025-07-31
 - tags: #literature #icu #GI
 ---
 
-<!-- role of NAC in acute liver failure? b:976517267677-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731091614.png)
 
 - RRT when ammonia over 200 and HE

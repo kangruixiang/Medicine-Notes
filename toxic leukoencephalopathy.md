@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #neuro
 ---
 
-<!-- what's toxic leukoencephalopathy? How does it present? -->
-
 ==Toxic leukoencephalopathy== is a disorder of brain white matter caused by ==exposure to leukotoxic agents==. These leukotoxins include therapeutic ==drugs==, drugs of abuse, and ==environmental insults==. A method of ==inhalation opioid abuse== that involves heating opioid over aluminum foil and inhaling opioid fumes is a ==well-known cause== of toxic leukoencephalopathy and is the most likely cause of this patient's rapidly progressive neurologic disorder (choice C is correct).
 
 The opioid epidemic is a massive public health crisis, and, although IV opioid use remains most common, ==inhalation== is a rapidly increasing route of use. Opioid fume inhalation (sometimes referred to as "chasing the dragon") involves heating heroin, or fentanyl, over aluminum foil with a controlled flame and using a tube to inhale the fumes and "chase" after the vapor. The inhaled route has a safer infectious profile compared with IV routes, but inhalational abuse is associated with toxic leukoencephalopathy, which is a devastating neurologic complication (as seen in this patient's case). It has been hypothesized that ==aluminum toxicity== causes the leukoencephalopathy associated with this particular method of opioid inhalation; however, this hypothesis has not been confirmed and remains controversial.

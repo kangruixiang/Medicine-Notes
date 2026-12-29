@@ -8,8 +8,6 @@ date: 2025-07-19
 - tags: #literature #cardiology
 ---
 
-<!-- MI and bradycardia types and pathophysiology? How do you treat b:92356871934-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250719075350.png)
 
 - acute MI can cause bradycardia due to blood supply interruption

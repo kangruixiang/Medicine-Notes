@@ -7,7 +7,6 @@ date: 2024-10-17
 - related: [[ILD Interstitial Lung Disease or Diffuse Parenchymal Lung Disease]]
 - tags: #literature #pulmonology
 ---
-<!-- cryptogenic organizing pneumonia histology b:240976096880-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017101825.png)
 

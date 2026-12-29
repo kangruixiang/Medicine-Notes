@@ -8,8 +8,6 @@ date: 2025-07-23
 - tags: #literature #cardiology
 ---
 
-<!-- what are way, pros, and cons of assessing cardiac output? b:1717307887361-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250723080752.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250723081257.png)

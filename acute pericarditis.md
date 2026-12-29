@@ -11,8 +11,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220716092517.png)
 
-<!-- acute pericarditis rx b:1047466340763-->
-
 - Naproxen in combination with colchicine is the treatment of choice for most patients with idiopathic or viral acute pericarditis.
 - Avoid nsaids other than aspirin and glucocorticoids for peri-infarction pericarditis due to decreased healing and increased rupture risk
 - 1st line: high-dose aspirin (eg, 650 mg 3 times a day) for symptomatic relief.

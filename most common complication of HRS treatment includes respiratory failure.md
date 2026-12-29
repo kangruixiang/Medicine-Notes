@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- hepatorenal syndrome treatment complications b:1177309617126-->
-
 The most concerning cause of death in this patient with ==hepatorenal syndrome== (HRS) type 1 treated with ==terlipressin and IV albumin== is ==respiratory failure== (choice C is correct).
 
 HRS is one of the multiple potential causes of acute kidney injury (AKI) in patients with acute or chronic liver disease and is the end stage of a sequence of reductions in kidney perfusion induced by increasingly severe hepatic injury. The diagnosis of HRS is a diagnosis of exclusion and is a devastating complication associated with high morbidity and mortality. On the basis of the rapid decline of renal function, two forms of HRS have been described. Type 1 HRS, or HRS-AKI, is the more serious of the two types and is defined by a twofold increase in serum creatinine level (reflecting a 50% reduction in creatinine clearance) to a level greater than 2.5 mg/dL (221 μmol/L) during a period of less than 2 weeks, as occurred in this patient. Type 2 HRS, or diuretic-resistant ascites, has a less severe manifestation and is characterized by renal dysfunction that occurs in the setting of ascites resistant to diuretics over a longer time.

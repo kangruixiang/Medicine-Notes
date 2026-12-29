@@ -7,7 +7,6 @@ date: 2024-09-15
 - related: [[ILD Interstitial Lung Disease or Diffuse Parenchymal Lung Disease]]
 - tags: #literature #pulmonology
 ---
-<!-- CT, histology, and PFT differences between PBML, PLCH, LAM, LIP b:1626114922953-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240915102938.png)
 

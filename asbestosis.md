@@ -8,8 +8,6 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- asbestos related lung diseases b:53455275934-->
-
 - pleural plaques
 - benign pleural effusion
 - pleural thickening
@@ -24,13 +22,9 @@ date: 2024-09-19
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241015101010.png)
 
-<!-- asbestosis exposures b:1187311558327-->
-
 Occupations that involve work in and around ==boilers== and ==brake linings== or work in the ==shipping== industry are commonly associated with exposure to asbestos ==insulation== or other asbestiform products.
 
 For example, ==firefighters, construction workers, industrial and power plant workers, brake mechanics, and shipyard workers== have traditionally been noted to handle asbestos-containing materials in clinically relevant volumes and are at greatest risk for development of asbestosis. An ==automobile mechanic== working in a brake servicing department would be more likely to develop asbestosis as opposed to silicosis.
-
-<!-- ignore -->
 
 Asbestosis is a general term for a heterogeneous group of hydrated magnesium silicate minerals that may be inhaled and displaced by various means to lung tissue, resulting in a spectrum of diseases including cancer and disorders related to inflammation and fibrosis. Common radiographic findings in asbestosis include honeycombing and thickening of septa and interlobular fissures suggestive of interstitial fibrosis, diffuse pleural thickening, parenchymal bands, rounded atelectasis, and pleural plaques. Poorly defined centrilobular nodules and ground glass opacification are seen more commonly in hypersensitivity pneumonitis, while parenchymal congestion and transudative effusions may be seen with heart failure or volume overload. Cavitary lesions involving the pulmonary apices are not associated with asbestosis.[^1]
 

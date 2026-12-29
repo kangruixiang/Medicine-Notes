@@ -4,17 +4,11 @@ date: 2020-09-07
 
 # 05 Spleen
 
-<!-- what is lymph, drains where b:1580589694195-->
-
 ![](https://i.imgur.com/nOfdPV2.jpg)
 
 # Lymphoid Organs
 
-<!-- primary vs secondary lymph organs and function b:881284540715-->
-
 ![](https://i.imgur.com/0Uf1FFg.jpg)
-
-<!-- Lymph node components. 3 layers. Where does lymph go in and out b:354984098121-->
 
 ![](https://i.imgur.com/wyg4YrY.jpg)
 
@@ -23,23 +17,17 @@ date: 2020-09-07
 - Medulla with cords and sinus
 - Afferent lymph goes through the 3 layers, exit at 1 efferent vessel
 
-<!-- lymph node function. How does it happen. End result b:583763815927-->
-
 ![](https://i.imgur.com/USd5vKr.jpg)
 
 - APC process free antigens
 
 ## Cortex
 
-<!-- what and where are lymphoid follicles. Function, contains what cells. Why are they important in HIV b:1422806771269-->
-
 ![](https://i.imgur.com/7Fsdf40.jpg)
 
 - dendritic cell like velcro picking up antigens that allow B cell to react
 
 ![](https://i.imgur.com/wyg4YrY.jpg)
-
-<!-- primary vs secondary lymphoid follicles b:1656330518956-->
 
 ![](https://i.imgur.com/kR1vIch.jpg)
 
@@ -49,8 +37,6 @@ date: 2020-09-07
 - 3: white, germinal center, thus secondary follicle
 
 ## Paracortex
-
-<!-- Paracortex contains what cells. Classic disorder. How does it respond during infection. What's so special about the venules b:302159768703-->
 
 ![](https://i.imgur.com/Bxe3Pti.jpg)
 
@@ -62,23 +48,17 @@ date: 2020-09-07
 
 ## Medulla
 
-<!-- 2 parts of the medulla, contains what cells, function. b:1034971411957-->
-
 ![](https://i.imgur.com/ZktKP9Q.jpg)
 
 ![](https://i.imgur.com/wyg4YrY.jpg)
 
 # Spleen
 
-<!-- spleen function, does not do what b:406993737905-->
-
 ![](https://i.imgur.com/Msib0GJ.jpg)
 
 - not lymph filter
 - filters blood
 - everything in blood enters spleen
-
-<!-- Spleen components, functions in each b:1597531101976-->
 
 ![](https://i.imgur.com/YVAvrsf.jpg)
 
@@ -90,15 +70,11 @@ date: 2020-09-07
 
 ## White Pulp
 
-<!-- white pulp components. Cells in each b:1411503421415-->
-
 ![](https://i.imgur.com/pkh2IEe.jpg)
 
 ![](https://i.imgur.com/YVAvrsf.jpg)
 
 ## Red Pulp
-
-<!-- red pulp contains, cells b:649789307293-->
 
 ![](https://i.imgur.com/q6r1nCV.jpg)
 
@@ -107,8 +83,6 @@ date: 2020-09-07
 - endothelium with barrel hoop membrane. Still large enough for blood to pass through
 
 ![](https://i.imgur.com/YVAvrsf.jpg)
-
-<!-- Splenic dysfunction infection risk. MOA b:1684204520625-->
 
 ![](https://i.imgur.com/Q1PKHLb.jpg)
 
@@ -119,21 +93,15 @@ date: 2020-09-07
 - antibody binding leads to MAC and c3b formation
 - macrophage binds to antibody and c3b, phagocytosis
 
-<!-- common splenic dysfunction organisms b:781897796670-->
-
 ![](https://i.imgur.com/1sMAJ3S.jpg)
 
 - malaria/babesia: infected RBC can't be cleared
-
-<!-- splenic dysfunction cause b:1215090542931-->
 
 ![](https://i.imgur.com/LME2B1s.jpg)
 
 - ITP: low platelets. Take out spleen to increase platelet
 - spherocytosis: take spleen out, less destruction of anemia
 - Sickle cell: so many abnormal RBC that damages spleen when removed
-
-<!-- splenic dysfunction histology RBCs b:1131645767675-->
 
 ![](https://i.imgur.com/bEi7kAC.jpg)
 

@@ -36,8 +36,6 @@ date: 2021-08-29
 
 ## Symptoms
 
-<!-- rheumatoid arthritis sx b:589050742458-->
-
 - gradual onset
 - **symmetrical** joint pain
 	- from joint damage
@@ -84,19 +82,13 @@ Patients with long-standing (generally 10 years or more) rheumatoid arthritis (R
 
 ### Felty syndrome
 
-<!-- felty syndrome is, sx b:1492569720692-->
-
 Anemia of inflammation is the most common RA hematologic abnormality. ==Felty syndrome== consists of ==neutropenia and splenomegaly== and occurs in patients with long-standing, severe, seropositive RA. These patients are at risk for serious bacterial infection, ==lower extremity ulceration==, lymphoma, and vasculitis. With current treatment, Felty syndrome has become rare. Patients with RA can also have a large granular lymphocyte syndrome that can progress to large granular lymphocyte ==leukemia==. Findings overlap with Felty syndrome and include neutropenia, anemia, thrombocytopenia, splenomegaly, and recurrent infections. Patients with RA are at increased risk for lymphomas (particularly large B-cell lymphomas), and risk is correlated with disease activity.
 
 ### Scleritis
 
-<!-- rheumatoid arthritis eye sx b:1463632996924-->
-
 RA is one of the most common diseases associated with scleritis. Typical features include ==eye pain, pain with gentle palpation of the globe, and photophobia==, (pain with eye movement). The deep scleral vessels are involved and may lead to ==scleromalacia==, which is characterized by thinning of the sclera and is seen as a dark area in the white sclera. Scleromalacia may lead to perforation of the sclera called scleromalacia perforans. Scleritis can be vision-threatening and lead to blindness; it is therefore important to urgently refer the patient to an ophthalmologist for care.
 
 ### Blood Vessels
-
-<!-- ignore -->
 
 A ==small-vessel cutaneous vasculitis== occurs in a small percentage of patients with RA, leading to ==palpable purpura== or ==periungual infarcts==. A very rare, larger-vessel vasculitis similar to polyarteritis nodosa can affect multiple organ systems; prior to current therapy, it had a 5-year mortality of 30% to 50%.
 
@@ -121,13 +113,9 @@ A ==small-vessel cutaneous vasculitis== occurs in a small percentage of patients
 	- anemia of inflammation
 	- modest thrombocytosis
 
-<!-- rheumatoid factor is, uses, vs anti-CCP b:1214023501350-->
-
 ==Rheumatoid factor== is an IgM antibody directed against the Fc portion of ==IgG immunoglobulin==. Although characteristically associated with rheumatoid arthritis (RA), ==rheumatoid factor is present in fewer than 70% of patients with RA== and is common in several other diseases. ==Anti–cyclic citrullinated peptide antibodies are more specific for RA== but less sensitive. The presence of both autoantibodies together increases the likelihood of RA.
 
 ## Images
-
-<!-- rheumatoid arthritis imaging findings b:1401443908957-->
 
 - early xray can be normal
 - plain xray hands/feet
@@ -153,8 +141,6 @@ Marginal erosions and joint-space narrowing (arrows). Erosion at the fifth metat
 Radiographic erosions **("marginal erosion")**, such as the left 3rd metacarpophalangeal joint in this patient (blue arrow), can suggest RA and indicate underlying erosive RA.  These erosions eventually lead to joint inflammation and loss of joint space (red arrows).
 
 ## Management
-
-<!-- ignore -->
 
 ### General Considerations
 

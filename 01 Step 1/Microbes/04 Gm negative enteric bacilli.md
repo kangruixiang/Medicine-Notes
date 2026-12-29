@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 04 Gm negative enteric bacilli
 
-<!-- klebsiella, enterobacter, serratia common diseases, features, agars b:1654198893620-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sun4iKS.jpg)
 
 - O2 mask: Pneumonia
@@ -17,16 +15,12 @@ date: 2020-09-07
 
 ## Enterobacter cloacae
 
-<!-- enterobacter cloacae features b:1388936899416-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sun4iKS.jpg)
 
 - enterodactyl
 - flying: motile
 
 ## Serratia marcescens
-
-<!-- serratia marcescens features b:35303703588-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sun4iKS.jpg)
 
@@ -36,8 +30,6 @@ date: 2020-09-07
 - **catalase positive**
 
 ## Klebsiella pneumoniae
-
-<!-- klebsiella pneumoniae features b:907758816822-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sun4iKS.jpg)
 
@@ -50,8 +42,6 @@ date: 2020-09-07
 
 - clear zone and thick capsule
 
-<!-- klebsiella pneumoniae symptoms, demographics, can be mistaken for b:1529330152714-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Sun4iKS.jpg)
 
 - 3 A's: Alcoholics, abscesses, aspiration (started from aspiration)
@@ -62,8 +52,6 @@ date: 2020-09-07
 
 # Salmonella
 
-<!-- salmonella overview features. Resides in, motility, acid, agar, capsule. Common disaease b:1714859070802-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gGF7rOk.jpg)
 
 - macrophage cage: Facultative intracellular within macrophages
@@ -73,21 +61,15 @@ date: 2020-09-07
 - fish bone: Osteomyelitis
 - capsule: vi Capsule, inhibit phagocytosis
 
-<!-- salmonella treatment b:915771368226-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gGF7rOk.jpg)
 
 - flower: Fluoroquinolones treatment (ie Cipro)
-
-<!-- salmonella vaccine. Which type and which salmonella b:1398128853268-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gGF7rOk.jpg)
 
 - syringe: Live attenuated vaccine
 
 ## Enteritidis
-
-<!-- salmonella enteritidis reservoir, symptoms, MOA b:37248941534-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gGF7rOk.jpg)
 
@@ -96,8 +78,6 @@ date: 2020-09-07
 - syringe bulb: Type III secretion system
 
 ## Typhi
-
-<!-- salmonella typhi risk, resides in, symptoms b:311676086082-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gGF7rOk.jpg)
 
@@ -112,22 +92,16 @@ date: 2020-09-07
 
 # Shigella
 
-<!-- shigella acid, agar, motility b:545051101849-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ok2z2WN.jpg)
 
 - standing on acid: Acid stable
 - green shirt: Green colonies on Hektoen agar
 - chained to stone: Immotile
 
-<!-- shigella resides in what cell, how b:1691485694776-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ok2z2WN.jpg)
 
 - actin projectile: Use of actin filaments
 - M: Invasion of M cells
-
-<!-- shigella symptoms and demographics b:1168790706727-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ok2z2WN.jpg)
 
@@ -141,16 +115,12 @@ HUS:
 - popped balloon: platelet aggregation lyse RBC, Red blood cell hemolysis
 - young kid: HUS common in young children
 
-<!-- Shigeela toxin MOA b:1182395760392-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ok2z2WN.jpg)
 
 - 60a timer: Toxin binds to 60S subunit of ribosomes
 - syringe with bulb: Type III Secretion System
 
 # E. Coli
-
-<!-- E. coli features, fermentation, agar, capsule b:800570677629-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9rcTuwI.jpg)
 
@@ -162,8 +132,6 @@ HUS:
 - green drink holder: Green on EMB agar
 - type III secretion
 
-<!-- E. coli common problems and cause b:590950473459-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9rcTuwI.jpg)
 
 - milkshake with red strawberry: leading cause of sepsis via LPS
@@ -173,8 +141,6 @@ HUS:
 - neonate points to cake: Only if it has K antigen
 
 ## EHEC
-
-<!-- EHEC toxin, antigen, transmission, fermentation, symptoms b:576534842707-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9rcTuwI.jpg)
 
@@ -189,8 +155,6 @@ HUS:
 
 ## ETEC
 
-<!-- ETEC demographics, transmission, toxins, symptoms b:659416311391-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9rcTuwI.jpg)
 
 - traveller truck: Traveler's diarrhea
@@ -203,8 +167,6 @@ HUS:
 
 ## Yersinia Enterolitica
 
-<!-- yersinia enterolitica gram stain, temperature, capsule b:208424493861-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - English terrier: yersinia enterolitica
@@ -214,15 +176,11 @@ HUS:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QihJ6iS.jpg)
 
-<!-- yersinia enterolitica demographics, transmission b:114972248812-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - poop in cage: Y. enterocolitica transmitted through puppy feces
 - milk bottle: May be transmitted through contaminated milk products
 - baby: Toddlers are commonly affected by Y. enterocolitica
-
-<!-- yersinia enterolitica symptoms b:641900622769-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
@@ -231,35 +189,25 @@ HUS:
 
 ## Yersinia Pestis
 
-<!-- yersinia pestis gram stain, reservoir, transmission b:453046424524-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - Pink color: Gram negative organism
 - Rodents in cage: Prairie dogs main reservoir in United States
 - flea sign: Transmitted by flea bites
 
-<!-- yersinia pestis treatment b:31207551130-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - sai: Streptomycin (with tetracycline) for treatment
 - mouse wheel: Tetracyclines (with streptomycin) for treatment
 
-<!-- yersinia pestis antigen and MOA b:866639532511-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - syringe bulb: Yops (yersinia outer protein) secreted via type III secretion systems, stops phagocytosis
-
-<!-- yersinia pestis treatment b:1339321970260-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
 - guy with buboes: Characteristic buboes form on skin
 - Uncontrolled spread can cause organ abscess, cutaneous hemorrhage, and tissue necrosis
-
-<!-- yersinia pestis vaccine b:1355243146219-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ufastLT.jpg)
 
@@ -267,16 +215,12 @@ HUS:
 
 # Campylobacteria Jejuni
 
-<!-- campylobacteria jejuni features, temperature, reservoir b:1395048748891-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GKh1xdT.jpg)
 
 - curved moustache: Curved/spiral gram negative rod
 - flame: Grows at 42 degrees C
 - chicken roasted: Poultry reservoir. Can be transmitted from domestic animals (pet dog)
 - ring: Oxidase positive
-
-<!-- campylobacteria symptoms b:166539805067-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GKh1xdT.jpg)
 
@@ -287,8 +231,6 @@ HUS:
 
 # Vibrio
 
-<!-- vibrio features, acid, agar b:1589357358836-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/c59pdSJ.jpg)
 
 - blue ring: Oxidase positive
@@ -297,15 +239,11 @@ HUS:
 - lemon sliced: Acid labile because grows on alkaline media
 - base camp map: Grows on alkaline media
 
-<!-- vibrio cholera toxin and pathogenesis b:1188697546364-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/c59pdSJ.jpg)
 
 - boat attached: Fimbrae attachment, does not invade
 - Base camp map: Increases cAMP
 - Gs bottle: Toxin activates Gs pathway and cAMP, increase water secretion
-
-<!-- vibrio cholera transmission, symptoms, treatment b:1480418784852-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/c59pdSJ.jpg)
 
@@ -314,15 +252,11 @@ HUS:
 - water: Watery diarrhea
 - general drinking water: Oral rehydration therapy
 
-<!-- vibrio vulnificus/parahemolyticus cause b:573989016998-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/c59pdSJ.jpg)
 
 - Vibrio vulnificus/parahemolyticus: oysters on plate, contaminated sea food
 
 # Helicobacter
-
-<!-- H. pylori features, motility, morphology b:1303496954254-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ga5m8mT.jpg)
 
@@ -333,15 +267,11 @@ HUS:
 - silver headphones: **silver stain**
 - **catalase positive**
 
-<!-- H. pylori causes b:1194945363197-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ga5m8mT.jpg)
 
 - bullet holes and duodenum letters: Duodenal ulcers
 - crab: Increased risk of gastric adenocarcinoma
 - pile of tissues with mucous: Mucosa associated lymphoid tissues (MALT)
-
-<!-- H. pylori treatment b:1656318103623-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ga5m8mT.jpg)
 
@@ -350,8 +280,6 @@ HUS:
 - keep clear crows: Clarithomycin
 
 # Pseudomonas
-
-<!-- pseudomonas features, thrives in, odor, O2, color b:546799435809-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lEniPtx.jpg)
 
@@ -366,8 +294,6 @@ HUS:
 - **motile**
 - **type 3 secretion**
 
-<!-- pseudomonas causes what problems, demographics b:103312253296-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lEniPtx.jpg)
 
 - Nurse coughing and pouring Cl water: Nosocomial pneumonia and respiratory failure in cystic fibrosis patients due to Cl mutation
@@ -380,13 +306,9 @@ HUS:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HdRtX0I.jpg)
 
-<!-- pseudomonas toxin MOA b:1434195095345-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lEniPtx.jpg)
 
 - Guy wearing green with bow: Toxin inactivates EF-2 by ribosylation (Same mechanism as Diphtheria toxin)
-
-<!-- pseudomonas treatment b:1351616674409-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lEniPtx.jpg)
 
@@ -396,16 +318,12 @@ HUS:
 
 # Proteus mirabilis
 
-<!-- proteus features, motility, odor b:1671232226734-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7VPoneQ.jpg)
 
 - red: gm negative
 - NH3: Urease positive, makes ammonium/CO2, alkaline environment, responsible for struvite stones precipation
 - octopus: Swarming motility when plated
 - Fish all around: Fishy odor
-
-<!-- proteus causes b:1437283305930-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7VPoneQ.jpg)
 
@@ -414,8 +332,6 @@ HUS:
 - Guy urinating: May cause UTI
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8Ye77sO.jpg)
-
-<!-- proteus treatment b:900942164789-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7VPoneQ.jpg)
 

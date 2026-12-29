@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Cardiac Risk Calculation
 
-<!-- cardiac risk stratification for noncardiac surgery b:800397382097-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200305195929169.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200305200005862.png)

@@ -8,8 +8,6 @@ date: 2025-11-19
 - tags: #literature #icu
 ---
 
-<!-- problem with deep insertion of central lines -->
-
 Proper management of the guidewire during placement of a central line via the Seldinger technique can be an afterthought compared with emphasis on successful venipuncture, but guidewire mismanagement can lead to serious complications. The first step is inserting the guidewire through the venipuncture needle to an appropriate depth to safely guide the central line into proper position. Of the choices, a depth of 15 cm (at the skin, not the hub of the needle) facilitates reliable placement of the central line into proper position in the superior vena cava without risking complications associated with deep insertion (choice B is correct). The guidewire in most central line kits is 60 cm long with marks every 10 cm.
 
 Shallow guidewire insertion of only 5 cm increases the potential for inadvertent retraction of the guidewire out of the vein during manipulation, such as removal of the venipuncture needle. With the guidewire tip now in the soft tissue of the neck, central venous catheter (CVC) insertion will be unsuccessful. The guidewire should be visualized via ultrasonography as being within the vessel to proceed to subsequent steps. A rigid vein dilator is briefly inserted over the guidewire to widen the tract in the soft tissue and vein wall to facilitate CVC insertion. However, insertion of the rigid vein dilator past the tip of the guidewire, as in the case with a 5 cm insertion depth, raises the potential for dilator-induced damage to the vessel wall (choice A is incorrect).

@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- how does stylet or bougie affect intubation success rate? b:430781463690-->
-
 - using ==stylet== results higher first pass success rates when performing intubation compared to ET tube alone in STYLETO trial [^1]
 - using ==bougie== also increases first pass success rate compared to stylet in BEAM trial but is compared to stylet in BOUGIE trial.[^2]
 

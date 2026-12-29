@@ -6,9 +6,6 @@ date: 2021-02-16
 
 - related: [[Endocrinology]]
 - aka nonthyroidal illness syndrome (NTIS)
-
-<!-- euthyroid sick syndrome pt, pathogenesis, labs, rx b:559481479540-->
-
 - demographics: hospitalized and critically ill patients
 - pathogenesis: illness suppress thyrotropin releasing hormone
 - labs

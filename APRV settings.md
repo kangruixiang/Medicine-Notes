@@ -10,8 +10,6 @@ date: 2024-10-27
 
 APRV is a mode that is based on machine/patient-triggered, pressure-targeted, and time-cycled breaths that is set in a prolonged inspiratory time/short expiratory time configuration (inverse ratio ventilation). It is similar in concept to older inverse ratio strategies but differs in that spontaneous breaths are allowed. In theory, inverse ratio strategies offer the advantage of ==mean airway pressure elevations== and consequent alveolar recruitment ==without having to add PEEP or tidal volume==. Outcome studies, however, are limited and conflicting.
 
-<!-- APRV initial settings -->
-
 Consensus about proper APRV settings does not exist. Figure 4 summarizes recommendations from two groups with considerable APRV experience. An additional feature to APRV that clinicians need to appreciate is that ==spontaneous breaths==, with or without pressure support, ==are allowed== (even encouraged) during the ==inflation from Phigh==. When these are present (not in this patient), the patient-generated negative pressure can add to the Phigh to increase end-inspiratory transpulmonary pressure to potentially dangerous levels.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241027100214.png)

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 01 Cell Wall and Membrane
 
-<!-- Penicillin MOA.. b:1429600381551-->
-
 - Ringed planet: beta-lactam ring
 - Death Coccus wall: peptidoglycan cell wall with repeating D-alanylD-alanine oligopeptides
 - Planetary Building Project worker: penicillin binding protein (PBP) forms peptidoglycan cross-links
@@ -19,8 +17,6 @@ This particular group is characterized by its four-membered, nitrogen-containing
 PBPs are all involved in the final stages of the synthesis of peptidoglycan
 
 Purple pencil: penicillin
-
-<!-- Penicillin works against b:1112017095857-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nwl1B2W.jpg)
 
@@ -36,8 +32,6 @@ Purple pencil: penicillin
 - Red gloves and boots: single dose of benzathine penicillin G treats Syphilis (Treponema pallidum)
 - Meningitis mohawk: penicillin G treats Neisseria meningitidis..
 
-<!-- Penicillin V vs G b:170243361990-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nwl1B2W.jpg)
 
 - V-winged ship: penicillin V
@@ -45,14 +39,10 @@ Purple pencil: penicillin
 - Royal G-shaped hairdo: penicillin G
 - Ivy: penicillin G administered IV..
 
-<!-- Penicillin resistance.. b:214418018121-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nwl1B2W.jpg)
 
 - Beta guard: beta-lactamase resistance
 - Circular shape: beta-lactamases expressed by plasmid genes..
-
-<!-- Penicillin SE.. b:429715675388-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nwl1B2W.jpg)
 
@@ -63,23 +53,17 @@ Purple pencil: penicillin
 
 # Nafcillin, oxacillin, methicillin & dicloxacillin
 
-<!-- Nafcillin, oxacillin, methicillin, dicloxacillin different from penicillin how b:1154878270591-->
-
 - Protective armor: bulky R-groups prevent beta-lactamase binding.
 - Staff pencil: nafcillin
 - Ox horns: oxacillin
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D9c6jRm.jpg)
 
-<!-- nafcillin, oxacillin, methicillin, dicloxacillin treats.. b:268944829332-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/D9c6jRm.jpg)
 
 - Red hump: empiric treatment for skin and soft tissue infections (e.g. folliculitis, abscesses)
 - Tricuspid pyramids: treats Staph endocarditis
 - Fish bones: treats Staph osteomyelitis
-
-<!-- Nafcillin, oxacillin, methicillin, dicloxacillin resistance.. b:563439924040-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D9c6jRm.jpg)
 
@@ -88,14 +72,10 @@ Purple pencil: penicillin
 
 # Ampicillin, amoxicillin, piperacillin, ticarcillin
 
-<!-- .<br><img src='w9XSfYd.jpg' alt='_' /><br>… b:919113170573-->
-
 - Piper: piperacillin
 - Tiger stripes: ticarcillin
 - Amp: ampicillin
 - Ammo box: amoxicillin
-
-<!-- Ampicillin, amoxicillin, piperacillin, ticarcillin characteristics and works by how.. b:342459940820-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
@@ -103,14 +83,10 @@ Purple pencil: penicillin
 - Prism: broad spectrum
 - Still binds PBP via beta lactam
 
-<!-- Amoxicillin, ampicillin taken how.. b:1287673884561-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
 - Open mouth: amoxicillin - oral bioavailability
 - Ivy: ampicillin - IV administration
-
-<!-- Amoxicillin, ampicillin treats and prophylaxis for<br><img src='w9XSfYd.jpg' alt='_' /><br>… b:1499001437720-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
@@ -132,8 +108,6 @@ Ampi:
 
 Also some GI bugs
 
-<!-- Penicillin, ampicillin resistance and how to counter resistance.. b:1193839819115-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
 - Knocked over amp: ampicillin resistant strains of Enterococcus due to beta-lactamase production
@@ -144,14 +118,10 @@ To counter resistance:
 - Distracting clarinet: clavulanate - beta-lactamase inhibitor
 - Back to back tambourines: tazobactam and sulbactam - betalactamase inhibitors
 
-<!-- Penicillin, ampicillin SE.. b:407284923086-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
 - Trampled liver spot: drug induced liver injury
 - Red lights: antibiotic induced rash in the setting of viral illness (e.g. Epstein-Barr virus -infectious mononucleosis)
-
-<!-- Piperacillin and ticarcillin treats.. b:1050063642644-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/w9XSfYd.jpg)
 
@@ -160,26 +130,17 @@ To counter resistance:
 
 # Cephalosporin
 
-<!-- cephalosporin overall activity change from 1st to 4th.. b:477336829927-->
-
 - Activity goes from gram positive to gram negative
-
-<!-- Cephalosporin MOA and compared with penicillin.. b:3039773682-->
-
 - Binds PBP
 - Ineffective beta lasers: Beta lactamase ineffective
 
 ## 1st Gen
-
-<!-- 1st generation cephalosporin includes.. b:1056970401718-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
 - 1st General Lex: 1st generation cephalosporins include cephalexin and cefazolin
 - Flex: cephalexin
 - Fez: cefazolin
-
-<!-- 1st Gen cephalosporin activity and treats.. b:166511709170-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
@@ -193,16 +154,12 @@ To counter resistance:
 
 ## 2nd Gen
 
-<!-- 2nd generation cephalosporin includes.. b:1219610954702-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
 - 2nd General Fox: 2nd generation cephalosporins include cefuroxime, cefotetan, cefoxitin
 - Furious: cefuroxime
 - Tea cup: cefotetan
 - Fox: cefoxitin
-
-<!-- 2nd gen cephalosporin activity and treats.. b:1063146945091-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
@@ -211,15 +168,11 @@ To counter resistance:
 
 ## 3rd Gen
 
-<!-- 3rd gen cephalosporin includes.. b:988825350220-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
 - 3rd General Taz: 3rd generation cephalosporins include ceftriaxone, cefotaxime, and ceftazidim
 - 3 axes: ceftriaxone and cefotaxime
 - Taz: ceftazidime
-
-<!-- 3rd gen cephalosporin activity and treats.. b:1683380746241-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
@@ -235,13 +188,9 @@ To counter resistance:
 
 ## 4th Gen
 
-<!-- 4th gen cephalosporin includes.. b:182552918949-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
 - 4th General Prime: 4th generation cephalosporins include cefepime
-
-<!-- 4th gen cephalosporin activity and treats.. b:379218491640-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
@@ -252,13 +201,9 @@ To counter resistance:
 
 ## 5th Gen
 
-<!-- 5th gen cephalosporin includes.. b:864088991009-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
 - 5th General Tara: 5th generation cephalosporins include ceftaroline
-
-<!-- 5th gen cephalosporin activity and treats.. b:1637455336964-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KaHZKyN.jpg)
 
@@ -267,14 +212,10 @@ To counter resistance:
 
 # Monobactam and Carbopenem
 
-<!-- Carbopenem and monobactam MOA.. b:44516114130-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
 - Ringed planet: beta-lactam ring
 - Unfinished Death Coccus: binds PBPs halting peptidoglycan wall synthesis
-
-<!-- Monobactam example and activity.. b:31999965337-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
@@ -286,15 +227,11 @@ To counter resistance:
 
 Activity only against gram negative and aerobic
 
-<!-- Monobactam treats.. b:268929907249-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
 - Mona Lisa: monobactams and carbapenems treat Pseudomonas infections
 - Red mohawk helmet and rusty lungs: monobactam treats serious systemic infections with gram negative pathogens (e.g. meningitis, pneumonia, sepsis)
 - Pencil wound: monobactams can be used in patients with a h/o penicillin allergy
-
-<!-- Carbapenem includes and activity.. b:1133502584312-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
@@ -304,26 +241,18 @@ Activity only against gram negative and aerobic
 - ineffective rainbow beta guard: monobactams are resistant to extended spectrum beta-
   lactamases
 
-<!-- Carbapenem general use and treats.. b:221989559942-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
 - “when others fail”: use carbapenems with bugs resistant to other available treatments
 - mohawk helmet: carbapenems treat bacterial meningitis
 
-<!-- Carbapenem important example.. b:828374677970-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
 - Amy: imipenem
 
-<!-- Imipenem used with.. b:908893201321-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
 - Cilastin oil: cilastin inhibits dehydropeptidase in renal tubules preventing the degradation of imipenem
-
-<!-- Carbapenem SE.. b:408872988499-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZFZXQfu.jpg)
 
@@ -333,14 +262,10 @@ Activity only against gram negative and aerobic
 
 # Vancomycin
 
-<!-- Vancomycin activity, given how.. b:1619437006188-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HQOYu9R.jpg)
 
 - Purple coccoid temples: activity against gram positive bacteria (e.g. Staph, Strep)
 - Ivy: IV administration
-
-<!-- Vangomycin MOA, compared to penicillin.. b:619231123181-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HQOYu9R.jpg)
 
@@ -349,8 +274,6 @@ Activity only against gram negative and aerobic
   alanine oligopeptides
 - Ineffective altered wall builder: altered PBPs ineffective against vancomycin
 - Shooting arrows: vancomycin resistanct to beta lactamase
-
-<!-- Vancomycin uses.. b:513385219095-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HQOYu9R.jpg)
 
@@ -364,15 +287,11 @@ Activity only against gram negative and aerobic
 - Diplococcus rock drums: activity against Enterococcus
 - Temple of flowing chocolate: oral vancomycin treats Clostridium difficile colitis
 
-<!-- Vancomycin resistance.. b:1587370328966-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HQOYu9R.jpg)
 
 - D-LAC hieroglyph: altered peptidoglycan structure (D-ALA-D-LAC) confers resistance to vancomycin
 
 Vancomycin is frequently used synergistically with aminoglycosides for treatment of penicillin-resistant enterococcal infections. Vancomycin resistance (mediated by plasmids or transposons) can develop when bacterial proteins serving as ligases alter the D-alanyl D-alanine cell wall precursors, which are the targets of vancomycin. VanA ligase replaces D-alanyl D-alanine with D-alanine D-lactate, thereby preventing vancomycin binding.
-
-<!-- Vancomycin SE.. b:1289441417754-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HQOYu9R.jpg)
 
@@ -386,24 +305,17 @@ Vancomycin is frequently used synergistically with aminoglycosides for treatment
 
 # Daptomycin
 
-<!-- Daptomycin activity and MOA.. b:1264120810141-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ln7CALP.jpg)
 
 - POLICE DEPT: DAPTomycin
 - Purple wall of protesters: activity against gram positive cell wall (e.g. Staph, Strep, Enterococcus)
 - Taser: inserts lipid tail into membrane to depolarize cell
-
-<!-- Daptomycin treats and doesn't treat.. b:128895210495-->
-
 - Resisting van: activity against vancomycin resistant bacterial strains
 - Diplococcus rock drums: activity against Enterococcus
 - No mercy pharaoh: activity against methicillin resistant Staph aureus (MRSA)
 - “It’s in our blood”: treats MRSA bacteremia
 - Tricuspid peaks: treats Staph endocarditis
 - Protective rusty chest plate: ineffective for pneumonia
-
-<!-- Daptomycin SE and monitor for SE.. b:1624176269506-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ln7CALP.jpg)
 

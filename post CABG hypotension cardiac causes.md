@@ -7,7 +7,6 @@ date: 2025-09-28
 - related: [[Cardiology and Hemodynamics]]
 - tags: #literature #cardiology
 ---
-<!-- post CABG hypotension cardiac causes b:1687119558386-->
 
 The patient has hypotension and low cardiac output after cardiac surgery. The differential diagnosis includes left ventricular dysfunction, which can result from ==perioperative myocardial infarction== or ==myocardial stunning== after cardioplegia; ==reduced preload==, which can be due to ==blood loss== or ==decreased venous tone==; and ==mechanical== complications. This question asks the reader to make a diagnosis based on clinical presentation and hemodynamics. A sudden decrease in chest tube output should raise the suspicion that the ==tube is clotted==, and, when this occurs, blood that has been draining may produce a hemothorax that accumulates around the heart and inhibits venous return. This is associated with a decrease in cardiac output and elevation and ==equalization of cardiac pressures==, as is seen in this case. Although chest tube patency can sometimes be restored, and other measures, such as fluid administration and increased vasopressor support may be used to temporize and raise BP, definitive therapy is exploration and potential mediastinal washout in the operating room. Diagnostic choices are not presented in the question, but early echocardiography can be very useful in diagnosis of postoperative hypotension.
 

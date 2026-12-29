@@ -8,13 +8,9 @@ date: 2023-05-23
 - tags: #literature #pulmonology
 ---
 
-<!-- what is pulmonary abscess b:1284574696332-->
-
 Pulmonary abscess is a collection of pus **within the lung parenchyma** with confined cavitation that results from a pulmonary infection.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251006191324.png)
-
-<!-- pulmonary abscess patient populations and pathogens b:288288957884-->
 
 - Typical patient population:
 	- **poor dentition**
@@ -45,8 +41,6 @@ Bacteria from the oropharynx implicated in pulmonary abscesses from aspiration i
 **Foul smelling sputum** in a patient with aspiration is indicative of anaerobic infection.
 
 ## Treatment
-
-<!-- pulmonary abscess treatment and complications b:586715720500-->
 
 - antibiotics for 4-6 weeks
 	- [[cover for anaerobes for pulmonary abscess and empyema]]

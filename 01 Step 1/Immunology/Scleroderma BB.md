@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ---
 
-<!-- scleroderma pathogenesis, demographics, 2 types b:111257840213-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/51105E78-A183-4E99-AB14-595231CB2BE5.jpg)
 
 - aka systemic sclerosis: stiff hard tissue
@@ -23,8 +21,6 @@ date: 2020-09-07
 
 # Diffuse
 
-<!-- diffuse scleroderma symptoms, treatment b:613619899984-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/735BEDF4-C9FE-4C3F-A815-D30463204A02.jpg)
 
 - people will have raynaud by itself at first
@@ -39,8 +35,6 @@ date: 2020-09-07
 - early in disease
 
 # Limited
-
-<!-- limited scleroderma symptoms b:121325376101-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C065B1A0-CDDD-4541-9964-CAE087A0EB87.jpg)
 
@@ -66,8 +60,6 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- scleroderma antibodies, treatment b:1374212895886-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4F15F4C1-EF64-45A6-8963-78162453E4AA.jpg)
 
 - **c**rest = **c**entromere
@@ -75,8 +67,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/A0034BAB-0D50-4672-9C1A-07D9F36F8DE1.jpg)
 
 - rarely treated with anti inflammatory drugs
-
-<!-- scleroderma association b:804076367891-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CCC8D1B6-DA1C-43A7-A298-42ECF44CA1DC.jpg)
 

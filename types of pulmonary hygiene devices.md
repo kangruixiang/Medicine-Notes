@@ -24,7 +24,7 @@ Examples of oral devices include Acapella, Aerobika, Flutter valves. Patient tak
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230226161147.png)
 
-External percussion vests are also used inpatient. The can be helpful if patient have trouble with making big tidal volumes. Examples include Metaneb[^3] and Volara[^4]. Metaneb:
+External percussion vests are also used inpatient. The can be helpful if patient have trouble with making big tidal volumes. Examples include Metaneb[^3] and Volara.[^4] Metaneb:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230226161401.png)
 
@@ -33,9 +33,6 @@ It can deliver oxygen and nebulized meds with positive pressure at the same time
 ![](https://photos.thisispiggy.com/file/wikiFiles/20230226161513.png)
 
 [^1]: https://www.physio-pedia.com/Autogenic_Drainage
-
 [^2]: https://www.physio-pedia.com/Percussion
-
 [^3]: https://www.hillrom.com/en/products/the-metaneb-system/
-
 [^4]: https://www.baxter.com/healthcare-professionals/hospital-care/volara-system-oscillation-lung-expansion-therapy

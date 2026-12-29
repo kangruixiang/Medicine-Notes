@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 04 Pulmonary Circulation - Boards and Beyond
 
-<!-- normal pulmonary circulation, pressure, wall thickness b:959025054428-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/V3LoAtI.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AbRizZk.jpg)
@@ -14,8 +12,6 @@ date: 2020-09-07
 
 # Blood O2 Content
 
-<!-- systemic vs pulmonary vs fetal circulation differences. What happens in low O2 level in each b:1179360446345-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1QmlQab.jpg)
 
 - fetal: less blood to lungs, not important in womb
@@ -23,8 +19,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/8QdVJwe.jpg)
 
 # Diffusion
-
-<!-- Diffusion of gas exchange depends on what 3 factors b:1661496206801-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GzsYv4m.jpg)
 
@@ -41,8 +35,6 @@ date: 2020-09-07
 - diffusion of CO same as DLCO
 
 # Diffusion-Perfusion
-
-<!-- N2O, O2, CO diffusion-perfusion limitations b:699753912754-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/u3cTwpT.jpg)
 
@@ -75,8 +67,6 @@ date: 2020-09-07
 - O2: same
 - CO: uptake limited by diffusion
 
-<!-- O2 diffusion, perfusion limitation, diseases and exercise b:351774677259-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JQh1wk1.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bz0pP6D.jpg)
@@ -92,8 +82,6 @@ date: 2020-09-07
 
 # Pulmonary Resistance
 
-<!-- pulmonary vascular resistance causes b:716938246864-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HhFsMPH.jpg)
 
 - alveolar: blood supplying alveolus
@@ -104,19 +92,13 @@ date: 2020-09-07
 
 # Pulmonary Hypertension
 
-<!-- pulmonary HTN pressure vs normal. Significant physical finding, symptoms, complication b:1397783914627-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O98gMgJ.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Fkmolqs.jpg)
 
-<!-- pulmonary htn diagnosis b:1211111624643-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/AmwnbwP.jpg)
 
 - right heart cath: cath into PA from heart
-
-<!-- pulmonary HTN calculation, causes b:1082201783821-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gd6yFeM.jpg)
 
@@ -135,8 +117,6 @@ date: 2020-09-07
 - chronic hypoxia vasoconstrict
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/SkszuyY.jpg)
-
-<!-- primary pulmonary HTN gene, symptoms, treatment b:1003047384120-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NewTo6X.jpg)
 

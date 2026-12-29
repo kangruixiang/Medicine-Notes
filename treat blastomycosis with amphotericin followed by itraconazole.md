@@ -8,8 +8,6 @@ date: 2025-11-19
 - tags: #literature #id
 ---
 
-<!-- blastomycosis treatment -->
-
 Treatment of blastomycosis is based on severity and spread. For ==isolated pulmonary and skin disease== with mild symptoms, ==oral therapy with itraconazole== is recommended. For ==more severe symptoms==—including any forms of ARDS or respiratory failure, bone disease, or central nervous system disease—==lipid preparation amphotericin B== is recommended for a minimum of 30 days. Transition to oral therapy with itraconazole can occur when improved (except for CNS-based disease).
 
 Treatment for life-threatening blastomycosis, including ARDS, is liposomal amphotericin B until clinical improvement, then itraconazole for 6 to 12 months. For patients with severe pulmonary blastomycosis, such as ARDS, ==adjunctive corticosteroid== treatment (prednisone 40-60 mg/day [or equivalent] for 1-2 weeks) should be considered. IV voriconazole can be used to treat invasive aspergillosis. _Aspergillus_ species usually produce thin, septate, acute-angle branching hyphae, not seen in this case.

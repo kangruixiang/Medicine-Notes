@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #GI
 ---
 
-<!-- isolated gastric varices bleed causes? How to identify etiology and treatment? b:1144231862730-->
-
 This patient presenting with ==gastrointestinal hemorrhage== and ==isolated gastric varices== in the setting of prior pancreatitis likely has ==splenic vein thrombosis== (SVT). Most patients with SVT have a history of acute or chronic ==pancreatitis or pancreatic cancer==. Thrombosis occurs as the splenic vein runs along the posterior surface of the pancreas and can become damaged or compressed due to pancreatic inflammation (or pancreatic masses/pseudocysts).
 
 Patients with SVT are frequently asymptomatic; however, when symptoms do occur, the most common presentation is ==variceal bleeding==. The ==isolated gastric varices==, which are the hallmark of SVT, form when venous blood flow is redirected from the ==splenic vein to the collateral gastroepiploic system== and short ==gastric veins==.

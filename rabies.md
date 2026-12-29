@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Rabies
 
-<!-- rabies cause, sx, dx, rx, prognosis b:1434608138492-->
-
 - cause: bite from mammal (bats, cave exposure; dogs, raccoons)
 - sx: hydrophobia (afraid of drinking water), neurologic
 - rx: post exposure prophylaxis

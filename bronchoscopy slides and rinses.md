@@ -7,7 +7,6 @@ date: 2025-07-26
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- how many slides and rinses to do in bronchoscopy? b:762962332349-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250726151237.png)
 

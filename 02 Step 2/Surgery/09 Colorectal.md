@@ -8,11 +8,7 @@ date: 2020-09-07
 
 # Acute Abdomen
 
-<!-- ignore.. b:1246808249179-->
-
 The definition of acute abdomen is the **sudden onset of severe abdominal pain** usually due to peritoneal inflammation.
-
-<!-- acute abdomen ddx, based on pain.. b:79328263475-->
 
 The differential diagnoses of acute abdomen is wide and highly dependent on the clinical history. Some highlights include 4 "-itis" pathologies and the "three 3's":
 
@@ -32,8 +28,6 @@ Since abdominal pain is the primary complaint of acute abdomen, **characterizati
 - _Surgical history_ (e.g. past abdominal surgeryadhesions/small bowel obstruction)
 
 ## Symptoms
-
-<!-- ignore.. b:1231642403606-->
 
 The common symptoms of acute abdomen include:
 
@@ -59,8 +53,6 @@ The treatment for most causes of acute abdomen is surgery. However, the followin
 
 ## Fissures
 
-<!-- anal fissures are, causes.. b:506763687709-->
-
 Anal fissures are **linear tears in the anal mucosa below the dentate line, most commonly found in the posterior midline**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2E09AE7F-6C8A-46B6-BDAD-A8D2BE456FE6.jpg)
@@ -69,14 +61,10 @@ Anal fissures typically occur in the setting of **repetitive local trauma** (e.g
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L28459.jpg)
 
-<!-- anal fissures symptoms.. b:1403239846042-->
-
 Patients with an anal fissure typically present with:
 
 - **Blood on the toilet paper following defecation**
 - **Pain**
-
-<!-- anal fissures treatment.. b:337933505711-->
 
 First line therapy for an anal fissure is **conservative therapy (e.g. sitz baths, fiber, lidocaine, stool softeners).**
 
@@ -86,13 +74,9 @@ If conservative therapy fails in the management of an anal fissure, **a lateral 
 
 ## Crohn's
 
-<!-- Crohn's disease and anus.. b:1261334833063-->
-
 **Crohn’s disease should be suspected** in cases when an anal fissure, perianal abscess, or an anorectal fistula fails to heal.
 
 ## Abscesses
-
-<!-- perinanal abscess cause, risks, symptoms, PE, treatment.. b:1157355480707-->
 
 Perianal abscesses (aka anorectal abscesses) are caused by **an obstruction of an anal crypt gland, resulting in bacterial overgrowth and abscess formation.**
 
@@ -122,13 +106,9 @@ On physical exam, a patient with a perianal abscess typically displays:
 
 Perianal abscesses are treated by **incision and drainage.**
 
-<!-- diabetes and perianal abscess.. b:1709775799270-->
-
 Poorly managed diabetics are predisposed to **necrotizing tissue infections** from a perianal abscess.
 
 ## Fistula
-
-<!-- anorectal fistula is, risks, symptoms, diagnosis, treatment.. b:1624471674657-->
 
 An anorectal fistula is a tract from the rectum to the perianal skin, most commonly due to **reepithelialization of a ruptured perianal abscess.**
 
@@ -162,8 +142,6 @@ Anorectal fistulas that diverge from Goodsall’s rule should raise suspicion of
 
 ## Cancer
 
-<!-- anal cancer risks, histology type, symptoms, diagnosis, treatment.. b:1239001009391-->
-
 Anal cancer is an uncommon form of cancer. Risk factors for its development include:
 
 - **Anal intercourse**
@@ -189,16 +167,12 @@ Anal cancer refractory to chemoradiotherapy should be treated with **abdominoper
 
 # Hemorrhoids
 
-<!-- hemorrhoids pathogenesis, 2 types, differences.. b:1436131484641-->
-
 Hemorrhoids are dilations in the rectal and anal veins. The two types of hemorrhoids are:
 
 - Internal hemorrhoids which are **dilated veins of the superior rectal plexus, located above the dentate line**
 - External hemorrhoids which are **dilated veins of the inferior rectal plexus, located below the dentate line**
 
 Internal hemorrhoids are \*\*lined by columnar epithelium,\*\*whereas external hemorrhoids are **lined by squamous epithelium.**
-
-<!-- hemorrhoids risks, symptoms.. b:170966307210-->
 
 Some of the most important risk factors for developing hemorrhoids are **prolonged sitting, constipation,** and **pregnancy**. Other risk factors for developing hemorrhoids include:
 
@@ -214,8 +188,6 @@ Patients with hemorrhoids typically present with:
 - **Sense of fullness in the anorectal region**
 - **Acute pain from thrombosis** (only if external, because of somatic innervation)
 
-<!-- hemorrhoids management, complications.. b:793426171255-->
-
 The first line therapy for hemorrhoids is **conservative therapy** such as sitz baths, stool softeners, OTC remedies and a high fiber diet.
 
 Hemorrhoids refractory to conservative management may be managed surgically. Indications for surgery also include thrombosed or necrotic external hemorrhoids. Surgical management depends on the type of hemorrhoid:
@@ -230,8 +202,6 @@ If left untreated, hemorrhoids may:
 - **Bleed leading to iron deficiency anemia**
 
 # Inguinal Hernia
-
-<!-- ignore.. b:1362192340338-->
 
 Inguinal hernias are classically categorized based on location:
 
@@ -311,8 +281,6 @@ An incisional hernia describes a **hernial sac passing through a previous surgic
 
 # Large Bowel Obstruction
 
-<!-- large bowel obstruction causes.. b:158497398268-->
-
 Large bowel obstruction is a **mechanical or functional obstruction** of the large intestine.
 
 The etiologies of large bowel obstruction include:
@@ -326,8 +294,6 @@ The etiologies of large bowel obstruction include:
 
 In severely ill patients, **acute dilation of the colon can occur in the absence of any actual mechanical obstruction**. This pseudo-obstructive phenomenon is known as Ogilvie syndrome.
 
-<!-- large bowel obstruction symptoms, PE, diagnosis, treatment.. b:1565549002049-->
-
 Symptoms include **constipation, abdominal discomfort, and feculent emesis.**
 
 On physical exam, the **abdomen may be distended, tympanitic , and tender.**
@@ -339,8 +305,6 @@ Other pertinent studies to evaluate for the presence and/or cause of obstruction
 Treatment is aimed at relieving the obstruction by **enema, decompression with a rectal tube**, or **colonoscopy**. In severe cases, **surgery** may be required.
 
 # Small Bowel Obstruction
-
-<!-- small bowel obstruction causes.. b:915054579881-->
 
 The most common causes of small bowel obstruction are:
 
@@ -360,8 +324,6 @@ Other less common causes of small bowel obstruction include:
 
 ## Symptoms
 
-<!-- small bowel obtruction symptoms.. b:1367564231751-->
-
 The most common presenting symptoms of small bowel obstruction (SBO) are:
 
 - **Nausea**
@@ -380,8 +342,6 @@ Small bowel obstruction (SBO) is usually diagnosed based on history and physical
 
 ## Diagnosis
 
-<!-- small bowel obstruction lab values, imaging.. b:828225006154-->
-
 Complete blood count with differential (**CBC with diff**) and basic metabolic panel (**BMP**) are the most common laboratory studies ordered and are not specific or sensitive for SBO, but are used to identify possible complications. The results show any or all of the following:
 
 - **Hypovolemia**
@@ -395,8 +355,6 @@ Note: In patients with chronic small bowel obstruction, such as from Crohn's dis
 Imaging is used to identify the location, partial vs. complete obstruction, and the possible cause. Plain abdominal x-ray films may show **dilated small bowel loops with multiple air-fluid levels and lack of gas in the colon**. **CT scans have utility when high clinical suspicion remains despite negative or relatively unremarkable radiograph**.
 
 ## Treatment
-
-<!-- small bowel obstruction treatment.. b:459794023292-->
 
 Management of small bowel obstruction requires volume resuscitation, electrolyte abnormality corrections, and determining if surgery is necessary. Surgery is required for **complete obstruction** and for **clinical or radiographic signs of ischemia, necrosis, or perforation**.
 

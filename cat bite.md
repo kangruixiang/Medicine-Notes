@@ -7,8 +7,6 @@ date: 2020-10-31
 - related: [[Infectious Disease ID]]
 - tags:
 
-<!-- cat bite management b:713463657063-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220711210813.png)
 
 - Cat bites are more likely than dog bites to cause infection because of cats' sharp, narrow teeth
@@ -19,8 +17,6 @@ date: 2020-10-31
 - If a patient is allergic to penicillin, a combination of ==trimethoprim-sulfamethoxazole==, or a ==fluoroquinolone==, or ==doxycycline plus clindamycin or metronidazole== can be used.
 - Intravenous antibiotic options include β-lactam or β-lactamase inhibitors (ampicillin-sulbactam, piperacillin-tazobactam), carbapenems (imipenem, meropenem, ertapenem), or ceftriaxone or a fluoroquinolone plus clindamycin or metronidazole.
 - Ceftriaxone and metronidazole would be effective against many of the organisms encountered in a cat bite–associated skin infection, but it would not cover the possibility of MRSA infection in this patient.
-
-<!-- Bite wounds management b:577477866599-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200311203158323.png)
 

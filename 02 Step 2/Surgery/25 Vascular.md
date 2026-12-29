@@ -8,15 +8,11 @@ date: 2020-09-07
 
 # AAA
 
-<!-- AAA is.. b:1683162581891-->
-
 The abdominal aorta is the most common site of an arterial aneurysm. Abdominal aortic aneurysms (AAA) are usually located **below the renal artery** (infrarenal aorta).
 
 The abdominal aorta is 1-3 cm in diameter in most individuals, and a diameter >3 cm at the level of the renal arteries is considered to be an aneurysm. Unlike thoracic aortic aneurysms, an AAA involves all aortal layers and does not create an intimal flap or false lumen. An AAA typically occurs in people aged >60 years and occurs at a higher rate in smokers, men, and people with a history of coronary artery disease.
 
 ## Pathogenesis
-
-<!-- ignore.. b:1155934326233-->
 
 The key pathophysiological event in abdominal aortic aneurysm development is **atherosclerosis**.
 
@@ -30,8 +26,6 @@ Risk factors for abdominal aortic aneurysm (AAA) development include:
 
 ## Symptoms
 
-<!-- AAA symptoms.. b:1352091057882-->
-
 Patients typically have few symptoms with AAAs, which are usually incidentally found on screening ultrasound or CT scan of the abdomen. Physical examination can reveal a **pulsatile abdominal mass** at or above the level of the umbilicus. Once the aneurysm ruptures, only about 50% of the patients survive to come to the hospital. They present with profound **hypotension**, **abdominal** or **back pain followed by syncope**, and possible pulsatile mass on examination. An AAA can rupture into the retroperitoneum and create an aortocaval fistula with the inferior vena cava, leading to venous congestion in retroperitoneal structures (e.g. bladder). The fragile and distended veins in the bladder can rupture and cause gross **hematuria** (as in this patient).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Hypotension_and_weak.jpg)
@@ -42,15 +36,11 @@ Elderly patients with AAA rupture can present with **ECG changes indicating isch
 
 ## Diagnosis
 
-<!-- AAA diagnosis, screening.. b:149834128829-->
-
 Abdominal aortic aneurysms (AAA) are diagnosed and followed by **abdominal ultrasound**, which has a near 100% sensitivity and specificity.
 
 The USPSTF recommends a one-time screening for AAA by ultrasonography in **men aged 65 to 75 who have ever smoked** (currently smoking or have smoked 100 cigarettes or more in the past).
 
 ## Treatment
-
-<!-- AAA indication for surgical repair. Types of surgery. Complications.. b:1489763914456-->
 
 Indications for surgical repair of an abdominal aortic aneurysm (AAA) include:
 
@@ -72,13 +62,9 @@ Bowel ischemia is one known complication (1-7% incidence) of abdominal aortic an
 
 # Acute Arterial Limb Ischemia
 
-<!-- acute arterial limb ischemia is, location, causes.. b:1186493426755-->
-
 Acute arterial limb ischemia is most often due to **arterial embolism** and is most commonly seen in the lower extremity compared to the upper extremity.
 
 Two common causes of arterial embolization are atrial thrombi in patients with underlying **atrial fibrillation** and mural thrombus formation in patients with a **recent heart attack**.
-
-<!-- arterial occlusion symptoms.. b:793787609495-->
 
 Symptoms of arterial occlusion (aka the “6 **P**’s”):
 
@@ -88,8 +74,6 @@ Symptoms of arterial occlusion (aka the “6 **P**’s”):
 - **P**allor: skin is pale or “cadaveric”
 - **P**aresthesias: “pins and needles” feeling that reflects peripheral nerve ischemia
 - **P**oikilothermia: skin is cold distal to the occlusion
-
-<!-- arterial occlusion treatment.. b:760678168325-->
 
 Reperfusion of the affected limb with thrombolytics or surgery must be accomplished within **6 hours** as skeletal muscle can only tolerate this duration of ischemia before becoming necrotic.
 
@@ -102,8 +86,6 @@ Following anticoagulation with heparin, **emergent referral for vascular surgica
 Fasciotomy should be performed to prevent \*\*compartment syndrome \*\*which can occur if there is significant edema of the muscle following re-perfusion.
 
 # Thoracic Aneurysms
-
-<!-- ignore.. b:1277178075159-->
 
 Thoracic aortic aneurysms are usually **clinically silent** unless a complication such as an aortic dissection or rupture occurs. Less common symptoms include hoarseness from recurrent laryngeal nerve compression and aortic regurgitation from aortic valve stretching.
 
@@ -129,8 +111,6 @@ The two major complications from thoracic aneurysm are **aortic dissection** and
 Suspect a syphilitic aneurysm in a patient with long standing syphilis and a **new diastolic murmur in the right 2nd intercostal space** indicating aortic valve insufficiency due to dilation of the aortic valve and valve ring.
 
 # Aortic Dissection
-
-<!-- ignore.. b:446472495772-->
 
 \*\*A tear in the tunica intima \*\*is thought to be the primary event leading to an aortic dissection.
 
@@ -181,8 +161,6 @@ It is important that **beta blockers are given before** nicardipine/clevidipine/
 
 ## Venous
 
-<!-- venous ulcers pathogenesis, happens when/symptoms, location, diagnosis, treatment.. b:155654474769-->
-
 Venous ulcers are caused by **incompetent venous valves** that prevent efficient venous return from the lower extremities. Result in pooling of blood and increased pressure.
 
 This increased pressure damages capillaries causing loss of fluid, plasma proteins and erythrocytes into the tissue. Erythrocyte extravasation causes hemosiderin deposition and the classic coloration of **stasis dermatitis**. Inflammation of venules and capillaries as well as fibrin deposition and platelet aggregation cause microvascular disease and ultimately **ulcerations** will occur. Stasis dermatitis most classically involves the medial leg below the knee and above the medial malleolus. Xerosis is the most common early finding; lipodermatosclerosis and ulcerations characterize late disease.
@@ -209,8 +187,6 @@ Treatment of venous ulcers involves:
 
 ## Arterial
 
-<!-- arterial ulcers causes, symptoms, diagnosis.. b:1130267890633-->
-
 Arterial ulcers form secondary to occlusive arterial disease and should be suspected in a patient with significant risk factors for peripheral vascular disease such as:
 
 - **Smoking**
@@ -224,8 +200,6 @@ Arterial ulcers are a symptom of advanced peripheral vascular disease (PVD). The
 
 Unlike venous stasis and diabetic ulcers, **arterial ulcers are painful**.
 
-<!-- arterial vs venous ulcers site, wound base, appearance, pain.. b:1377413114761-->
-
 |            | **Arterial**                             | **Venous**                               |
 | ---------- | ---------------------------------------- | ---------------------------------------- |
 | Site       | Dorsum of toes, feet and ankle,sites of increased pressure | Medial gaiter region (between knee and ankle) |
@@ -237,17 +211,11 @@ Unlike venous stasis and diabetic ulcers, **arterial ulcers are painful**.
 
 # DVT
 
-<!-- ignore.. b:801452725413-->
-
 Deep venous thrombosis (DVT) is the **formation of a clot in a large vein**, generally of the lower extremity.
-
-<!-- DVT locations.. b:1461194998703-->
 
 Most DVTs occur **in veins distal to the popliteal vein**, such as in the posterior tibial, though many are asymptomatic. _Remember the saphenous vein is a superficial vessel._
 
 Thrombi **proximal to the popliteal vein** (e.g. femoral or iliac veins), pose a risk of embolization to the lungs. Patients with proximal thrombi often have concomitant pulmonary embolism, though they may not have symptoms of PE.
-
-<!-- ignore.. b:640170450071-->
 
 Virchow’s triad describes the pathophysiological risk factors for venous clot formation:
 
@@ -267,8 +235,6 @@ _Tip: You can remember historical elements as associated with one or more of Vir
 
 While some DVTs are asymptomatic, classic signs and symptoms are **unilateral leg pain, swelling, and warmth.**
 
-<!-- DVT diagnosis.. b:1679883439030-->
-
 The diagnosis of DVT is most commonly confirmed by compression ultrasound (venous duplex ultrasonography) of the lower extremities. Veins with DVTs will have a **non-compressible venous lumen**.
 
 In patients with low pre-test probability of DVT, a negative **compression ultrasound**or **D-dimer** excludes the diagnosis.
@@ -278,8 +244,6 @@ _D-dimer has a high negative predictive value for DVT and is considered comparab
 In patients with **moderate or high pre-test probability of DVT**,**the false-negative rate of D-dimer increases**, and a negative D-dimer is not sufficient to rule out DVT.
 
 In patients with moderate or high pre-test probability of DVT, **compression ultrasonography** is the best initial test to evaluate patients for DVT _before_ starting anticoagulation.
-
-<!-- DVT management.. b:1344706021079-->
 
 Starting anticoagulation in a hemodynamically stable patient 48-72 hours after surgery is generally safe and does not significantly increase the risk of bleeding. **Inferior vena cava filters** can be used in patients in whom anticoagulation is contraindicated (eg, massive gastrointestinal bleed, hemorrhagic stroke).
 
@@ -291,8 +255,6 @@ Both low molecular weight heparin (eg, **enoxaparin**) and **rivaroxaban** are n
 
 # PVD
 
-<!-- ignore.. b:1290454435925-->
-
 Peripheral vascular disease (PVD) is the occlusion of the peripheral blood supply secondary to atherosclerosis. _See atherosclerosis topic for more details on pathogenesis and risk factors._
 
 **Cigarette smoking** is by far the strongest risk factor for PVD, even more so than it is for coronary artery disease. Patients with PVD who smoke should be strongly encouraged to stop smoking, as smoking cessation improves symptoms associated with PVD and reduces the rate of associated cardiovascular events.
@@ -301,13 +263,9 @@ Many patients with PVD have concomitant coronary or carotid artery disease. Pati
 
 ## Symptoms
 
-<!-- PVD symptoms.. b:1162590540098-->
-
 Since peripheral vascular disease is an occlusive disease, symptoms are related to peripheral ischemia, most importantly **intermittent claudication, or leg pain with activity that improves with rest**, often described as cramping, tightness, or tiredness. _Severe disease may cause leg pain even at rest_.
 
 Decreased perfusion to the skin results in **dry skin, skin ulcers, and loss of hair growth** in the affected areas.
-
-<!-- PVD. locations.. b:1248995525873-->
 
 The most common site for peripheral artery occlusion or stenosis is in the **superficial femoral artery (SFA) at the level of the adductor (Hunter's) canal.** Other sites include the popliteal and aortoiliac artery.
 
@@ -320,8 +278,6 @@ The most common site for peripheral artery occlusion or stenosis is in the **sup
 The patient described is suffering from arterial occlusion at the bifurcation of the aorta into the common iliac arteries (aortoiliac occlusion, Leriche syndrome). Leriche syndrome is characterized by **the triad of bilateral hip, thigh and buttock claudication, impotence and symmetric atrophy** of the bilateral lower extremities due to chronic ischemia. Impotence is almost always present in men with this condition; in the absence of impotence, an alternate diagnosis should be sought\*\*. The pulse is soft or absent bilaterally\*\* from the groin distally in this condition. Men with a predisposition for atherosclerosis, such as **smokers**, are at the greatest risk of this condition. Because impotence is not uncommon in this age group, and the complaints of hip and thigh pain with walking may also be attributed to osteoarthritis, there is a risk of missing this diagnosis if a thorough vascular examination is not performed.
 
 ## Diagnosis
-
-<!-- PVD diagnosis.. b:1171201094261-->
 
 The first step in diagnosing peripheral artery disease in patients with atypical leg symptoms or claudication is the **ankle-brachial index** (ABI), the ratio of the systolic blood pressure of the ankle versus that of the arm.
 
@@ -341,8 +297,6 @@ Arterial ultrasound of the lower extremities is another noninvasive modality for
 
 ## Treatment
 
-<!-- PVD treatment.. b:217704945849-->
-
 The first treatment for PVD is always **increased exercise** to promote collateral circulation.
 
 **Cilostazol**, a phosphodiesterase inhibitor, improves walking distance and is approved for treatment of intermittent claudication. _Although some sources recommend pentoxifylline, it has not consistently improved walking distance in randomized clinical trials and is not recommended._
@@ -353,13 +307,9 @@ If the limb ischemia is irreversible, **amputation** is the final treatment.
 
 # Varicose Veins
 
-<!-- varicose veins pathognesis.. b:334500272986-->
-
 Varicose veins are the most common form of venous disorder of the lower extremity and is the **distention of the tortuous superficial veins from incompetent valves in the deep, superficial, or perforator systems**. These occur most commonly in the greater saphenous vein and its tributaries, esophagus, anorectum, and scrotum.
 
 The main mechanism by which varicose veins occur is from **incompetence of venous valves** that cause elongation, dilatation, and tortuosity.
-
-<!-- varicose veins risks.. b:1480897438104-->
 
 There are multiple risk factors which increase the probability of developing varicose veins including:
 
@@ -369,8 +319,6 @@ There are multiple risk factors which increase the probability of developing var
 - **Pregnancy**
 - **DVT**
 
-<!-- varicose veins symptoms, diagnosis.. b:399451468473-->
-
 Diagnosis of varicose veins is based on clinical presentation and physical exam findings. Examination will reveal:
 
 - **Visible long, dilated and tortuous superficial veins along the thigh and leg.**
@@ -379,15 +327,11 @@ Diagnosis of varicose veins is based on clinical presentation and physical exam 
 
 Patients with varicose veins will have a positive **Brodie-Trendelenberg test or Trendelenberg Test** (valvular competence test). With patient supine, raise leg and compress saphenous vein at thigh, then have the patient stand; if the veins fill quickly from top down then incompetent valves are present.
 
-<!-- varicose veins treatment.. b:1463687685611-->
-
 The best initial treatment for varicose veins is conservative management consisting of **leg elevation** and/or **elastic compression stockings.**
 
 If conservative management fails and/or patients request treatment for cosmetic reasons, the preferred treatment is either **injection sclerotherapy** or **laser ablation** rather than surgery for vein ligation and stripping. Careful consideration must be made before ligation is attempted since the saphenous vein may be needed should the patient ever require bypass surgery (CABG).
 
 ## Superficial thrombophlebitis
-
-<!-- superficial thrombophlebitis is, causes, symptoms, treatment.. b:907270163682-->
 
 Superficial thrombophlebitis is inflammation or thrombosis of a superficial vein that causes pain.
 
@@ -404,8 +348,6 @@ Treatment for uncomplicated superficial thrombophlebitis is alleviation of sympt
 Anticoagulation is **NEVER** the answer as a treatment option for uncomplicated superficial thrombophlebitis as it is not a risk factor for PE or DVT.
 
 # Ischemic Orchitis
-
-<!-- ischemic orchitis pathogenesis, symptoms, treatment.. b:167313361767-->
 
 This patient likely has ischemic orchitis secondary to damage to or thrombosis of the pampiniform plexus. This is most likely to occur in patients with large or densely adhesed hernia sacs.
 

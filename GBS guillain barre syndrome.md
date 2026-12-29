@@ -36,8 +36,6 @@ At a year after symptom onset, 85% of patients with GBS have regained the abilit
 
 ---
 
-<!-- GBS sx, LP result, treatment b:1684355300056-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220805090853.png)
 
 - LP: elevated protein, normal WBC
@@ -51,8 +49,6 @@ Typically, symptoms progress over a few days to a week. The presence of symmetri
 Use of ==intravenous immunoglobulin== administration could also be considered. Patients with GBS treated early with this or plasmapheresis can often experience rapid resolution of their symptoms, and it is estimated that the time to full recovery can be shortened by 40%. In this case, although the pulse rates were sporadic and dipped below 30/min, there is no indication to utilize atropine in this situation as the vital signs have already been stabilized (choice B is incorrect). Back pain due to nerve root inflammation can be a presenting feature and is reported during the acute phase in two-thirds of patients with GBS. Although corticosteroids have anti-inflammatory properties, ==treatment with glucocorticoids in adults with GBS is not recommended== (choice C is incorrect). Thiamine, formerly known as vitamin B1, is involved in the conversion of pyruvate to acetyl CoA as well as many other cellular metabolic activities, and lack of thiamine can result in peripheral neuropathies. Although TPN was being administered in this case, there is no evidence for deficiency in this vitamin and supplementing thiamine in light of the other findings would not be the best option (choice D is incorrect).[^1]
 
 ---
-
-<!-- GBS chronic complications -->
 
 Guillain-Barré syndrome (GBS) is an ==autoimmune syndrome== that occurs most commonly when the immune system attacks the ==myelin covering== of the neurons of the peripheral nervous system. GBS is often preceded by a ==prodromal viral== or ==_Campylobacter_ infection==. There are two variant syndromes that affect neurons directly. The ==axonal variant== manifests with a similar progression as typical demyelinating disease, while the ==Miller Fisher variant== is associated with early cranial nerve dysfunction and respiratory failure. The demyelinating syndrome is considered most amenable to treatment.
 

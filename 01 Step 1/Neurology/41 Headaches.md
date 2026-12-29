@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Secondary Causes
 
-<!-- secondary causes of headaches.. b:733271181695-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/870D751F-CF1A-44E0-AC70-BC5F2F612920.jpg)
 
 - secondary headache causes
@@ -17,21 +15,15 @@ date: 2020-09-07
 
 # Primary Causes
 
-<!-- primary causes of headaches.. b:1702364169958-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9FF48CBA-02D2-4084-B129-8844D1F9433C.jpg)
 
 ## Tension
-
-<!-- tension headache symptoms, treatment.. b:965234679230-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/094863FB-9D12-4AD9-AD7C-0FF630A2CC16.jpg)
 
 ## Migraine
 
 ### Symptoms
-
-<!-- migraine headaches symptoms, triggers.. b:967620627697-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8DC93CD3-99E2-4387-8D2E-AFD39BA83911.jpg)
 
@@ -45,16 +37,12 @@ date: 2020-09-07
 
 ### Pathogenesis
 
-<!-- migraine pathogenesis.. b:1553841383768-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/065AE26D-72B5-44EC-92A8-F00F0A8B5632.jpg)
 
 - used to be believed vasodilation is cause because vasoconstrictors help
 - trigeminal nerve involved
 
 ### Treatment
-
-<!-- migraine treatment.. b:31141599262-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/81222A87-62A1-4A79-85D8-C8771E69685C.jpg)
 
@@ -87,15 +75,11 @@ date: 2020-09-07
 
 ### Pregnancy and Migraines
 
-<!-- pregnancy and migraines treatment.. b:1377026392514-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F631E4D3-EA7B-40F6-A630-EFEDDBC0954D.jpg)
 
 - usually stop preventative therapies
 
 ## Cluster
-
-<!-- cluster headache demographics, symptoms, treatment.. b:1078755897184-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B799049E-A064-4317-AD2C-C57CB35A34BA.jpg)
 

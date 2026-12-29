@@ -8,8 +8,6 @@ date: 2023-08-05
 - tags: #literature #cardiology
 ---
 
-<!-- what are output and threshold in cardiac pacemakers? How can you tell if output needs to be changed? b:648128034307-->
-
 - output is the amount of mA the machine sends to the wire
 - threshold is the minimum mA required to generate depolarization
 	- in atrium: p wave

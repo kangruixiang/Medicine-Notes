@@ -53,8 +53,6 @@ Cherry angiomas are benign vascular lesions with a familial predisposition that 
 
 ### Dermatofibroma
 
-<!-- dermatofibroma is, sx b:1116507507659-->
-
 ==Dermatofibromas== are ==benign==, fibrohistiocytic lesions that are common on the ==extremities==, particularly the legs of ==young women==, and are associated with trauma. Dermatofibromas are ==tan-to-brown discrete papules== that often have a slightly darker brown ring encircling the main part of the lesion; ==they “dimple” when lateral pressure== is applied to the lesion with the thumb and first finger (**[Figure 71](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f71)**). Treatment is not necessary, and recurrences are common after shave removal. Multiple dermatofibromas have been associated with HIV infection and systemic lupus erythematosus.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220425103751.png)
@@ -64,8 +62,6 @@ Cherry angiomas are benign vascular lesions with a familial predisposition that 
 The “dimple sign” is a characteristic clinical feature of dermatofibromas which are firm tan papules.
 
 ### Solar Lentigines and Ephelides
-
-<!-- ignore -->
 
 Solar lentigines are tan or light brown, 1to 3-cm well-defined macules on sun-exposed areas of older adults, commonly referred to as “liver spots” (**[Figure 72](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f72)**). They are a marker of sun damage. Ephelides or “freckles” are 2to 5-mm tan macules on sun-exposed areas that appear in childhood and darken with sun exposure. When solar lentigines or ephelides are larger than 1 cm or irregular in shape, melanoma is in the clinical differential diagnosis and a biopsy should be considered.
 
@@ -137,8 +133,6 @@ Follow-up skin examination every 6 to 12 months is recommended as the risk of de
 
 ### Actinic Keratosis
 
-<!-- actinic keratoses sx, rx b:1470594942222-->
-
 ==Actinic keratoses== are ==precancerous lesions== of the epidermis. Approximately 1% to 5% of actinic keratoses will develop into squamous cell skin cancers. They present as ill-defined ==pink scaly (“sandpaper”) thin papules or plaques== mostly in sun-exposed areas (**[Figure 80](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f80)**). Individual lesions can be treated with ==cryotherapy==. In patients with diffuse actinic damage, field treatment with topical chemotherapy creams (such as ==5-fluorouracil or imiquimod==) or photodynamic therapy can be used. Lesions that do not resolve with cryotherapy or are more indurated will ==require a biopsy== to rule out an invasive neoplasm.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220407142224.png)
@@ -146,8 +140,6 @@ Follow-up skin examination every 6 to 12 months is recommended as the risk of de
 Actinic keratoses are typically pink thin papules that occur on sun-exposed areas, particularly the face and dorsal arms. Actinic keratoses result from chronic sun exposure, and their presence identifies persons who are at increased risk of developing invasive squamous cell carcinomas. Actinic keratoses are a precancerous condition.
 
 ### Squamous Cell Carcinoma
-
-<!-- ignore -->
 
 Squamous cell carcinoma (SCC), the second most common skin cancer, is a malignant neoplasm of keratinocytes. It presents as pink, scaly indurated plaques, papules, or nodules that can ulcerate, bleed, or become crusty (**[Figure 81](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f81)** and **[Figure 82](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f82)**). It can be painful. Risk factors are UV light, ionizing radiation, chemical carcinogens (coal tar, soot, and arsenic), viruses (human papillomavirus), and immunosuppression (organ transplant, hematologic malignancies, HIV infection). SCC occurs in areas of sun exposure and areas of chronic injury (burn scars, irradiated sites, erosive discoid lupus erythematosus). In comparison to lightly pigmented patients, those patients with darker pigment more often develop SCC in regions with chronic inflammation or scarring and more frequently on the lower extremities. SCC can be locally invasive and has the potential to metastasize. Histologically, it can range from well-differentiated SCC to poorly differentiated SCC, which is the more aggressive subtype. High-risk factors for SCC are tumor diameter greater than 2 cm, tumor thickness greater than 2 mm, poorly differentiated subtypes, perineural invasion, and tumor location of the ear or nonglabrous lip (**[Figure 83](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f83)**).
 

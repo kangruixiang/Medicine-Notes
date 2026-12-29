@@ -8,8 +8,6 @@ date: 2024-10-23
 - tags: #literature #pulmonology
 ---
 
-<!-- COPD long term oxygen improves survival in which patients b:1133965475343-->
-
 The current indications for long-term oxygen therapy (LTOT) remain largely based upon two nonblinded, randomized controlled trials performed in the 1970s. These established that LTOT given for ≥15 h/d improved survival vs nocturnal-only oxygen use or no oxygen therapy. Participants had COPD and ==chronic severe hypoxemia with a resting Pao2 of ≤55 mm Hg (or Spo2 of ≤88%)==, or they had Pao2 of 56 to 59 mm Hg (or Spo2 of 88% to 90%) ==with evidence of cor pulmonale or polycythemia==. Only the woman with a resting Spo2 of 89% and P pulmonale on ECG meets these criteria.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241023103747.png)

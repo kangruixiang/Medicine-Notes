@@ -6,8 +6,6 @@ date: 2020-10-27
 
 - related: [[UTI]], [[acute pyelonephritis]]
 
-<!-- acute cystitis, complicated cystitis, pyelo treatment. Rx if pregnant b:753555216091-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200831101200542.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200831101405575.png)

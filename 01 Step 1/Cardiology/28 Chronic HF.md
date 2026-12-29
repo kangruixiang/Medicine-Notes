@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 28 Chronic HF
 
-<!-- chronic HF types and overall treatment b:242930961769-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Kk7XMyU.jpg)
 
 - systolic: drugs improve mortality
@@ -14,8 +12,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/JyxaRB8.jpg)
 
 # Systolic
-
-<!-- systolic chronic HF treatment b:197401709076-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jboo6g6.jpg)
 

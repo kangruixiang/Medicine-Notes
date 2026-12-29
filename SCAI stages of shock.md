@@ -7,7 +7,6 @@ date: 2025-07-21
 - related: [[cardiogenic shock]]
 - tags: #literature #cardiology
 ---
-<!-- what is the new SCAI stages of shock b:828853810261-->
 
 Society for Cardiovascular Angiography & Interventions
 

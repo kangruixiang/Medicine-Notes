@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # Dissociative Disorders
 
-<!-- depersonalization treatment.. b:200502763312-->
-
 **Depersonalization disorder** is characterized by feelings of detachment from oneself or one’s environment. Transient depersonalization may occur during periods of severe stress, but this disorder is defined by persistent depersonalization that causes social/occupational distress.
 
 Treatment is **symptomatic** for associated depression (SSRIs) and anxiety (SSRIs, benzodiazepines, etc.).
 
 # Dissociative
-
-<!-- dissociative amnesia vs fugue vs dissociative identity disorder. Treatment.. b:42289048634-->
 
 **Dissociative amnesia** is an inability to recall memories due to psychiatric dissociation, usually surrounding a stressful event. The classic description is a patient who has completely intact memory except amnesia of a traumatic rape experience.
 
@@ -32,10 +28,6 @@ Most patients have experienced prior trauma, especially **child abuse**.
 
 Treatment of all dissociative disorders involves **psychotherapy**. Sodium amobarbital or lorazepam may help patients talk more freely in an interview.
 
-<!-- dissociative amnesia vs medication induced, brain injury, Alzheimer, alcohol, malingering.. b:143383003794-->
-
 ![](https://i.imgur.com/caqkO7R.png)
-
-<!-- dissociative identity disorder vs hallucinations.. b:109917207539-->
 
 ![](https://i.imgur.com/ODgpzMP.png)

@@ -8,8 +8,6 @@ date: 2025-08-15
 - tags: #literature #cardiology
 ---
 
-<!-- what is arrhythmogenic right ventricular cardiomyopathy -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251119092630.png)
 
 ECG shows ==T-wave inversions== in the ==anterior precordial leads== and a ==small positive deflection== at the ==end of the QRS complex== called an ==epsilon wave== (arrows in Figure 2), both characteristic of arrhythmogenic right ventricular cardiomyopathy (ARVC) (choice B is correct).

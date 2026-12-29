@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 11 Child Abuse
 
-<!-- 2 types of child abuse. Differences.. b:1207584496472-->
-
 - abuse
 	- positive symptoms. Doing something bad
 	- intentional, active harm
@@ -14,8 +12,6 @@ date: 2020-09-07
 	- passive, absence
 
 # Risks
-
-<!-- child abuse children and adult risks.. b:454461815308-->
 
 Children: Require more attention
 
@@ -32,8 +28,6 @@ Adult: Harder for parenting
 - **have been abused**
 
 # Presentation
-
-<!-- child abuse presentations and red flags.. b:107103434387-->
 
 Injuries
 
@@ -53,8 +47,6 @@ Pt
 - finds comfort in healthcare provider
 
 # Provider Responsibility
-
-<!-- provider responsibility and actions for child abuse.. b:721693937839-->
 
 1. identify it's happening
 2. record

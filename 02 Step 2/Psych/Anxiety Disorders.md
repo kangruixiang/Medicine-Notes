@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Anxiety Disorders
 
-<!-- GAD timing, classic descriptions.. b:429176397406-->
-
 Generalized anxiety disorder is persistent hyper-arousal and worrying (about even minor matters) that causes significant distress or impairment and occurs more often than not for **>6 months**.
 
 Patients with **generalized anxiety disorder** will be described in a question stem with some of the following key phrases/terms:
@@ -25,8 +23,6 @@ In a question stem, patients with **generalized anxiety disorder** will have a l
 
 Associated symptoms of generalized anxiety disorder include **restlessness, difficulty concentrating, and irritability.**
 
-<!-- GAD ddx, rule outs.. b:1088954762251-->
-
 As with other psychiatric conditions, it is important to rule out organic causes of anxiety. These include:
 
 - **Hyperthyroidism**
@@ -35,8 +31,6 @@ As with other psychiatric conditions, it is important to rule out organic causes
 - **Amphetamines and sympathomimetics**
 
 ## Treatment
-
-<!-- GAD treatment.. b:100098639185-->
 
 First-line treatments for generalized anxiety disorder include:
 
@@ -50,8 +44,6 @@ First-line treatments for generalized anxiety disorder include:
 
 ## Overview
 
-<!-- OCD. What are obsessions and compulsions.. b:1354802362345-->
-
 Obsessive-compulsive disorder (OCD) is characterized by either **obsessions** or **compulsions** (or both) that cause **anxiety**.
 
 Obsessions are non-suppressible, recurrent, and persistent thoughts that cause marked anxiety. The "buzzword" in a question stem is **"intrusive thoughts"**. The patient realizes the thoughts are products of his or her own mind. One example of an obsession is persistent thoughts of contamination/germs.
@@ -60,19 +52,13 @@ Obsessions **do not need to be logically related** to compulsions. For example, 
 
 Compulsions are **repetitive behaviors in response to an obsession**; **they reduce distress**. For example, a patient may feel a compulsion to wash his/her hands to decrease the anxiety related to obsessive thoughts about cleanliness.
 
-<!-- OCD vs obsessive-compulsive personality.. b:1340383791270-->
-
 Contrary to obsessive-compulsive personality disorder, obsessive-compulsive disorder is **ego-dystonic**, meaning that _the afflicted recognize the obsessions/compulsions are excessive or unreasonable_.
 
 ## Imaging
 
-<!-- OCD neuroanatomical changes b:1617461486713-->
-
 Neuroanatomical changes include **orbitofrontal cortex abnormalities**.,
 
 ## Association
-
-<!-- OCD associations.. b:808372107332-->
 
 Psychiatric pathologies that are co-morbid with OCD are the following, from most common to least:
 
@@ -84,8 +70,6 @@ There is an increased incidence of obsessive-compulsive disorder patients with f
 
 ## Treatment
 
-<!-- OCD treatment.. b:1360157370701-->
-
 The 1st line treatment of OCD is **SSRI's.** The 2nd line treatment of OCD is **clomipramine** (a TCA).
 
 **Cognitive behavioral therapy (CBT)** incorporating **exposure and response prevention** (putting the patient in situations that provoke obsessional thoughts and achieving absence of compulsive behaviors) has been _shown to be more effective_ than treatment with an SSRI, but is not appropriate for all patients.
@@ -93,8 +77,6 @@ The 1st line treatment of OCD is **SSRI's.** The 2nd line treatment of OCD is **
 For example, a therapist would guide this patient to practice leaving home after checking the stove and door once (exposure) and then prevent her from checking repeatedly (response prevention). Initially, anxiety increases, but with prolonged and repetitive exposure, habituation occurs and the anxiety subsides.
 
 # OCD Related
-
-<!-- obsessive compulsive-related disorders include.. b:835475807695-->
 
 The four obsessive compulsive-related disorders are the following:
 
@@ -107,27 +89,19 @@ They display an increased incidence of comorbid **OCD** and the **other disorder
 
 ## Hoarding
 
-<!-- hoarding disorder is, vs other psychiatric disorders with hoarding.. b:852373036701-->
-
 _Hoarding disorder_ is a persistent difficulty in parting with possessions, such that the accumulation of possessions begins to \*\*clutter living areas \*\*and the intended use of the possessions is compromised.
 
 In contrast to other psychiatric disorders where hoarding may be a feature, hoarding disorder is characterized by **active/intentional accumulation of objects**, with **distress upon attempted discard**.
 
 ## Excoriation
 
-<!-- excoriation disorder is, diagnosis.. b:1381887936017-->
-
 _Excoriation (skin-picking) disorder_ is characterized by significant amounts of time spent excoriating skin through picking, rubbing, biting, or other means. \*\*Skin lesions \*\*must be present for diagnosis.
 
 ## Trichotillomania
 
-<!-- trichotillomania is, diagnosis.. b:1075403428960-->
-
 _Trichotillomania (hair-pulling disorder)_ is marked by repetitive pulling of one’s hair. The key manifestation is **visible hair loss, often of differing lengths and appearances** (e.g. broken, kinked strands).
 
 ## Body dysmorphic
-
-<!-- ignore.. b:1521580575530-->
 
 \*\*Body dysmorphic disorder \*\*is characterized by preoccupation with body parts that are perceived by the patient as unattractive or otherwise abnormal. The defects are often minimal or even entirely imagined.
 
@@ -137,30 +111,20 @@ Responding to a patient with no insight requires tact. The most appropriate resp
 
 ## Treatment
 
-<!-- ignore.. b:82451107044-->
-
 OCD-related disorders can be treated with \*\*CBT \*\*and **SSRI's**.
 
 #
 
 ## Acute stress vs brief psychotic disorder
 
-<!-- acute stress disorder vs brief psychotic disorder.. b:736237546686-->
-
 - acute stress: short PTSD
 - brief psychotic: short schizophrenia
 
-<!-- ignore.. b:88514045646-->
-
 In patients with **post-traumatic stress disorder**, there is a high incidence of substance abuse and depression. Addictive drugs such as benzodiazepines should be avoided in these patients.
-
-<!-- PTSD neuroanatomy b:1473414948043-->
 
 Neuroanatomical findings include **decreased hippocampal volume**.,
 
 ## Treatment
-
-<!-- PTSD treatment.. b:802477272741-->
 
 First-line treatments for PTSD include trauma-focused **cognitive-behavioral therapy** (preferred) with or without pharmacotherapy with either a:
 
@@ -175,8 +139,6 @@ The α1 receptor blocker **prazosin** can be used to treat patients with PTSD-re
 
 ## Symptoms
 
-<!-- panic disorder symptoms.. b:936019272837-->
-
 Panic disorder is characterized by recurrent periods of intense fear and discomfort peaking in 10 minutes. Symptoms include palpitations, shortness of breath, and a _fear of dying or losing control_. These panic attacks are **unexpected with no obvious cause**.
 
 Patients with panic disorder experience _excessive worry_ about their next attack. This anxiety can lead to behavioral changes (e.g. agoraphobia).
@@ -187,13 +149,9 @@ NOTE: As of DSM-V, panic disorder is no longer diagnosed with the modifiers of "
 
 ## Pathogenesis
 
-<!-- panic disorder pathogenesis, neuroanatomy b:191191352346-->
-
 Are thought to be due to a dysfunction of the **locus ceruleus**. Discharge of norepinephrine from this neural structure causes the autonomic symptoms of panic attacks.
 
 Neuroanatomical findings include **decreased amygdala volume**.,
-
-<!-- panic disorder rule outs.. b:763119922096-->
 
 Even more so than for other psychiatric disorders, it is extremely important in panic disorder to **rule out underlying organic causes**:
 
@@ -206,8 +164,6 @@ Even more so than for other psychiatric disorders, it is extremely important in 
 
 ## Management
 
-<!-- panic disorder management.. b:1239232618701-->
-
 The first step in management of a patient stabilized after a panic attack may be to **order routine lab studies.**
 
 The 1st line treatment of panic disorder is **SSRIs**. Nonpharmacological treatments such as cognitive-behavioral therapy (CBT) and biofeedback may also be helpful.
@@ -216,13 +172,9 @@ The best choice for _immediate relief of symptoms_ in panic disorder is **benzod
 
 # Social Phobia
 
-<!-- ignore.. b:580815473183-->
-
 Social phobia (also called social anxiety disorder) is a **fear of social situations in which embarrassment can occur**. These social settings need not be high-stress settings (such as a business meeting), and may be as casual as a birthday party.
 
 ## Vs panic disorder
-
-<!-- social phobia with panic attacks vs panic disorder with agoraphobia.. b:1232773243579-->
 
 Anxiety disorders can present with panic attacks without meeting the criteria for panic disorder. _Social phobia complicated by panic attacks_ may closely resemble _panic disorder complicated by agoraphobia_. The primary difference between the two is the patient's **anticipation of panic attacks in social phobia.** Social phobia patients in a social setting may experience their phobia increasing to a point of panic leading to an attack; this is in contrast to a patient with panic disorder, whose attacks are random and unanticipated.
 
@@ -231,13 +183,9 @@ In summary:
 - Panic disorder: Fear of unanticipated, unpredictable panic attacks leads to agoraphobia
 - Social phobia: Phobia causes climactic, anticipated panic attacks
 
-<!-- ignore.. b:1666586177989-->
-
 Performance anxiety is a subtype of **social phobia**. This means that "social phobia" may be the correct answer in a diagnosis of performance anxiety!
 
 ## Treatment
-
-<!-- social phobia treatment.. b:726955593779-->
 
 The 1st line treatment of social phobia is cognitive-behavioral therapy (**CBT**). Selective serotonin reuptake inhibitors (**SSRIs**) are first-line pharmacotherapy.
 
@@ -246,8 +194,6 @@ Two 1st line treatments of performance anxiety are \*\*beta blockers \*\*(esp. *
 _Note that while performance anxiety is a type of social phobia, their treatments are quite different!_
 
 # Specific Phobia
-
-<!-- ignore.. b:1679460766513-->
 
 Specific phobia is an anxiety disorder characterized by **unreasonable and excessive** fear of a specific object or situation that interferes with normal routine and causes avoidance behavior.
 
@@ -260,8 +206,6 @@ Patients with a specific phobia **demonstrate insight** by recognizing their pho
 Experiencing or witnessing a traumatic event in the phobic situation can **precipitate or worsen a phobia**.
 
 ## Treatment
-
-<!-- specific phobia management.. b:71692955185-->
 
 First-line treatment for a specific phobia is **cognitive behavioral therapy** with **exposure therapy**.
 

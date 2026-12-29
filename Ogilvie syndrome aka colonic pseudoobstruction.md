@@ -19,8 +19,6 @@ Ogilvie syndrome is most common in hospitalized or **institutionalized men** age
 
 ---
 
-<!-- Ogilvie syndrome treatment and side effects? Symptoms? b:1089267503173-->
-
 This patient's presentation is highly consistent with acute colonic pseudo-obstruction, or ==Ogilvie's syndrome==, and the degree of colonic distension warrants urgent treatment with ==neostigmine==. This acetylcholinesterase inhibitor ==increases parasympathetic tone== and, hence, bowel motility; however, some patients will experience ==bronchospasm== and/or ==bradycardia==, and agents to address these acute effects should be readily available, including albuterol and atropine (choice A is correct).
 
 Acute colonic pseudo-obstruction is defined as ==acute dilation of the colon== in the ==absence of a mechanical obstruction==. This dilation usually involves the cecum and ascending colon. Common risk factors include ==advanced age==, recent ==surgery==, ==opiate== use, and ==bed rest==, all present in this patient. Cesarean section and hip surgery have the highest reported incidences of this postoperative complication, occurring most often in the first week after surgery.

@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu
 ---
 
-<!-- methadone side effects b:484926772367-->
-
 One possible adverse effect of methadone is ==prolongation== of the ==corrected QT (QTc) interval==, which can predispose patients to life-threatening cardiac arrhythmias, such as torsades de pointes. To reduce this risk, the American Pain Society and the Heart Rhythm Society recommend the following approach.
 
 An electrocardiogram (ECG) should be obtained before initiating methadone in any patient who has a risk factor for QTc prolongation, such as structural heart disease, genetic predisposition, or use of other medications with QTc-prolonging properties.

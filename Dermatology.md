@@ -53,8 +53,6 @@ date: 2022-04-07
 
 ## Impetigo
 
-<!-- impetigo microbiology, sx, rx, complications b:1517615509310-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191203141840998.png)
 
 **Impetigo** is a contagious, superficial skin infection most commonly caused by _Staphylococcus aureus_ or _Streptococcus pyogenes_. Infection often develops within superficial wounds, such as in this patient with a facial cut. It can also develop from any break in the skin, such as with eczema or insect bites. Presentation includes painful, nonpruritic, erythematous **pustules** that subsequently develop a classic, thick **honey-colored crusting**.
@@ -62,8 +60,6 @@ date: 2022-04-07
 Diagnosis of impetigo is clinical. Topical antibiotics (eg, mupirocin) alone can treat isolated, small areas of infection, whereas oral antibiotics (eg, cephalexin) are warranted for extensive infection.
 
 ## Hidradenitis
-
-<!-- hidradenitis suppurativa sx, treatment b:1440996860995-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20191224102955724.png)
 
@@ -77,13 +73,9 @@ Incision and drainage of nodules in HS may provide pain relief for very painful 
 
 ## Bullous Skin
 
-<!-- bullous skin disease features b:84874263374-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200121210231790.png)
 
 ## Sebhorrheic Keratosis
-
-<!-- seborrheic keratosis population, sx, dx, rx b:534546325757-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200123194750837.png)
 
@@ -92,8 +84,6 @@ This patient's rash is consistent with **seborrheic keratosis** (SK), a benign e
 SKs can be asymptomatic or cause pruritus, pain, or bleeding (especially with friction against clothing or jewelry). Explosive onset of multiple pruritic SKs (Leser-Trélat sign) has been associated with malignancies (especially lung and gastrointestinal tumors). Diagnosis is based on the lesions' clinical appearance but sometimes may require biopsy in uncertain cases. Because they are slow growing and benign, SKs usually do not require any treatment. However, symptomatic or cosmetically disfiguring lesions can be treated with cryotherapy or removed by curettage/shave excision or electrodessication.
 
 ## Cutaneous cryptococcosis
-
-<!-- cutaneous cryptococcosis population, sx, dx b:1329850753060-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200123195632443.png)
 
@@ -113,8 +103,6 @@ Cutaneous cryptococcosis is usually treated with >2 weeks of intravenous amphote
 
 ## Psoriasis
 
-<!-- psoriasis rx b:838490543352-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200203204551947.png)
 
 **Psoriasis** is a common inflammatory skin disorder characterized by erythematous, well-defined plaques covered by thick silvery scales. These lesions are typically seen over the scalp, knees, elbows, back, and nail plates. Patients are usually asymptomatic, but some may have mild itching. Most patients tend to have the disease for life and the severity varies significantly throughout the course of the disease.
@@ -122,8 +110,6 @@ Cutaneous cryptococcosis is usually treated with >2 weeks of intravenous amphote
 A variety of different treatment options (local and systemic) are available for the treatment of psoriasis. **Topical corticosteroids** are the mainstay of therapy for localized mild-to-moderate plaque psoriasis. High-potency agents (eg, fluocinonide, augmented betamethasone dipropionate 0.05%) should be used initially to treat thick plaques on extensor surfaces; these are given as a twice-daily application for up to 4 weeks. Longer treatment is an option but should be closely monitored, and lower-potency agents should be considered. The lesions may be covered with an occlusive barrier (eg, plastic wrap or occlusion tape) after application to maximize treatment effects.
 
 ## Seborreic
-
-<!-- seborrheic dermatitits sx, rx b:1121509060489-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200311202445444.png)
 
@@ -136,8 +122,6 @@ Seborrheic dermatitis (SD) is a chronic, relapsing condition. Initial treatment 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200311202523645.png)
 
 ## Lichen planus
-
-<!-- lichen planus cause, sx, rx b:719284212864-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200718073023326.png)
 

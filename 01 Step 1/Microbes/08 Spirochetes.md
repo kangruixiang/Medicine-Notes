@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 08 Spirochetes
 
-<!-- burgdorferi causes b:339370409930-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/n0CNndP.jpg)
 
 - green color shirt: lyme disease
-
-<!-- burgdorferi geography, transmission, reservoirs b:224668045478-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/n0CNndP.jpg)
 
@@ -21,15 +17,11 @@ date: 2020-09-07
 - small mouse: White-footed mouse main reservoir (host of tick larvae)
 - large deer: White-tailed deer obligatory host (host of adult tick)
 
-<!-- burgdorferi gm stain, special stains b:558633908709-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/n0CNndP.jpg)
 
 - Doesn't gram stain: walls too thin
 - sir wright: Visualized by Wright's stain (lime green for lyme disease)
 - sir giemsa: Visualized by Giemsa stain
-
-<!-- burgdorferi stages and symptoms b:719059705943-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/n0CNndP.jpg)
 
@@ -49,8 +41,6 @@ stage 3:
 - arrow in head, confused giemsa: Encephalopathy (memory difficulty, cognitive slowing, meningitis)
 - arrow in knee, **swinging** strawman: **Migratory** polyarthritis, large joints and may move from joint to joint
 
-<!-- burgdorferi treatment b:955448407903-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/n0CNndP.jpg)
 
 - bike wheel: Doxycycline treatment if caught in early stage
@@ -58,26 +48,17 @@ stage 3:
 
 # Leptospirosis
 
-<!-- leptospirosis geography, transmission b:938854872923-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cdpyknt.jpg)
 
 - scene: endemic in tropical regions
 - yellow tide: Leptospira found in water contaminated with animal urine
 
-<!-- leptospirosis shape b:562710997796-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cdpyknt.jpg)
 
 - spiral shape surface leash and question mark: Described as spiral shaped or question mark shaped
-
-<!-- leptospirosis causes what disease. Name b:1663754739369-->
-
 - Whale: Weil's disease.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cdpyknt.jpg)
-
-<!-- leptospirosis symptoms b:250338447589-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cdpyknt.jpg)
 

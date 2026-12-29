@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu
 ---
 
-<!-- how to differentiate between methemoglobinemia and LAST from anesthetics administration? b:1186033894085-->
-
 Lipid emulsion is used for the management of local anesthetic systemic toxicity (LAST), a rare complication typically occurring within minutes of local anesthetic administration, although it can occasionally manifest after 1 h. LAST primarily affects the ==cardiovascular and central nervous systems== and can manifest with altered mentation, seizures, arrhythmias, and hemodynamic instability. ==Hypoxia is not a typical presenting symptom==.[^1][^2][^3][^4][^5]
 
 [^1]: [[SEEK Questionnaires]]

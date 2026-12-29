@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #nephrology
 ---
 
-<!-- how to increase volume removal in PD? -->
-
 In patients with volume overload who are receiving PD, the initial focus should be on ==reducing salt and water intake==. For patients who still make urine, ==high-dose loop diuretics== may also be useful. Because the patient is anuric and her salt and water fluid intake has been minimized, the focus should then be turned to improving the effectiveness of salt and water removal during PD.
 
 During each PD exchange, the peritoneum is filled with a dialysate, the dialysate is allowed to dwell for a period of time, and then it is drained. Water is removed by both diffusion and ultrafiltration down osmotic and hydrostatic pressure gradients, respectively, through small pores, gap junctions, and specialized aquaporins in the peritoneal membrane. Solute, in turn, is carried from the blood into the peritoneal dialysate by means of both diffusion and convection. A major determinant of the rate of ultrafiltration is the ==effective surface area of the peritoneal membrane==, which ==tends to decrease over time== owing to ==chronic low-grade peritonitis== caused by the hypertonic dialysate. The most severe form of this process, encapsulating peritoneal sclerosis, can render PD completely ineffective.

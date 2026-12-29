@@ -1,23 +1,19 @@
 # Index
 
-* [[Medicine]]
+- [[Medicine]]
 
 ## Settings
 
-* [[config/STYLES]]
-* [[config/CONFIG]]
-* [[config/SETTINGS]]
+- [[config/STYLES]]
+- [[config/CONFIG]]
+- [[config/SETTINGS]]
 
 ## Hooks
 
-* [[config/page creation hook]]
-* [[config/page rename hook]]
-* [[config/formatter]]
+- [[config/page creation hook]]
+- [[config/page rename hook]]
+- [[config/formatter]]
 
 ## Scripts
 
-* [[config/orphaned images]]
-
-
-
-
+- [[config/orphaned images]]

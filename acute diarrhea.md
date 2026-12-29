@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # acute diarrhea
 
-<!-- acute diarrhea cause, sx, dx, rx b:1226658814562-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200901080803886.png)
 
 - pathogenesis:

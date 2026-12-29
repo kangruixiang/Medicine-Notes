@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Dementia and Movement
 
-<!-- ignore.. b:1598697014417-->
-
 **Alzheimer disease (AD)** accounts for 66% of all cases of dementia. AD is an **acquired neurological disorder that causes behavioral and cognitive impairment** which interferes with social and occupational functioning. (For more information on dementia vs delerium)
 
 ## Pathogenesis
-
-<!-- AD pathogenesis, histological hallmarks.. b:1455022580619-->
 
 The cause of AD is unknown. There are, however, pathologic hallmarks of AD that have been identified. **Neurofibrillary tangles (NFTs) and senile plaques (SPs)** are the primary pathological constituents associated with AD. Both NFTs and SPs accumulate primarily within the hippocampus, an area of the brain that helps with memory storage and processing.
 
@@ -19,8 +15,6 @@ Senile plaques are **focal collections of tortuous neuritic processes that surro
 Neurofibrillary tangles are **bundles of neurofilaments located within the cytoplasm of neurons.**
 
 ## Demographics
-
-<!-- Alzheimers demographics, risks.. b:1192950447135-->
 
 The prevalence of AD increases with age and is typically seen in individuals **older than 60 years of age**. There are, however some forms of familial early-onset AD that can appear as early as the third decade.
 
@@ -32,8 +26,6 @@ The following risk factors have been identified within AD:
 - **Head trauma**
 - **Apolipoprotein E (APOE) genotype**
 - **Genetic mutations**
-
-<!-- Alzheimer's genes.. b:1213922254929-->
 
 There are several genes that have been linked to early-onset AD:
 
@@ -48,8 +40,6 @@ The **apolipoprotein E (APOE)** gene located on chromosome 19 is another gene th
 - **APOE 4** (shown to have the most significant risk in developing AD)
 
 ## Symptoms
-
-<!-- ignore.. b:1265858624476-->
 
 Many patients with **Alzheimer's Disease** present with some form of **progressive memory impairment** that begins insidiously but progresses at a steady rate. Symptomatic presentation will vary from patient to patient as each area of the brain is affected differently and patients may also present with other coexisting forms of dementia (vascular dementia).
 
@@ -87,8 +77,6 @@ Imaging with an MRI or non-contrast CT is appropriate in the initial workup of p
 
 ## Treatment
 
-<!-- AD treatment.. b:687920727426-->
-
 Currently there are only symptomatic treatment options for patients diagnosed with AD. The 2 drug classes approved for AD treatment include **cholinesterase inhibitors and partial NMDA antagonists**.
 
 The best initial drug therapy includes 4 cholinesterase inhibitors:
@@ -111,8 +99,6 @@ Other pharmacological agents are used to help treat the secondary symptoms (e.g.
 
 ## Causes
 
-<!-- Vascular dementia causes, 3 types. Binswanger's is.. b:282436622514-->
-
 **Vascular dementia** is the second most common type of dementia, **caused by cerebral atherosclerosis and vascular insult.**
 
 Three major mechanisms of vascular insult include **multiple cortical infarcts, single and strategic infarct, and small vessel disease.**
@@ -121,21 +107,15 @@ Binswanger’s disease is a **form of dementia caused by diffuse subcortical whi
 
 ## Symptoms
 
-<!-- ignore.. b:647689381703-->
-
 Multi-infarct dementia occurs due to multiple, severe infarcts, ultimately causing a **step-wise decline** in cognitive function. Emphasis in treatment is on prevention of additional infarcts (anticoagulants like coumadin or aspirin).
 
 Patients usually are suffering from **HTN and/or DM**.
 
 ## Diagnosis
 
-<!-- ignore.. b:53061051708-->
-
 Diagnosis of vascular dementia can be made through **history and physical**. Patients will reveal a stepwise worsening decline (affecting executive function prior to memory impairment commonly) + multiple strokes. **Deep white matter changes or lacunes** on imaging are enough to suspect vascular dementia.
 
 ## Treatment
-
-<!-- vascular dementia treatment.. b:1152395270410-->
 
 Treatment of vascular dementia should focus on risk factor management to reduce the risk of a second infarct. This includes managing hypertension, diabetes, hyperlipidemia, and coagulation disorders. Specific goals and agents include:
 
@@ -146,8 +126,6 @@ _\*Rationale: Could be targeting a co-existing undiagnosed AD; rates of co-occur
 
 # Parkinson's
 
-<!-- ignore.. b:825527156248-->
-
 **Parkinson’s disease** (PD) is a degenerative brain disorder that **manifests primarily with movement disorders and eventually with dementia.**
 
 Parkinsonism describes a **group of disorders with Parkinson-like symptoms** (discussed below).
@@ -155,8 +133,6 @@ Parkinsonism describes a **group of disorders with Parkinson-like symptoms** (di
 Onset of Parkinson’s Disease is usually **after 50 years of age**.
 
 ## Pathogenesis
-
-<!-- Parkinson's pathogenesis, genes.. b:664449116936-->
 
 PD results from the **loss of dopamine producing neurons in the substantia nigra and locus ceruleus**. It is **associated with Lewy body formation** along with a loss of cholinergic neurons in the nucleus basalis of Meynert. While the loss of dopamine correlates with the movement disorder, the dementia seen in Parkinson’s disease tends to correlate more with this loss of cholinergic activity.
 
@@ -167,8 +143,6 @@ There is increasing evidence that genetic factors may play a role in familial fo
 - **PINK1** (Ch1p35-36)
 
 ## Symptoms
-
-<!-- ignore.. b:318819274615-->
 
 The most common clinical presentation of **Parkinson disease** is movement abnormalities including:
 
@@ -192,15 +166,11 @@ PD most often begins as an **asymmetric** tremor that **slowly progresses** over
 
 ## Diagnosis
 
-<!-- parkinson diagnosis, histology.. b:175819060242-->
-
 Diagnosis of Parkinson’s disease is based on **clinical evaluation**.
 
 Histologic examination on autopsy reveals a decrease in pigment within the substantia nigra, as well as the presence of **Lewy bodies** in degenerating neurons. Lewy bodies are eosinophilic intracellular inclusions composed of alpha-synuclein.
 
 ## Treatment
-
-<!-- ignore.. b:40129942984-->
 
 There is no cure for Parkinson disease, however many pharmaceutical agents exist to aid in the treatment of Parkinson Disease.
 
@@ -245,8 +215,6 @@ Complications in Parkinson’s disease result from motor disability, and can inc
 
 # Lewy Body Dementia
 
-<!-- ignore.. b:385202930520-->
-
 **DLB (dementia with Lewy bodies)** has distinctive clinical features (in addition to dementia) that include:
 
 1. **Fluctuating cognition**
@@ -254,8 +222,6 @@ Complications in Parkinson’s disease result from motor disability, and can inc
 3. **Parkinsonism**—“pill-rolling” tremor; rigidity (cogwheeling may be present); bradykinesia; stooped, unstable posture; festinating gait; mask-like facies (i.e. decreased range of facial expression)
 
 **DLB** patients often have symptoms of Alzheimer's disease in association with parkinsonian motor symptoms.
-
-<!-- lewy body vs parkinson histology.. b:1647493158615-->
 
 Lewy bodies—Parkinson disease vs. DLB:
 
@@ -266,8 +232,6 @@ In both Parkinson disease and DLB, Lewy bodies are intracytoplasmic, eosinophili
 On the other hand, **Lewy bodies in patients with DLB can be found in a wide range of locations throughout the cerebral cortex in addition to the locations where they are characteristically found in Parkinson disease**(e.g. substantia nigra, locus ceruleus, dorsal motor nucleus of the vagus, basal nucleus of Meynert)
 
 ## Diagnosis
-
-<!-- ignore.. b:78271550630-->
 
 Diagnosis of Lewy body dementia is **based on clinical presentation**. Patients that present with visual hallucinations, waxing and waning cognition, parkinsonian features and REM sleep disorder (patients act out their dreams) are telling signs of the disease.
 
@@ -291,8 +255,6 @@ Grossly, frontotemporal lobar degeneration causes pronounced atrophy of the **fr
 
 ## Histology
 
-<!-- Picks disease histology.. b:1503872688734-->
-
 Microscopically, most cases of frontotemporal lobar degeneration **demonstrate microvacuolation and neuronal loss, associated with swollen neurons, decreased myelin, and astrocytic gliosis.**
 
 In addition, some patients have abnormal protein inclusions in the cytoplasm and nuclei of neuronal and glial cells called Pick bodies. **The inclusions are made up of hyperphosphorylated tau protein**.
@@ -301,23 +263,15 @@ In addition, some patients have abnormal protein inclusions in the cytoplasm and
 
 ## Symptoms
 
-<!-- Pick's disease symptoms.. b:1513808618217-->
-
 Frontotemporal lobar degeneration typically presents as either a **progressive change in personality and social behavior or as a progressive form of aphasia**; in both cases continuing ultimately to a global dementia.
 
 ## Diagnosis
 
-<!-- Pick's disease genes.. b:34207068585-->
-
 Frontotemporal lobar degeneration is highly heritable. Mutations in the **_C9ORF72, MAPT,_ and _GRN_ genes** together explain approximately 15 percent of familial cohorts.
-
-<!-- ignore.. b:1520617488118-->
 
 **Frontotemporal lobar degeneration is a clinical diagnosis**. Neuroimaging is important to exclude other pathologies and may provide supportive findings, such as frontotemporal lobe atrophy.
 
 ## Treatment
-
-<!-- Pick's disease treatment.. b:830807892648-->
 
 Pharmacologic treatment of frontotemporal lobar degeneration is **aimed at alleviating symptoms**. Some medications used include:
 
@@ -327,8 +281,6 @@ Pharmacologic treatment of frontotemporal lobar degeneration is **aimed at allev
 # Huntington's
 
 ## Pathogenesis
-
-<!-- ignore.. b:11311764812-->
 
 **Huntington’s disease** is an **autosomal dominant neurodegenerative disease** caused by **trinucleotide repeats of CAG** on chromosome 4 that encodes the protein huntingtin. “Hunt 4 an animal and put it in a CAGe”
 
@@ -354,15 +306,11 @@ Patients with Huntington’s disease may present with **irritability and depress
 
 ## Diagnosis
 
-<!-- Hungtinton diagnosis, imaging shows.. b:915788311246-->
-
 Clinical diagnosis of Huntington’s disease is based on presenting symptoms and family history of the disease followed by **genetic testing to confirm the disease.**
 
 CT and MRI studies will reveal **caudate and putamen atrophy** along with increased ventricular size (hydrocephalus ex vacuo).
 
 ## Treatment
-
-<!-- Huntington treatment, prognosis.. b:569160828115-->
 
 **There is no cure for Huntington’s disease** and treatment is based on supportive/ palliative care.
 

@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #GI
 ---
 
-<!-- what does biliary leak after cholecystectomy look like? -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251018145052.png)
 
 Collection bottles with typical, green-colored fluid drained via large-volume paracentesis in patient with choleperitoneum.

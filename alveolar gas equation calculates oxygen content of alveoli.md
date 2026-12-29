@@ -8,8 +8,6 @@ date: 2023-05-14
 - tags: #permanent #pulmonology
 ---
 
-<!-- what is the alveolar gas equation b:1346415246304-->
-
 Oxygen content of alveoli is dependent on oxygen content of inspired air and mixing of $CO_2$ gas exchange.
 
 $$

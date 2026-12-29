@@ -11,8 +11,6 @@ date: 2023-02-12
 
 ## Risk reduction
 
-<!-- relative risk reduction calculation b:729030137140-->
-
 The **relative risk reduction** (RRR) quantifies the **proportion of risk reduction** **attributable** to a specific **intervention or** **exposure** as compared to a **control**. RRR considers the risk for disease in the exposed/intervention group and the unexposed/control group as follows:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241027104631.png)

@@ -13,8 +13,6 @@ date: 2022-05-12
 
 Lyme disease is the most common vector-borne infection in the United States. More than 30,000 new infections are reported annually, which likely represent only 10% of actual infections. More than 95% of infections in the United States occur in the northeastern, mid-Atlantic, and upper Midwest regions (**[Figure 5](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f05)**). These areas are endemic for the vector, ==_Ixodes scapularis_== (the black-legged deer tick). The causative spirochete, ==_Borrelia burgdorferi_==, is transmitted intradermally when a tick ingests a blood meal. In Europe, _Borrelia garinii_ and _Borellia afzelii_ cause Lyme disease, with _Ixodes ricinus_ as the tick vector.
 
-<!-- Lyme tick bite ppx when b:1545839087261-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220706072734.png)
 
 After a tick bite by _I. scapularis_, ==administration of a single dose (200 mg) of doxycycline== may decrease the risk of subsequent Lyme disease development but ==should be considered only if== (1) the tick is reliably identified as a black-legged deer tick; (2) attachment lasts 36 hours or longer; (3) antibiotics can be started less than 72 hours after tick removal; (4) prevalence of _B. burgdorferi_ infection of ticks in the region exceeds 20%; and (5) doxycycline treatment is not contraindicated. Except for these selected situations, ==observation is recommended==, with treatment given if suggestive symptoms occur.
@@ -26,8 +24,6 @@ Ceftriaxone is a third generation cephalosporin.  It is usually given for secon
 The clinical manifestations, diagnostic testing, and treatment of Lyme disease vary according to the stage of infection (**[Table 16](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t16)**).
 
 ### Early Localized Disease
-
-<!-- ignore -->
 
 Early localized disease presents within 4 weeks of infection. Most infected persons (70% to 80%) develop erythema migrans (EM), an annular skin lesion that often presents with central clearing (**[Figure 6](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f06)**). Systemic symptoms are variably present.
 
@@ -70,8 +66,6 @@ Treatment depends on disease severity (**[Table 18](https://mksap18.acponline.o
 Southern tick–associated rash illness (STARI) presents with EM lesions identical to those seen in Lyme disease but without clinical progression or complications. STARI is associated with _Amblyomma americanum_, also known as the Lone Star tick, and occurs in the southeastern, south-central, and eastern United States. No infectious cause has been confirmed. Therefore, diagnosis is based on clinical and geographic features. Because STARI and early-stage Lyme disease may be clinically indistinguishable, treatment with doxycycline is recommended.
 
 ## Human Monocytic Ehrlichiosis and Granulocytic Anaplasmosis
-
-<!-- ehrlichiosis, HGA, RMSF geography, sx, labs, dx, rx b:1650844727905-->
 
 Human monocytic ==ehrlichiosis== (HME) and ==human granulocytic anaplasmosis== (HGA) are clinically similar illnesses spread by different tick vectors and caused by distinct bacterial pathogens. ==HME is caused by _Ehrlichia chaffeensis_==, which is transmitted by the ==Lone Star tick==, and occurs most commonly in the ==southeastern and south-central United States==. ==HGA is caused by _Anaplasma phagocytophilum==,_ which is transmitted by ==_Ixodes_== ticks, and occurs in areas of Lyme endemicity (see **[Figure 5](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f05)**).
 

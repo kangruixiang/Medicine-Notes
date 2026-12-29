@@ -15,17 +15,6 @@ date: 2024-10-13
 
 ---
 
-<!--
-
-You are reading a pulmonary function test with the following DLCO data:
-
- DLCO, 13.6 mL/min/mm Hg (<lower limit of normal, 68% of hemoglobin corrected reference value)
- Inspired volume of gas, 2.1 L (92% of spirometric vital capacity)
- Alveolar volume of gas, 3.5 L (<lower limit of normal, 69% of reference value)
- DLCO/alveolar volume of gas, 3.88 (>lower limit of normal, <upper limit of normal, 98% of reference value)
-
-What should your interpretation be? -->
-
 The interpretation of a low DLCO can be confusing when the alveolar volume of gas (VA) is reduced as in this patient. The major determinants of CO gas transfer are gas exchange surface area, alveolar–capillary membrane function, and capillary blood (hemoglobin) volume. VA is also important because it represents the volume of CO available for transfer during a breath hold. VA can be reduced either by extrapulmonary factors (eg, a poor inspiration from weakness, chest wall abnormalities, or poor effort) or by intrinsic pulmonary disease.
 
 These effects can be sorted out by assessing the ==DLCO/VA== relationship (sometimes referred to as ==_Kco_==). Importantly, the observed DLCO/VA is often referenced to a predicted DLCO/VA that would occur with a normal VA. In the setting of a low VA, however, its use as a “normal” value loses meaning and must be viewed differently. When VA is reduced only because of a poor inspiration, the losses of surface area and blood volume are small despite the loss of gas volume (the alveolar–capillary interface tends to fold like an accordion). As a consequence, DLCO falls less than VA, and the ==DLCO/VA ratio rises substantially==, often above the upper limit of normal for the predicted DLCO/VA. In contrast, with ==intrinsic pulmonary disease==, VA loss is usually associated with both surface area loss and derangements of the alveolar–capillary interface. Under these circumstances, both DLCO and VA decrease simultaneously (a ==DLCO/VA ratio near what would be predicted with a normal VA==), or else the DLCO decreases more than the VA (a low DLCO/VA ratio), suggesting more severe alveolar–capillary abnormalities than volume loss.

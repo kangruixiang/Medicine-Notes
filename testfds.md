@@ -1,6 +1,5 @@
-## {{replace(@page.name, "/", " — ")}} 
+## {{replace(@page.name, "/", " — ")}}
 
 - Created: {{today}}
 
-## Context 
-- 
+## Context

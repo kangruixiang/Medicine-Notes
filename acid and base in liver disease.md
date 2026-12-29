@@ -6,8 +6,6 @@ date: 2021-01-02
 
 - related: [[GI gastroenterology]]
 
-<!-- liver disease patients alkalosis and acidosis causes b:1150432119011-->
-
 ## Alkalosis
 
 - cirrhosis pts have respiratory alkalosis

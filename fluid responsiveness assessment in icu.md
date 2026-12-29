@@ -7,7 +7,6 @@ date: 2025-07-23
 - related: [[ICU intensive care unit]], [[Cardiology and Hemodynamics]]
 - tags: #literature #icu #cardiology
 ---
-<!-- what are ways to assess fluid responsiveness in icu? b:628260732212-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250723081931.png)
 

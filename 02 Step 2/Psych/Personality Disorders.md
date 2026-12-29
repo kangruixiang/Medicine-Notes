@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Personality Disorders
 
-<!-- ignore.. b:1631007876600-->
-
 Personality disorders are inflexible and maladaptive patterns of behavior, typically causing impairment in **social or occupational functioning**. They lie on a spectrum between personality traits and "full-blown" psychiatric pathologies (such as schizophrenia, mania, etc.).
 
 Personality disorders are typically ego-syntonic, such that the patient denies or does not realize they have a problem.
-
-<!-- personality disorder vs personality traits vs psychiatric pathology.. b:355548302880-->
 
 Personality disorders differ from personality traits in that personality traits typically cause **no social or occupational impairments.** Personality disorders do cause impairments.
 
@@ -20,21 +16,15 @@ Personality disorders differ from "full-blown" psychiatric pathology in that pat
 
 For example, a schizotypal patient may have very eccentric behaviors causing significant social impairment, but exhibit clear logical thinking, not experience any hallucinations, etc. Therefore psychosis cannot be diagnosed.
 
-<!-- personality disorders treatment.. b:905174563542-->
-
 The treatment for personality disorders typically includes **psychotherapy** and **symptomatic pharmacotherapy**.
 
 # Cluster A
-
-<!-- cluster A vs B vs C mnemonic.. b:1192615094900-->
 
 Mnemonic:
 
 - Cluster A personality disorders are "Weird"
 - Cluster B are "Wild"
 - Cluster C are "Worried".
-
-<!-- cluster A personality disorders theme, types b:860927360298-->
 
 United by a theme of eccentric or odd behavior with fear of social relationships. The three disorders in this cluster are:
 
@@ -45,8 +35,6 @@ United by a theme of eccentric or odd behavior with fear of social relationships
 
 ## Paranoid
 
-<!-- paranoid personality defense mechanism.. b:1544820344072-->
-
 **Paranoid** personality disorder exhibits suspicious, mistrustful behavior. Patients typically attribute responsibility of problems to others and are accusatory without evidence.
 
 Patients with paranoid personality disorder frequently use the defense mechanism of **projection.**
@@ -54,8 +42,6 @@ Patients with paranoid personality disorder frequently use the defense mechanism
 Example: A patient divorces his wife after repeated accusations of her infidelity. He later refuses to speak with friends who try and help him patch things up with his wife, and accuses them of siding with her.
 
 ## Schizoid
-
-<!-- ignore.. b:1271283868809-->
 
 \*\*Schizoid \*\*personality disorder exhibits a lifelong pattern of _voluntary_ social withdrawal. Patients are content with social isolation and prefer to be alone.
 
@@ -73,8 +59,6 @@ Example: A mystic card reader alienates her friends and family due to spending t
 
 # Cluster B
 
-<!-- Cluster B personality theme, types b:114645820386-->
-
 Exhibit emotional, dramatic, or erratic behavior. The 4 disorders in this cluster are:
 
 - **Antisocial**
@@ -86,8 +70,6 @@ Or Cluster B are "Bad to the Bone" since they are most likely to harm others, ph
 
 ## Histrionic
 
-<!-- histrionic personality disorder is, defense mechanism b:64069397682-->
-
 Displays dramatic, extroverted behavior. Patients are attention-seeking, in ways including but not limited to sexual provocativeness.,
 
 Patients with histrionic personality disorder classically utilize the defense mechanism of **regression**. They regress to child-like behavior in order to gain the attention of others.
@@ -95,8 +77,6 @@ Patients with histrionic personality disorder classically utilize the defense me
 Example: A **scantily-clad woman** presents with a fever of 99.1 F and states she is "burning up" and "needs your wisdom and expertise to nurse me back to health."
 
 ## Borderline
-
-<!-- borderline personality disorder treatment.. b:671325235330-->
 
 \*\*Borderline \*\*personality disorder displays unstable mood, emptiness, and poorly defined identity. They are dramatic, but in a way that is more emotional than the flamboyant, theatrical drama of histrionic PD. Classically, they exhibit splitting, where they perceive issues and social interactions in black/white, with no gray area.
 
@@ -107,8 +87,6 @@ DBT is a modified form of cognitive behavioral therapy that focuses on preventin
 Example: A 24-year-old woman presents to the ER with multiple lacerations on her forearms after breaking up with her boyfriend of 2 weeks who didn't call her when he said he would. When you interview her compassionately, she tells you you're the best doctor she's ever met.
 
 ## Narcissistic
-
-<!-- ignore.. b:698215461260-->
 
 \*\*Narcissistic \*\*personality disorder exhibits grandiosity, inflated ego, and a sense of entitlement. They have fragile self-esteem that requires constant inflation and re-assurance through criticism of others.
 
@@ -122,8 +100,6 @@ Example: A 25-year-old with an extensive history of theft and destruction of pro
 
 # Cluster C
 
-<!-- Cluster C theme, types b:15981586407-->
-
 United by a pattern of fearful or anxious behavior. The three disorders included in Cluster C are:
 
 - **Avoidant**
@@ -136,15 +112,11 @@ Avoidant and dependent personality disorders may present similarly with shyness 
 
 ## Avoidant
 
-<!-- ignore.. b:1179203931912-->
-
 **Avoidant** personality disorder (sometimes referred to as anxious personality disorder) displays feelings of inadequacy that lead to social withdrawal and shyness. Importantly, these patients _desire relationships_ with others, as opposed to schizoid personality disorder.
 
 Example: A 43-year-old male lies about conflicting plans to avoid going to a bar with coworkers, because he is too afraid of "being awkward."
 
 ## OCD
-
-<!-- OCD personality disorder vs OCD.. b:854537306195-->
 
 **Obsessive-compulsive personality disorder** is characterized by stubborn perfectionism, particularly regarding cleanliness and order. Patients often are ultimately ineffective at tasks due to their inability to sacrifice procedure for product.
 
@@ -154,13 +126,9 @@ Example: A medical student times herself studying and clocks in 72.5 hours/week 
 
 ## Dependent
 
-<!-- ignore.. b:1137855778914-->
-
 **Dependent** personality disorder is characterized by a lack of self-confidence and an excessive need to be taken care of. Patients experience anxiety and helplessness when forced to take care of themselves, make decisions, or assume responsibility.
 
 Example: A 37-year-old man misses a week of work after his girlfriend, who used to pack his lunch and bring him to work, breaks up with him. He experiences a panic attack in the interim period before finding another girlfriend.
-
-<!-- dependent vs borderline.. b:664804105398-->
 
 - both: fear of abandonment
 - Dependent lack the impulsivity, uncontrolled anger, and history of unstable, intense relationships seen in BPD. They react to fears of rejection with **increasing submissiveness rather than emptiness and rage**.
@@ -168,8 +136,6 @@ Example: A 37-year-old man misses a week of work after his girlfriend, who used 
 # Defense
 
 ## Mature
-
-<!-- mature defense includes.. b:1130347583820-->
 
 Mature defense mechanisms are healthy, adaptive ways of reconciling conflicts of the ego (e.g. guilt, grief, inadequacy) in a way that is acceptable or admirable to society. They include suppression, altruism, sublimation, and humor.
 
@@ -191,8 +157,6 @@ Mature defense mechanisms are healthy, adaptive ways of reconciling conflicts of
 
 ## Immature
 
-<!-- ignore.. b:165303675962-->
-
 Immature defense mechanisms are less sophisticated methods of resolving ego conflict that may include all other defense mechanisms besides the four mature ones.
 
 **Acting out** is the act of causing trouble or being disobedient to avoid the anxiety of properly dealing with a stressor.
@@ -207,13 +171,9 @@ Immature defense mechanisms are less sophisticated methods of resolving ego conf
 
 - Example: A woman who is reprimanded by her boss at work is hypercritical to her children when they come home from school.
 
-<!-- identification defense is.. b:148855593140-->
-
 **Identification** is the act of modeling one's behavior after a more influential or powerful person.
 
 - Example: A freed hostage defends the motives of his/her captor ("Stockholm Syndrome").
-
-<!-- ignore.. b:216445212510-->
 
 **Isolation of affect** refers to a flat affect (e.g. monotonality, limited facial expression or emotion, etc.) in the midst of an emotionally distressing process.
 
@@ -231,8 +191,6 @@ Immature defense mechanisms are less sophisticated methods of resolving ego conf
 
 - Example: A man whose financial difficulties are causing him to be evicted spends lavishly on holiday gifts and harshly criticizes homeless people for being "lazy".
 
-<!-- fixation vs regression.. b:1149923696019-->
-
 **Regression** is the return of a patient to a more immature developmental level in the face of a stressor.
 
 - Example: A child who was once potty trained begins to wet the bed after a move across the country.
@@ -242,15 +200,11 @@ Immature defense mechanisms are less sophisticated methods of resolving ego conf
 - Example: A middle-aged man is consistently distressed by doctor's visits and buys himself a lollipop every visit. He recalls a particularly distressing doctor's visit early in childhood that "scarred" him.
 - e.g. choosing same type of SO even though didn't work out before.
 
-<!-- ignore.. b:1705860160859-->
-
 **Splitting** is the separation of interactions with people into black/white categories due to an intolerance of ambiguity.
 
 - Example: A patient with borderline personality disorder brags incessantly about her lawyer until he loses her case; the lawyer then becomes "the most deceitful, incompetent person she has ever met".
 
 # Questions
-
-<!-- altruism vs reaction formation vs sublimation.. b:1535862707078-->
 
 case: A 58-year-old woman brings her elderly father to the office. He has multiple medical problems, including diabetes, chronic pulmonary disease, and mild cognitive impairment. He recently moved in with the daughter as he could no longer live independently. The daughter reluctantly quit her job to stay home full-time and resents having to care for him. She has been angry and upset with her siblings, who have not offered to help. The father was mostly absent during the daughter's childhood due to business travel, and he divorced the mother when the daughter was 13. During the visit, the daughter is extremely attentive to her father, repeatedly asking if he is comfortable and offering to get him water and tissues. She tells the physician, "It's great having Dad live with me. I feel that we can catch up on lost time." Which of the following defense mechanisms best explains this woman's behavior toward her father?
 

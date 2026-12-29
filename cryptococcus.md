@@ -5,14 +5,9 @@ date: 2020-10-26
 # cryptococcus
 
 - related: [[Infectious Disease ID]], [[HIV human immunodeficiency viruses]], [[immune reconstitution inflammatory syndrome]]
-
-<!-- Don't start HAART with which opportunistic infection with HIV b:643774569303-->
-
 - cryptococcus
 - Starting HAART can cause IRIS
 - Wait 5 weeks before starting HAART
-
-<!-- ignore -->
 
 Types:
 
@@ -61,8 +56,6 @@ Treatment:
 - severe sx: try prednisone
 
 ## Cyrptococcus
-
-<!-- cryptococcus CSF, treatment b:285324565806-->
 
 _Cryptococcus neoformans_ is a yeast that commonly causes opportunistic CNS infections in patients with AIDS (CD4 counts <100/mm3). Manifestations typically develop over 1-2 weeks and include fever, headache, and lethargy. Skin findings of papular lesions with central umbilication that resemble molluscum contagiosum are common. CSF studies usually reveal the following:
 

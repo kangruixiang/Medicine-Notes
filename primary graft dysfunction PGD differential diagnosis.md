@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- how does PGD primary graft dysfunction compare to its differentials? -->
-
 PGD is a diagnosis of exclusion and other conditions in the differential diagnosis include ==volume overload with pulmonary edema==, the rare occurrence of ==hyperacute rejection==, infection, ==antibody mediated rejection==, ==myocardial dysfunction==, pneumonia, ==pulmonary thromboembolism==, ==venous anastomotic stenosis==, and transfusion-related acute lung injury ==(TRALI)== that can be evaluated with a transesophageal echocardiogram.
 
 Pulmonary edema could be in the differential diagnosis, but the normal pulmonary artery occlusion pressure and low BNP level suggest against this.

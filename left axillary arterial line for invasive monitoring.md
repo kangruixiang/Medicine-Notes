@@ -7,7 +7,6 @@ date: 2025-02-07
 - related: [[ICU intensive care unit]]
 - tags: #permanent #icu
 ---
-<!-- axillary arterial line location and ultrasound b:1498157399130-->
 
 There's theoretical concern of air bubble causing cerebral embolism when placing right axillary arterial line. Left axillary line may be the better target.[^1]
 

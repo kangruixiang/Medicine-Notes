@@ -8,8 +8,6 @@ date: 2025-10-20
 - tags: #literature #icu
 ---
 
-<!-- how to differentiate between carbon monoxide poisoning and cyanide toxicity? -->
-
 The ==low level of carboxyhemoglobin== detected by CO-oximetry ==makes carbon monoxide poisoning less likely== the cause of his marked lactic acidosis. ==Carbon monoxide and cyanide poisoning are similar in presentation==, and either or both can occur in ==victims of smoke inhalation==. Clinicians should be careful to not solely focus on easily obtainable carbon monoxide levels and fail to manage coexistent cyanide poisoning. Cyanide poisoning should be considered in any patient with at least two of the following: ==soot== in the oropharynx, ==elevated anion gap metabolic acidosis==, ==neurological dysfunction==, or serum ==lactate== >72.07 mg/dL ==(8 mmol/L)==.[^1][^2][^3][^4][^5]
 
 [^1]: [[SEEK Questionnaires]]

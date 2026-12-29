@@ -7,7 +7,6 @@ date: 2025-07-31
 - related: [[acute liver failure in the ICU]]
 - tags: #literature #GI
 ---
-<!-- What are the 4 scenarios with transaminases > 10,000? b:1107847800472-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731091208.png)
 
@@ -16,8 +15,6 @@ date: 2025-07-31
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731091319.png)
 
 - classic amanita toxicity
-
-<!-- acute liver failure most common causes in US and world wide? What are some other differentials for acute liver failure? How to diagnose them and treatment? b:198969737314-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731090944.png)
 

@@ -8,13 +8,9 @@ date: 2024-09-19
 - tags: #literature #pulmonology
 ---
 
-<!-- c:471992562490 -->
-
 - drug name: ==1.avacopan==
 - mechanism of action: ==2.C5a receptor antagonist==
 - used for: ==2.ANCA vasculitis==
-
-<!-- ignore -->
 
 Complement activation, and especially complement alternative pathway activation, has been shown to be a determinant in ANCA-associated vasculitis pathogenesis through C5a generation, which is a potent chemoattractant for neutrophils with priming capacities. In view of these results, targeting the C5a-mediated neutrophil activation by using the ==C5a receptor antagonist Avacopan== has resulted in an effective therapeutic option as part of the induction of remission regimen.
 

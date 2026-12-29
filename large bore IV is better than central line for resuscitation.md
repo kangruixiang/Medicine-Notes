@@ -8,8 +8,6 @@ date: 2025-08-06
 - tags: #literature #icu
 ---
 
-<!-- what are common flow rates in IV and central line. Why is this important? b:169189328603-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20201216222242.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250806084118.png)

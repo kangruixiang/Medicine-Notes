@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #id
 ---
 
-<!-- what to do for healthcare person exposed to but not vaccinated for varicella zoster. When to give varizella zoster IVIG? b:234725941136-->
-
 - isolate 8-21 days
 - IVIG only if immunocompromised
 - give vaccine within 5 days

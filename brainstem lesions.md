@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # brainstem lesions
 
-<!-- wallenberg syndrome symptoms b:1409862151286-->
-
 ![](https://www.uworld.com/media/L15928.jpg)
 
 Careful assessment of a patient's signs and symptoms can help localize lesions within the central nervous system. Lesions of the thalamus or cortex are associated with sensory loss in the **contralateral** face and body. Cortical lesions are also associated with specific findings such as aphasia, neglect, or agraphesthesia. In contrast, brainstem lesions typically involve the cranial nerves and impair sensory perception over the **ipsilateral** face and **contralateral** body.
@@ -14,15 +12,11 @@ This patient's presentation suggests right-sided **lateral medullary infarction*
 
 ## Gertsmann syndrome
 
-<!-- parietal lobe dominant vs nondominant lesion sx b:1181175879721-->
-
 Damage to the dominant parietal lobe, especially the inferior parietal lobe, presents as **Gerstmann syndrome**. The patients have difficulty in performing simple arithmetic tasks (acalculia), inability to name individual fingers (finger agnosia), impaired writing (agraphia) and right/left confusion (difficulty in identifying or distinguishing the right or left side of the body).
 
 Almost 90% of right-handed patients and 60% of left-handed patients have a left hemispheric dominance for speech and language functions. The patient in the above scenario appears to be suffering from **construction apraxia.** This is seen with the involvement of parietal lobes, and is much more pronounced with lesions of the right parietal hemisphere **(nondominant parietal lobe)**. Patients have marked difficulty in copying simple line drawings. They may also experience difficulty in wearing clothes, and appear to struggle while attempting to get into a coat or pants. This is known as **dressing apraxia**, which is seen with bilateral or right-sided (nondominant) parietal lobe lesions. Confusion is also seen in patients with lesions of the nondominant parietal lobe.
 
 ## Temporal lobe
-
-<!-- temporal lobe lesion sx b:1399019603857-->
 
 Lesions of the nondominant temporal lobe can cause visual disorders (homonymous upper quadrantanopia) and impaired perception of complex sounds (auditory agnosia).
 

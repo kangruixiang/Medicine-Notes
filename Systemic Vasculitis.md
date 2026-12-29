@@ -25,8 +25,6 @@ GCA is characterized by granulomatous inflammation of affected vessels with infi
 
 #### Clinical Manifestations and Diagnosis
 
-<!-- GCA sx b:929989253879-->
-
 Common GCA symptoms include ==headache, scalp pain, and temporal artery tenderness==. Symptoms are frequently unilateral but can be bilateral. Aching and fatigue with ==chewing== (jaw claudication) indicates ischemia of the muscles of mastication. Fever, fatigue, and weight loss may be present. The most feared complication is ==ischemic optic neuropathy==, which can cause ==amaurosis fugax== and ==blindness==. Because blindness is usually permanent, early recognition and treatment of any visual change are critical. ==Subcranial disease involving great vessels in the chest occurs in 25% of cases==, resulting in ==upper extremity claudication==. Severe but uncommon complications include ==aortic aneurysm and dissection==. Dilation of the aortic root may cause ==aortic valve regurgitation and heart failure==. ==Up to 50% of patients with GCA have polymyalgia rheumatica== (PMR) that may occur before, concurrent with, or following diagnosis of GCA.
 
 Physical examination may reveal scalp or temporal artery tenderness and induration, reduced pulses and bruits, or aortic regurgitation and heart failure. Laboratory findings may include elevated erythrocyte sedimentation rate (ESR) and/or C-reactive protein (CRP), but some have normal values. Nonspecific evidence of inflammation may include anemia and thrombocytosis.
@@ -34,8 +32,6 @@ Physical examination may reveal scalp or temporal artery tenderness and indurati
 GCA is suspected on the basis of the clinical presentation and is confirmed by temporal artery biopsy and/or imaging of great vessels. New or atypical headache, jaw claudication, or visual changes in a patient over the age of 50 years, especially with concurrent PMR, should raise suspicion. Temporal artery biopsy is diagnostic, but false-negative results are common; ==bilateral temporal artery biopsy can increase the yield (obtain contralateral biopsy if high enough suspicion)==. Importantly, temporal artery biopsy will remain abnormal for up to 2 weeks after initiation of glucocorticoids. Angiography is used to document and follow subcranial disease.
 
 #### Management
-
-<!-- GCA management b:324197963304-->
 
 Suspected GCA must be treated immediately to prevent visual loss. ==Prednisone==, 1 mg/kg/d, is recommended. ==Intravenous pulse methylprednisolone for 3 days== is used for acute visual loss, but established blindness is usually irreversible. Symptoms and inflammatory markers usually respond rapidly to glucocorticoids; lack of response should prompt reconsideration of the diagnosis. High-dose prednisone is ==maintained for 2 to 4 weeks==; after symptoms resolve and inflammatory markers normalize, ==prednisone is tapered by 10% to 20% every 2 weeks==. Once a dose of 10 mg/d is reached, the taper is slowed to 1 mg per month. Patients should be carefully monitored for symptom recurrence. ==ESR and/or CRP should be monitored monthly== but should not be the sole indication for adjusting the glucocorticoid dose. Mild flares can be managed with increases of prednisone by 10% to 20% and a slower tapering schedule.
 
@@ -49,31 +45,21 @@ All patients should undergo ==osteoporosis screening== when starting steroids an
 
 #### Epidemiology and Pathophysiology
 
-<!-- c:1367550734987 -->
-
 Although not a vasculitis, ==1.polymyalgia rheumatica (PMR)== is an inflammatory disorder that frequently accompanies ==2.GCA==.
-
-<!-- ignore -->
 
 PMR and GCA likely reflect the clinical spectrum of a single disease process, although PMR occurs 3 to 10 times more frequently. Up to 50% of patients presenting with GCA have PMR, and 20% of patients presenting with PMR have GCA symptoms on questioning.
 
 #### Clinical Manifestations and Diagnosis
 
-<!-- PMR sx b:293485181244-->
-
 PMR is associated with ==pain and stiffness of the neck, shoulder, and hip girdle==. Pain and stiffness are worse after immobility; 1 hour or more of morning stiffness is common. Inflammation is periarticular (bursitis and tenosynovitis). Synovitis in the hands and feet occasionally occurs. Constitutional symptoms and laboratory findings resemble GCA, but temporal artery biopsy should be performed only if GCA is suspected. Diagnosis of PMR is made clinically. Differential diagnosis includes myopathies, metabolic syndromes (thyroid and parathyroid), and musculoskeletal syndromes (capsulitis, cervical spondylosis, or calcium pyrophosphate deposition).
 
 #### Management
-
-<!-- ignore -->
 
 PMR responds dramatically to low-dose prednisone (12.5-20 mg/d); lack of a rapid response should prompt consideration of alternate diagnoses. Prednisone taper is initiated 1 to 2 months after symptom resolution and requires months to years. Monitoring of recurrence is managed similarly to GCA. For relapses, recent guidelines for the management of PMR (developed by a collaborative effort of the American College of Rheumatology and the European League Against Rheumatism) recommend increasing the prednisone to the last pre-relapse dose at which the patient was doing well, followed by a gradual reduction within 4 to 8 weeks back to the relapse dose. Glucocorticoid-sparing therapies are the same as for GCA. Prognosis is good, although periodic recurrences are common.
 
 ### Takayasu Arteritis
 
 #### Epidemiology and Pathophysiology
-
-<!-- Takayasu demographics, sx, treatment b:926148053062-->
 
 Takayasu arteritis (TA) causes inflammation of the large vessels, most commonly the ==aorta==, followed by the subclavian, common carotid, and renal arteries; the pulmonary arteries may also be involved. TA is rare (40/million in Japan and 4.7 to 8/million elsewhere). In contrast to GCA, TA predominantly affects ==younger women==. Arterial lesions are often stenotic (“==pulseless disease==”), and ==one third contain aneurysms==. Histopathology is similar to GCA.
 
@@ -90,8 +76,6 @@ Primary treatment of TA is ==high-dose glucocorticoids== (1 mg/kg/d) with a slow
 ### Polyarteritis Nodosa
 
 #### Epidemiology and Pathophysiology
-
-<!-- polyarteritis nodosa demographics, sx, dx, rx b:1522294651985-->
 
 Polyarteritis nodosa (PAN) is a rare systemic ==necrotizing vasculitis== that affects medium and occasionally small arteries. Prevalence is 31/million but declining. PAN is more ==common in men== than women. Average age of onset is ==50 years==.
 
@@ -119,8 +103,6 @@ The gold standard for diagnosis is focal segmental ==panmural necrotizing inflam
 
 #### Epidemiology and Pathophysiology
 
-<!-- primary angiitis of central nervous system demographics, sx, dx, rx b:1574689089039-->
-
 Primary angiitis of the central nervous system (PACNS) is a rare medium-vessel vasculitis of unknown cause that is confined to the central nervous system. Incidence is 2.4/100,000. ==Median age at onset is 50 years==. There are three histologic presentations, all with patchy distribution: ==granulomatous== (58%), lymphocytic (28%), and necrotizing (14%).
 
 #### Clinical Manifestations and Diagnosis
@@ -134,8 +116,6 @@ Evaluation centers on ruling out other conditions, including infection, malignan
 PACNS is treated with ==high-dose glucocorticoids and cyclophosphamide==. Patients often have permanent disability from neurologic damage, and the recurrence rate is 27%.
 
 ### Kawasaki Disease
-
-<!-- ignore -->
 
 Kawasaki disease (KD) is a medium-vessel vasculitis that affects children and is very rare in adults. KD presents as fever, rash, cervical lymphadenopathy, conjunctival congestion, and mucositis. Coronary vessel vasculitis, aneurysm formation, and other cardiac complications (heart failure, pericarditis, arrhythmias) may develop. Treatment is with intravenous immunoglobulin and aspirin.
 
@@ -159,8 +139,6 @@ See **[Table 41](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t
 
 ##### Epidemiology and Pathophysiology
 
-<!-- microscopic polyangitis antibody, sx b:931972259779-->
-
 The incidence of microscopic polyangiitis (MPA) is estimated at 2.7 to 94/million/year in Europe and lower elsewhere. Average age at onset is between 50 to 60 years with a predilection of men over women (1.8:1). In contrast to GPA, ANCA are less prevalent (50%-75%) and tends to be directed against ==myeloperoxidase (MPO) rather than PR3==.
 
 ##### Clinical Manifestations and Diagnosis
@@ -168,8 +146,6 @@ The incidence of microscopic polyangiitis (MPA) is estimated at 2.7 to 94/millio
 Like GPA, MPA characteristically affects the ==lungs and kidneys==, along with other organ systems. See **[Table 41](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t41)** for the clinical features of MPA. Diagnosis is suspected based upon typical clinical findings and positive ANCA, although negative ANCA does not rule out the diagnosis. The diagnostic gold standard is a biopsy demonstrating ==nongranulomatous necrotizing pauci-immune vasculitis== of small vessels or pauci-immune necrotizing crescentic glomerulonephritis in the kidney. Absence of granulomas distinguishes MPA from GPA.
 
 ##### Management
-
-<!-- ignore -->
 
 Like GPA, MPA treatment requires high-dose glucocorticoids plus either cyclophosphamide or rituximab, followed by maintenance therapy with azathioprine, mycophenolate mofetil, or rituximab.
 
@@ -223,8 +199,6 @@ See [MKSAP 18 Nephrology](https://mksap18.acponline.org/app/topics/np/mk18_b_np
 
 ##### Epidemiology and Pathophysiology
 
-<!-- IgA vasculitis sx, dx b:1148089480578-->
-
 IgA vasculitis ==(Henoch-Schönlein purpura)== is a common vasculitis of childhood that occurs rarely in adults. Estimated incidence in adults is 14/million/year. Onset is often preceded by a viral or streptococcal upper respiratory infection.
 
 ##### Clinical Manifestations and Diagnosis
@@ -244,8 +218,6 @@ Although IgA vasculitis in children tends to be self-limited, adults are more li
 #### Hypersensitivity Vasculitis
 
 ##### Epidemiology and Pathophysiology
-
-<!-- ignore -->
 
 Hypersensitivity vasculitis is a small-vessel vasculitis mediated by immune complex deposition confined to the skin. It may be triggered by an antigen such as a drug or infection; in 50% of cases, the antigen is unknown.
 

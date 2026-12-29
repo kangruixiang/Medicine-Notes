@@ -9,8 +9,6 @@ date: 2022-06-14
 
 ---
 
-<!-- medical management of bone mets b:1512123975664-->
-
 In patients with **bone metastases**, ==osteoclast-inhibiting agents== such as ==denosumab== and ==bisphosphonates== significantly ==decrease the risk of **skeletal-related events==** (SREs) (eg, fracture, skeletal instability/loss, spinal cord compression) and can delay symptom onset, fracture formation, need for irradiation, development of hypercalcemia, and possibility of surgical treatment.
 
 **Denosumab** is a fully human monoclonal antibody that binds to receptor activator of nuclear factor kappa-B ligand ==(RANKL)== and prevents its interaction with RANK, which is an important step in osteoclast activation.  Several large randomized trials have shown that denosumab **significantly delays SRE onset** ==compared with zoledronic acid== (bisphosphonate).  Denosumab can be used in a variety of solid tumors.  Major side effects are similar to those seen with high potency bisphosphonates (eg, osteonecrosis of the jaw, hypocalcemia).  ==Hypocalcemia and vitamin D deficiency must be corrected== before starting therapy.  Unlike with zoledronic acid (contraindicated for creatinine clearance <35 mL/min as in this patient), renal dose adjustments are not required, although renal function should be monitored.

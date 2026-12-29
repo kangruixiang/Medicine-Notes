@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[Pediatric]]
 
-<!-- types of cranial hematomas, cause, sx, rx b:1649456217218-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200903213254_9.png)
 
 ## Caput succedaneum

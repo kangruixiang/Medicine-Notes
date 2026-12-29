@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 12 Rashes
 
-<!-- ignore.. b:1243930490267-->
-
 - diagnosis based on timing of rash relative to fever and prodrome
 - no real diagnosis and no real treatment
 
@@ -24,8 +22,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/TkarL2j.png)
 
 # Measles and German Measles
-
-<!-- measles vs German measles aka, path, symptoms, diagnosis, treatment, prevention, complications.. b:1451048409580-->
 
 ## Measles
 
@@ -53,8 +49,6 @@ date: 2020-09-07
 
 # Roseola
 
-<!-- roseola symptoms.. b:1397811075027-->
-
 - path: HHV 6
 - symptoms
 	- prodrome: high spiking fever, >104
@@ -65,8 +59,6 @@ date: 2020-09-07
 - f/u: febrile seizures, viral otitis media
 
 # Varicella Zoster
-
-<!-- varicella symptoms. Diagnosis. Preventions.. b:905365500630-->
 
 - path: varicella
 	- adult: shingles
@@ -86,8 +78,6 @@ date: 2020-09-07
 
 # Mumps
 
-<!-- ignore.. b:814576745319-->
-
 - mumps virus
 - pt: pubertal males
 - symptoms: parotid swelling, orchitis
@@ -97,8 +87,6 @@ date: 2020-09-07
 - f/u: infertility if orchitis
 
 # COX
-
-<!-- cox symptoms b:668863805470-->
 
 - Cox A
 - pt: varicella looking
@@ -111,16 +99,12 @@ date: 2020-09-07
 
 # Erythema Multiforme
 
-<!-- erythema multiforme causes.. b:1317697748986-->
-
 - Herpes
 - Sulfa and seizure drugs
 - Mycoplasma
 - treatment: short course steroids
 
 # Mono Like
-
-<!-- mono like fever, pharyngitis causes.. b:108120203053-->
 
 Mono like fever and pharyngitis:
 
@@ -130,8 +114,6 @@ Mono like fever and pharyngitis:
 - Strep
 
 # Herpes
-
-<!-- ignore.. b:795076039643-->
 
 - vesicles or **ulcers**
 - culture vesicle, mucous membranes, PCR for herpes

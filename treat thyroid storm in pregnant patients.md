@@ -8,8 +8,6 @@ date: 2025-10-14
 - tags: #literature #icu
 ---
 
-<!-- thyroid storm in pregnant patients treatment -->
-
 Thyroid storm is a life-threatening condition characterized by end-organ dysfunction and has reported in-ICU and 6-month mortality rates of 17% and 22%, respectively. Clinicians must have a high index of suspicion to identify and initiate treatment rapidly to prevent further decompensation. The ==Burch-Wartofsky clinical scoring tool== is often used to differentiate thyroid storm from symptomatic hyperthyroidism, with a ==score >45== being highly suggestive of thyroid storm and a score <25 making thyroid storm unlikely. Burch-Wartofsky criteria include body temperature, cardiovascular dysfunction (tachycardia, atrial fibrillation, congestive heart failure), neurological status, signs of GI-hepatic dysfunction, and presence of triggering events.
 
 This patient has a Burch-Wartofsky score of 55 (degree of tachycardia, fever of 39.2°C, and agitation) meeting clinical criteria for thyroid storm, which was likely precipitated by the stress of her pregnancy. ==Initial management== of patients critically ill with thyroid storm is guideline driven and includes administration of a ==thionamide==, ==β-adrenergic blockade==, and ==glucocorticoids==. Both propylthiouracil (PTU) and methimazole (MMI) are thionamides used to treat thyroid storm; however, ==PTU is preferred in the first trimester== (13 weeks) because of the possible ==teratogenic potential of MMI==.

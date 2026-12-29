@@ -14,8 +14,6 @@ date: 2020-09-07
 | **Clinical presentation**                              | Fatigue, weakness, anorexia/weight loss, salt craving<br/>Gastrointestinal symptoms<br/>Postural hypotension<br/>Hyperpigmentation or vitiligo<br/>Hyponatremia, hyperkalemia<br/>May lead to **acute adrenal crisis** (abdominal pain, shock, fever, altered mental status) |
 | **Diagnosis**                                          | ACTH, serum **cortisol** & high-dose (250 µg)<br/>**ACTH stimulation test**<br/>Primary adrenal insufficiency: Low cortisol, high ACTH<br/>Secondary/tertiary adrenal insufficiency: Low cortisol, low ACTH |
 
-<!-- ignore.. b:1553937338286-->
-
 Adrenal insufficiency (hypofunction) is a **deficiency of adrenal hormones secondary to adrenal or hypothalamic disease**.
 
 ## Causes
@@ -818,8 +816,6 @@ Post-surgery, the patient is started on **levothyroxine**. This is to inhibit ad
 
 # Adrenal Mass
 
-<!-- adrenal mass resection when, which method.. b:987276266267-->
-
 This patient was incidentally found to have an adrenal mass. Guidelines for surgical resection include:
 
 - tumors > 6 cm
@@ -832,13 +828,9 @@ The first step in the evaluation of an incidentally discovered adrenal mass is *
 
 # Thyroglossal Duct Cyst
 
-<!-- thyroglossal duct cyst management.. b:940951205578-->
-
 Ectopic thyroid gland may be associated with thyroglossal duct cysts so it’s necessary to confirm the thyroid gland is in its correct anatomic location prior to surgical intervention. The definitive management involves thyroglossal duct cyst excision or the Sistrunk procedure. Reassurance and observation (C) are inappropriate as thyroglossal duct cysts have a high rate of recurrent infections and a small risk of progressing to malignancy.
 
 # Thyroidectomy complications
-
-<!-- thyroidectomy complication, management.. b:1365186313123-->
 
 Don’t forget the ABCs. This patient has a compromised airway and is in moderate respiratory distress. Normally, the fi rst step to ensure an airway is via endotracheal intubation (B). However, a **neck hematoma** is in a closed space that leads to compression of the airway that may render safe intubation difficult or impossible. As such, the first step is to **immediately open the neck wound at the bedside** to decompress the hematoma. This will typically relieve the airway obstruction. The patient can then be transported emergently to the operating room for intubation, wound exploration, adequate hemostasis, and subsequent wound closure (C). Although thyroidectomy is considered a safe procedure, one well-known complication is airway obstruction following bleeding and hematoma formation which occurs within the fi rst 24 h after thyroidectomy.
 
@@ -848,10 +840,6 @@ Damage to the recurrent laryngeal nerve on one side results in a paralyzed vocal
 
 # Parathyroidectomy
 
-<!-- parathyroidectomy success confirmation how.. b:460920285612-->
-
 The surgical treatment of hyperparathyroidism depends on whether the pathology is a single adenoma (most common, remove single gland), more than one adenoma (remove abnormal ones), or four gland hyperplasia (remove 3.5 glands ). Distinguishing these entities is not always obvious. **Because of the short half-life of PTH (about 4 min), intraoperative rapid PTH testing aids in determining the completeness of parathyroid resection.** The most commonly used protocol involves drawing PTH levels at the time of gland excision and again 10 min post-excision. A fall of >50 % in the PTH level is associated with a 98 % long-term cure rate. Given the small size of the parathyroid glands, it is generally not recommended to biopsy all of them for frozen section (B), as such a biopsy may render all the glands ischemic. Transient hypocalcemia is expected following parathyroidectomy so postoperative serum calcium level (D) is not indicative of cure. Oral calcium supplementation can help alleviate minor symptoms. Intraoperative ultrasound (A) is sometimes used when the abnormally enlarged gland cannot be found. Sestamibi (E) may be used if recurrent or persistent hyperparathyroidism develops, but is not routinely used for confi rmation of successful surgery.
-
-<!-- preoperative hyperparathyroidism diagnosis how.. b:853209319636-->
 
 **Sestamibi scanning** involves using a radioisotope, technetium-99 m, which is taken up by cells with high mitochondrial activity. It is more accurate for single adenomas than for four gland hyperplasia. Sestamibi scanning and to a lesser extent ultrasound (B) are the most frequently used imaging tests to localize the involved gland(s) in primary hyperparathyroidism.

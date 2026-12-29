@@ -8,8 +8,6 @@ date: 2025-10-16
 - tags: #literature #ent #pulmonology
 ---
 
-<!-- what does vocal cord dysfunction look like on laryngoscopy? Treatment? -->
-
 Laryngoscopy images (Video 1) demonstrate ==increased glottic tone== and ==paradoxical vocal cord motion==, which is most prominent during inspiration, consistent with ==inducible laryngeal obstruction== (ILO), also known as _vocal cord dysfunction_. There is ==mild upper airway erythema== without clinically significant glottic edema. The most appropriate next treatment to address this patient's respiratory distress is ==lorazepam== (choice C is correct).
 
   <video controls src="https://photos.thisispiggy.com/file/wikiFiles/7f9d4d84-445d-4554-81e2-2fcddda5071a.mp4"></video>

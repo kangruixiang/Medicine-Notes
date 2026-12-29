@@ -8,8 +8,6 @@ date: 2024-09-17
 - tags: #literature #pulmonology
 ---
 
-<!-- differences between primary, secondary, tertiary prevention b:498144676205-->
-
 - primary: prevent disease from occuring
 - secondary: soften impact of disease that already occurred
 - tertiary: soften impact of longterm effect, e.g. cardiac rehab after NSTEMI

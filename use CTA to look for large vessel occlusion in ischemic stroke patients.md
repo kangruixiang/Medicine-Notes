@@ -8,8 +8,6 @@ date: 2025-10-01
 - tags: #literature #icu #neuro
 ---
 
-<!-- what's the most important thing to do for brainstem ischemia on CT head? -->
-
 This patient has signs and symptoms of ==brainstem ischemia==. The absence of cranial nerve functions, myoclonic movements at the time of onset of symptoms, and early hyperreflexia are all suggestive of brainstem involvement. The ==CT scan== (Figure 1) shows ==subtle signs of hypodensities in her brainstem== and ==cerebellum==. A quick trick for looking at CT scans for subtle ischemia is to ==change the contrast of the image== to accentuate the difference between ischemic and nonischemic tissue or to view the image from farther away, which allows the eye to discriminate changes in density better.
 
 Causes of stroke in the young include coagulopathies, vasculitides, certain drug intoxications such as cocaine, and vertebral dissections (particularly from trauma). Given the history, the most likely of these is a ==traumatic dissection==. It is important to note that although the dissection occurs at the time of the injury, ==clots can form on the denuded tissue and embolize later==. Regardless of the cause, the best hope she has for improvement is to reestablish blood flow; therefore, determination of whether she has a ==large vessel occlusion== amenable to endovascular intervention is critical. A ==CT angiogram== is therefore the most important intervention. Brainstem ischemia is often ==amenable to intervention even after hours have elapsed==. Patients should be considered for ==intervention up to 24 h== after stroke symptom onset unless there are signs of hemorrhage or herniation.

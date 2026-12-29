@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "determining between PA and AP chest xray.md",
+                "file": "CRRT modes and indications.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "determining between PA and AP chest xray"
+              "title": "CRRT modes and indications"
             }
           }
         ]
@@ -262,6 +262,7 @@
   },
   "active": "6266a7073da67bf5",
   "lastOpenFiles": [
+    "determining between PA and AP chest xray.md",
     "When to suspect pulmonary hypertension.md",
     "pulmonary artery catheter dos and donts.md",
     "pulmonary artery catheter.md",
@@ -299,7 +300,6 @@
     "CRRT therapy fluid.md",
     "CRRT pressures and troubleshooting.md",
     "CRRT modes and indications.md",
-    "medical treatment summary for infective endocarditis.md",
     "2022 ESC",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults - A Report of the American College of Cardiology",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM",

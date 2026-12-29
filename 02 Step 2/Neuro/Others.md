@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Others
 
-<!-- syncope is.. b:1325386321171-->
-
 **Syncope** is a **sudden loss of consciousness and postural tone followed by spontaneous, complete recovery**. It is frequently related to inadequate supply of blood to the brain.
 
 ## Causes
-
-<!-- syncope causes.. b:1323269464908-->
 
 | **Likely etiology**                      | **Clinical clues to diagnosis**          |
 | ---------------------------------------- | ---------------------------------------- |
@@ -29,15 +25,11 @@ date: 2020-09-07
 
 ## Diagnosis
 
-<!-- syncope labs.. b:990329997854-->
-
 The most important goal in the initial evaluation of syncope is risk stratification, which is determined through the **history and physical exam**, basic laboratories (**hematocrit**), and **ECG**.
 
 A **tilt-table test** may used to confirm a diagnosis of vasovagal syncope if a diagnosis based on clinical examination is uncertain.
 
 ## Treatment
-
-<!-- syncope management.. b:26794334673-->
 
 In patients presenting with a **syncopal episode who have no history of congestive heart failure, a hematocrit > 30%, non-worrisome ECG, triage systolic blood pressure > 90 mm Hg, and no shortness of breath**, the risk of an adverse outcome is relatively low, and further workup is probably not necessary.
 
@@ -50,8 +42,6 @@ Pacing is useful for some **neurocardiogenic presentations** (e.g. significant c
 An internal cardiac defibrillator is appropriate in **patients with a documented uncorrectable ventricular tachycardia or an ejection fraction less than 35% without an arrhythmia**.
 
 # Orthostatic Hypotension
-
-<!-- orthostatic hypotension causes.. b:926298889002-->
 
 **Orthostatic** or **postural hypotension** is a **symptomatic fall in blood pressure following standing from a seated or supine position.**
 
@@ -68,8 +58,6 @@ Orthostatic hypotension is defined as a drop in systolic blood pressure greater 
 
 ## Symptoms
 
-<!-- orthostatic hypotension symptoms, criteria.. b:1554229795660-->
-
 To diagnose orthostatic hypotension, the patient is asked to rest in the supine position for five minutes. At the end of the five minutes, the patient is asked to stand and the blood pressure is taken. If one or more of the following drops in blood pressure are seen within 2-5 minutes of quiet standing, the patient can be diagnosed with orthostatic hypotension:
 
 - **≥ 20 mmHg drop in systolic BP**
@@ -79,16 +67,12 @@ Symptoms of cerebral hypoperfusion such as pre-syncope or syncope may be present
 
 ## Management
 
-<!-- ignore.. b:354554452375-->
-
 Evaluation of a patient with documented orthostatic hypotension should include:
 
 - Detailed medication list including all OTC medications
 - Recent medical history of potential volume loss (vomiting, diarrhea, hemorrhage, fluid restriction)
 - Medical history of CHF, Diabetes, or Alcoholism
 - Physical examination evidence of neurologic dysfunction (parkinsonism, autonomic dysregulation as measured by abnormal pupil response, etc)
-
-<!-- orthostatic hypotension management.. b:975134011939-->
 
 Management involves nonpharmacological and pharmacological interventions.
 
@@ -106,8 +90,6 @@ Pharmacological treatment of orthostatic (postural) hypotension:
 
 # Lumbar Puncture
 
-<!-- ignore.. b:1571775266137-->
-
 Analysis of cerebrospinal fluid (CSF) is a common practice in neurology since many disease states have characteristic findings. **Lumbar puncture (LP)**, or spinal tap, is the procedure used to obtain CSF.
 
 In adults, the spinal cord extends to about L1, so the needle is generally inserted in the space **between vertebra L3 and L4,** which is even with the imaginary line that connects both iliac crests. This avoids the possibility of spinal cord damage.
@@ -120,8 +102,6 @@ The most common complication from a LP is **headache**. Remaining supine and ora
 
 **Nerve irritation** from the needle can result in radiculopathies.
 
-<!-- CT scans should be performed before LP when.. b:443512012875-->
-
 CT scans should be performed on patients with suspected increased intracranial pressure to avoid cerebral herniation, the most serious complication of LP. Patients with the following features should receive a CT scan before LP is performed:
 
 - **Altered mental status**
@@ -131,8 +111,6 @@ CT scans should be performed on patients with suspected increased intracranial p
 - **Impaired cellular immunity**
 
 Note: Some emergency department will perform a CT scan on every patient prior to LP.
-
-<!-- ignore.. b:924767272543-->
 
 During a lumbar puncture initial gross appearance should be noted. Normal CSF should be **colorless and clear**.
 
@@ -211,17 +189,11 @@ Lumbar puncture in a patient with Guillain-Barre syndrome will reveal:
 
 # Coma
 
-<!-- ignore.. b:1195706820788-->
-
 **Coma** and stupor are **clinical states in which patients are obtunded or unresponsive** to external stimulation and are difficult to arouse or completely unarousable. The severity of a coma is graded by the Glasgow coma scale.
-
-<!-- coma pathogenesis.. b:1250136343427-->
 
 The **ascending reticular activating system (ARAS)** in the the upper pons and midbrain is believed to be integral to inducing and maintaining alertness. Any **damage to this area** can cause alterations in alertness within patients. **Diffuse cortical injury can also cause a coma.**
 
 ## Questions to ask
-
-<!-- ignore.. b:940265402443-->
 
 A patient who presents in a coma cannot contribute details of their own history. Therefore, it is important to ask questions to family and witnesses to determine the etiology of the coma. Common questions includes:
 
@@ -232,8 +204,6 @@ A patient who presents in a coma cannot contribute details of their own history.
 - **Did the patient experience any trauma?**
 
 ## Evaluation
-
-<!-- coma patient evaluation.. b:794825045683-->
 
 **The first step in evaluation of a comatose patient is always airway, breathing circulation (ABCs)**. Once the patient is stable, further evaluation of the patient may begin in order to determine the etiology of the coma. A general examination of a coma patient should not be overlooked, as clues to the etiology of the coma may be found.
 
@@ -267,8 +237,6 @@ If a herniation syndrome is evident, **immediate treatment with mannitol** is re
 
 ## GCS
 
-<!-- ignore.. b:1476836352725-->
-
 **The GCS is obtained by adding the value for each category.**
 
 - Minimum = 3
@@ -289,13 +257,9 @@ _Typically a score of 8 or less will require intubation._
 
 **Decerebrate posturing** consists of upper-extremity extension, adduction, and pronation together with lower-extremity extension. This occurs with dysfunction below the red nucleus, allowing the vestibulospinal tract to predominate.
 
-<!-- coma with multifocal myoclonus.. b:1095226486843-->
-
 **Multifocal myoclonus**, which are random, asynchronous muscle jerks in the limbs and trunk, suggests a metabolic or toxic etiology. Tremor and asterixis can suggest a metabolic encephalopathy.
 
 ## Diagnosis
-
-<!-- ignore.. b:92106488509-->
 
 **Diagnosis of a comatose patient is focused on identifying a reversible underlying condition** causing the coma. Investigations almost always include laboratory testing and neuroimaging. Some patients require **lumbar puncture and electroencephalography (EEG).**
 

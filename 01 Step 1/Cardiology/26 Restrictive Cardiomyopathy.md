@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 26 Restrictive Cardiomyopathy
 
-<!-- restrictive cardiomyopathy pathogenesis b:589626562628-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JPsyr97.jpg)
 
 - infiltrative cardiomyopathy
 - nl EF, nl contractility
 
 # Diagnosis
-
-<!-- restrictive cardiomyopatheis signs and diagnosis b:67582564574-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PUoNL3s.jpg)
 
@@ -31,8 +27,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/EZbElue.jpg)
 
 # Causes
-
-<!-- restrictive cardiomyopathy causes, echo, EKG, biopsies b:213150396697-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OfXv2ML.jpg)
 

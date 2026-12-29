@@ -18,8 +18,6 @@ date: 2023-03-11
 
 [^1]
 
-<!-- c:1338866311867 -->
-
 Lung disease: histology findings on BAL
 
 - ==1.RB-ILD==: ==2.tan pigmented macrophages==

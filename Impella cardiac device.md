@@ -8,8 +8,6 @@ date: 2025-07-21
 - tags: #literature #cardiology
 ---
 
-<!-- how does impella work, different flow, types, size, complications b:760643393238-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250721081306.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/330px-Archimedes-screw_one-screw-threads_with-ball_3D-view_animated_small.gif)
@@ -41,6 +39,7 @@ date: 2025-07-21
 - might not be best flow but some flow at lower speed
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250807132406.png)
+
 - use PAPi to look at RV [[Low PAPi is predictor of mortality in right sided heart failure]]
 - cardiac power output becoming more useful
 	- aim for > 0.6, higher is better
@@ -64,9 +63,11 @@ date: 2025-07-21
 - CO and CPO are calculated
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250807133944.png)
+
 - motor current has no pulsatility
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250807134029.png)
+
 - red line same as LV line
 - can probably pull back if patient in extremis and all in ventricle but very rare
 

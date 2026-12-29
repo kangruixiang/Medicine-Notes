@@ -5,9 +5,6 @@ date: 2020-10-26
 # leptospirosis
 
 - related: [[Infectious Disease ID]]
-
-<!-- leptospirosis risks, sx, dx, rx b:511447685036-->
-
 - risks: freshwater exposure to urine, tissues of infected animals, contaminated water/soil
 - timing: weeks after exposure
 - sx: uveitis, rash, conjunctival suffusion, sepsis, LAD, **AKI**, **hepatosplenomegaly**, rash, pharyngitis, meningitis, **jaundice**

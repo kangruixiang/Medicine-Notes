@@ -7,7 +7,6 @@ date: 2025-09-18
 - related: [[Oncology]], [[CAR-T and cytokine release syndrome]]
 - tags: #literature #hemeonc
 ---
-<!-- what is ICANS. Symptoms? Treatment? b:1259035928056-->
 
 This patient received CAR-T therapy for diffuse large B-cell lymphoma 6 days ago. She has had grade 1 cytokine release syndrome that has been treated with tocilizumab, and she is also at high risk for developing immune effector cell encephalopathy or immune effector cell-associated neurotoxicity syndrome ==(ICANS)== from CAR-T therapy. Numerous ICANS severity scoring scales exist to assess the severity of the syndrome. ==ICANS of any severity occurs in up to 70% of patients receiving CAR-T therapy==. Clinical risk factors associated with increased risk of ICANS include younger age, preexisting neurologic comorbidities, increased intensity of chemotherapy, and early severe cytokine release syndrome. ICANS is a ==neurological presentation of a systemic process== that is thought to occur owing to an inflammatory cascade within the central nervous system that results from ==disruption of the blood-brain barrier== from endothelial cell activation from high levels of circulating cytokines.
 

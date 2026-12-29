@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 14 Allergies
 
-<!-- acute allergies in peds pathology and types.. b:556857943504-->
-
 - path: IgE mediated, exposure to trigger causes mast cell cross linking/degranulation. Histamine releases that mediates reaction
 
 3 types for acute:
@@ -15,8 +13,6 @@ date: 2020-09-07
 - Angioedema
 
 ## Anaphylaxis
-
-<!-- anaphylaxis vs urticaria vs angioedema. Symptoms, diagnosis, treatment.. b:648607091904-->
 
 - symptoms: urticaria (rash) all over body + **hypotension**, wheezing, loss of airway
 - diagnosis: clinical
@@ -47,14 +43,10 @@ date: 2020-09-07
 
 # Chronic
 
-<!-- 2 types of chronic alleriges.. b:1324354896915-->
-
 - allergic rhinitis
 - allergic conjunctivitis
 
 ## Allergic Rhinitis
-
-<!-- allergic rhinitis triggers, symptoms, diagnosis, treatment.. b:885496251188-->
 
 - Triggers: seasonal (weed, pollon) or perinneal (around all the time, smoking, dusts, pets)
 - symptoms
@@ -68,9 +60,6 @@ date: 2020-09-07
 	- avoiding triggers
 	- **intranasal steroids**
 	- H2 > H1
-
-<!-- pale, boggy mucosa, polyps, cobblestoning are. Happens when.. b:1662500051439-->
-
 - Allergic Rhinitis
 
 pale, boggy mucosa, and polyps:
@@ -80,8 +69,6 @@ pale, boggy mucosa, and polyps:
 cobblestoning:
 
 ![](https://i.imgur.com/xIMupkp.png)
-
-<!-- allergic shiner and salutes are. Happens when.. b:1582599945775-->
 
 - Allergic rhinitis
 
@@ -95,16 +82,12 @@ The **allergic salute** is the characteristic and sometimes habitual gesture of 
 
 ## Allergic Conjunctivitis
 
-<!-- allergic conjunctivitis symptoms.. b:190688102549-->
-
 - same path, diagnosis, treatment as rhinitis
 - symptoms: shiners, injection, chemises (swelling)
 
 ![](https://i.imgur.com/qt3eFxS.png)
 
 # Food allergies
-
-<!-- food allergies types, symptoms, diagnosis, treatment.. b:1493442146894-->
 
 - Usually outgrow: wheat, soy, milk, eggs
 - May carry throughout life and cause anaphylaxis: shellfish, nuts
@@ -113,8 +96,6 @@ The **allergic salute** is the characteristic and sometimes habitual gesture of 
 - treatment: avoid triggers, epi
 
 # Milk Protein Allergy
-
-<!-- milk protein allergies path, symptoms, diagnosis, treatment.. b:1682779419978-->
 
 - path allergy to soy
 - symptoms: NVD, bloody bowel movement. Failure to thrive despite feeding adequate amounts

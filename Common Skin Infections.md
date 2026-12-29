@@ -39,8 +39,6 @@ In hospitalized patients with complicated skin and soft tissue infections, inclu
 
 ### Impetigo
 
-<!-- impetigo cause, sx, rx b:1610920574488-->
-
 Impetigo is a superficial infection of the epidermis most commonly caused by ==_S. aureus_ or group A streptococci==. Impetigo is classified as ==bullous or nonbullous== impetigo. It is most commonly seen in children but can present in adults as well.
 
 Bullous impetigo is usually caused by _S. aureus_, which produces exfoliative toxins targeting the adhesion molecule ==desmoglein-1 between keratinocytes==. This results in a localized blister formation (**[Figure 37](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f37)**). This same toxin is responsible for the more extensive exfoliation seen in staphylococcal scalded skin syndrome. Bullous impetigo presents as ==small vesicles== that evolve into ==flaccid blisters==. These blisters often rupture, leaving a collarette of scale and ==honey-colored crusted erosions==. ==Nonbullous impetigo== is more common and can be caused by either _S. aureus_, group A streptococci, or both. Nonbullous impetigo is characterized by erythematous papules or plaques with honey-colored crust (**[Figure 38](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f38)**). Satellite lesions are common. Nonbullous impetigo occurs on normal skin but can appear at areas of inflammatory conditions such as atopic dermatitis. Ecthyma is a variant of impetigo characterized by an ulcerative lesion with an overlying eschar that extends into the dermis and may be associated with lymphadenitis (**[Figure 39](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f39)**).
@@ -65,8 +63,6 @@ Topical neomycin/polymyxin B/bacitracin does have some activity again _S. aureus
 
 ### Cellulitis/Erysipelas
 
-<!-- ignore -->
-
 Cellulitis and erysipelas are both ==nonpurulent, superficial, spreading skin infections==. ==Cellulitis== typically refers to an infection involving the ==deeper dermis== and subcutaneous tissue. Although ==erysipelas== can be considered synonymous with cellulitis, it is often used to describe an infection ==limited to the upper dermis and superficial lymphatics==. Erysipelas is also a term used when cellulitis only involves the face. Both cellulitis and erysipelas result from compromise in the skin barrier (trauma, ulcers, lymphedema, peripheral vascular disease, or previous cellulitis) allowing bacterial entry. The clinical presentation of cellulitis includes spreading patches of erythema with associated tenderness, warmth, and edema. It is usually found unilaterally on a lower extremity (**[Figure 40](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f40)**). ==Erysipelas== classically has a ==more demarcated erythematous border== than cellulitis. Systemic symptoms such as fever, tachycardia, and leukocytosis can be present in both. There are several conditions that can mimic cellulitis (**[Table 11](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t11)**). The most common cause of cellulitis is group A streptococci followed by _S. aureus_. Blood cultures and skin biopsies are not usually needed.
 
 ==For immunocompetent patients with mild cellulitis/erysipelas== (no systemic signs of infection), empiric oral therapy directed against ==streptococci== is recommended with ==penicillin, amoxicillin, cephalexin, dicloxacillin, or clindamycin==. In patients with systemic signs of infection, intravenous treatment with penicillin, ceftriaxone, cefazolin, or clindamycin is recommended. In patients who have ==failed oral antibiotic therapy==, who are immunocompromised, who have ==systemic inflammatory response syndrome== and hypotension, or who have evidence of deeper necrotizing infection with findings such as bullae and desquamation, ==surgical evaluation for debridement and empiric broad spectrum== antibiotic therapy with ==vancomycin== plus either ==imipenem, meropenem, or piperacillin-tazobactam== are recommended. Treatment is then adjusted based on culture and sensitivity results from lesion-associated specimens.
@@ -74,8 +70,6 @@ Cellulitis and erysipelas are both ==nonpurulent, superficial, spreading skin in
 Patients with cellulitis have annual recurrence rates of 8% to 20%. Treating predisposing factors such as edema, obesity, diabetes, and venous insufficiency might decrease recurrence. Examination and treatment of the interdigital toe spaces for tinea infection, maceration, and fissuring can also prevent recurrence. The prophylactic use of antibiotics is effective in preventing recurrence of cellulitis and should be considered in patients with more than three episodes of cellulitis per year.
 
 ### Pitted Keratolysis
-
-<!-- pitted keratolysis is, sx, rx b:468331455295-->
 
 Pitted keratolysis is a ==bacterial infection== of the ==soles of the feet==, or (less commonly) the ==palms of the hand==, with characteristic ==appearance and odor==. As the name suggests, the infection manifests as ==scale and pitting== of the skin surface. These pits may coalesce into larger erosions (**[Figure 41](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f41)**). In the United States, the infection is most common among patients with ==hyperhidrosis== ==and prolonged occlusion of the feet== (athletes, military personnel, laborers). Other than appearance and odor, symptoms are usually minimal and limited to mild ==pruritus or slight discomfort==. Treatment is with topical antibacterial therapy such as ==clindamycin, erythromycin, or over-the-counter benzoyl peroxide== preparations. In addition, the use of topical antiperspirants (aluminum hydroxide) and frequent changing and washing of socks should be used to keep the feet (or hands) dry and clean. The most common causative organisms are _Kytococcus sedentarius_, _Dermatophilus congolensis_, _Corynebacterium_ species, and _Actinomyces_ species.
 
@@ -86,8 +80,6 @@ Pitted keratolysis presents with small indented pits on a background of hyperker
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220423203307.png)
 
 ### Erythrasma
-
-<!-- erythrasma is, sx, rx b:526391957488-->
 
 Erythrasma is a ==benign superficial bacterial infection== of the skin. Afflicted patients report ==red-brown plaques== in the groin, crural folds, gluteal folds, axillae, or less commonly in the interdigital or inframammary regions (**[Figure 42](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f42)**). The skin often has a ==thin, wrinkled appearance== similar to cigarette paper, and patients are often misdiagnosed with a dermatophyte infection. Symptoms, limited to ==mild pruritus==, are minimal in most patients. In the immunocompromised patient, severe invasive disease has been described. The causative organism is most commonly ==_Corynebacterium minutissimum_==. This organism produces porphyrins that fluoresce a soft, coral red under a Wood lamp. _C minutissimum,_ which is part of normal skin flora, can overgrow and cause disease under conditions of **moisture and occlusion**. Clinical appearance and fluorescence are the best means of diagnosis, as histopathology may be unremarkable and skin scrapings are not helpful. Treatment is best accomplished with ==oral erythromycin, clarithromycin, or tetracyclines==, but cure with topical antibiotics is reported. Limited disease is treated with **topical antibiotics** (clindamycin 1%).  **Topical antifungals** (miconazole) can also be used for limited disease as they can be effective for erythrasma and coexisting dermatophyte infection.  Systemic therapy with oral macrolides (erythromycin or clarithromycin) is reserved for more extensive disease (multisite disease).
 
@@ -100,8 +92,6 @@ Erythrasma presents with sharply demarcated fine, pink-to-brown scaling patches 
 ## Superficial Fungal Infections
 
 ### Tinea
-
-<!-- dermatophytosis types, dx b:702249410881-->
 
 Tinea ==(dermatophytosis)== is classified based on body site that is involved: tinea pedis (“athlete's foot”) (**[Figure 43](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f43)**), tinea manuum (hand), tinea cruris (“jock itch”) (**[Figure 44](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f44)**), tinea capitis (scalp) (**[Figure 45](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f45)**), tinea faciei (face), and tinea corporis (body excluding the genital area or inguinal folds) (**[Figure 46](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f46)**). There are three species from the genera _Epidermophyton_, _Microsporum,_ and _Trichophyton_ that cause superficial fungal infections in humans, _Trichophyton rubrum_ being the most common.
 
@@ -127,15 +117,11 @@ Mildly erythematous patches with fine scale that are well demarcated and are con
 
 Tinea can be suspected based on clinical presentation and pruritus; however, diagnosis is based on visualization by microscopic examination of ==branching hyphae in the keratin (scale) using a potassium hydroxide preparation==. To confirm the diagnosis, a ==fungal culture== can be performed, which provides species identification, and is the preferred method for diagnosing tinea capitis. Hair shafts should be included in the specimen.
 
-<!-- tinea treatment b:474587084856-->
-
 Dermatophytosis of non-hair–bearing skin with limited involvement can be treated topically with ==imidazole creams, such as miconazole, clotrimazole, and ketoconazole==, applied once to ==twice daily for 2 to 4 weeks==, ensuring that the application extends a few centimeters beyond the advancing border. Other topical agents including ==terbinafine 1% and ciclopiroxolamine 0.77%== can also be used. Unlike superficial fungal infections caused by _Candida_, dermatophytes ==do not respond to topical nystatin==. Combined antifungal agents and topical glucocorticoids should be avoided as they can lead to increased recurrences and treatment failures. Dermatophytosis of hair-bearing skin, including ==tinea capitis==, or those with recurrent or extensive skin involvement, should be treated with oral antifungal agents such as ==terbinafine or itraconazole==. Tinea should be treated to prevent skin breakdown, which can be an entry port for bacterial infection.
 
 Oral antifungal therapy with terbinafine or an azole antifungal agent such as itraconazole or fluconazole may be necessary for treating tinea capitis, onychomycosis, Majocchi granuloma (a granulomatous response to dermatophyte infection in the dermis and hair follicles), or extensive infection. ==Oral ketoconazole no longer has an indication for superficial fungal infection== because of severe and sometimes fatal ==idiosyncratic liver toxicity==. In addition, ketoconazole is a potent inhibitor of CYP3A4 resulting in significant drug interactions. Prolonged use of ketoconazole also may result in adrenal gland suppression.
 
 ### Pityriasis Versicolor
-
-<!-- ignore -->
 
 Pityriasis versicolor or tinea versicolor is caused by commensal ==lipophilic fungi== that live in the hair follicles and stratum corneum. Pityriasis versicolor is one of the most common, chronic, superficial fungal infections and is typically found in young adults. Caused by ==_Malassezia furfur_==, pityriasis versicolor is most common in ==warm, humid environments==. It presents as ==asymptomatic, oval-to-round, minimally scaly, hyperpigmented or hypopigmented macules== that can coalesce into patches on the trunk and upper extremities (**[Figure 48](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f48)**).
 

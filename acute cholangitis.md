@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[GI gastroenterology]]
 
-<!-- acute cholangitis cause, sx, dx, rx b:1609110285762-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200822055453265.png)
 
 - pathogenesis:

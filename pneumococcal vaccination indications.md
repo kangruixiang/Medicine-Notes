@@ -8,8 +8,6 @@ date: 2025-10-16
 - tags: #literature #icu #id
 ---
 
-<!-- pneumococcal vaccine indications? -->
-
 The underlying conditions for ==severe pneumococcal infection== parallel the indications for pneumococcal vaccine: functional or anatomical ==asplenia==, ==HIV== infection, ==lymphoma== (both Hodgkin and non-Hodgkin), and ==multiple myeloma==. An additional risk factor for severe pneumococcal infection is ==alcohol use disorder==. Analogous to herpes zoster infection (in which immunosuppression is a classic risk factor for the development of multidermatomal zoster), ==compromise of humoral immunity== (as can occur with multiple myeloma and lymphoma) predisposes to the development of multilobar pneumococcal pneumonia. Given this patient's severe clinical course with ==multilobar involvement==, a search for an immunocompromising state would be prudent. Her age argues against multiple myeloma but in favor of ==lymphoma==, which could result in a defect in her humoral immunity. The finding of ==intrathoracic lymphadenopathy==, which was suspected based on the findings on her admission chest radiographs, would be consistent with such a diagnosis (choice A is correct).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251016173124.png)

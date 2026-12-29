@@ -4,22 +4,16 @@ date: 2020-09-07
 
 # 11 Virus
 
-<!-- positve sense RNA features b:1673030718312-->
-
 - coin machine: Positive-sense mechanism of replication, uses host RNA polymerase. Insert coin and that's it
 - All + sense RNA replicate in cytoplasm, since host mRNA in cytoplas
 
 ## Picorna Overview
-
-<!-- picorna virus morphology b:704262730175-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/heSid3F.jpg)
 
 - "Peak" = Picornaviridae
 - orange color, day time: Positive-sense RNA virus
 - statue of David: Naked virus
-
-<!-- picorna virus transmission and mechanism of replication, where in cell b:521060812272-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/heSid3F.jpg)
 
@@ -29,15 +23,11 @@ date: 2020-09-07
 - ticket booth broken tickets: Cleaved portion of polyprotein
 - All + sense RNA replicate in cytoplasm, since host mRNA in cytoplasm
 
-<!-- Picorna virus 3 groups b:667562873038-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/heSid3F.jpg)
 
 - A: heptatitis **A** with A tag; liver spot: Hepatosplenomegaly
 - B: birds = entero
 - C: common cold = rhino; mud on rhino face: Upper respiratory infection
-
-<!-- picornavirus, enterovirus groups b:1527794501829-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/heSid3F.jpg)
 
@@ -45,8 +35,6 @@ date: 2020-09-07
 - flamingos: Poliovirus
 - cockatiels bird: Coxsackie A and B
 - echoing mockingbirds: Echovirus
-
-<!-- picornavirus enterovirus causes, lumbar puncture shows, demographics b:861916572848-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/heSid3F.jpg)
 
@@ -58,8 +46,6 @@ date: 2020-09-07
 
 ## Polio
 
-<!-- polio virus morphology, acid b:1631473457067-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PdRZjvR.jpg)
 
 - flamingo: polio
@@ -68,23 +54,17 @@ date: 2020-09-07
 - David: Naked virus
 - flamingo stable in acid pool: Acid stable; fecal oral transmission so must be resistant to acid
 
-<!-- poliovirus replication location/pathogenesis, onset timing b:317647042260-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PdRZjvR.jpg)
 
 - eggs (virus) with orange plants (villi) : "Replication occurs in lymphoid tissue, such as Peyer's Patches"
 - sign: Peyer's patches, 2-3 weeks onset
 - bird with large anterior horn: Affects the anterior horn of the spinal cord
 
-<!-- poliovirus causes, symptoms b:280536027176-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PdRZjvR.jpg)
 
 - flamingo bent leg: Asymmetrical paralysis, hyporeflexia
 - flamingo smoke air: Respiratory insufficiency
 - kid with helmet: Causes aseptic viral meningitis
-
-<!-- poliovirus treatment and 2 vaccines. Response for each b:769743841236-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PdRZjvR.jpg)
 
@@ -95,16 +75,12 @@ date: 2020-09-07
 
 ## Cox
 
-<!-- cox morphology b:36140189229-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ghsHNVq.jpg)
 
 - Cockatoos: cox virus
 - Pico counterpart = picornavirus
 - Positive-sense RNA virus
 - Naked virus
-
-<!-- Cox A causes, symptoms, season b:1453036946130-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ghsHNVq.jpg)
 
@@ -116,21 +92,14 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WtFfpP7.jpg)
 
-<!-- cox B causes, symptoms b:903917525512-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ghsHNVq.jpg)
 
 - Coxsackie B
 - floppy bags of seeds: Dilated cardiomyopathy
 - zoo keeper grab: "Devil's grip = Bornholm's disease / pleurodynia" Strange sharp pain in unilateral lower chest
-
-<!-- Cox treatment b:16142893914-->
-
 - supportive
 
 ## Rhino
-
-<!-- rhinovirus morphology, acid, vaccine b:159717621604-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aLIBuFq.jpg)
 
@@ -140,13 +109,9 @@ date: 2020-09-07
 - lemon: Acid labile; can't resist stomach acid and can't transmit fecal-oral
 - tent with different colors: Rhinovirus has many different serotypes, no vaccine
 
-<!-- rhinovirus transmission b:1127303724511-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aLIBuFq.jpg)
 
 - sneezing, please wash hands sign: Transmitted through fomites (dirty hands)
-
-<!-- rhinovirus causes, pathogenesis b:1646516748357-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aLIBuFq.jpg)
 
@@ -156,16 +121,12 @@ date: 2020-09-07
 
 ## Hep A
 
-<!-- Hep A morphology b:45508153988-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OLtq8Go.jpg)
 
 - Positive-sense RNA virus
 - Pico = picornavirus
 - A tag: "Hippo"titis A
 - Naked virus
-
-<!-- Hep A acid and transmission. Common route in developed and developing countries b:1344422162883-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OLtq8Go.jpg)
 
@@ -175,13 +136,9 @@ date: 2020-09-07
 - USA shellfish and fishing: Uncooked shellfish a common source of infection in DEVELOPED countries
 - backpack: Commonly seen in travelers to endemic areas
 
-<!-- Hep A inactivated/prevented how b:1427231632196-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OLtq8Go.jpg)
 
 - inactivation sign: How to inactivate Hepatitis A
-
-<!-- Hep A symptoms, duration, carrier, treatment b:1305232709726-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OLtq8Go.jpg)
 
@@ -193,15 +150,11 @@ date: 2020-09-07
 - limit: Self-limiting
 - no carrying: No carrier state
 
-<!-- Hep A vaccine b:656976872569-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OLtq8Go.jpg)
 
 - tranquilizer gun: Inactivated vaccine
 
 ## Calicivirus
-
-<!-- calicivirus morphology b:1651362952175-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WHVe0Ui.jpg)
 
@@ -209,8 +162,6 @@ date: 2020-09-07
 - Positive-sense RNA virus
 - Naked virus
 - 1 long ticket: Produces one long polyprotein that is cleaved by viral proteases
-
-<!-- most common calicivirus, demographics, transmission, symptoms b:1104796754794-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WHVe0Ui.jpg)
 
@@ -222,8 +173,6 @@ date: 2020-09-07
 
 ## Flavivirus
 
-<!-- flavivirus morphology b:1600165208759-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdDc9E7.jpg)
 
 - New flavors: Flaviviruses
@@ -231,16 +180,12 @@ date: 2020-09-07
 - toga party with clothes: Enveloped virus
 - single straw: Non-segmented RNA
 
-<!-- flavivirus includes b:330881667790-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdDc9E7.jpg)
 
 - dengue
 - yellow fever
 - west nile
 - Hep Sea: Hepatits C
-
-<!-- flavivirus, dengue fever transmission, symptoms, treatment b:240217944331-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdDc9E7.jpg)
 
@@ -253,8 +198,6 @@ date: 2020-09-07
 
 ![](http://www.uworld.com/media/L10870.jpg)
 
-<!-- flavivirus, yellow fever, transmission, symptoms, vaccine b:1090776746979-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdDc9E7.jpg)
 
 - yellow buffalo: Yellow fever
@@ -263,8 +206,6 @@ date: 2020-09-07
 - buffalo hump: Backache
 - red stool: Bloody stool
 - large syringe: Live-attenuated vaccine for travelers
-
-<!-- flavivirus, west nile, reservoir, vector, symptoms, treatment b:623424379489-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdDc9E7.jpg)
 
@@ -279,8 +220,6 @@ date: 2020-09-07
 
 ### Hep C
 
-<!-- Hep C group, morphology b:1493311744369-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
 - FLAVIful Hep C = Hepatitis C is a Flavivirus
@@ -289,14 +228,10 @@ date: 2020-09-07
 - C ring and out in sea: Hep C
 - "C" ear ring = Hep C
 
-<!-- Hep C transmission b:189469017310-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
 - bloody water: Transmitted in blood products (blood transfusion in 70s/80s)
 - needle in ear: Needle-sharing and needle sticks are sources of transmission
-
-<!-- Hep C causes, symptoms, pathogenesis for chronic b:1100499316429-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
@@ -307,21 +242,15 @@ date: 2020-09-07
 - no viewing: Hepatitis C lacks proof-reading, which is what leads to its antigenic variation
 - "No 3'- 5' exonuclease activity (proofreading) in the viral RNA polymerase"
 
-<!-- Hep C labs b:1515815786489-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
 - ALT rise/fall with tide: Acute infection characterized by a large rise and then fall in ALT. Usually will fall by 6 months.
 - salt precipitate on shore. 5 sided: Cryoglobulins seen in Hepatitis C. Cryoglobulins are serum proteins containing IgM that precipitate in cooler temperatures.
 
-<!-- 2 results of Hep C chronic damage/repairing b:470233226251-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
 - corral: Can lead to fibrosis/cirrhosis
 - crab: Can lead to Hepatocellular Carcinoma
-
-<!-- Hep C. treatment b:421187239531-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbtkTYM.jpg)
 
@@ -331,15 +260,11 @@ date: 2020-09-07
 
 ## Togavirus
 
-<!-- togavirus morphology b:1067473973992-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
 - Positive-sense RNA virus
 - scene outside nucleus dome: replication in cytoplasm
 - toga: Toga viruses are enveloped
-
-<!-- togavirus includes b:1136664037538-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
@@ -347,8 +272,6 @@ date: 2020-09-07
 - Rubies = rubella
 
 ### Arbovirus
-
-<!-- arbovirus vector, 3 subtypes, symptoms b:144040958641-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
@@ -359,8 +282,6 @@ date: 2020-09-07
 
 ### Rubella
 
-<!-- rubella aka, transmission, demographics b:381209513773-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
 - Rubies = rubella
@@ -370,8 +291,6 @@ date: 2020-09-07
 - tickets: Long polyprotein precursor cleaved by viral proteases
 - immigrant: usually unvaccinated
 
-<!-- rubella children symptoms b:849943361315-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
 - child king: Rubella is a childhood exanthem (rash)
@@ -379,8 +298,6 @@ date: 2020-09-07
 - rubies falling off crown: Rash starts at the head and moves downward
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EsrgrMK.jpg)
-
-<!-- rubella congenital symptoms b:1537950037354-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
@@ -394,13 +311,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nfC0cej.jpg)
 
-<!-- rubella adult symptoms b:1583333533584-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
 - kneeling adults: Arthritis in adults
-
-<!-- rubella vaccine type, CI, HIV patient when? b:426797830020-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nzwtUxb.jpg)
 
@@ -409,8 +322,6 @@ date: 2020-09-07
 - 200 ticket count: HIV positive patients should receive the vaccine only if CD4 count is over 200
 
 ## Corona
-
-<!-- corona virus demographics, capsid shape, causes b:585227287968-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bzRswC8.jpg)
 
@@ -424,8 +335,6 @@ date: 2020-09-07
 
 ## Retrovirus
 
-<!-- HIV morphology b:1605341056374-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
 - wizard: HIV
@@ -435,8 +344,6 @@ date: 2020-09-07
 - 2 orange dragon hat: diploid RNA positive virus. 2 RNA in each virion
 - replicate in nucleus
 
-<!-- HIV 3 proteins and functions b:663988037546-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
 - **round** 24h sundial: **gag** gene = p24, **capsule** for RNA strands
@@ -445,22 +352,16 @@ date: 2020-09-07
 - pipe in pocket sticking out: gp120 outer protein
 - reverso transcriptum book: **pol** = reverse transcriptase
 
-<!-- HIV transmission b:1154078134627-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
 - transmission: sexual and blood
 - torches: TORCH infection
-
-<!-- HIV infects what cells and how b:801486585658-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
 - busted jail: initially infects macrophages
 - esquire helper with 4 buckles: infects helper T cells, especially CD4
 - CCR5/CXCR4 flag: gain entry via CCR5 early and CXCR4 late
-
-<!-- HIV progression of symptoms b:896638870176-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
@@ -472,13 +373,9 @@ date: 2020-09-07
 - Steep cliff with 200 ft: steep drop below CD4 200 develops into **AIDS**
 - AIDS also defined if above 200 but with aids defining illness
 
-<!-- AIDS specific result/association b:1511836835085-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
 - large crab marching up to archers in stronghold (B cells in lymphoma): AIDS can cause Diffused Large B Cell Lymphoma
-
-<!-- AIDS diagnosis in adults and in neonates. How to track progression b:1594784843788-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
@@ -486,8 +383,6 @@ date: 2020-09-07
 - tabestry: confirmed with Western blot for antibody
 - vertical transmission: neonates will always be positive because has maternal antibody; use HIV RNA/DNA nucleic acid amplification to find virus itself
 - TCR used to track progression of CD count
-
-<!-- AIDS treatment b:1578384593055-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZwRPn9U.jpg)
 
@@ -500,19 +395,12 @@ date: 2020-09-07
 
 # RNA Negative Sense
 
-<!-- negative sense RNA common features b:370255876744-->
-
 - RNA must be transcribed to + sense first, thus must bring own RNA polymerase
 - all are single stranded except Reovirus
 - All replicate in cytoplasm, except orthomyxovirus
-
-<!-- segmented negative RNA virus, why important b:1294428514998-->
-
 - BOAR: bunya, ortho, arena, reovirus are segmented. Only segmented can have antigenic shift
 
 ## Orthomyxovirus
-
-<!-- orthomyxovirus morphology, replication location, segments, transmission b:1004153652169-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
@@ -524,8 +412,6 @@ date: 2020-09-07
 - Octopus legs = 8 segments in Orthomyxovirus
 - water droplets: respiratory transmission
 
-<!-- flu HA and NA pathogenesis. M proteins are for? b:909896863581-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - Heme aquarium and stuck together RBC's: Hemagglutinin (HA) is a virulence factor for Orthomyxovirus. Glycoprotein, binds SA on RBC, cause RBC to clump together
@@ -534,21 +420,15 @@ date: 2020-09-07
 - scalpel: Neuraminidase (NA) cleaves silica acid to free newly formed viral particles
 - shell with 2 M ridges: M2 Protein = Allows virus to manipulate pH for viral uncoating.
 
-<!-- antigenic drift vs shift b:435438667659-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - Doktor drift: Antigenic Drift = point mutations that cause seasonal flu or **epidemics**. "DoKtor" has a **point** mutation. Slightly altered each year.
 - Night Shift with falling H with reassortment at bottom: Antigenic Shift = segment rearrangements in HA and NA that cause **Pandemics**. The "H" in "Shift" has fallen to become recombined with other Influenza H's and N's.
 
-<!-- important orthomyxovirus and 3 subtypes b:667802965675-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - Fluoride on wall: Influenza is an Orthomyxoviridae
 - ABC: Influenza types A, B and C. A is most important with shift and drift. B is just drift
-
-<!-- flu antigenic shift/drift b:237712062789-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
@@ -556,36 +436,26 @@ date: 2020-09-07
 - Multicolored suckers: H1, H2, H3, etc. Determines cell tropism and which cells can bind to
 - NA and HA from swine, avian and human influenza viruses can undergo reassortment during antigenic shifts to form pandemics.
 
-<!-- orthomyxovirus treatment b:618468605733-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - Manta dining = A-Manta-Dine (Amantadine) is an M2 protein inhibitor, thus preventing viral uncoating.
 - Tammy V = Tamiflu (Oseltamivir / Anamivir ). V = "-vir"
 - Tamiflu (Oseltamivir) is an NA inhibitor (Tammy is putting caps on the NA scalpels)
 
-<!-- flu infection timeframe. When to give vaccine b:445688825357-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - Dec - Feb most common infection. Give vaccine in October to allow immune buildup
-
-<!-- flu vaccines b:1117831192653-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - syringe impale pirate skeleton: Killed vaccine given IM
 - bubbles up through nose: Live vaccine is intranasal
 
-<!-- flu major complications and cause b:109064902181-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
 - lung chest: pneumonia major complication. (Case: elderly with flu develop productive cough later)
 - Golden staff: Staph Aureus is a common pathogen in superimposed bacterial pneumonia. However, Strep Pneumo is still the most common!
 - influenza associated with Guillou-Barre syndrome. Boy grabbing leg of bear to illustrate ascending paralysis.
-
-<!-- reye's syndrome cause and symptoms b:1516232670819-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/myxD5NM.jpg)
 
@@ -598,8 +468,6 @@ date: 2020-09-07
 
 ## Paramyxovirus
 
-<!-- paramyxovirus morphology, transmission b:1314624497123-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - paranormal mixer: paramyxovirus
@@ -607,14 +475,10 @@ date: 2020-09-07
 - ghost robes with envelopes: Enveloped virus
 - sprinkler droplets: Transmitted by respiratory droplets
 
-<!-- paramyxovirus vaccine, CI b:314464591395-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - live puppet show: MMR: Live attenuated vaccine
 - "Don't give MMR to pregnant women."
-
-<!-- paramyxovirus includes b:1542902857136-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -622,8 +486,6 @@ date: 2020-09-07
 - Mumps mummy: mumps
 - RSV tombstone: Respiratory **Syncytial** Virus
 - parainfluenza seal: Seal bark cough seen in Croup (caused by parainfluenza virus)
-
-<!-- paramyxovirus, measles aka, early and late symptoms b:242464459067-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -648,14 +510,10 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ma2GiAP.jpg)
 
-<!-- measles complications b:1327128984253-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - pneumonia tie: pneumonia is a complication of measles
 - turban, tales of SSPEnce: Subacute Sclerosing Panencephalitis (SSPE) (inflammation and sclerosing of brain caused by persistent measles). Child with measles or unvaccinated develop neuro (myoclonus, personality change, seizures, ataxia, coma) symptoms 15 years later.
-
-<!-- measles virulence factors b:190088365057-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -667,13 +525,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/u9sdo9b.jpg)
 
-<!-- measles treatment b:227914764143-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - A party hat: Vitamin A reduces morbidity and mortality from measles. Pneumonia especially.
-
-<!-- paramyxovirus, mumps symptoms b:1497833965490-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -683,15 +537,11 @@ date: 2020-09-07
 - neck brace: Meningitis
 - pancreatitis
 
-<!-- mumps virulence factors b:898776219286-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - tentacles: Hemagglutinin (HA) = = mumps virulence factor
 - mummy child sticky hands: Mumps vaccine, Fusion protein = mumps virulence factor
 - scalpel: Neuraminidase (NA) = mumps virulence factor
-
-<!-- paramyxovirus, RSV is, demographics, pathogenesis, virulence factors b:869230373271-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -702,15 +552,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/u9sdo9b.jpg)
 
-<!-- RSV symptoms, treatment, prevention drug b:1595040773534-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
 - bronchiole trees: RSV causes bronchiolitis and **pneumonia** in infants.
 - Ribs: Ribavirin (nucleoside analog) for adults,but not for children or pregnant women.
 - extra pale baby with IgG toy: Give Palivizumab to premature and high-risk infants. Palivizumab (IgG shaped rattle) is an antibody against the RSV fusion protein (slime)
-
-<!-- paramyxovirus parainfluenza symptoms, lab sign, virulence factors b:1077353545373-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9shTNG.jpg)
 
@@ -723,17 +569,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4qNrUqj.jpg)
 
-<!-- croup aka b:722690190838-->
-
 - aka laryngotrachealbronchitis.
 
 ## Rhabdovirus
 
-<!-- rhabdovirus causes b:1513422962116-->
-
 - rabies
-
-<!-- rhabdovirus morphology, shape, capsid shape b:1309172410945-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
@@ -745,15 +585,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lRSwrP2.jpg)
 
-<!-- rhabdovirus transmission and carriers b:704983901724-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
 - bats: #1 carrier in US
 - fox, skunk, rodents: Carriers
 - transmission: bite
-
-<!-- rhabdovirus pathogenesis b:360625049952-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
@@ -764,14 +600,10 @@ date: 2020-09-07
 - puppy replicas underneath car motor: Replicates in motor neurons
 - roots of trees behind tree: Virus spreads to Dorsal Root Ganglia
 
-<!-- rhabdovirus symptoms b:977488810048-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
 - thief sweating with turban: Encephalitis and Fever
 - drooling/foaming at mouth
-
-<!-- rhabdovirus histology shows, where b:1389809032359-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
@@ -785,16 +617,12 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aRA5r1e.jpg)
 
-<!-- rhabdovirus treatment b:988036620779-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3YZw8b.jpg)
 
 - key chains with antibody keys: Passive immunization for post-exposure prophylaxis. Give Rhabdovirus immunoglobulins
 - tranquilizer gun with skull: Killed vaccine for active immunity
 
 ## Filovirus
-
-<!-- filovirus morphology b:1595437053725-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4L4GOM8.jpg)
 
@@ -803,22 +631,16 @@ date: 2020-09-07
 - orange lights: RNA (orange) with helical capsid
 - jersy: Enveloped virus
 
-<!-- filovirus reservoir, transmission, demographics b:1430352589419-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4L4GOM8.jpg)
 
 - bats: Bats may be the viral reservoir
 - monkeys: Possibly transmitted via primates
 - medics on field: Transmitted to healthcare workers through exposure to bodily fluids
 
-<!-- filovirus includes b:794673883635-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4L4GOM8.jpg)
 
 - marburg player: Marburg virus
 - goal: Ebooooooooooooooooooola, Ebola
-
-<!-- filovirus symptoms b:1533771364033-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4L4GOM8.jpg)
 
@@ -830,8 +652,6 @@ date: 2020-09-07
 
 ## Bunyavirus
 
-<!-- bunyavirus morphology, where envelope obtained, segments? b:1117144351130-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6S5lwqy.jpg)
 
 - Paul bunyan = bunyavirus
@@ -841,14 +661,10 @@ date: 2020-09-07
 - 3 tree trunks: Segmented virus with three segments (BOAR)
 - 3 stumps with rings inside: circular segments
 
-<!-- bunyavirus 2 types b:220826438256-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6S5lwqy.jpg)
 
 - arbo in background: Arboviruses (California Encephalitis and Rift Valley Fever)
 - rodents: Hantavirus are roden born
-
-<!-- bunyavirus hantavirus reservior, transmission, symptoms b:300887622776-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6S5lwqy.jpg)
 
@@ -858,8 +674,6 @@ date: 2020-09-07
 - sweaty chest: Pulmonary capillary leak
 - kidney water bottle leaking without top: Pre-renal azotemia
 - sweating with blood dripping: Hemorrhagic fever
-
-<!-- bunyavirus arbovirus includes, transmission, symptoms b:378257673852-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6S5lwqy.jpg)
 
@@ -871,8 +685,6 @@ date: 2020-09-07
 
 ## Arenavirus
 
-<!-- arenavirus morphology, segments? b:1273220561769-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/g3wyV0T.jpg)
 
 - Arena: arenavirus
@@ -882,21 +694,15 @@ date: 2020-09-07
 - spiral banners: Helical capsid
 - Two rings = 2 RNA segments (BOAR)
 
-<!-- arenavirus histology b:1414224297140-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/g3wyV0T.jpg)
 
 - sandy floor: Grainy appearance on electron microscopy
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uWtlOMC.jpg)
 
-<!-- arenavirus transmission b:1101208758406-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/g3wyV0T.jpg)
 
 - rodents: Rodent transmission
-
-<!-- arenavirus includes, symptoms, inactivated by b:713156775451-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/g3wyV0T.jpg)
 
@@ -908,8 +714,6 @@ date: 2020-09-07
 
 ## Reovirus
 
-<!-- reovirus morphology b:1500111593160-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/P3JxUQJ.jpg)
 
 - Rio Grande: Reovirus
@@ -917,14 +721,10 @@ date: 2020-09-07
 - DNA rope: Double-stranded RNA virus, no positive or negative sense
 - 11 boats = 11 RNA segments (BOAR)
 
-<!-- reovirus includes b:1251209026330-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/P3JxUQJ.jpg)
 
 - rotating propeller: Rotavirus
 - welcome to colorado sign with tick: Colorado tick virus
-
-<!-- reovirus, rotavirus symptoms, pathogenesis, season, demographics, epidemiology, treatment b:261398914416-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/P3JxUQJ.jpg)
 
@@ -936,14 +736,10 @@ date: 2020-09-07
 - \#1 sign: Rotavirus = #1 cause of severe diarrhea in infants and children
 - water bottle: Treatment = oral rehydration
 
-<!-- reovirus, colorado tick symptoms b:333047409367-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/P3JxUQJ.jpg)
 
 - welcome to colorado sign with tick: Colorado tick virus
 - kid sweating, vomiting, on ground: Colorado tick virus causes myalgia, fevers, and vomiting
-
-<!-- rotavirus vaccine and SE b:1400157813971-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/P3JxUQJ.jpg)
 
@@ -976,8 +772,6 @@ date: 2020-09-07
 
 ## EBV
 
-<!-- EBV morphology, transmission, causes b:500566594951-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
 - Ebstein Bar: EBV, also Herpes virus
@@ -986,14 +780,10 @@ date: 2020-09-07
 - saliva girl: Primarily transmitted through saliva, kissing disease
 - Cytomegalovirus and Epstein-Barr virus are members of the _Herpesviridae_ family. All viruses within this family contain an icosahedral core surrounded by a lipoprotein envelope and have double-stranded, linear DNA. These are the only viruses to acquire their envelopes by budding from the nuclear membrane.
 
-<!-- EBV pathogenesis b:772470512150-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
 - sleeping archer: EBV remains latent in B cells
 - must B 21: EBV envelope glycoprotein binds CD21 (c3b) to infect B cell
-
-<!-- EBV symptoms b:849579932133-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
@@ -1003,14 +793,10 @@ date: 2020-09-07
 - drooling: Pharyngitis (severe sore throat) and tonsillar exudates
 - fatigue
 
-<!-- EBV different from strep pneumo how b:1526682059856-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
 - strep pneumo: children, adolescence; mono: asymptomatic in young age (late teens, adults symptomatic)
 - Pencil drawing rash: If mistakenly given amoxicillin or ampicillin for strep pneumo, can develop maculopapular rash
-
-<!-- EBV complications, cancerous and noncancerous b:1052533721014-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
@@ -1027,8 +813,6 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Jc9lWUK.jpg)
 
-<!-- EBV diagnosis b:486316652828-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
 - reacting T knight with 8's: Reactive cytotoxic CD8+ T cells (Downey, or atypical cells) lymphocytosis, seen on blood smear (stain on cloth)
@@ -1037,15 +821,11 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/d5gVfko.jpg)
 
-<!-- EBV treatment, avoid b:372438795355-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/f98eyJq.jpg)
 
 - No contact: Warn patients to not participate in contact sports, splenic rupture
 
 ## CMV
-
-<!-- CMV morphology b:1264773926504-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
@@ -1054,23 +834,17 @@ left: CMV; right: EBV
 - Herpes figure: Member of the Herpesvirus family
 - Cytomegalovirus and Epstein-Barr virus are members of the _Herpesviridae_ family. All viruses within this family contain an icosahedral core surrounded by a lipoprotein envelope and have double-stranded, linear DNA. These are the only viruses to acquire their envelopes by budding from the nuclear membrane.
 
-<!-- CMV pathogenesis b:1190431338418-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
 - sleeping man next to archers and knights: Can be latent in B and T cells (mononuclear cells)
 - cages: Can be latent in macrophages
 - cane waking up: reactivation in immunosuppressed
 
-<!-- CMV transmission b:1051034297573-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
 - blood, sexual contact, saliva, breast milk
 - torches: TORCHeS infection
 - Also in utero
-
-<!-- CMV congenital symptoms b:632310264555-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
@@ -1083,19 +857,12 @@ left: CMV; right: EBV
 - slipping man: Seizures in Congenital CMV due to changes in brain structure
 - 80-90% off: 80-90% of those with congenital CMV infections are asymptomatic
 
-<!-- CMV in utero transmission symptoms b:341027047824-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
 - balloon animal in water: Hydrops fetalis, heart failure leading to severe edema with fluid accumulation in multiple compartments, spontaneous abortion. In utero transmission
-
-<!-- CMV epidemiology b:1462075951846-->
-
 - Number 1 shirt: CMV is the #1 cause of mental retardation due to a viral infection. Also #1 cause of virus induced hearing loss.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
-
-<!-- CMV immunosuppressed demographics, symptoms b:342046119738-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
@@ -1109,8 +876,6 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DURYmUJ.jpg)
 
-<!-- CMV histology b:1582353632275-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
 - "Owl O cereal = Owl's eye inclusions seen in CMV"
@@ -1122,15 +887,11 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7Bm590y.jpg)
 
-<!-- CMV treatment b:18844682377-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
 - Green for G, cans only: Ganciclovir
 - UL97 sticker: UL97 Kinase gene mutation leads to resistance to Ganciclovir, use foscarnet
 - Fast car net = Foscarnet for patients with resistance to Ganciclovir
-
-<!-- CMV immunocompetent symptoms b:811974068685-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xAXpzL4.jpg)
 
@@ -1139,22 +900,16 @@ left: CMV; right: EBV
 
 ## Varicella
 
-<!-- varicella zoster morphology, family b:1405663149288-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - zeus: zoster
 - Hermes: Herpes virus family
 - robe: Enveloped Virus
 
-<!-- varicella zoster transmissions b:1530102837351-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - torch: Vertical transmission (TORCHeS infection)
 - kid squirting droplets: Respiratory droplet transmission
-
-<!-- varicella zoster 3 diseases b:727510322646-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
@@ -1162,13 +917,9 @@ left: CMV; right: EBV
 - chicken: Chicken pox
 - shingles on roof: Herpes zoster, or shingles, is reactivated form
 
-<!-- varicella zoster congenital symptoms b:598212731544-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - doll with small arms, stuffing coming out, blind: Congenital varicella syndrome = limb hypoplasia, cutaneous dermatomal scarring, blindness
-
-<!-- varicella zoster childhood rash, name, transmission, symptoms, lab b:1291814334439-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
@@ -1183,14 +934,10 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R6Pi9SD.jpg)
 
-<!-- varicella zoster adult 1st infected symptoms and complications b:1217552638585-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - adult: Pneumonia complication
 - red turban with cane: Encephalitis, especially in immunocompromised
-
-<!-- varicella zoster vaccine, HIV? b:1570139077968-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
@@ -1198,22 +945,16 @@ left: CMV; right: EBV
 - live show > 60: Live-attenuated zoster vaccine recommended for adults over 60 (don't give to immunocompromised)
 - Max occupant 200: HIV patients with CD4 count >200 may be given shingles vaccine
 
-<!-- varicella zoster treatment b:1551082697953-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - recycle bin: Acyclovir treatment for children ages 12+, adults, and immunocompromised
 - family: Famciclovir treatment for shingles
 - violet cycling bin: Valacyclovir also treatment for shingles
 
-<!-- varicella zoster pathogenesis, reactivation how b:1663554372774-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
 - sleeping on tree roots in back: Latent in dorsal root ganglia
 - elderly with canes: Reactivation occurs with emotional stress, aging, or immunocompromised state
-
-<!-- varicella zoster adult reactivation symptoms and complications b:110143236673-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lUlupvG.jpg)
 
@@ -1228,16 +969,12 @@ left: CMV; right: EBV
 
 ## Roseola
 
-<!-- roseola morphology, pathogenesis b:1236658138925-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/d1Z0Npr.jpg)
 
 - Roses: Roseola
 - 6th disease: 6th in childhood (Rosixola)
 - Hermes with 6: HHV-6 is in the Herpes Virus family = double-stranded DNA virus
 - Esquire with 4: HHV6 infects CD4 cells, can cause immunosuppression
-
-<!-- roseola symptoms, treatment, demographics b:952123641837-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/d1Z0Npr.jpg)
 
@@ -1248,15 +985,11 @@ left: CMV; right: EBV
 
 ## Kaposi
 
-<!-- Kaposi sarcoma morphology b:617896693915-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LVgir3m.jpg)
 
 - Kate's posies: Kaposi
 - Hermes with 8: Human herpes virus 8 causes Kaposi sarcoma
 - HHV-8 = double-stranded DNA virus
-
-<!-- kaposi sarcoma transmission and demographics b:1111101407666-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LVgir3m.jpg)
 
@@ -1264,8 +997,6 @@ left: CMV; right: EBV
 - AIDS ribbon and cane: AIDS and immunosuppressed associated with Kaposi sarcoma
 - "Russian rhododendrons" = higher incidence in Russian men
 - "African azaleas" = endemic in areas of Africa
-
-<!-- kaposi sarcoma pathogenesis and symptoms b:1314644042688-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LVgir3m.jpg)
 
@@ -1280,29 +1011,21 @@ left: CMV; right: EBV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XIHwipl.jpg)
 
-<!-- kaposi differential and differences b:1314251091358-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LVgir3m.jpg)
 
 - lepard: Differentiate Kaposi (**lymphocytic infiltrate, viral**) from bacillary angiomatosis caused by bartonella (**neutrophilic** infiltrate, bacterial)
 
 ## Polyomavirus
 
-<!-- polyomavirus includes b:367368481677-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PZ7CD3t.jpg)
 
 - JC (julius caesar) and BK (Brutus's knife)
-
-<!-- polyomavirus morphology b:114961443373-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PZ7CD3t.jpg)
 
 - politicians: Polyomavirus
 - round room: Circular, double-stranded DNA virus
 - David: Naked virus
-
-<!-- polyomavirus, JC causes, demographics, symptoms b:658229983318-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PZ7CD3t.jpg)
 
@@ -1321,8 +1044,6 @@ Nonenhancing:
 Enhancing:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nR4UQlI.jpg)
-
-<!-- polyomavirus, BK demographics, causes, symptoms b:28675211484-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/PZ7CD3t.jpg)
 
@@ -1360,8 +1081,6 @@ Enhancing:
 
 ## Parvovirus
 
-<!-- parvovirus morphology b:781365144190-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oI9gXRs.jpg)
 
 - B19 bomber: Parvovirus B19
@@ -1369,14 +1088,10 @@ Enhancing:
 - tiny town: Parvo virus is the smallest DNA virus… what a quaint little town
 - single runway: Single-stranded DNA virus
 
-<!-- parvovirus transmission b:230836791355-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oI9gXRs.jpg)
 
 - water gun: Respiratory droplet transmission
 - torch: Vertical transmission (TORCHeS infection)
-
-<!-- parvovirus 3 age groups, symptoms, demographics risk group b:1272944813764-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oI9gXRs.jpg)
 
@@ -1394,15 +1109,11 @@ Enhancing:
 
 ## Adenovirus
 
-<!-- adnovirus morphology b:1310263093707-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MVmOB0i.jpg)
 
 - Lion's den: Adenolions = adenovirus
 - Cool, blue tones = DNA virus
 - Naked virus
-
-<!-- adenovirus transmission and demographics b:1283611231656-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MVmOB0i.jpg)
 
@@ -1412,8 +1123,6 @@ Enhancing:
 - Camo = Outbreaks known to occur in military barracks
 - red pool: Public swimming pool outbreaks
 
-<!-- adnovirus symptoms b:186557716715-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MVmOB0i.jpg)
 
 - red cave with lions yarning : most common cause of Tonsilitis / Adenitis
@@ -1421,16 +1130,12 @@ Enhancing:
 - red eyes in cave: Adenovirus causes conjunctivitis (pink eye)
 - enteric adenovirus: cause of intussusception
 
-<!-- adnovirus vaccine and group for vaccine b:1451883251539-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MVmOB0i.jpg)
 
 - camo with gun: Military recruits may be administered a live vaccine.
 - live lions: Live vaccine
 
 ## Poxvirus
-
-<!-- poxvirus morphology, replication mechanism b:1403707955603-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aoMijxa.jpg)
 
@@ -1443,15 +1148,11 @@ Enhancing:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3x8RSy.jpg)
 
-<!-- poxvirus histology b:1663601671997-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aoMijxa.jpg)
 
 - map HQ nucleus, G across world: Guarnieri bodies, or inclusion bodies, type B inclusions, are sites of viral replication in the cytoplasm
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gyPtnHT.jpg)
-
-<!-- poxvirus includes b:558755500257-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aoMijxa.jpg)
 
@@ -1459,14 +1160,10 @@ Enhancing:
 - udder styrofoam unit: Cowpox = contact with infected cow udders
 - snail mail with shell: Molluscum contagiosum = flesh-colored, dome shaped, umbilicated skin lesions
 
-<!-- poxvirus, small pox lesion symptoms b:296575108980-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aoMijxa.jpg)
 
 - small box: Small pox
 - same day shipping: Same age lesions
-
-<!-- poxvirus molluscum symptoms b:1143886097188-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aoMijxa.jpg)
 
@@ -1478,8 +1175,6 @@ Enhancing:
 
 ## Hep B
 
-<!-- Hep B morphology, family b:1074735193093-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - Hippies: Hep B
@@ -1488,8 +1183,6 @@ Enhancing:
 - clothes: Enveloped
 - blue colors. Circle of people with incomplete outer circle: Partially double-stranded DNA Virus
 
-<!-- Hep B replication site and how b:1049694380542-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - Hippies outside and inside dome: Intranuclear and Cytoplasmic Replication
@@ -1497,22 +1190,16 @@ Enhancing:
 
 ![](http://www.uworld.com/media/L12431.jpg)
 
-<!-- Hep B transmission b:829408900154-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - Sex/drugs/rock and roll: Transmitted via **sex** (HCV rare with sex) and blood products (IV drug use, needle sticks or transfusions)
 - baby with blood: Transmitted during delivery from mixing of blood. Does not cross placenta because large
 - torches: TORCH infection
 
-<!-- Hep B acute vs chronic epidemiology b:919436365477-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - baby 90% cookie: 90% of neonatal infections progress to chronic infections
 - mother 10% cookid: 10% of adult infections progress to chronic infections
-
-<!-- Hep B associated diseases, complication b:1502704699939-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
@@ -1525,14 +1212,10 @@ Enhancing:
 - 3 string: Associated with membranoproliferative glomerulonephritis. Tram track appearance
 - rock liver and crab: Chronic infection may lead to cirrhosis and hepatocellular carcinoma.
 
-<!-- Hep B lab values, adults and neonates b:1518664796970-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - high ALT ball: ALT rises during acute infection and then falls after symptomatic phase is over in chronic. In viral hepatitis ALT>AST. (alcoholic AST > ALT)
 - deflated ALT: ALT often normal in neonatal hepatitis
-
-<!-- Hep B antigens and antibodies. Immunized person vs cured infection b:450338870343-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
@@ -1544,22 +1227,16 @@ Enhancing:
 - S: Anti-HBs (Surface antibodies). If positive, indicative of recovery from infection. No longer infection, acute or chronic
 - Blue around syringe: An immunized person will only test positive for Anti-HBs (surface antibodies). Will not be positive for Anti-HBc or Anti-HBe.
 
-<!-- Hep D morphology b:645942791543-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - orange children with clothes and moon: Hep D = RNA negative, enveloped
 - headbands: Circular genome
-
-<!-- Hep D and Hep B 2 types of infections b:1059288846380-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 
 - mom attaching antigen: Hep D requires HBsAg to be infectious
 - kid holding dad's hand: Co-infection of Hep D and Hep B occurs at same time. Better prognosis.
 - kid on shoulder: Hep D after Hep B infection. Superinfection = Worse prognosis (as noted by grimacing father).
-
-<!-- Hep B treatment, neonates treatment b:1438130085466-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C1o4MSH.jpg)
 

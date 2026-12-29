@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #literature #oncology #icu
 ---
 
-<!-- how does checkpoint inhibitor affect the endocrine system? -->
-
 Although any organ system can be affected, ==endocrinopathies== are frequently encountered. The most common, and one of the ==most concerning==, endocrine toxicity with ipilimumab is ==hypophysitis==, in which the ==pituitary gland== is the target of immunologic injury. The pathogenesis of ipilimumab-induced hypophysitis is a ==type II hypersensitivity reaction== that occurs on the basis of ==anti-cytotoxic T-lymphocyte antigen-4 (anti-CTLA4) antibody== binding to antigens on pituitary cells. The consequence of this is ==complement activation== and ==destruction of the pituitary gland==.
 
 A characteristic presentation is of multiple endocrine deficiencies. This patient's ==nausea, vomiting, and orthostasis== are consistent with the ==secondary adrenal insufficiency== that results from the hypophysitis. The elevated temperature in the context of a normal WBC count is reflective of the association of adrenal insufficiency with the ==production of IL-6 as a fever mediator==. Not explained on the basis of adrenal insufficiency is the patient's bradycardia. This finding is consistent with the ==hypothyroid state== that occurs because of the pituitary insult from ipilimumab.

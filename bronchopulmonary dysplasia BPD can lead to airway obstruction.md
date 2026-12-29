@@ -8,8 +8,6 @@ date: 2024-10-21
 - tags: #literature #pulmonology
 ---
 
-<!-- BPD bronchopulmonary dysplasia, what is it, pathogenesis, respiratory symptoms b:320806681826-->
-
 This patient's symptoms and radiographic changes are most likely a sequela of ==bronchopulmonary dysplasia== (BPD). BPD is defined as the ==need for oxygen for at least 28 days after birth==. BPD develops in approximately 20% of all infants born weighing <1,500 g and is most common in infants born prematurely, before 28 weeks’ gestation. The pathogenesis of BPD is likely a combination of ==disrupted normal pulmonary development== along with ==perinatal insults and environmental stresses==. Prevalence of BPD has not changed despite the use of surfactant and conservative ventilation strategies, in part due to a higher survival rate. Duration of oxygen dependence does not accurately predict long-term respiratory outcome, and late respiratory symptoms have been reported in patients who did not require prolonged oxygen treatment.
 
 Studies of children born with BPD have demonstrated ==increased respiratory symptoms==, and ==reduced FEV1 and FEV1/FVC ratio==, when compared with age-matched controls. Airflow limitation may be a result of ==dysanaptic growth== whereby the ==length and diameter of the airways grows less rapidly than the lung parenchyma==. Compared with term-born patients with asthma, children with a history of BPD more often have ==fixed airway obstruction==.

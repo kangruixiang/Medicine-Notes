@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- how does bag mask ventilation after induction affect intubation b:1703187128418-->
-
 - PreVent study showed bag mask ventilation improved oxygenation between induction and intubation compared to RSI.
 - However, this did not improve first pass success[^1]
 

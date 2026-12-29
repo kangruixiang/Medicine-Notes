@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 21 Antiarrhythmics
 
-<!-- antiarrhythmics overall uses and SE b:1111619000172-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6xaMB4S.jpg)
 
 - restrict use to dangerous arrythmias
@@ -17,8 +15,6 @@ date: 2020-09-07
 - life threatening VTACH
 
 # Mechanisms
-
-<!-- antiarrythmics overall moa, Na and K channel blockade result on QT, QRS, AP, ERP b:259479755593-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qpOMYMN.jpg)
 
@@ -42,8 +38,6 @@ date: 2020-09-07
 
 # Class I
 
-<!-- class 1 drugs overall effects on QRS, QT, AP, ERP b:1084668439411-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/r1uJrpV.jpg)
 
 - Na blocked, depolarization longer, longer AP and ERP
@@ -63,8 +57,6 @@ date: 2020-09-07
 - Wide QRS shaped crack: class I antiarrhythmics widen the QRS complex on the ECG (decreased AP conduction velocity) (faster cells bind more and slow down more) (QRS widen as HR increases)
 
 ## 1A
-
-<!-- 1a drug includes, effect on AP, uses, SE b:909439489374-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e2uAJcC.jpg)
 
@@ -90,8 +82,6 @@ date: 2020-09-07
 - Twisted torsades streamer: class IA antiarrhythmics can cause Q-T interval prolongation (precipitates torsades) (K channel prolongation)
 
 ## 1B
-
-<!-- class 1b drugs effect, include, moa, treats, SE b:247244042483-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9mzdFuz.jpg)
 
@@ -134,8 +124,6 @@ date: 2020-09-07
 
 ## 1C
 
-<!-- class 1c drugs moa, include, SE b:1532905492582-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xgDS9GN.jpg)
 
 - can go into cardiac arrest if QRS too long: limited use
@@ -158,8 +146,6 @@ date: 2020-09-07
 
 ## Use Dependence
 
-<!-- use dependence moa, result, drugs b:1105991732361-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BygjN8S.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9EkafHz.jpg)
@@ -181,8 +167,6 @@ date: 2020-09-07
 
 # Class III
 
-<!-- class III drugs effects, include b:628820177337-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L3y7jXt.jpg)
 
 - phase 0 not affected: QRS same
@@ -190,8 +174,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/YKpoqVr.jpg)
 
 ## Amiodarone
-
-<!-- amiodarone moa, uses, SE b:290237655471-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JO7j1Sr.jpg)
 
@@ -239,8 +221,6 @@ date: 2020-09-07
 
 ## Sotalol and Dofetilide
 
-<!-- sotalol, dofetilide moa, uses, se b:389783643833-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O8UBAoC.jpg)
 
 - cardiomyopathy: e.g. AFIB with decreased EF
@@ -267,8 +247,6 @@ date: 2020-09-07
 
 ## Ibutilide
 
-<!-- ibutilide uses b:1308009455755-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/u1gvQmH.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CP0LVJJ.jpg)
@@ -287,8 +265,6 @@ date: 2020-09-07
 
 # Class II
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U7s7fvz.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wXwvUEQ.jpg)
@@ -302,8 +278,6 @@ date: 2020-09-07
 - slower phase 0, drags out entire process of depolarization/repolarization
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/c4JLjTO.jpg)
-
-<!-- Class 2 and 4 uses b:1474190867831-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sCA8lOH.jpg)
 
@@ -331,8 +305,6 @@ date: 2020-09-07
 # Others
 
 ## Adenosine
-
-<!-- adenosine moa, uses, se b:103082790896-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uvX0bmK.jpg)
 
@@ -373,8 +345,6 @@ date: 2020-09-07
 
 ## Mg
 
-<!-- Mg uses, moa b:1265237231208-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pixpUa3.jpg)
 
 - Ca influx causes early after depolarizations, occur during phase 3 where cell depolarizes again and again
@@ -385,8 +355,6 @@ date: 2020-09-07
 - Torn twisted torsades streamers: magnesium treats torsades de pointes
 
 ## Atropine
-
-<!-- atropine moa, uses, SE b:732612067689-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sHl2u9s.jpg)
 
@@ -406,8 +374,6 @@ date: 2020-09-07
 - Falling heart shields: antimuscarinics (e.g. atropine) increase AV conduction (useful in the treatment of heart block)
 
 ## Digoxin
-
-<!-- digoxin moa and uses b:883924557344-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NQyqzPK.jpg)
 
@@ -430,8 +396,6 @@ date: 2020-09-07
 - Vegas: digoxin exerts direct parasympathomimetic effects via direct stimulation of the vagus nerve -> (more at) AV nodal inhibition
 - Irregularly irregular signal: digoxin is useful in atrial fibrillation (and flutter) (1st goal is rate not rhythm)
 - Metronome: digoxin prevents rapid ventricular response in atrial fibrillation and flutter ("rate control")
-
-<!-- digoxin SE, treatment b:1457594918335-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FfbL6Si.jpg)
 

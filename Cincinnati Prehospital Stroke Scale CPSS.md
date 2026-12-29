@@ -8,6 +8,4 @@ date: 2025-06-04
 - tags: #literature #neuro
 ---
 
-<!-- what's CPSS? b:1072306053057-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250604083155.png)

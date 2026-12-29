@@ -8,8 +8,6 @@ date: 2024-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- solitary fibrous tumor of pleura patient and presentation, CT scan, histology, other differentials b:156440430955-->
-
 The radiographic and the histologic findings are consistent with the diagnosis of ==solitary fibrous tumor of the pleura== (SFTP) (choice A is correct). SFTP are tumors of ==mesenchymal origin== and represent ==less than 5% of pleural masses==. SFTP tend to affect adults during the ==sixth and seventh decades of life and== typically present as ==incidental asymptomatic masses==. Larger tumors are generally more likely to present with symptoms while smaller tumors are more commonly asymptomatic. Respiratory symptoms may occur in one-third of patients and can include cough, dyspnea, pleuritic chest pain, and hemoptysis due to compression of a bronchus. Extrathoracic symptoms include ==hypoglycemia== (5% of patients)—related to ==insulin-like growth factors== produced by these tumors—and ==hypertrophic osteoarthropathy== (up to 20% of patients), thought to be related to increased production of hyaluronic acid by tumor cells.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018104654.png)

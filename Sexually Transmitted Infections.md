@@ -97,8 +97,6 @@ The most common manifestation of ==secondary syphilis is rash==. Various morphol
 
 ==Tertiary syphilis== is rarely seen in the United States, although neurologic disease still occurs. Spinal fluid examination should be sought in any patient with unexplained neurologic symptoms and serologic evidence of syphilis as well as in those who do not demonstrate an appropriate serologic response to syphilis treatment.
 
-<!-- syphilis diagnosis and treatment b:1263177458568-->
-
 ==Diagnosis== of secondary and tertiary syphilis relies on ==serologic testing==. Many laboratories use the “==reverse==” serologic testing strategy, starting with an ==automated enzyme immunoassay== (EIA) followed by a ==nonspecific test (rapid plasma reagin or Venereal Disease Research Lab test==). Patients with a positive enzyme immunoassay result but negative rapid plasma reagin or Venereal Disease Research Lab test result should have a second specific treponemal antibody test to confirm the result. Those with a confirmed positive result and no history of syphilis treatment should be offered treatment for syphilis of unknown duration. The treponemal test (EIA) remains positive indefinitely, but the nontreponemal test (RPR or VDRL) should remain negative. If the nontreponemal test became positive again, it would indicate a new infection, and treatment, based on disease stage, would be indicated. If this patient had reported no history of treatment for syphilis, she should be treated for syphilis of unknown duration, which consists of 3 weekly doses of intramuscular benzathine penicillin.
 
 Syphilis treatment is outlined in **[Table 34](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t34)**. Sexual partners of those with primary, secondary, or early latent syphilis exposed in the preceding 90 days should be treated regardless of serologic results.
@@ -106,8 +104,6 @@ Syphilis treatment is outlined in **[Table 34](https://mksap18.acponline.org/ap
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220516205235.png)
 
 #### Jarisch-Herxheimer reaction
-
-<!-- Jarisch Herxheimer reaction cause, symptoms, treatment.. b:1051478347700-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L23080.jpg)
 
@@ -117,19 +113,13 @@ The Jarisch-Herxheimer reaction can also occur after the treatment of other spir
 
 ### Chancroid and Lymphogranuloma Venereum
 
-<!-- ignore -->
-
 With the exception of proctitis or proctocolitis caused by the LGV serovars of _C. trachomatis,_ these two STIs are rarely seen in the United States. The clinical presentation and evaluation are outlined in **[Table 35](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t35)**, and treatment is outlined in **[Table 36](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t36)**.
-
-<!-- genital ulcers painful, painless, causes b:262959649357-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200908203446_15.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L9939.jpg)
 
 ## Genital Warts
-
-<!-- ignore -->
 
 Genital warts have a variety of appearances, including papular or pedunculated lesions (**[Figure 14](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f14)**). Larger, verrucous, exophytic lesions can occur. Most are asymptomatic; however, large lesions may cause irritation or pain depending on their location. Nononcogenic types of human papillomavirus (HPV) are responsible for most lesions. Oncogenic subtypes less commonly cause genital warts. HPV infection can be diagnosed based on the presence of lesions with a consistent morphologic appearance. Specific testing for HPV is not recommended for diagnosis.
 

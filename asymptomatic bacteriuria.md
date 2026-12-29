@@ -6,8 +6,6 @@ date: 2020-10-27
 
 - related: [[Infectious Disease ID]]
 
-<!-- asymptomatic bacteriuria when to treat b:266911785247-->
-
 Asymptomatic bacteriuria:
 
 - definition: presence of at least 10^5 CFU/mL of a uropathogen from 2 consecutive voided urine specimens in women or one specimen in men, or more than 10^2 CFU/mL of one bacterial species from a catheterized urine specimen in women or men, in all cases without local or systemic signs or symptoms of active infection.

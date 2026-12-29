@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## Pregnancy and thyroid medications
 
-<!-- pregnancy and thyroid medications b:213711338403-->
-
 However, ==methimazole is a potential teratogen== and should ==not be used during the first trimester==. These teratogenic effects consist of scalp defects, tracheoesophageal fistula, and choanal atresia. During the first trimester, pregnant patients should be ==switched to propylthiouracil==, which carries less risk of birth defects. For the ==second and third trimesters==, patients are often ==switched back to methimazole== because propylthiouracil carries a risk of ==liver failure==. ==Beta-blockers== can be given if a pregnant patient has symptoms of hyperthyroidism despite the use of thionamide medications, although an attempt should be made to ==avoid beta-blockers== since they can potentially result in harmful effects on the fetus.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220607141520.png)
@@ -17,8 +15,6 @@ However, ==methimazole is a potential teratogen== and should ==not be used durin
 During the first trimester of pregnancy, β-hCG stimulation of the thyroid gland causes transient hyperthyroidism.  To mimic this physiology and avoid fetal hypothyroidism, the goal of hyperthyroidism **management** during **pregnancy** is maintenance of a **mildly hyperthyroid** state; patients with hyperthyroidism are monitored closely with thyroid function tests every 4 weeks.
 
 ## Subclinical hyperthyroidism
-
-<!-- pregnancy thyroid levels b:881934691027-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220806100412.png)
 

@@ -5,9 +5,6 @@ date: 2020-11-03
 # anthrax
 
 - related: [[Infectious Disease ID]]
-
-<!-- anthrax spread, sx, exposure management b:1334702327084-->
-
 - Cause: _Bacillus anthracis_ spores (**[Figure 15][1]** panel A and **[Figure 15][2]** panel B). Spores may be spread by **aerosolization** or in the **mail**, with infection following **inhalation**. Infection may also occur by **cutaneous contact**, with a characteristic black eschar forming (**[Figure 15][3]** panel C), or by **ingestion**. Person-to-person transmission does not occur.
 - Sx: malaise, myalgia, fever, cough, dyspnea, and substernal chest discomfort. Meningitis occurs in up to 50% of persons. Rapid clinical deterioration leads to shock and death.
 - Dx:

@@ -4,29 +4,21 @@ date: 2020-09-07
 
 # 06 Gm negative zoonotic bacilli
 
-<!-- bartonella features, stain b:728740552316-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/eJdqljr.jpg)
 
 - red pillow: gm negative
 - starry night and silver color: Warthin-Starry stain, a silver stain
-
-<!-- bartonella 2 dseases b:373651114197-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eJdqljr.jpg)
 
 - cat scratch fever
 - bacillary angiomatosis
 
-<!-- bartonella, cat scratch fever demographics, transmission, symptoms b:55236221006-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/eJdqljr.jpg)
 
 - princess: Cat scratch fever occurs in immunocompetent patients (healthy young princess)
 - scratched arm: Cat scratch **fever** transmitted by cat scratches
 - balls around arm: Axillary lymphadenitis. Noncaseating granuloma
-
-<!-- bartonella bacillary angiomatosis demographics, transmission, symptoms b:613113637526-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eJdqljr.jpg)
 
@@ -37,8 +29,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OJtvRHg.jpg)
 
-<!-- bartonella treatment b:897982408224-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/eJdqljr.jpg)
 
 - bicycle: Doxycycline treatment for bacillary angiomatosis
@@ -46,22 +36,16 @@ date: 2020-09-07
 
 # Brucella
 
-<!-- brucella gm stain, pathogenesis b:296372405242-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Tjh8FoC.jpg)
 
 - red farm house: Gram negative
 - Survive in macrophages, travel to different reticuloendothelial systems and causes enlargement
 - open gate: Facultative intracellular organisms
 
-<!-- brucella transmission b:272758119477-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Tjh8FoC.jpg)
 
 - cow and pig: Direct contact reservoirs: cow, pig
 - milk bucket on ground: Ingestion of unpasteurized dairy products
-
-<!-- brucella symptoms b:1521840374750-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Tjh8FoC.jpg)
 
@@ -70,16 +54,12 @@ date: 2020-09-07
 - liver/spleen spots: Liver and splenic involvement/enlargement
 - fish bone: chronic symptoms, Osteomyelitis
 
-<!-- brucella treatment b:1501869456641-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Tjh8FoC.jpg)
 
 - rifle: Rifampin used for adjunctive therapy, not for contact
 - bicycle wheel: Doxycycline
 
 # Francisella Tularensis
-
-<!-- francisella morphology, gm stain, reservoirs, and transmission b:712267506276-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F6MfCUT.jpg)
 
@@ -89,8 +69,6 @@ date: 2020-09-07
 - ticks from rabbit: Transmitted by dermacentor tick
 - can also be aerosolized, as biological weapon
 
-<!-- francisella pathogenesis and symptoms b:1344601348784-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F6MfCUT.jpg)
 
 - enters at site of ulcer, gets inside macrophages, travels through lymph nodes, to reticuloendothelial organs
@@ -98,15 +76,11 @@ date: 2020-09-07
 - rotting radish: Granulomas with caseating necrosis in reticuloendothelial organs (i.e. lymph nodes)
 - mud pushing up: Regional lymphadenopathy
 
-<!-- francisella treatment b:1112969630343-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F6MfCUT.jpg)
 
 - sai: Aminoglycosides for treatment
 
 # Pasteurella Multocida
-
-<!-- pasteurella features, staining, agar b:1474707993389-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/z8mcnWl.jpg)
 
@@ -116,21 +90,15 @@ date: 2020-09-07
 - sheep blood: Grows on 5% sheep agar
 - safety pin: Demonstrates double staining, described as a "safety pin"
 
-<!-- pasteurella transmission b:873276339694-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/z8mcnWl.jpg)
 
 - cat: cat bite
 - dog bit: Transmitted by dog bites
 
-<!-- pasteurella symptoms b:1251155311146-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/z8mcnWl.jpg)
 
 - red bite location: Cellulitis may occur within the first 24 hours
 - fish bone: Infection may spread to bone and cause osteomyelitis
-
-<!-- pasteurella treatment b:1510909832794-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/z8mcnWl.jpg)
 

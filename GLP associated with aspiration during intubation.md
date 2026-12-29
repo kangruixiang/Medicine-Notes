@@ -7,7 +7,6 @@ date: 2025-10-29
 - related: [[ICU intensive care unit]]
 - tags: #literature #icu
 ---
-<!-- GLP side effects in ICU -->
 
 The ==glucagon-like peptide-1== (GLP-1) receptor agonists, including semaglutide, have been associated with ==massive aspiration at the time of intubation==, even in patients who have not recently ingested food (choice C is correct).
 

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 36 Meningitis
 
-<!-- ignore.. b:113476207342-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XdhAOzm.jpg)
 
 - dura: durable, cover skull
@@ -14,8 +12,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/98hUPGR.jpg)
 
 # Symptoms and Diagnosis
-
-<!-- meningitis symptoms and diagnosis. Normal and abnormal CSF and opening pressure.. b:124272923742-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ViKzZer.jpg)
 
@@ -45,8 +41,6 @@ date: 2020-09-07
 
 # Complications
 
-<!-- meningitis complications.. b:906201528558-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3LTW7Hp.jpg)
 
 - hydrocephalus: scarring of arachnoid villi ability to absorb fluid
@@ -55,8 +49,6 @@ date: 2020-09-07
 - bacterial: more exudates/pus, more scarring
 
 # Meningitis Causes and Treatment
-
-<!-- meningitis causes by age group and empiric treatment.. b:227137689076-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zPU5dPT.jpg)
 
@@ -68,8 +60,6 @@ date: 2020-09-07
 - S. pneumo most common from children to elderly
 
 # Bacterial Causes
-
-<!-- meningitis bacterial causes.. b:747291335026-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DUIz1v0.jpg)
 
@@ -113,8 +103,6 @@ date: 2020-09-07
 
 # Viral Causes
 
-<!-- meningitis viral causes.. b:820554339960-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KBdg4FI.jpg)
 
 - like cold of spinal canal
@@ -128,8 +116,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/T0ZPpXn.jpg)
 
 # Encephalitis
-
-<!-- encephalitis vs meningitis, encephalitis causes.. b:1544057263923-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oyit1mj.jpg)
 

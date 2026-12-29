@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # sexual assualt post exposure prophylaxis
 
-<!-- sexual assault post exposure prophylaxis b:789318473639-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200831100018294.png)
 
 In addition, this patient does not require metronidazole due to a microscopic examination without evidence of trichomoniasis (eg, flagellated, motile organisms).

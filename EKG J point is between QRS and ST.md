@@ -7,7 +7,6 @@ date: 2025-07-22
 - related: [[Cardiology and Hemodynamics]]
 - tags: #literature #cardiology
 ---
-<!-- What is J point on EKG b:1743406845471-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250722081449.png)
 

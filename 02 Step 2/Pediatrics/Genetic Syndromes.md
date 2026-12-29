@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Genetic Syndromes
 
-<!-- trisomy 13 aka, path, risks, symptoms b:1268769870206-->
-
 - aka Patau
 - path:
 	- In most cases all or a majority of the extra **13 chromosome** is present. Translocation can be a cause, thus imparting 10% risk of recurrence and the need for parental testing.
@@ -21,8 +19,6 @@ date: 2020-09-07
 
 # Angelman
 
-<!-- angelman aka, path, symptoms b:901516710142-->
-
 - Aka “happy puppet syndrome” In most case
 - path: it is caused by an interstitial deletion of chromosome **15q1-q13**; the deleted material always comes from the **maternal** side (the same deleted segment from the paternal side results in Prader-Willi).
 - symptoms
@@ -33,16 +29,12 @@ date: 2020-09-07
 
 # Cri Du Chat
 
-<!-- cri du chat path, symptoms b:1309662459278-->
-
 - path: Deletion of the short arm of chromosome 5 is the etiology.
 - symptoms:
 	- microcephalic, has a rounded face, hypertelorism, and epicanthal folds
 	- The distinctive, catlike cry is likely caused by abnormal laryngeal development; it tends to resolve with time. Profound mental retardation, self-injury behavior, hypersensitivity to sound, and repetitive behaviors are commonly seen. About 85% of cases are paternal in origin.,
 
 # Cornelia de Lange
-
-<!-- cornelia de lange symptoms b:1209231774070-->
 
 - symptoms: Features include **bushy eyebrows**, hirsutism, limb defects, VSD, and mental retardation.,
 

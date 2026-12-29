@@ -48,8 +48,6 @@ Dissections of the cervical vessels (**[Figure 1](https://mksap18.acponline.org
 
 ### Cerebral vasoconstriction syndrome
 
-<!-- cerebral vasoconstriction syndrome sx, dx, rx b:674918157895-->
-
 Reversible cerebral vasoconstriction syndrome is characterized by ==recurrent thunderclap headache== (severe headache reach maximum intensity in 1 min) and multifocal constriction of intracranial vessels normalizing within 3 months of onset. Although subarachnoid hemorrhage (SAH) is the most frequent cause of thunderclap headache, and some patients may experience an isolated sentinel leak before aneurysmal rupture, three episodes within 4 days would be highly unusual for SAH. ==Normal results of head CT scans and lumbar puncture (LP) effectively exclude SAH==.
 
 Predisposing factors are listed in **[Table 4](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t04)**. It is the second most frequent source of thunderclap headache. The headaches may be ==triggered by exertion, Valsalva maneuvers, emotion, or bathing==. Focal deficits, encephalopathy, and seizures are seen in a minority of patients. Diagnostic evaluation should include noninvasive imaging of the brain and neck vessels with ==MRA or CTA and CSF analysis==. ==Digital subtraction angiography== has been associated with transient neurologic deficits and is typically ==avoided==. Results of head CT and lumbar puncture are both typically normal. ==Brain MRI== is more sensitive and may show areas of ==white matter edema== primarily in the occipital and parietal lobes compatible with posterior reversible encephalopathy syndrome. Areas of ischemia or hemorrhage may be seen in the parenchyma, and a subdural or subarachnoid hemorrhage also may be found in some patients. ==Management== begins with resolution of predisposing factors, avoidance of physical exertion, and management of blood pressure. ==Verapamil and nimodipine== are the drugs of choice. ==Glucocorticoids may worsen the clinical course== and should be avoided. ==Repeat MRA or CTA== is necessary at 12 weeks to document resolution of vasospasm, at which time medication is tapered.
@@ -57,8 +55,6 @@ Predisposing factors are listed in **[Table 4](https://mksap18.acponline.org/ap
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220328100635.png)
 
 ### Idiopathic Intracranial Hypertension
-
-<!-- ignore -->
 
 Increased intracranial pressure in the absence of any vascular or space-occupying lesion is the hallmark of idiopathic intracranial hypertension (IIH) (also known as pseudotumor cerebri). Approximately 90% of affected persons are women of childbearing age with an elevated BMI. IIH is associated with the following conditions:
 

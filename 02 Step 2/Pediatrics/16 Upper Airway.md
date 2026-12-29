@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 16 Upper Airway
 
-<!-- croup aka, path, pt, symptoms, diagnosis, treatment b:1312724596635-->
-
 - aka laryngotreacheobronchitis
 - path: parainfluenza
 - pt: 3 mo to 3 yrs
@@ -20,8 +18,6 @@ date: 2020-09-07
 	- severe: admit, ongoing racemic episode.,
 
 # Bacterial Tracheitis
-
-<!-- bacterial tracheitis path, pt, symptoms, diagnosis, treatment b:1516392714625-->
 
 - path: staph aureus, following viral prodrome. The typical story is several days of viral upper respiratory symptoms, followed by an acute elevation of temperature and an increase in respiratory distress.
 - pt: 4 yo
@@ -39,8 +35,6 @@ date: 2020-09-07
 
 # Epiglottis
 
-<!-- epiglottitis path, pt, symptoms, diagnosis, treatment b:736775950229-->
-
 - path: H. Flu, Hib vaccine prevents
 - pt: 3-7 yo
 - symptoms
@@ -56,8 +50,6 @@ date: 2020-09-07
 
 # Retropharyngeal Abscess
 
-<!-- retropharyngeal abscess bugs, symptoms, diagnosis, treatment b:1416571615045-->
-
 - path: oral floral
 - symptoms: very sick, abrupt onset, high fever, drooling, extended neck, neck stiffness, muffled voice
 - diagnosis
@@ -70,8 +62,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/u1c8OY2.png)
 
 # Peritonsilar Abscess
-
-<!-- peritonsilar abscess path, pt, symptoms, diagnosis, treatment b:726973212489-->
 
 - path: oral floral
 - pt: adolescent, >10 yo

@@ -8,15 +8,11 @@ date: 2024-10-27
 - tags: #literature #pulmonology
 ---
 
-<!-- c:380204666024 -->
-
 - disease: ==1.inflammatory myofibroblastic tumor IMT==
 - patient population and frequency: ==2.50% of benign lung lesions in children==
 - gene: ==2.anaplastic lymphoma kinase translocation==
 - CT: ==2.well circumscribed, surrounding GGO, isolated lesion==
 - histology: ==2.spindle cell==
-
-<!-- IMT inflammatory myofibroblastic tumor symptoms, chest imaging, gene mutation b:891351638741-->
 
 The histopathology shows a fibrolymphoplasmacytic infiltrate most consistent with an ==inflammatory myofibroblastic tumor== (IMT). IMTs have ==anaplastic lymphoma kinase translocations== approximately 50% of the time (choice C is correct).
 

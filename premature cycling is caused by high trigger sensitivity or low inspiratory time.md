@@ -8,8 +8,6 @@ date: 2022-12-20
 - tags: #permanent #icu
 ---
 
-<!-- premature cycling ventilator appearance b:474579760950-->
-
 Premature cycling is when the breath terminates before patient can have enough air. This leads to inspiratory flow by patient when the machine is in expiration phase:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20221220112552.png)

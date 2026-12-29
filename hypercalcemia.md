@@ -19,8 +19,6 @@ sr-ease: 270
 - short QT
   ![](https://photos.thisispiggy.com/file/wikiFiles/20211121100145.png)
 
-<!-- hypercalcemia workup b:1329492467512-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220810215545.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200204193519864.png)
@@ -48,8 +46,6 @@ Parathyroid adenoma usually presents with elevated or high-normal PTH out of pro
 Patients with suppressed PTH should have measurement of PTH-related peptide (PTHrP) and both 1,25-hydroxy vitamin D and 25-hydroxy vitamin D.  Elevated PTHrP usually indicates solid tumor malignancy, while elevated 25-hydroxy vitamin D indicates vitamin D toxicity.  This patient has elevated 1,25-hydroxy vitamin D, which is usually seen in granulomatous diseases and lymphoma.  Sarcoidosis is a multisystem granulomatous disease with noncaseating tissue granulomas.  Activated pulmonary macrophages produce calcitriol, which is responsible for the hypercalcemia and hypercalciuria.
 
 ## Cancer
-
-<!-- hypercalcemia of malignancy causes, mechanism, labs b:490111175078-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200204193807181.png)
 

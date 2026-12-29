@@ -4,23 +4,17 @@ date: 2020-09-07
 
 # Parkinson
 
-<!-- parkinson drug sketchy picture/symbol.. b:724520248191-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Cracked open cogwheels: parkinsonism therapy
 
 # Lovodopa
 
-<!-- Levodopa MOA.. b:925438640027-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Bank vault threshold: blood brain barrier (BBB)
 - "L" rope crank inside vault: levodopa (L-DOPA) crosses the BB
 - Unfurled/untangled rope in vault: levodopa is converted to dopamine by DOPA decarboxylase in the CNS
-
-<!-- Levodopa acute SE.. b:1675667741917-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
@@ -30,8 +24,6 @@ date: 2020-09-07
 - Passed out hostage: levodopa can cause orthostatic hypotension (due to peripheral conversion into dopamine)
 - Psychiatrically disturbed hostage: levodopa can cause neuropsychiatric symptoms e.g. anxiety, agitation, insomnia, confusion, hallucination (due to excess dopamine in the CNS)
 
-<!-- Levodopa chronic SE.. b:964958027040-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - End of rope wearing-off: chronic levodopa therapy can cause a wearing-off reaction (akinesia and dyskinesia re-emerge at the end of each dose)
@@ -40,15 +32,11 @@ date: 2020-09-07
 - Narrowing window/watch: the therapeutic window of levodopa therapy narrows as Parkinson's progresses (unpredictable response to therapy). Too much dopamine: dyskinesia. Not enough dopamine: bradykinesia and regidity
 - Writhing sneeze: chronic levodopa therapy can cause dyskinesias (choreoathetosis of the face and distal extremities) (involuntary twisting of face and extremities)
 
-<!-- Levodopa CI.. b:943205140124-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Damaged psychotic painting: levodopa is contraindicated in psychotic patients (blocking CNS dopamine)
 
 # Carbidopa
-
-<!-- Carbidopa is, MOA, SE.. b:1316453638538-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
@@ -58,8 +46,6 @@ date: 2020-09-07
 
 # COMT inhibitors
 
-<!-- -apone drugs MOA, works where.. b:762041866613-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - InTerCOM guard shooting "L" crank: catechol-O-methyltransferase (COMT) converts levodopa to 3-O-methyldopa (3-OMD) in the periphery
@@ -68,15 +54,11 @@ date: 2020-09-07
 - InTerCOM guard in vault: catechol-O-methyltransferase (COMT) converts dopamine to 3-methoxytyramine (3-MT) in the CNS
 - Tall gangster in vault: tolcapone (a peripheral and central COMT inhibitor) increases dopamine levels in CNS
 
-<!-- tolcapone SE.. b:706677298186-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Hepatic gun: tolcapone can cause hepatic failure
 
 # MAO inhibitors
-
-<!-- selegiline MOA.. b:276633077425-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
@@ -85,21 +67,15 @@ date: 2020-09-07
 
 # D Agonists
 
-<!-- dopamine agonists include.. b:315899834678-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Rope in a roll: ropinirole (D2 dopamine receptor agonists) is an important initial treatment of Parkinson's
 - Double rope ladder: D2 dopamine receptor
 - Big pecs: pramipexole (D3 dopamine receptor agonist) is an important initial treatment of Parkinson's
 
-<!-- dopamine agonists can also treat besides parkinson.. b:237944704251-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Restless legs: dopamine receptor agonists (e.g. ropinirole, pramipexole) treat restless leg syndrome (RLS)
-
-<!-- dopamine agonists SE.. b:214444021496-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
@@ -107,16 +83,12 @@ date: 2020-09-07
 
 # Amantaine
 
-<!-- amantadine is, MOA.. b:948063208079-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 
 - Manatee: amantadine can treat some motor symptoms of Parkinson's (originally antiviral influenza agent)
 - Breaking open rope: amantadine enhances the effect of endogenous dopamine (by increasing its synthesis/release and inhibiting its uptake)
 
 # Anti-M
-
-<!-- anti-M drugs include, MOA, does not treat.. b:210094612050-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0mkNTGL.jpg)
 

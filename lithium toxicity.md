@@ -9,8 +9,6 @@ date: 2022-05-31
 
 ---
 
-<!-- lithium toxicity symptoms, labs, treatment -->
-
 ==Lithium== is a mood stabilizer that has been used in the United States to treat mania and bipolar disorder since the 1970s. Because of the narrow therapeutic window, there are more than 6,000 cases of lithium toxicity reported to Poison Control annually, and most patients prescribed lithium will experience an episode of toxicity during their course of treatment.
 
 Symptoms of severe lithium toxicity include ==seizures==, ==coma==, ==stupor==, ==hemodynamic collapse or shock==, rigidity or hypertonicity, or life-threatening ==arrhythmias==. Management of lithium toxicity is centered on supportive care and removal of lithium either through IV fluids to restore or maintain intravascular volume and increase renal excretion or removal with hemodialysis.
@@ -22,8 +20,6 @@ Although gastrointestinal decontamination is recommended for some cases of lithi
 There are case reports of the use of IV lipid emulsion therapy to treat overdoses with lipophilic medications such as local anesthetics and β-blockers with some degree of success, but there is no evidence about the use of this therapy in lithium toxicity (choice D is incorrect).
 
 Digoxin-specific antibody is used to treat digitalis (cardiac glycoside) toxicity, but this patient has no known history of exposure to this medication. In addition, classic features of digitalis poisoning are absent in this case, including hyperkalemia and the "digitalis effect" on ECG: T-wave changes, shortened QT interval, plus scooped ST segments and depression (choice B is incorrect).[^1][^2][^3]
-
-<!-- lithium toxicity cause, sx, rx b:244417590450-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200204200415962.png)
 

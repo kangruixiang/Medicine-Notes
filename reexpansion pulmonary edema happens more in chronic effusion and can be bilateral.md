@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- reexpansion pulmonary edema risks -->
-
 The 2-month history of this patient's lung collapse places him at increased risk for ==reexpansion pulmonary edema==. In patients with ==chronic collapse== of a lobe or whole lung, rapid reexpansion can abruptly ==increase pulmonary blood flow==, leading to stress capillary failure on the affected side. This ==endothelial injury== leads to the recruitment and activation of ==inflammatory cells== and the release ==proinflammatory cytokines== that can increase the permeability in ==both the affected lung== and in the ==contralateral lung==.[^1][^2][^3]
 
 ---

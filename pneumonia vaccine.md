@@ -5,9 +5,6 @@ date: 2020-10-26
 # pneumonia vaccine
 
 - related: [[community acquired pneumonia]]
-
-<!-- pneumonia vaccine which ones to give b:1618125824010-->
-
 - More than 65: 13 => 23
 - Less than 65:
 	- Immune suppressed/asplenic: 13 => 23

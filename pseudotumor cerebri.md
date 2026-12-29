@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- pseudotumor cerebri pt, sx, dx, rx b:737400584095-->
-
 - aka idiopathic intracranial hypertension
 - pt:
 	- women, childbearing age, obese

@@ -10,8 +10,6 @@ date: 2020-10-21
 
 ## Vaccine types
 
-<!-- hepatitis B vaccine types, which one to use b:871290874892-->
-
 The United States Advisory Committee on Immunization Practices (ACIP) recommends the use of the following vaccine formulations:
 
 - Recombinant hepatitis B vaccines (conventional)
@@ -29,8 +27,6 @@ In November 2017, a new recombinant hepatitis B vaccine (designated HepB-CpG; so
 - Pregnant women: use the conventional vaccines (no teratogenic effect)
 
 ## Population
-
-<!-- hep B vaccine patient population b:348938592300-->
 
 Hepatitis B vaccine is recommended for patients:
 
@@ -56,8 +52,6 @@ Hepatitis B vaccine is recommended for patients:
 - Travelers to endemic areas
 
 ## How to give
-
-<!-- Hepatitis B vaccine scheduling and missed doses b:676498112749-->
 
 - Give same type of vaccine
 - Can interchange Engerix-B and Recombivax HB

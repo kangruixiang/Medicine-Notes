@@ -8,15 +8,11 @@ date: 2024-10-02
 - tags: #literature #pulmonology
 ---
 
-<!-- c:790397365071 -->
-
 - disease: ==1.follicular bronchiolitis==
 - association: ==2.Sjogren/RA, immunodeficiency like HIV==
 - patient and symptoms: ==2.older male, gradual sob==
 - CT scan: ==2.peribronchovascular nodules and GGO==
 - biopsy: ==2.hyperplastic lymphoid follicles with germinal centers, no plasma or granulomas==
-
-<!-- follicular bronchiolitis association, sx, diagnosis, histology, treatment b:1141222810530-->
 
 Follicular bronchiolitis is a type of constrictive bronchiolitis ([[constrictive bronchiolitis]]).
 

@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[OBGYN]], [[breast cancer screening]]
 
-<!-- high risk breast cancer family history includes b:1258798740358-->
-
 **High-risk family history includes:**
 
 - **Two 1st-degree relatives** with breast cancer, including 1 relative age <50

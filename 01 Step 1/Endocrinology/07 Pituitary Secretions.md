@@ -6,21 +6,15 @@ date: 2020-09-07
 
 ### Somatostatin
 
-<!-- Somatostatin function b:1368208501574-->
-
 Somatostin from hypothalamus inhibits the secretion of **GH** and **TSH**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
-
-<!-- Synthetic somatostatin, octreotide, uses b:200630572777-->
 
 Pharm uses:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7g2n77t.jpg)
 
 ## Anterior pituitary
-
-<!-- How does anterior pituitary communicate with hypothalamus? b:1545879757457-->
 
 The anterior lobe of the pituitary gland communicates with the hypothalamus by the _hypothalamic–hypophysial portal system:_
 
@@ -39,8 +33,6 @@ Hypothalamus outlined on MRI:
 
 ## Anterior pituitary hormones
 
-<!-- Anterior pituitary secretes these hormones b:945158895084-->
-
 There are 6 major hormones secreted by the anterior pituitary (mnemonic: **FLAT P**i**G**):
 
 - **F**ollicle stimulating hormone (FSH)
@@ -50,21 +42,15 @@ There are 6 major hormones secreted by the anterior pituitary (mnemonic: **FLAT
 - **P**rolactin
 - **G**rowth hormone (GH)
 
-<!-- Hypothalamus secretes these hormones b:1484235238597-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dt3I1Bs.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
 
 ### ACTH
 
-<!-- Corticotropin releasing hormone function b:1682435836830-->
-
 CRH stimulates **ACTH secretion**, as well as the release of other peptides derived from proopiomelanocortin (e.g. **MSH, β-endorphin**).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
-
-<!-- ACTH secreted by and function b:776342530823-->
 
 Secreted by corticotrophs of the anterior pituitary and stimulates adrenal growth and steroidogenesis.
 
@@ -72,15 +58,11 @@ Secreted by corticotrophs of the anterior pituitary and stimulates adrenal growt
 
 ### LH/FSH
 
-<!-- Gonadotropin releasing hormone function b:338529755346-->
-
 GnRH stimulates the secretion of **LH**, **FSH**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/dt3I1Bs.jpg)
-
-<!-- FSH/LH function b:1243603129684-->
 
 LH/FSH functions:
 
@@ -93,13 +75,9 @@ LH/FSH functions:
 
 ### TSH
 
-<!-- Thyrotropin releasing hormone, TRH, function. How does it affect dopamine b:211583464241-->
-
 Stimulates the secretion of TSH and prolactin. Prolactin is under tonal dopamine inhibition, and **excess TRH levels suppress dopamine**. Thus, prolactin levels will increase as dopamine decreases.  
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
-
-<!-- TSH is secreted by and function b:1430825380699-->
 
 Secreted by thyrotrophs of the anterior pituitary and stimulates **thyroid hormone synthesis** and **release**.
 
@@ -107,21 +85,15 @@ Secreted by thyrotrophs of the anterior pituitary and stimulates **thyroid hor
 
 ### Prolactin
 
-<!-- Dopamine, also known as prolactin release-inhibiting hormone, function b:625653167342-->
-
 Dopamine inhibits the release of **prolactin**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
 
 ### GH
 
-<!-- Growth hormone secreted by and function b:767367637388-->
-
 Secreted by somatotropes of the anterior pituitary and is counter-regulatory to insulin. It stimulates **linear height growth** via **insulin-like growth factor** (IGF-1), which is released by the liver in response to stimulation by GH.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/dt3I1Bs.jpg)
-
-<!-- GH secretion increased by and how b:1424770363956-->
 
 Growth hormone-releasing hormone (**GHRH**, somatocrinin) stimulates the secretion in **pulsatile fashion**.
 
@@ -131,8 +103,6 @@ Also increased by
 - **Sleep** (very high just after onset of sleep)
 - **Starvation (hypoglycemia)**
 
-<!-- GH decreased by b:785018202422-->
-
 Is decreased by:
 
 - Glucose
@@ -141,13 +111,9 @@ Is decreased by:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BCB3uKd.jpg)
 
-<!-- GH and prolactin type of hormone b:341177110359-->
-
 **Protein hormone** and binds to surface receptors, uses JAK2-STAT pathway.
 
 #### Growth Hormone Receptor
-
-<!-- Growth hormone and prolactin receptor type and MOA b:1003483052345-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZXl5Pds.jpg)
 
@@ -155,15 +121,9 @@ Is decreased by:
 
 #### IGF-1
 
-<!-- IGF-1 aka b:83962825684-->
-
 aka **Somatomedin**.
 
-<!-- IGF-1 secreted where b:1643916895519-->
-
 Many growth hormone receptors are found in the **liver**, and they secrete IGF-1, which mediates many of GH effects. IGF-1 is also produced in **peripheral tissues** and mediates its effect in paracrine fashion…
-
-<!-- IGF effects b:1063413121263-->
 
 Has following effects:
 
@@ -171,13 +131,9 @@ Has following effects:
 - Stimulates muscles, **increase lean muscle mass**
 - Stimulates organs, **increase organ size**
 
-<!-- IGF-1 lab important because b:1399874356638-->
-
 IGF-1 is measured in serum as **indicator of GH function**, as GH is difficult to measure with its pulsatile fashion…
 
 #### GH Effects
-
-<!-- GH effects b:1200300541369-->
 
 Has following effects:
 
@@ -186,8 +142,6 @@ Has following effects:
 - Increased IGF-1 that results in bone, muscle, and organ growths.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BCB3uKd.jpg)
-
-<!-- GH blood glucose effects b:805195080599-->
 
 GH **decreases blood glucose intake in to cells** and will cause anti-insulin effects:
 
@@ -199,30 +153,20 @@ GH **decreases blood glucose intake in to cells** and will cause anti-insulin ef
 
 #### GH Deficiency
 
-<!-- GH deficiency cause b:1114291744929-->
-
 Most common caues is pituitary tumor from masses or as result of surgery/radiation…
-
-<!-- GH deficiency symptoms b:1248219276640-->
 
 Symptoms are different for children and adults:
 
 - Children: failure to grow
 - Adults: increased fat, low lean body mass, low energy..
 
-<!-- GH deficiency treatment b:662216322669-->
-
 Treatment is synthetic growth hormone and IGF-1 level monitoring..
 
 ### HCG
 
-<!-- HCG and TSH, LH, FSH similarities b:1317098066924-->
-
 TSH, LH, FSH and human chorionic gonadotropin (hCG) share a common α-subunit, while the **β-subunit of these hormones determines hormone specificity**.
 
 ## Basophils and Acidophils
-
-<!-- Acidophils and basophils of anterior pituitary b:1340285358109-->
 
 Cells of the anterior pituitary are categorized into two groups, basophils and acidophils, based on whether they stain readily with acidic or basic dyes.  To remember which type of hormone-secreting cells fall into which category, use the mnemonics “**GPA**” and “**B FLAT**”:
 
@@ -233,23 +177,15 @@ Cells of the anterior pituitary are categorized into two groups, basophils and a
 
 ## Feedback
 
-<!-- Feedback in hypothalamus b:794790937822-->
-
 Anterior pituitary hormones enter the systemic circulation and exert their effects at target glands. Eventually, the target gland response is limited by its hormonal product exerting **negative feedback inhibition** at the level of the pituitary gland or hypothalamus.
 
 ## Intermediary Pituitary
 
 ### MSH
 
-<!-- MSH aka b:129544619821-->
-
 aka melanotropin.
 
-<!-- MSH secreted by and function b:1207757507291-->
-
 MSH, or melanotropin, stimulates melanin synthesis and is secreted from the **intermediate lobe** of the pituitary
-
-<!-- MSH and Cushing's disease b:866976080412-->
 
 MSH and ACTH both are derived from **pro-opiomelanocortin (POMC)**. In Cushing's disease, the ACTH adenoma produces both excess ACTH and MSH, causing the characteristic darkened skin.
 
@@ -257,15 +193,11 @@ MSH and ACTH both are derived from **pro-opiomelanocortin (POMC)**. In Cushing
 
 ### Melanocyte inhibing factor
 
-<!-- Melanocyte inhibiting factor function b:958215086184-->
-
 **Inhibits the release of MSH**.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pQOk9fT.jpg)
 
 ## Posterior Pituitary
-
-<!-- How does posterior pituitary communicate with hypothalamus? b:131342481784-->
 
 In contrast, the posterior lobe of the pituitary gland contains the axons of neurons whose cell bodies are located in hypothalamic nuclei. 
 
@@ -274,12 +206,8 @@ In contrast, the posterior lobe of the pituitary gland contains the axons of n
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/87SYYdG.jpg)
 
-<!-- Posterior pituitary 2 nuclei and their products b:635497181459-->
-
 - Paraventricular nuclei: Oxytocin
 - Supraoptic nuclei: ADH aka vasopressin or AVP
-
-<!-- Posterior pituitary secretes, how b:1605998605282-->
 
 **Vasopressin** and **oxytocin** are two hormones that are secreted from the posterior pituitary.  Note that vasopressin is also called antidiuretic hormone (ADH) and arginine vasopressin (AVP).
 
@@ -289,19 +217,11 @@ The hypothalamus directly synthesizes hormones, which are complexed with neuroph
 
 ### ADH
 
-<!-- ADH is, made in b:707621527366-->
-
 A nonapeptide that is synthesized predominately in the **supraoptic nucleus** of the hypothalamus, and secreted from the **posterior pituitary** upon stimulation of these cell bodies. .
-
-<!-- ADH and Oxytocin transported how and carrier protein b:440114461314-->
 
 Travels down the nerve axon in neurosecretory granules to be stored in the nerve terminals, lying in the posterior pituitary gland. **Neurophysins** are the carrier proteins which make this transport possible.
 
-<!-- ADH's 2 main effects b:742485136110-->
-
 Vasopressin has an **antidiuretic effect** (reabsorbs water) and is also a moderate **vasoconstrictor**. ..
-
-<!-- ADH secretion stimulus b:483217041813-->
 
 The primary stimulus for antidiuretic hormone (ADH) secretion is an **increase in serum osmolarity**.  A loss of intracellular water from hypothalamic osmoreceptor neurons bathed by hyperosmolar blood will stimulate ADH release.  Other factors that increase ADH secretion include:
 
@@ -312,8 +232,6 @@ The primary stimulus for antidiuretic hormone (ADH) secretion is an **increase i
 - **Nicotine and opiates**
 - **Angiotensin II**..
 
-<!-- ADH secretion inhibitor b:1312850124384-->
-
 The primary inhibitor of ADH secretion is a **decrease in serum osmolarity**.  Other factors that decrease ADH secretion include:
 
 - **Alpha-agonists**
@@ -321,14 +239,10 @@ The primary inhibitor of ADH secretion is a **decrease in serum osmolarity**.  
 - **Atrial natriuretic peptide**
 - **Cold**..
 
-<!-- ADH function b:175810685334-->
-
 Antidiuretic hormone (ADH) has two primary functions:
 
 - **Regulate serum osmolarity**
 - **Maintain (increase) blood pressure**..
-
-<!-- ADH V2 MOA b:760425595248-->
 
 ADH increases water reabsorption by binding to V2 receptors on the capillary (basal) side of principal cells in the renal collecting duct:  
 
@@ -338,8 +252,6 @@ ADH increases water reabsorption by binding to V2 receptors on the capillary (b
 - The result is an increase in blood volume and a decrease in plasma osmolarity.  
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3m7jI9Q.jpg)..
-
-<!-- ADH V1 MOA b:1611779551710-->
 
 Vasopressin also causes vasoconstriction of arterioles through binding to **V1 receptors**, stimulating a IP3/Ca2+-mediated response.  This vasoconstriction leads to a _direct increase in arterial pressure._
 

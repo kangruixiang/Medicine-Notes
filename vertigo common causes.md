@@ -9,8 +9,6 @@ date: 2020-09-07
 
 ---
 
-<!-- vertigo common causes b:436939416967-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200907203433_3.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220809204823.png)

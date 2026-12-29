@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 03 Hypercoagulable States
 
-<!-- virchow's triad is.. b:1346209241379-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iadkmNW.jpg)
 
 # Common Hypercoagulable States
-
-<!-- common hypercoagulable states, why.. b:527575129950-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2jKJM78.jpg)
 
@@ -30,15 +26,11 @@ date: 2020-09-07
 
 # Inherited Hypercoagulable States
 
-<!-- inherited hypercoagulable states include.. b:507071739970-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/es5uEOi.jpg)
 
 - also antiphosphilid syndrome
 
 ## Factor 5 Leiden
-
-<!-- factor 5 leiden pathogenesis, gene mutation.. b:372941310311-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hI018R0.jpg)
 
@@ -46,15 +38,11 @@ date: 2020-09-07
 
 ## Prothrombin Gene Mutation
 
-<!-- prothrombin gene mutation, pathogenesis.. b:770639040008-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/FDD9qY9.jpg)
 
 - make excess prothrombin
 
 ## AIII
-
-<!-- AIII pathogenesis, causes, presentation.. b:1443452099568-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JFBFEAL.jpg)
 
@@ -62,13 +50,9 @@ date: 2020-09-07
 
 ## Protein C/S
 
-<!-- protein C/S deficiency causes, result.. b:708592691414-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8a8UVXW.jpg)
 
 ## Antiphospholipid
-
-<!-- antiphospholipid syndrome pathogenesis, 3 antibodies, 3 results, detection and diagnosis. Syndrome vs antibodies.. b:1194962826776-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/OxeX2aa.jpg)
 
@@ -100,8 +84,6 @@ date: 2020-09-07
 
 - people have antibodies but not syndrome
 
-<!-- mixing study difference between lupus and hemophilia.. b:1108302042238-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s9oUPkY.jpg)
 
 - clotting factors: blue circles
@@ -111,8 +93,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/MxBqz5B.jpg)
 
 - hemophilia: clotting factor deficiency
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AXsqETs.jpg)
 

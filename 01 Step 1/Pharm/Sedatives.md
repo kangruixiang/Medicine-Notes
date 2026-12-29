@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Sedatives
 
-<!-- benzodiazepine long and short acting drugs, common SE, metabolic differences.. b:336386420129-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - PAM-cakes: "-pam" suffix of benzodiazepines (e.g. diazepam, lorazepam, oxazepam)
@@ -13,8 +11,6 @@ date: 2020-09-07
 - "All A.M.": "-olam" suffix of short-acting benzodiazepines (triazolam, alprazolam, midazolam)
 - "Addictive flavor": benzodiazepines have the potential to cause addiction (more common with short-acting agents)
 - Liver spot: short acting benzodiazepines are metabolized by the liver (long acting agents form active metabolites) (cirrhosis may lead to over sedation )
-
-<!-- benzodiazepine MOA, binds what, where.. b:1017370450307-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
@@ -26,13 +22,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XW6i6rj.jpg)
 
-<!-- benzodiazepine and alcohol similarity and differences.. b:1707664068852-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - Alcoholic on Cab-A: alcohol binds the GABA-A receptor at a separate allosteric site
-
-<!-- alcohol withdrawal treatment.. b:1231446986322-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
@@ -40,22 +32,16 @@ date: 2020-09-07
 - Long tapering flag: long-acting benzodiazepines (e.g. **diazepam, chlordiazepoxide, flurazepam**) are useful in the treatment of alcohol withdrawal
 - Ivy: IV administration of benzos is useful for the management of alcohol withdrawal, seizures, and anesthesia
 
-<!-- alcohol withdrawal symptoms and progression.. b:20328267995-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - Alcohol withdrawal symptoms (8-12 hours) - insomnia, tremulousness, anxiety, autonomic instability
 - Alcohol withdrawal symptoms (12-48 hours) - seizures
 - Alcohol withdrawal symptoms (48-96 hours) - delirium tremens (fever, disorientation, severe agitation)
 
-<!-- what is status epilepticus, treatment.. b:1424019752959-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - Status epilepticus (SE) is an epileptic seizure of greater than five minutes or more than one seizure within a five-minute period
 - Unplugging jackhammer: benzodiazepines treat status epilepticus
-
-<!-- benzo uses.. b:1243978566907-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
@@ -68,8 +54,6 @@ date: 2020-09-07
 - Anxious customer: benzodiazepines treat generalized anxiety disorder (GAD) (SSRIs and SNRIs are first line)
 - The Scream: benzodiazepines treat panic disorder (SSRIs and SNRIs are first line)
 
-<!-- benzo SE, CI.. b:480921305754-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - All are welcome: benzodiazepines can cause tolerance (downregulation of GABA-A)
@@ -79,21 +63,15 @@ date: 2020-09-07
 - **Decreased CNS with normal vitals**
 - Barbershop next to Cab-A: barbiturates bind the GABA-A receptor at a separate allosteric site
 
-<!-- benzo sedation treatment and SE.. b:1668087968016-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UUDABDu.jpg)
 
 - Antagonizing fluffy muzzled dog: flumazenil (competitive antagonist at the BZD receptor) reverses benzo induced sedation (but precipitates seizures)
 
 # Nonbenzodiazepine hypnotics, melatonin, ramelteon
 
-<!-- nonbenzo hypnotics include.. b:804676327263-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - 3 Zs: Zolpidem, Zaleplon, esZopiclone (nonbenzodiazepine hypnotics)
-
-<!-- nonbenzo hypnotics MOA.. b:57602290395-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
@@ -107,8 +85,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XW6i6rj.jpg)
 
-<!-- nonbenzo hypnotics onset of action and duration, metabolized location.. b:981819450951-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - " fast": zaleplon and zolpidem have a rapid onset of action
@@ -116,13 +92,9 @@ date: 2020-09-07
 - Liver spot: zaleplon and zolpidem are rapidly metabolized by the liver, P450 system
 - "Fall asleep": zaleplon and zolpidem treat sleep onset insomnia (eszopiclone has the longest half life and is effective for both sleep onset and sleep maintenance insomnia)
 
-<!-- nonbenzo hypnotics treat.. b:1509956065262-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - Sleeping: nonbenzodiazepine hypnotics treat insomnia
-
-<!-- nonbenzo hypnotics symptoms, demographics, CI.. b:876359323258-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
@@ -131,20 +103,14 @@ date: 2020-09-07
 - "Cannot combine with other CoupoNS": avoid use with other CNS depressants
 - Bee swatter smacking head: avoid use with other CNS depressants (e.g. 1st generation antihistamines, alcohol, benzos, barbs)
 
-<!-- nonbenzo hypnotics tolerance, withdrawal symptoms.. b:169438385015-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - "not tolerated": nonbenzodiazepine hypnotics are less likely to cause tolerance
 - "break bad habits": nonbenzodiazepine hypnotics are less likely to cause withdrawal symptoms and dependence
 
-<!-- nonbenzo hypnotics antagonist treatment.. b:164915504343-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - Antagonizing fluffy muzzled dog: flumazenil (competitive antagonist at the BZD receptor) reverses the sedative actions of nonbenzodiazepine hypnotics (but precipitates seizures)
-
-<!-- melatonin includes, treats, MOA.. b:1116336982051-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
@@ -152,15 +118,11 @@ date: 2020-09-07
 - Dark and light: melatonin receptors maintain circadian rhythm
 - Nucleus above "X": MT1 and MT2 melatonin receptors are located in the suprachiasmatic nucleus of the hypothalamus (activated by ramelteon)
 
-<!-- melatonin SE.. b:319128880975-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uVV1p3b.jpg)
 
 - Peacefully sleeping elderly: ramelteon has few side effects and are safe in geriatric patients
 
 # Barbiturates
-
-<!-- barbiturates MOA, binding.. b:238127651708-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
@@ -173,14 +135,10 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XW6i6rj.jpg)
 
-<!-- barbiturates vs other GABA enhancer. Frequency? Duration?.. b:358498557110-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
 - "Open longer": barbiturates increase the duration of opening of the GABAA receptor
 - Long tapering flag: barbiturates have long durations of action ("hangover" effects more common)
-
-<!-- short acting barbiturates uses, given how, why is it short acting.. b:596300719457-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
@@ -192,20 +150,14 @@ date: 2020-09-07
 - Brief peak: rapid accumulation of thiopental in brain tissue and rapid redistribution
 - Growth line: rapid accumulation of thiopental in skeletal muscle and adipose (recovery from anesthesia)
 
-<!-- barbiturates used for seizure.. b:157058083156-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
 - Unplugging jackhammer: IV phenobarbital can be used to treat seizures
-
-<!-- barbiturates used for tremors.. b:445535153434-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
 - Perm is done!: primidone (a barbiturate used to treat seizures and essential tremor)
 - Tremulous hand: primidone treats essential tremor (first line with propranolol)
-
-<!-- barbiturates symptoms and demographics.. b:902201103757-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 
@@ -214,8 +166,6 @@ date: 2020-09-07
 - Brain hair dryer: barbiturates can cause severe CNS depression (e.g. coma) and should be avoided in the elderly
 - "All are welcome": chronic barbiturate use leads to tolerance
 - "Addicted": chronic barbiturate use leads to physical dependence
-
-<!-- barbiturates and liver.. b:596372152480-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LqYnSsO.jpg)
 

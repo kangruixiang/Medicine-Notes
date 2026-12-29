@@ -12,8 +12,6 @@ ESRD patients can have transudate effusion that's lymphocyte predominant
 
 ---
 
-<!-- TB pleural fluid studies -->
-
 This patient has multiple risk factors for _Mycobacterium tuberculosis_ infection (TB) and pleural studies concerning for tuberculous pleural effusion. Among patients with tuberculous pleural effusion, 40% to 85% will also have parenchymal lung involvement; therefore, it is important to evaluate for active lung disease and take appropriate infection control measures.
 
 The prevalence of tuberculous pleural effusion varies based on geography and can represent 3% to 20% of extrapulmonary TB cases. Risk factors for tuberculous pleural effusions are ==older age==, ==HIV== positivity, and other causes of ==immunocompromised status==. Tuberculous pleural effusions are believed to arise either from delayed hypersensitivity reaction to TB or as a direct result of _M tuberculosis_ infection in the pleural space. _M tuberculosis_ may access the ==pleural space== via ==hematogenous spread==, extension from ==lymphatic involvement==, or ==direct spread== to the pleural space through rupture of infected lung. Initial neutrophilic immune response is followed by influx of lymphocytes into the pleural space. Interferon (IFN)-γ produced by lymphocytes leads to an effective inflammatory response that may cause the pleural effusion to resolve without antituberculous therapy in a subset of patients over the course of weeks. However, many of these patients may later develop reactivated _M tuberculosis_ infection.

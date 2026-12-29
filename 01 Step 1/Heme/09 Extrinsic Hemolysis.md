@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 09 Extrinsic Hemolysis
 
-<!-- extrinsic hemolysis include.. b:553005603888-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2QvpcwI.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bz9cXs2.jpg)
 
 # AIHA
-
-<!-- AIHA is, 2 types.. b:1063886360843-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GX6Ad2R.jpg)
 
@@ -23,8 +19,6 @@ date: 2020-09-07
 
 ### Pathogenesis and Symptoms
 
-<!-- warm AIHA pathogenesis, symptoms.. b:1008625938441-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/eUY9VFe.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ECUMrFe.jpg)
@@ -33,8 +27,6 @@ date: 2020-09-07
 - splenomegaly: macrophages hypertrophy to consume RBCs
 
 ### Diagnosis
-
-<!-- warm AIHA diagnosis, direct and indirect coombs.. b:584902711324-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/v0WUWtd.jpg)
 
@@ -63,8 +55,6 @@ date: 2020-09-07
 
 ### Causes
 
-<!-- warm AIHA causes and treatment.. b:1576560149555-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/VxcP8SY.jpg)
 
 - all these diseases involve immune system
@@ -87,8 +77,6 @@ date: 2020-09-07
 
 ## Cold
 
-<!-- Cold AIHA pathogenesis, symptoms.. b:680797028727-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/waoFbT5.jpg)
 
 - symptoms of anemia plus symptoms in extremities
@@ -104,13 +92,9 @@ date: 2020-09-07
 - C3 doesn't get in the way of macrophages like IgG: engulf whole
 - intravascular hemolysis result of complement activation
 
-<!-- cold AIHA diagnosis.. b:1067068428912-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JELKpDp.jpg)
 
 - instead of add IgG, add anti-C3
-
-<!-- cold AIHA association and treatment.. b:1250007543789-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QzLF577.jpg)
 
@@ -120,16 +104,12 @@ date: 2020-09-07
 
 # MAHA
 
-<!-- MAHA is, pathogenesis, smear, seen in.. b:248343143592-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZGtI3bz.jpg)
 
 - intravascular hemolysis
 - schistocytes: arrow, look like fragments
 
 # Mechanical
-
-<!-- mechanical extrinsic hemolysis include, pathogenesis.. b:1004773880772-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rRuCD0O.jpg)
 
@@ -141,8 +121,6 @@ date: 2020-09-07
 - narrow openings, stiff tissues
 
 # Infections
-
-<!-- infectious extrinsic hemolysis include.. b:1006132764292-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YiVCfo7.jpg)
 

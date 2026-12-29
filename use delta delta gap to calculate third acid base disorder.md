@@ -8,8 +8,6 @@ date: 2023-06-07
 - tags: #permanent
 ---
 
-<!-- how to use delta delta gap -->
-
 2 ways to calculate delta delta. You can use delta gap or delta ratio.
 
 ## Delta Gap

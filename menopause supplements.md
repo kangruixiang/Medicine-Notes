@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # menopause supplements
 
-<!-- menopause supplements b:220170886099-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200903213254_10.png)
 
 - Postmenopausal women who are getting adequate calcium from dietary intake alone (approximately 1200 mg daily) do not need to take calcium supplements.

@@ -8,8 +8,6 @@ date: 2025-09-27
 - tags: #literature #icu
 ---
 
-<!-- what's pulse ox and blood gas differences between methemoglobinemia, carbon monoxide poisoning, and cyanide toxicity b:1012242166563-->
-
 - methemoglobinemia: methemoglobin absorbs different wavelength of light
 	- pulse ox is low: 80s despite 100% FiO2
 	- PaO2 normal or high: often 200-300 mmHg

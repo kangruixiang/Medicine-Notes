@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #icu
 ---
 
-<!-- use of nueromuscular blockade in ARDS outcomes -->
-
 ==Cisatracurium== is a benzylisoquinolinium neuromuscular blocking agent (NMBA) that has been tested for clinical benefit in patients with moderate to severe ARDS in two large placebo-controlled randomized clinical trials (RCTs). These RCTs have yielded conflicting results and ==have not consistently shown lower mortality== or ==faster recovery== from respiratory failure (ie, more ventilator-free days).
 
 The ==ACURASYS== and ==ROSE== trials evaluated the benefit of ==early cisatracurium== ==(within the first 48 h)== on mortality rates in ==moderate to severe ARDS== (defined as a PaO2:FiO2 ratio of <150 mm Hg). In ACURASYS, early continuous infusion of cisatracurium ==decreased 90-day mortality== compared with placebo (31% vs 42%), but that finding ==was not replicated in the ROSE trial== (42.5% vs 42.8%; _P_ = ). Taken together, it is not clear that routine, early continuous infusion of cisatracurium for 48 h in isolation has a mortality benefit in moderate to severe ARDS.[^1] [^2]

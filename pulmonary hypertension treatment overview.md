@@ -8,8 +8,6 @@ date: 2024-10-21
 - tags: #literature #pulmonology
 ---
 
-<!-- pulmonary hypertension treatment overview b:1717863855929-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241021125153.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241021125754.png)

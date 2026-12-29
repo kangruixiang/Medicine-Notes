@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #icu
 ---
 
-<!-- pulmonary vein anastomotic thrombosis cause, sx? -->
-
 Pulmonary vascular anastomotic complications after lung transplantation, which includes ==pulmonary artery stenosis==, ==kinking of the pulmonary artery==, and ==pulmonary vein thrombosis== (PVT), are associated with significant morbidity and mortality and occur in 1.8% to 5.2% of lung transplant recipients.
 
 PVT is an ==early postoperative complication== that occurs at the site of the ==pulmonary vein and/or left atrial anastomotic suture line==. In a prospective study of 87 consecutive lung transplant recipients who underwent transesophageal echocardiography (TEE) within 48 h of the transplantation, 15% had pulmonary vein or left atrial thrombus, and the presence of thrombus was associated with a 90-day mortality of nearly 40%.

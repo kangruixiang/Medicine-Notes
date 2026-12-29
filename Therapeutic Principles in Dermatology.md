@@ -47,8 +47,6 @@ Clindamycin and erythromycin are two topical antibiotics used in the treatment o
 
 ## Phototherapy
 
-<!-- phototherapy types, which one for psoriasis b:1487800436680-->
-
 When taken 2 hours before ultraviolet A (UVA) light exposure, oral psoralen increases the absorption of UVA. Historically, the combination of psoralen plus UVA (PUVA) phototherapy for the treatment of psoriasis has been shown to be effective but significantly increased the risk for developing skin cancer. ==Newer phototherapy units using a narrow band of ultraviolet B (UVB)== has been shown to be safe and effective with a much smaller risk of skin cancer.
 
 Narrowband ultraviolet B (UVB) therapy has become the standard form of phototherapy used in the initial treatment of psoriasis. The light source emits a narrow band of UVB radiation, in this case 311 nm of ultraviolet light. This wavelength was chosen for its efficacy and the fact that this wavelength of light is not absorbed by DNA. The theory is that if the light is not absorbed by DNA, less skin damage will occur, and there will be far fewer skin cancers as a side effect of the therapy. Broadband UVB was the mainstay of therapy until the advent of narrowband UVB. Broadband is still used in some centers today. Broadband UVB emits light in the 280 to 320 nm range; 260 nm is the wavelength of light with the maximum absorption by DNA. DNA absorption of UVB drops off dramatically after 290 nm. Broadband UVB contains wavelengths of light capable of causing DNA damage, leading to ultraviolet skin damage and ultimately skin cancer.

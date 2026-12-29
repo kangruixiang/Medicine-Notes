@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 14 Cerebellum
 
-<!-- cerebellum overall functions.. b:1110816761457-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/X0FTih6.jpg)
 
 # Anatomy
-
-<!-- cerebellum different parts and blood supply.. b:1485907550487-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a6ysK8U.jpg)
 
@@ -23,35 +19,23 @@ date: 2020-09-07
 
 # Peduncles
 
-<!-- cerebellar peduncles locations.. b:1572890052840-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nvP3imd.jpg)
 
 ## Inferior and middle peduncle
-
-<!-- inferior and middle peduncles input, output, function.. b:1403366069356-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/50FTiv4.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/sA4pEzE.jpg)
 
-<!-- 2 types of axons that enter cerebellum, from, synapse where.. b:775351397634-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wJijMEH.jpg)
 
 ## Superior Peduncle
-
-<!-- superior peduncle from which cell, function.. b:234990536433-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1yP05W5.jpg)
 
 - modify motor activity of cortex
 
-<!-- purkinje cells function, neurotransmitters.. b:1032882737585-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/3bZ5T6G.jpg)
-
-<!-- deep nuclei different nuclei, location, and functions.. b:1507197397715-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0IQ9bZp.jpg)
 
@@ -62,27 +46,19 @@ date: 2020-09-07
 - dentate most lateral, lesions behave like lateral lesions
 - other nuclei lesions behave more like medial lesions
 
-<!-- cerebellar pathway overview.. b:736770369318-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pL5TN1D.jpg)
 
 - purkinje can modify deep nuclei
 
 # Cerebellar Lesions
 
-<!-- cerebellum in general control which side of body, why.. b:1399137412423-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TA5H8Fn.jpg)
 
 - left side influences left body
 
-<!-- lateral vs midline lesions location in cerebellum and affect what part of body.. b:698050032520-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EbwEBjk.jpg)
 
 ## Lateral lesions
-
-<!-- lateral lesions affect what, symptoms.. b:29933867888-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aHSrXNV.jpg)
 
@@ -92,23 +68,15 @@ date: 2020-09-07
 
 ## Central
 
-<!-- central lesions affect what. Symptoms.. b:677823900775-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4KatcPP.jpg)
 
 - truncal: wobbly because can't hold trunk in midline
-
-<!-- what is cerebellar ataxia. Why it happens.. b:564186984909-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NRYvWcH.jpg)
 
 - Difficult to get feet planted in right place. If too narrow will fall over, therefore wide to avoid fall
 
-<!-- cerebellar ataxia and romberg test.. b:1164037793896-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cQDXoM0.jpg)
-
-<!-- cerebellar lesions symptoms.. b:566709211387-->
 
 - wide gait ataxia and falling with eyes open
 
@@ -124,15 +92,11 @@ date: 2020-09-07
 
 # Hereditary Ataxias
 
-<!-- hereditary ataxia inheritance and 2 important ones.. b:1541896940934-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/v9XAdsr.jpg)
 
 - both autosomal recessive
 
 ## Ataxia Telangiectasia
-
-<!-- ataxia telangiectasia which part of brain is damaged, symptoms, high risk for.. b:601309318536-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Aeo2lT6.jpg)
 
@@ -140,25 +104,17 @@ date: 2020-09-07
 
 - cancer usually what's fatal
 
-<!-- ataxia telangiectasia mutation, pathogenesis.. b:600793288630-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7dMbwJG.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Y5jgFdt.jpg)
-
-<!-- ataxia telangiectasia labs.. b:447699049469-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wLnrH8A.jpg)
 
 ## Fredreich
 
-<!-- friedreich's ataxia mutation, protein, chromosome, result.. b:500518593635-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/V397fER.jpg)
 
 - remember **brain, heart, pancreas**
-
-<!-- freidreich's ataxia which part of CNS is damaged, symptoms.. b:835511322927-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Vg00MCb.jpg)
 

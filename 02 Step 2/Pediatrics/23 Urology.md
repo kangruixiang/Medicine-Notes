@@ -14,8 +14,6 @@ title: Pediatric Nephrology
 
 # Overview
 
-<!-- pediatric kidney disease locations.. b:68070710865-->
-
 Kidney:
 
 - malignancy
@@ -39,13 +37,9 @@ Urethra:
 
 ## Hematuria
 
-<!-- pediatric hematuria differential diagnosis and management.. b:965176348337-->
-
 ![](https://i.imgur.com/fkZjKFM.png)
 
 ## Labs
-
-<!-- labs used for pediatric nephrology.. b:1572186425539-->
 
 US: Use for hydro or not to see obstruction/reflux
 
@@ -65,8 +59,6 @@ Renal biopsy: almost never use
 # Urethra Diseases
 
 ## Posterior Urethra Valves
-
-<!-- posterior urethral valves patho, symptoms, diagnosis, treatment.. b:175220592666-->
 
 Pathogenesis
 
@@ -91,8 +83,6 @@ Treatment
 
 ## Hypo/Epi-spadius
 
-<!-- hypo/epi-spadius patho, symptoms, treatment avoid.. b:464955875622-->
-
 Pathogenesis
 
 - Penis created from zipping up top and bottom of vagina and pull out, with urethra in middle. If one zipper moves too fast, urethra end up at different place:
@@ -110,8 +100,6 @@ Treatment
 # Ureters
 
 ## Ureteropelvic junction obstruction
-
-<!-- ureteropelvic junction obstruction and ureterovesicular obstruction patho, symptoms, diagnosis, treatment.. b:882034357242-->
 
 Pathogenesis
 
@@ -138,8 +126,6 @@ Treatment
 
 ## Ectopic Ureter
 
-<!-- ectopic ureter patho and symptoms, difference in gender, diagnosis, treatment.. b:409938199733-->
-
 Pathogenesis and Symptoms
 
 - One normal ureter to bladder
@@ -161,8 +147,6 @@ Treatment
 - Rurgery: re implant
 
 ## Vesiculouretero Reflux
-
-<!-- vesiculouretero reflux patho, symptoms, diagnosis, treatment.. b:1353268489469-->
 
 Pathogenesis
 

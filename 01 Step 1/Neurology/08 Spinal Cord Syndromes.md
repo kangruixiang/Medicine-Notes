@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 08 Spinal Cord Syndromes
 
-<!-- polio and spinal cord. Lesion location, symptoms and presentation b:557457374549-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Vn5ixT4.jpg)
 
 .
@@ -16,8 +14,6 @@ date: 2020-09-07
 
 # Werdnig-hoffman disease
 
-<!-- werdnig-hoffman disease is, symptoms, aka b:1457937876343-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xY76hrK.jpg)
 
 .
@@ -25,8 +21,6 @@ date: 2020-09-07
 - similar to polio without virus
 
 # MS
-
-<!-- MS spinal cord lesion locations b:472439812721-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/13XNORY.jpg)
 
@@ -37,8 +31,6 @@ date: 2020-09-07
 - symptoms in one region of body, go away and come back in another region
 
 # ALS
-
-<!-- ALS lesion locations, symptoms, classic case, die from. Familial case b:108502104522-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/U0Md50Y.jpg)
 
@@ -59,15 +51,11 @@ date: 2020-09-07
 
 # ASA Occlusion
 
-<!-- ASA occlusion lesions, symptoms.. b:1056670316906-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/K7pkX2o.jpg)
 
 The ASA is particularly dependent on blood supply from the radicular arteries that originate from the thoracic aorta, such as the artery of Adamkiewicz. **Thoracic aortic surgery** can result in reduced blood flow through the radicular arteries (eg, from aortic cross-clamping and/or systemic hypotension) and consequently lead to anterior spinal cord infarction.
 
 # Tabes Dorsalis
-
-<!-- Tabes dorsalis lesions, symptoms, signs b:49333127987-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AYUXAqC.jpg)
 
@@ -81,8 +69,6 @@ The ASA is particularly dependent on blood supply from the radicular arteries th
 ![](https://photos.thisispiggy.com/file/wikiFiles/cQNtPBZ.jpg)
 
 # Syringomyelia
-
-<!-- syringomyelia cause, pathogenesis, symptoms, association b:381713634710-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nqeCRZV.jpg)
 
@@ -103,8 +89,6 @@ The ASA is particularly dependent on blood supply from the radicular arteries th
 
 # Subacute Combined Degeneration
 
-<!-- subacute combined degeneration cause, lesions, symptoms b:1481935680872-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/r41YRYv.jpg)
 
 .
@@ -118,8 +102,6 @@ The ASA is particularly dependent on blood supply from the radicular arteries th
 - Tabes Dorsalis plus UMN symptoms
 
 # Brown Sequard
-
-<!-- brown sequard syndrome cause, lesions, symptoms b:1371295600942-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2eTB033.jpg)
 
@@ -139,8 +121,6 @@ The ASA is particularly dependent on blood supply from the radicular arteries th
 
 # Cauda Equina
 
-<!-- cauda equina syndrome cause, symptoms.. b:1293802367857-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0XGkXDv.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tZMXAWg.jpg)
@@ -148,8 +128,6 @@ The ASA is particularly dependent on blood supply from the radicular arteries th
 - normal babinski because nerves in cauda equina are LMN, not UMN
 
 # Conus Medullaris
-
-<!-- conus medullaris symptoms.. b:253194753351-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zBFa84s.jpg)
 

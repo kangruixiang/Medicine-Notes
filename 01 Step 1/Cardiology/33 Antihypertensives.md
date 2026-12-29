@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 33 Antihypertensives
 
-<!-- antihypertensive 3 mechanisms b:41419277343-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/yleJEq4.jpg)
 
 - antihypertensives work by either decreasing CO or decrease TPR
 
 # Beta Blockers
-
-<!-- antihypertensive beta blockers, moa, nonspecific, partial agonists b:1625034435612-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/amJ2ZC8.jpg)
 
@@ -35,8 +31,6 @@ date: 2020-09-07
 - at low sympathetic level, higher activation of beta receptor than sympathetic activity, thus agonist
 - high level, lower activation of beta receptor than sympathetic, thus blocker
 
-<!-- antihypertensive beta blocker SE b:1049059836947-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/uxQJ0KJ.jpg)
 
 - fatigue, etc: blunt CNS activity
@@ -53,8 +47,6 @@ date: 2020-09-07
 - **decompensated**
 - acute HF: pt with pulmonary edema/sick from HF can get very sick with BB's lowering of CO
 
-<!-- beta blocker overdose symptoms, treatment b:325162574447-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sNC0JFA.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/o4HxKLD.jpg)
@@ -63,8 +55,6 @@ date: 2020-09-07
 - stimulate heart and bypass beta receptors
 
 # Alpha Drugs
-
-<!-- antihypertensive alpha drugs include, uses b:74400606398-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eerF05Z.jpg)
 
@@ -80,8 +70,6 @@ date: 2020-09-07
 
 # CCB
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xzI7dy5.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TdNxoSv.jpg)
@@ -90,16 +78,12 @@ date: 2020-09-07
 
 ## Dihydropyridines
 
-<!-- dihydropyridine SE, moa b:1573449771157-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pgQCxLM.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/XjHMNSw.jpg)
 
 - pt not taking CCB: arteriole constrict, leading to lower hydrostatic pressure in capillaries
 - CCB: dilate arteriole, higher hydrostatic pressure
-
-<!-- nondihydropyridine antihypertensives include, uses, se b:929711036659-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4A32OJm.jpg)
 
@@ -112,8 +96,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/PBtt6Vy.jpg)
 
 # AII
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TqRYc75.jpg)
 
@@ -135,8 +117,6 @@ date: 2020-09-07
 
 # Hypertensive Emergency
 
-<!-- hypertensive emergency drugs, moa b:732531623696-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Qdi3xGQ.jpg)
 
 - rapid acting drugs that can be titrated carefully
@@ -151,8 +131,6 @@ date: 2020-09-07
 
 # Antihypertensive SE
 
-<!-- antihypertensives common se b:1290490426942-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZmHrCiV.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xm429LL.jpg)
@@ -164,8 +142,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/znF7xdf.jpg)
 
 # Choosing Antihypertensives
-
-<!-- antihypertensives different scenarios b:886413983013-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/rUM41un.jpg)
 

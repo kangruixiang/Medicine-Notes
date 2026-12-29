@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Structure
 
-<!-- DNA structure, molecules, bonds b:621876160976-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2A5E2D39-78D9-49F2-9474-ACD58C97AAEE.jpg)
 
 - ribose backbone connected by phosphate group
@@ -23,8 +21,6 @@ date: 2020-09-07
 - during addition, 2 phosphate groups cut off. Monophosphate added to growing strains
 
 # Replication
-
-<!-- DNA replication origin of replication where, enzymes involved, prokaryotic vs eu b:10319312696-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7988A984-5B75-4B37-9039-F3CA166108BA.jpg)
 
@@ -43,8 +39,6 @@ date: 2020-09-07
 
 ## Primers
 
-<!-- Primers. Made how. Function b:1006483357590-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9B9D1A2F-537F-49A2-B23A-BB441CB32066.jpg)
 
 - DNA polymerase requires primers
@@ -53,8 +47,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/80A17EEE-D6EB-49EB-975D-49D4FC2FF896.jpg)
 
 ## Directionality
-
-<!-- DNA replication directionality. Why b:1633177836511-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6A4457B0-E4F6-4F6C-A14F-48186F9BF8C0.jpg)
 
@@ -76,13 +68,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A35BDEB1-2580-4507-98FC-77DD2B0196BF.jpg)
 
-<!-- primer removed how b:617989627005-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/158E4621-8985-4148-A257-A6CE8286204A.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CC2F326E-7FC2-4DEE-B8C2-B60C2EEF8284.jpg)
-
-<!-- topoisomerase function b:1382268551270-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9D285868-CD86-4502-94DD-8BE640925AFB.jpg)
 
@@ -96,15 +84,11 @@ date: 2020-09-07
 
 # Proofreading
 
-<!-- DNA replication proofreading done how b:1295327133171-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9CB737E0-4B92-48DA-A417-93879955C121.jpg)
 
 - DNA polymerase can move backwards using exonuclease activity
 
 # Telomerase
-
-<!-- telomerase function, moa b:802053767643-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B59E2D19-1516-4975-965F-746D99A47124.jpg)
 

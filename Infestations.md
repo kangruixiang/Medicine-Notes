@@ -11,8 +11,6 @@ date: 2022-04-06
 
 ## Scabies
 
-<!-- scabies treatment b:951902046603-->
-
 Scabies (_Sarcoptes scabiei)_ infestation is characterized by intensely pruritic, crusted papules, nodules, and burrows that develop in the interdigital spaces, wrists, ankles, breasts, periumbilical area, and genitals (**[Figure 56](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f56)**). In older adults, the immunocompromised, or Down syndrome patients, highly contagious crusted (Norwegian) scabies occurs with extensive thick concrete-like scale. Scabies is transmitted by close personal contact, and diagnosis is performed by microscopic identification of the mites, eggs, or feces from skin scrapings prepared with mineral oil (**[Figure 57](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f57)**). See **[Table 14](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t14)** for treatment. ==Pruritus may persist for weeks after eradication== of scabies and does not necessarily represent resistance or reinfection. “Postscabetic pruritus” can be treated with ==antihistamines, topical glucocorticoids, and, if severe, oral glucocorticoids== can be used.
 
 Topical application of ==permethrin 5% cream== is a first-line therapy. The cream is applied overnight to the ==entire body surface== from neck to toes, including genitals and under fingernails. The lotion is ==removed by showering== or bathing 8 to 14 hours following application. ==Repeat treatment in 7 to 10 days== is usually recommended. Clothing, linens, and anything that has had contact with skin within the preceding 1 to 2 weeks must be thoroughly washed.

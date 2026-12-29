@@ -8,8 +8,6 @@ date: 2024-09-03
 - tags: #literature #pulmonology
 ---
 
-<!-- pulmonary alveolar microlithiasis patient population, pathogenesis, imaging, diagnosis, treatment, other ddx b:869358096837-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240903103500.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240903103507.png)

@@ -8,8 +8,6 @@ date: 2020-09-09
 
 ---
 
-<!-- open and closed glaucoma sx, rx b:789127554633-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220613135033.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200909203145_9.png)

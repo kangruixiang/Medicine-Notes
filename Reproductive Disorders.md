@@ -97,8 +97,6 @@ There are a variety of diagnostic criteria for PCOS (**[Table 40](https://mksap
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220716140644.png)
 
-<!-- rapid onset hirsutism in women evaluation.. b:741021925951-->
-
 Although most women with hirsutism (excess terminal hair growth) have polycystic ovary syndrome (PCOS), **rapid-onset hirsutism**, with or without virilization (eg, vocal deepening, excessive muscular development, clitoromegaly), suggests very high androgen levels due to an **androgen-secreting neoplasm** of the ovaries or adrenal glands.
 
 The primary ovarian androgens include testosterone, androstenedione, and dehydroepiandrosterone. The adrenals produce these as well as dehydroepiandrosterone-sulfate (DHEAS). Therefore, women with a suspected androgen-producing tumor should be evaluated with serum **testosterone** and **DHEAS** levels:

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 09 Gm indeterminate
 
-<!-- Coxiella gm stain, features b:466253414247-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1VEb0cY.jpg)
 
 - Originally rickettsia species, now its own
@@ -13,14 +11,10 @@ date: 2020-09-07
 - Ram inside barn with lock: Obligate intracellular organism
 - Walnuts with poop: Contained in spore like structures in animal feces
 
-<!-- Coxiella transmission b:1643460904217-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1VEb0cY.jpg)
 
 - Walnuts with poop: Contained in spore like structures in animal feces
 - Dust cloud: Transmitted to humans via aerosol transmission, farm animals are major reservoir
-
-<!-- Coxiella symptoms and treatment b:853058325943-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1VEb0cY.jpg)
 
@@ -34,21 +28,15 @@ date: 2020-09-07
 
 # Mycoplasma Pneumoniae
 
-<!-- Mycoplasma pneumoniae features. PM features b:408987946235-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xO6jkMt.jpg)
 
 - Outside, no walls: "No cell wall, can't appear on gram stain"
 - cholesterol rings on goal net: Cell membrane contains cholesterol, stabilize membrane and more flexible
 
-<!-- mycoplasma pneumoniae demographics b:1103461887834-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xO6jkMt.jpg)
 
 - military uniform: Common in military recruits living in close quarters
 - <30: Commonly occurs in young adults
-
-<!-- mycoplasma pneumoniae labs and agar. What's so special about its symptom b:1338673305941-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xO6jkMt.jpg)
 
@@ -58,15 +46,11 @@ date: 2020-09-07
 - referee walking: Walking pneumonia, pt not as sick as X ray shows
 - target: Erythema multiforme. Target lesions
 
-<!-- mycoplasma pneumoniae treatment b:898720975587-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xO6jkMt.jpg)
 
 - Crows: Macrolide for treatment because no cell wall
 
 # Rickettsia species
-
-<!-- Rickettsia species features, gm stain, shape, why is it intracellular? b:873397019717-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5i3BWEy.jpg)
 
@@ -77,13 +61,9 @@ date: 2020-09-07
 - Coach shirt: Unable to produce CoA, gets it from eukaryotic cells
 - NAD+ bottle: Unable to produce NAD+, important for bacterial growth and reproduction, steal from eukaryotic
 
-<!-- Rickettsia lab test b:471818989838-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5i3BWEy.jpg)
 
 - Will and Felix: Weil-Felix agglutination test for Rickettsial infections, cross reaction between rickettsia and proteus vulgaris
-
-<!-- Rickettsia symptoms and treatment b:1128313086904-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5i3BWEy.jpg)
 
@@ -94,15 +74,11 @@ date: 2020-09-07
 
 ## Prowazekii
 
-<!-- prowazekii demographics, transmission, and difference from rickettsii b:215831405855-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/noWgs3z.jpg)
 
 - Coach with military hat: Affects military camp recruits and prisoners of war (close contact with poor hygiene
 - football shaped like louse: Spread by louse, defecates near bite spread to blood by scratching.
 - The outbreak board: Illness is called epidemic typhus (more widespread than endemic)
-
-<!-- prowazekii symptoms b:410702624176-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/noWgs3z.jpg)
 
@@ -114,14 +90,10 @@ date: 2020-09-07
 
 ## rickettsii
 
-<!-- rickettsii transmission, difference from prowazekii b:1208567404824-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/d4np92F.jpg)
 
 - Rock with legs, derma center arena: Transmitted by direct bite of Dermacentor ticks (sport center)
 - Transmitted by direct bite of Dermacentor ticks
-
-<!-- rickettsii symptoms b:675758746928-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/d4np92F.jpg)
 

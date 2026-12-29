@@ -8,14 +8,10 @@ date: 2020-09-08
 - tags: #pulmonology #literature #pulmonology
 ---
 
-<!-- c:173310778114 -->
-
 - work related lung disease: ==1.silicosis==
 - associated infectious disease: ==2.TB==
 
 ## Acute vs Chronic
-
-<!-- acute vs chronic silicosis presentation timeline, CT, histology differences b:997506513701-->
 
 - timing
 	- acute: several months to years
@@ -45,8 +41,6 @@ Earlier in the process of silicotic exposures, the central fibrotic core may be 
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241012103710.png)
 
-<!-- silica exposures b:424543845686-->
-
 For an individual participating in an occupation involving ==drilling==, ==sandblasting==, or ==quarrying rock==, such as those ==forging tunnels==, exposure to crystalline silica is very common. Silicosis is a fibrotic pneumoconiosis resulting from inhalation of crystalline silicon dioxide particles, in most cases taking decades to develop and manifest with clinical symptoms. CT imaging typically reveals innumerable upper lobe–predominant, small, rounded, pulmonary nodules with a perilymphatic distribution; hilar and mediastinal adenopathy; and eggshell calcification of lymph nodes. In this case, the imaging was inconsistent with this pattern (choice A is incorrect).
 
 Occupations involving ==mining, quarrying, cutting, or polishing of stone== such as ==tombstones==, as well as work involving exposure to abrasives such as ==sandblasting or ceramics== such as ==oven brickmakers==, are at highest risk for exposure to crystalline silica and eventual development of silicosis.
@@ -54,8 +48,6 @@ Occupations involving ==mining, quarrying, cutting, or polishing of stone== such
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241022105425.png)
 
 A ==welder== assigned to adhere galvanized steel plating to prevent corrosion would be at higher risk for developing ==metal fume fever== owing to exposure to zinc oxide, but not typically silicosis (choice B is incorrect). A supervisor in a ==battery recycling facility== would be more likely to be exposed chronically to ==lead== or other ==heavy metals== but not to silica (choice D is incorrect).
-
-<!-- ignore -->
 
 ## Overview
 

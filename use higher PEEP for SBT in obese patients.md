@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #icu
 ---
 
-<!-- how to do SBT for obese patients -->
-
 With the high prevalence of obesity, intensivists are increasingly challenged in liberating these patients from mechanical ventilation. The dominant physiologic consequences of ==obesity== on the respiratory system include ==reduced lung compliance==, ==dependent airway closure==, and ==reduced chest wall== (including abdomen) ==compliance==. Of particular importance is dependent airway closure, which increases the work of breathing and worsens gas exchange. Expiratory flow limitation and auto-PEEP are often sufficiently severe to cause failure during SBTs. ==Raising PEEP levels== well above those conventionally used, especially combined with ==upright posture==, reduces work of breathing dramatically. This can convert a failed SBT to a successful one, facilitating extubation (to noninvasive ventilation with expiratory positive airway pressure). The choice of 12 cm H2O is a somewhat arbitrary but reasonable level based on physiologic studies of patients with obesity.
 
 Nothing in this case suggests that nutrition or chest physiotherapy will lead to a successful SBT on subsequent days. In fact, the same physiology of auto-PEEP will continue to plague SBTs conducted at low PEEP in this patient and with time may be compounded by weakness or other complications of bed rest. Tracheostomy is unnecessary at this point in the ICU course and risks procedural complications. Sedatives are generally ineffective in facilitating liberation from mechanical ventilation and in this patient would fail to address the underlying physiologic impediments to successful SBT.[^1][^2][^3][^4]

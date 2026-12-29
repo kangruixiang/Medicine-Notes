@@ -5,9 +5,6 @@ date: 2020-09-07
 # analgesic nephropathy
 
 - related: [[Nephrology]]
-
-<!-- analgesic induced nephropathy cause, pathology, dx b:829627421437-->
-
 - cause: nsaid medications
 - pathology: reversible decline in renal blood flow and GFR due to PGE inhibition. Can result in AIN
 - sx: increased Cr and decreased GFR

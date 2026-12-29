@@ -41,8 +41,6 @@ Treatment for rosacea is targeted toward the most prominent signs and symptoms i
 
 ## Hidradenitis Suppurativa
 
-<!-- hidradenitis suppurativa sx, rx b:418884131414-->
-
 Hidradenitis suppurativa is an inflammatory skin disorder of the ==apocrine glands==. The pathogenesis of hidradenitis begins with follicular occlusion but not infection or inflammation of the apocrine glands. Following occlusion, secretions build up in the follicular duct and result in rupture and a subsequent inflammatory reaction that resembles a bacterial abscess. Following this, an acute inflammatory reaction is triggered in the surrounding tissue. The role of bacteria is controversial and is likely a secondary colonization since lesions are initially sterile, and antibiotics are not entirely effective in preventing new lesions.
 
 This disease tends to occur more commonly in ==women== and typically begins ==after puberty==. Areas frequently affected are intertriginous areas such as the ==axilla, groin, and under the breasts==. The condition is characterized by comedones, painful nodules, abscesses, draining sinuses, and scarring (**[Figure 33](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f33)**). Risk factors include ==obesity, family history, and cigarette smoking==. For this reason, weight loss and smoking cessation are encouraged.

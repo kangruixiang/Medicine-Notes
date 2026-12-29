@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 02 NICU
 
-<!-- bronchopulmonary dysplasia path, demographics, diagnosis, treatment, complication b:567002143804-->
-
 - Patho: longterm consequence of RDS:
 	- Decreased surfactant, derecruitment of alveoli, lungs underdeveloped, O2 can't get to lung, lung scars
 - Demographics: premature infant with increase O2 demand who gets:
@@ -17,8 +15,6 @@ date: 2020-09-07
 
 # Retinopathy of Prematurity
 
-<!-- retinopathy of prematurity path, demo, diagnosis, treatment, complication.. b:973723895426-->
-
 - patho: neoangiogenesis, worsened by increased FiO2
 - Demographics: premature infant, increased FiO2
 - Diagnosis: eye exams for all premature babies, see blood vessels
@@ -26,8 +22,6 @@ date: 2020-09-07
 - complication: eye blindness, early glaucoma even after treatment
 
 # Intraventricular Hemorrhage
-
-<!-- IVH path, demographcis, symptoms, diagnosis, treatment, complications b:1430598857847-->
 
 - path: highly vascular ventricles (involutes around wk 34), change in BP (septic shock, fluids)
 - demographics: premature before wk 34, screened with cranial doppler and imaged later on
@@ -39,8 +33,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/LGHwFKX.png)
 
 # Necrotizing enterocolitis
-
-<!-- necrotizing enterocolitis path, demo, symptoms, diagnosis, treatment, complications.. b:1692514913975-->
 
 - path: dead gut
 - demographics: premature, in NICU for other problems

@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- double trigger appearance on ventilator b:1239089925940-->
-
 - patient initiates both breaths
 - compare this with [[reverse triggering is when patient initiates 2nd breath]]
 - this often also has flow desynchrony

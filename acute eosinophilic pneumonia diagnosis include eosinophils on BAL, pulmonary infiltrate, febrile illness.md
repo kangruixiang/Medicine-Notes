@@ -7,7 +7,6 @@ date: 2023-06-09
 - related: [[acute and chronic eosinophilic pneumonia AEP and CEP]]
 - tags: #permanent
 ---
-<!-- acute eosinophilic pneumonia diagnostic criteria b:1502744485953-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220701063303.png)
 

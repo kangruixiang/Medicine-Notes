@@ -13,13 +13,9 @@ date: 2020-09-07
 
 ## BP lowering
 
-<!-- ways to lower BP b:299827729592-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713171940399.png)
 
 ## Transplant HTN
-
-<!-- HTN after kidney transplant causes b:533286673239-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200128195905805.png)
 

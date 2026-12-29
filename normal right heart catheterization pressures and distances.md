@@ -7,7 +7,6 @@ date: 2023-04-07
 - related: [[cardiac hemodynamics and pressures]], [[pulmonary hypertension]], [[pulmonary artery catheter]]
 - tags: #permanent #cardiology #pulmonology
 ---
-<!-- what are normal right heart catheter pressures b:330993489972-->
 
 |      | Distance | Systolic | Diastolic | Mean |
 | ---- | -------- | -------- | --------- | ---- |

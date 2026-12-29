@@ -6,8 +6,6 @@ date: 2020-10-31
 
 - related: [[Infectious Disease ID]]
 
-<!-- fever in traveler ddx b:1386536009589-->
-
 The differential diagnosis for fever in a returning traveler depends on geographic epidemiology and is often divided into 3 categories (with some overlap):
 
 - Early incubation period (<10 days) infections include typhoid fever, dengue fever, chikungunya, influenza, and legionellosis

@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- how to manage pneumomediastinum post lung transplant? Why does it happen? b:257057425871-->
-
 The chest radiography shows ==pneumomediastinum==, which should suggest the possibility of ==anastamotic dehiscence==. Pneumoperitoneum is also present.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250922174849.png)

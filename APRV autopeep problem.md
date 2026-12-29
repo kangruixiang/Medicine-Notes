@@ -8,8 +8,6 @@ date: 2025-10-05
 - tags: #literature #icu
 ---
 
-<!-- what to watchout for with autoPEEP in APRV ventilation? b:1100343294104 -->
-
 An underappreciated aspect of APRV is that the short expiratory time often recommended by those experienced with using APRV results in the ==buildup of significant auto-PEEP==. In this patient, ==auto-PEEP== should be expected, since the expiratory flow does not return to zero during the short expiratory time (Figure 2, yellow arrow).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241027100106.png)

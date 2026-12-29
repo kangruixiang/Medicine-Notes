@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- decompression sickness. What is it. When are patients at highest risks? Symptoms? Treatment? b:943158626884-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250909085140.png)
 
 This patient's history of scuba diving followed by air travel in the same 24-h period should raise one's suspicion of ==decompression sickness== (DCS). During scuba diving, the increased barometric pressure saturates tissues with ==dissolved nitrogen==, the amount of which depends on the gas mixture breathed, the depth of the dive, and the duration of time spent at depth. Controlled off-gassing during a slow ascent with appropriate decompression stops allows nitrogen to move from the tissues back into the blood and subsequently into the exhaled gas without coming out of solution. If off-gassing is too rapid, ==nitrogen bubbles will form in tissues, which leads to symptoms==. The risk of DCS is normally very low among recreational divers (approximately 2-4/10,000 dives), but the risk is much higher among commercial divers who typically dive deeper and longer.

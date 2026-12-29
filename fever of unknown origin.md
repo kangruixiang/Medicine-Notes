@@ -5,13 +5,7 @@ date: 2020-10-26
 # fever of unknown origin
 
 - related: [[Infectious Disease ID]]
-
-<!-- fever of unknown origin definition b:482712189691-->
-
 - Definition: fever of 38.3 °C (100.9 °F) or greater for 3 or more weeks that remains undiagnosed after two visits in the ambulatory setting.
-
-<!-- fever of unknown origin evaluation b:1529483838984-->
-
 - Important history: procedures, surgeries, presence of foreign bodies or implants, immunosuppression, travel, animal and other exposures (including hobbies), dietary habits, and medications (including over-the-counter medications).
 - Initial labs: CBC, CMP, LDH, UA, urine culture, ESR, CRP, ANA, RF, HIV, CMV, blood cultures (three sets, each set obtained at least several hours apart), TB, and chest radiography (or chest CT). Q-fever serology should be considered if risk factors exist, and mycobacterial blood cultures should be obtained in HIV-positive patients with CD4 cell counts of 50/µL or less.
 - If no cause: abdominal or pelvic CT may be considered to evaluate for intra-abdominal abscess or lymphoproliferative disorders.

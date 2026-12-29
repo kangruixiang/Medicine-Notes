@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Heparin
 
-<!-- fibrin formation 2 important factors, MOA.. b:1401173259466-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - Beaver dam: fibrin clot
@@ -19,8 +17,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bk5oTE0.jpg)
 
-<!-- unfractionated heparin MOA, inhibits.. b:1487423717797-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - Heppy hunting: heparin
@@ -29,8 +25,6 @@ date: 2020-09-07
 - Trapped throm-beaver and foX: the unfractionated heparin-antithrombin III complex irreversibly inactivates thrombin and factor Xa
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q2DbDs5.jpg)
-
-<!-- unfractionated heparin given how, uses.. b:838504022282-->
 
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
@@ -42,15 +36,11 @@ date: 2020-09-07
 - Bird’s nest on ischemic, leafless branch: heparin can be used for prophylaxis and acute treatment of pulmonary embolism (PE)
 - Broken heart strings: heparin is used in the setting of an acute MI
 
-<!-- unfractionated heparin monitored how.. b:1576683245032-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - Birdwatching father: monitor PTT to assess unfractionated heparin level
 - Activated partial thromboplastin time (PTT)
 - Woodpecker inside treetrunk: PTT measures the function of the intrinsic pathway of the coagulation cascade
-
-<!-- unfractionated heparin SE.. b:592499619596-->
 
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
@@ -61,14 +51,10 @@ date: 2020-09-07
 - Big K: heparin induced hypoaldosteronism (Type 4 RTA) causes hyperkalemia
 - Porous termite damage: heparin can cause osteoporosis
 
-<!-- unfractionated heparin toxicity treatment, doesn't treat, MOA.. b:184049827209-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - Protected area deterring the hunter: protamine sulfate reverses the anticoagulant effect of unfractionated heparin (less effective for LMWH and fondaparinux)
 - Protamine sulfate is a positively charged molecule that binds to unfractionated heparin (negatively charged)
-
-<!-- LMWH suffix, MOA, inhibits.. b:1364569859207-->
 
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
@@ -78,16 +64,12 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bSlEyaS.jpg)
 
-<!-- LMWH difference from heparin, use, CI.. b:637751076835-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - Long tapering flag: LMWH has a prolonged half-life, less frequent dosing, thus can be given at home. Also safer, not PTT
 - Heppy pregnant hunter: heparin is safe in pregnancy
 - Intact clay plates: LMWH is less likely to cause HIT
 - Decay flag breaking a kidney shaped rock: renal insufficiency prolongs the half-life of LMWH (unfractionated eliminated by liver)
-
-<!-- fondaparinux MOA, inhibits, HIT.. b:801357041646-->
 
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
@@ -98,8 +80,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D4vtEPy.jpg)
 
-<!-- direct thrombin inhibitors include, uses.. b:874447561762-->
-
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
 - No intRUDIN: bivaliRUDIN is a direct thrombin inhibitor
@@ -107,8 +87,6 @@ date: 2020-09-07
 - Intrudin’ gator directly eating the throm-beaver: use direct thrombin inhibitors (argatroban, dabigatran, bivalirudin) in HIT
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/D4vtEPy.jpg)
-
-<!-- direct factor X inhibitors include, given how, uses.. b:1699482044127-->
 
 ![](https://i.imgur.com/SOQB1Z3.jpg)
 
@@ -120,8 +98,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/D4vtEPy.jpg)
 
 ## Warfarin
-
-<!-- vit K effect on clotting factors, MOA.. b:226585599304-->
 
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
@@ -140,8 +116,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/39KASbN.jpg)
 
-<!-- vit K activated how.. b:965786738728-->
-
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
 - V-KOR supply boat: vitamin K epoxide reductase (VKOR) converts vitamin K epoxide (inactive) into vitamin K (active)
@@ -149,8 +123,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/dSKPDQ3.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/39KASbN.jpg)
-
-<!-- warfarin MOA, which factor affected first, onset of action, half life, given how.. b:80774320967-->
 
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
@@ -165,8 +137,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/39KASbN.jpg)
 
-<!-- warfarin monitoring how, which factor, goal lab value.. b:879582597152-->
-
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
 - ParaTrooper: monitor warfarin activity with prothrombin time (PT)
@@ -175,14 +145,10 @@ date: 2020-09-07
 - INtercom Radio: the international normalized ratio (INR) is also used to measure warfarin activity
 - Goal INR 2-3 for prevention and treatment of thrombosis
 
-<!-- warfarin treats.. b:779708451067-->
-
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
 - Irregularly irregular signal: warfarin is used for long term anticoagulation in atrial fibrillation. Abnormal heart can increase thrombus formation
 - Warship protecting the iliofemoral river: warfarin can be used for DVT prophylaxis
-
-<!-- warfarin SE, prevention.. b:561815699977-->
 
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
@@ -192,16 +158,12 @@ date: 2020-09-07
 - Black soot on corporal: warfarin induced skin necrosis due to early hypercoagulable state
 - Heparin hunters patrolling the bridge: coadministration of heparin when starting warfarin therapy prevents the early hypercoagulable state (heparin bridge)
 
-<!-- warfarin toxicity treatment.. b:977243452354-->
-
 ![](https://i.imgur.com/ahGwgYm.jpg)
 
 - Distant Vit K medic reinforcements: warfarin anticoagulation can be reversed with vitamin K (delayed effect)
 - FFP Fighter Pilot: fresh frozen plasma (FFP) provides coagulation factors for immediate reversal of warfarin anticoagulation
 
 ## Antiplatelet
-
-<!-- platete aggregation pathway and receptors.. b:144941526407-->
 
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
@@ -228,8 +190,6 @@ Aggregation:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A7cdIt6.jpg)
 
-<!-- TXA2 synthesized how, effect.. b:752913349726-->
-
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
 - Head Coach Cox: cyclooxygenase 1 (COX-1) synthesizes prostanoids (e.g. prostaglandins, TXA2) within platelets. Always on
@@ -238,8 +198,6 @@ Aggregation:
 - Coach Cox twisting hat: TXA2 (synthesized by COX-1) causes vasoconstriction
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/21FUsrw.jpg)
-
-<!-- aspirin MOA, given how, SE.. b:140787526610-->
 
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
@@ -252,16 +210,12 @@ Aggregation:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oMABTn1.jpg)
 
-<!-- -grel drugs include, MOA .. b:1113402118367-->
-
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
 - Hot dog grill: thienopyridines with -“grel” suffix (e.g. clopidogrel, ticagrelor, prasugrel) are ADP receptor inhibitors
 - Grill man catching the baseball: thienopyridines (e.g. clopidogrel) irreversibly bind to the P2Y12 ADP receptor preventing platelet aggregation
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oMABTn1.jpg)
-
-<!-- antiplateleet agents uses.. b:100072350571-->
 
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
@@ -271,15 +225,11 @@ Aggregation:
 - Black paint stroke: antiplatelet therapy (i.e. aspirin and ADP receptor inhibitors) prevents ischemic stroke in patients with atherosclerosis and known cerebrovascular disease
 - Corked bat: dual antiplatelet therapy (i.e. aspirin and ADP receptor inhibitors) prevents coronary stent thrombosis
 
-<!-- ticlopidine is, SE.. b:1385535825057-->
-
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
 - Ty Cobb: ticlopidine (an ADP receptor inhibitor)
 - Falling granules: ticlopidine can cause granulocytopenia
 - Ketchup time: antiplatelet therapy increases bleeding time (measure of platelet function)
-
-<!-- GP 2b, 3a inhibitor, MOA, SE.. b:942587163135-->
 
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
@@ -290,8 +240,6 @@ Aggregation:
 - Ketchup time: antiplatelet therapy increases bleeding time (measure of platelet function)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oMABTn1.jpg)
-
-<!-- PDE inhibitors include, MOA, uses, SE.. b:280808227543-->
 
 ![](https://i.imgur.com/hQDIxnA.jpg)
 
@@ -308,8 +256,6 @@ Aggregation:
 
 ## Thrombolytics
 
-<!-- fibrinolytics include, MOA.. b:1262710096702-->
-
 ![](https://i.imgur.com/MBh5jTl.jpg)
 
 - Mesh of sticks: fibrin clot
@@ -322,8 +268,6 @@ Aggregation:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3mA0sUg.jpg)
 
-<!-- fibrinolytic lab values.. b:663917716200-->
-
 ![](https://i.imgur.com/MBh5jTl.jpg)
 
 End pathway affected, thus:
@@ -331,8 +275,6 @@ End pathway affected, thus:
 - Fibrinolytics prolong PT
 - Fibrinolytics prolong PTT
 - D-shaped twigs: D-dimer is a fibrin degradation product formed from clot lysis: excessive clot formation is followed by clot breakdown.
-
-<!-- fibrinolytics treat, timeframes.. b:450413963629-->
 
 ![](https://i.imgur.com/MBh5jTl.jpg)
 
@@ -343,8 +285,6 @@ End pathway affected, thus:
 - Corked bat: percutaneous coronary intervention (PCI) is the preferred reperfusion option in acute STEMI
 - Calling for 2: perform PCI ideally within 2 hours in setting of acute STEMI
 
-<!-- fibrinolytic SE, CI.. b:1356397438078-->
-
 ![](https://i.imgur.com/MBh5jTl.jpg)
 
 - Red paint stroke: hemorrhagic stroke is a side effect of fibrinolytic therapy
@@ -354,8 +294,6 @@ End pathway affected, thus:
 - White area on CT indicates cerebral hemorrhage - a contraindication for fibrinolytic therapy
 - Choking hazard: streptokinase can cause allergic reaction and even anaphylaxis
 - increased risk for maternal hemorrhage, avoid in pregnancy
-
-<!-- fibrinolytic reverse treatment, MOA.. b:1148502829965-->
 
 ![](https://i.imgur.com/MBh5jTl.jpg)
 
@@ -370,8 +308,6 @@ End pathway affected, thus:
 # Dyslipidemia
 
 ## Statins
-
-<!-- lipid from intestine to liver, carrier molecules, components, enzymes.. b:391403713665-->
 
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
@@ -394,14 +330,10 @@ End pathway affected, thus:
 - Pulling in E-shaped flag: LDL receptor binds to ApoE and transports chylomicron remnant into liver via endocytosis
 - Cholesterol from chylomicron remnants used by the liver
 
-<!-- liver synthesis of cholesterol.. b:83726088386-->
-
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
 - HMG crude ore reducer: HMG CoA reductase synthesizes cholesterol in the liver
 - Evaluator: first intermediate in cholesterol synthesis is mevalonic acid
-
-<!-- VLDL and LDL function, apoproteins, return to liver how.. b:390000779997-->
 
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
@@ -417,8 +349,6 @@ End pathway affected, thus:
 - LDLs deliver cholesterol to peripheral tissues expressing LDL receptors
 - Pulling in B-shaped anchor: LDL receptor binds ApoB and transports LDL particle into liver via endocytosis
 
-<!-- HDL function, enzymes, return to liver how.. b:1131843039456-->
-
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
 - High-density submarine: high density lipoprotein (HDL)
@@ -429,8 +359,6 @@ End pathway affected, thus:
 - Chest Transfer platform: HDL transfers cholesterol esters to LDLs and VLDLs to be transported back to the liver
 - Scavenger-1 dock: HDL delivers cholesterol esters directly to the liver via scavenger 1 receptor
 
-<!-- statin includes, MOA.. b:277405681511-->
-
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
 - Steampunk pirate: statins (e.g. simvastatin, atorvastatin, rosuvastatin) (most effect at liver, high first past effects)
@@ -438,8 +366,6 @@ End pathway affected, thus:
 - Statin-punk threatening workers to pull in LDL ship: statins cause increased LDL receptor expression on hepatocytes, clearing LDLs from circulation
 
 Statins act through competitive **inhibition** of **HMG-CoA reductase**, preventing conversion of HMG-CoA to mevalonic acid (the rate-limiting step in cholesterol biosynthesis). Decreased liver cholesterol synthesis leads to increased hepatic clearance of LDL from the circulation by LDL receptors. After mediating endocytosis of LDL particles, the LDL receptors are returned to the cell surface for reuse (receptor recycling); LDL is digested and used for metabolic purposes. This **increase in LDL receptor recycling** allows intrahepatic cholesterol levels to remain at normal levels while blood levels are kept low.
-
-<!-- statin uses.. b:911669370149-->
 
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
@@ -454,8 +380,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Clogged pipe: statins reduce risk of cardiovascular events and mortality in patients with peripheral artery disease
 - Black paint stroke: statins reduce risk of future vascular events in patients with history of TIA or stroke
 
-<!-- statin SE.. b:1038117946445-->
-
 ![](https://i.imgur.com/MKkvyw8.jpg)
 
 - Tarantula: statins may be teratogenic
@@ -466,8 +390,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ## Cholestyramine
 
-<!-- bile acid cycle.. b:509318391605-->
-
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
 - Liver station worker loading sea“gall”s: the liver metabolizes cholesterol into bile acids (conjugated to become water soluble)
@@ -475,16 +397,12 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Sea“gall” droppings: bile acids (derived from cholesterol) are released into the intestinal lumen
 - Sea”gall” droppings swept back to liver station: normally 95% of bile acids in the ileum are recycled back to the liver through enterohepatic circulation
 
-<!-- cholestyramine MOA.. b:1485793670931-->
-
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
 - Cho“lobster”amine: bile acid binding resins (e.g. cholestyramine, colestipol, colesevelam)
 - Disabled sea”gall” droppings sweeper: bile acid resins prevent recycling of bile acids to the liver
 - Activating HMG crude ore reducer: resins interrupt bile acid recycling, causing HMG CoA reductase to synthesize more cholesterol
 - Activating LoaD-L receptor: resins interrupt bile acid recycling, causing upregulation of LDL receptors and uptake of circulating LDL
-
-<!-- cholestyramine SE.. b:1179932708918-->
 
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
@@ -495,8 +413,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Cho“lobster”amine clashing with statin-punk: bile acid resins decrease statin absorption (must be given 4hrs apart)
 - synergistic response: statin and cholestyramine
 
-<!-- ezetimibe MOA.. b:1258454310947-->
-
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
 - Z-shaped eel: ezetimibe
@@ -506,14 +422,10 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Activating HMG crude ore reducer: ezetimibe blocks intestinal cholesterol absorption, causing HMG CoA reductase to synthesize more cholesterol
 - Sunken LDL ship: ezetimibe blocks intestinal cholesterol absorption, causing upregulation of LDL receptors and uptake of circulating LDL
 
-<!-- ezetimibe SE.. b:1697699068484-->
-
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
 - Oily water: ezetimibe may cause diarrhea/steatorrhea
 - Raised LFT flag: ezetimibe may cause increased liver function tests (LFTs)
-
-<!-- PCSK9 includes, MOA.. b:59911501892-->
 
 ![](https://i.imgur.com/0MCXz6q.jpg)
 
@@ -523,8 +435,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Steam-octopus man removing pesky crabs: evolucamab binds PCKS9 and prevents degradation of LDL receptors, increasing uptake of circulating LDL
 
 ## Fibrates
-
-<!-- fibrates MOA, include.. b:1261530411840-->
 
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
@@ -536,16 +446,12 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - newsPPAR: PPAR-alpha
 - Lighthouse keeper lighting newsPPAR signal: fibrates activate PPAR-alpha to upregulate LPL
 
-<!-- fibrates effect.. b:994504183557-->
-
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
 - Trident passengers escape airship: fibrates decrease serum triglycerides (increase hydrolysis of VLDL and chylomicron triglycerides via LPL)
 - Gem-fibrozil jellyfish takes down airship: fibrates decrease serum VLDL 35-50% (stimulate LPL and reduce hepatic VLDL secretion)
 - Gem-fibrozil jellyfish sinks ship: fibrates decrease serum LDL (mild effect) by **reducing hepatic VLDL production**
 - Elevated high-density submarine: fibrates increase serum HDL (mild effect)
-
-<!-- fibrates SE.. b:1500084626423-->
 
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
@@ -554,8 +460,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ## Niacin
 
-<!-- niacin is, effects.. b:1331971383624-->
-
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
 - Loch Niacin monster: niacin (aka vitamin B3), normally incorporated in NAD
@@ -563,8 +467,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - Trident passengers escape airship: niacin decreases serum triglycerides (reduces hepatic VLDL secretion)
 - Loch Niacin monster takes down airship: niacin decreases serum VLDL (reduced hepatic **secretion**)
 - Loch Niacin monster sinks ship: niacin decreases serum LDL (mild effect) by lowering VLDL
-
-<!-- niacin SE, treatment.. b:1392124138995-->
 
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
@@ -577,8 +479,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ## Fish Oil
 
-<!-- omega oil effect.. b:1294052484849-->
-
 ![](https://i.imgur.com/z3vnxDh.jpg)
 
 - Omega fish leaking oil with omega tails: fish oils (omega-3 fatty acids)
@@ -588,13 +488,9 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ## NSAIDS
 
-<!-- AA precursor is, converted how.. b:326410146115-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - PLA2y ball: phospholipase A2 (PLA2) hydrolyzes arachidonic acid from the cell membrane
-
-<!-- COX 1 and 2 when activated, where, function.. b:1182327560080-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -605,8 +501,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/baJ9OX7.jpg)
 
-<!-- COX-1 makes, function.. b:341308758515-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - Batter’s box: thromboxane A2 (TXA2) is synthesized by COX-1
@@ -616,8 +510,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
   ￼cytoprotective prostaglandin (gastric mucous secretion)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/baJ9OX7.jpg)
-
-<!-- COX 2 makes, function.. b:15076556499-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -632,14 +524,10 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/baJ9OX7.jpg)
 
-<!-- nsaids MOA.. b:360595525736-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - Anti-inflammatory fire extinguisher: non-steroidal anti-inflammatory drugs (NSAIDs)
 - ￼Head coach and assistant coach doused by fire extinguisher: NSAIDs reversibly inhibit both COX-1 and COX-2
-
-<!-- nsaids include.. b:1124085786354-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -650,8 +538,6 @@ Statins act through competitive **inhibition** of **HMG-CoA reductase**, prevent
 - ASA umpire: aspirin
 - Celebrating catcher drenching the assistant coach: celecoxib is a selective COX-2 inhibitor
 - acetaminophen
-
-<!-- nsaids SE.. b:320723473890-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -676,21 +562,15 @@ Bone:
 
 - Plastic Bone-shaped balloon: NSAIDs (indomethacin most commonly) can cause aplastic anemia
 
-<!-- aspirin MOA.. b:220448265376-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - ASA umpire: aspirin
 - ASA umpire ejecting the coaches: aspirin irreversibly inhibits COX-1 and COX-2
 - Acetylation whistle: aspirin acetylates COX-1 and COX-2 resulting in irreversible inhibition
 
-<!-- aspirin uses.. b:437713168486-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - ￼Child in Kawasaki’s ATV: aspirin is useful in Kawasaki disease (the most common vasculitis syndrome of childhood)
-
-<!-- reye's syndrome cause, symptoms.. b:1384841540243-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -700,51 +580,37 @@ Bone:
 - Brain hat: Reye’s syndrome encephalopathy (e.g. confusion, seizure, coma)
 - Fat liver spot: Reye’s syndrome hepatic dysfunction (e.g. hepatic steatosis, hepatomegaly)
 
-<!-- aspirin SE.. b:1704264980452-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - ￼Mudpile: aspirin toxicity can cause an anion gap metabolic acidosis (S in MUDPILES)
 - Blowing “OH-” bubbles: aspirin causes a respiratory alkalosis, stimulate respiratory center directly
 - Tin cans: aspirin can cause tinnitus
 
-<!-- aspirin toxicity treatment.. b:79629064978-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - Charcoal lines: activated charcoal can be used to absorb aspirin in setting of acute toxicity
 - ￼Bases loaded hose: alkalinization of the serum and urine with a basic solution (e.g. sodium ￼bicarbonate) increases the renal excretion of aspirin (aspirin is acid)
-
-<!-- aspirin CI.. b:1115576759917-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - ￼Fire extinguisher behind cracked kidney-shaped glass: minimize NSAID use in patients at risk for acute kidney injury
 - ￼Exiting pregnant lady: avoid NSAIDs in 3rd trimester due to risk of premature closure of ductus arteriosus (highest risk with indomethacin and ibuprofen)
 
-<!-- celecoxib MOA.. b:662749070416-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - Celebrating catcher drenching the assistant coach: celecoxib is a selective COX-2 inhibitor
 - Clean gastrointestinal pads: celecoxib has a reduced ulcer and bleeding risk by avoiding COX-1 inihibtion. Does not inhibit platelet aggregation
-
-<!-- celecoxib SE.. b:2838405389-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - Rotten sulfur eggs: celecoxib is a sulfa drug, allergy
 - Thrombus ice cubes: celecoxib may increase the risk of ischemic cardiovascular disease. Reduced synthesis of prostacyclin for platelet inhibition
 
-<!-- acetaminophen MOA, SE.. b:484066404906-->
-
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
 - ￼Icy medicine spray on assistant coach: acetaminophen inhibits COX-2, acting as an antipyretic and analgesic (not anti-inflammatory)
 - Goat scared by the icy-medicine: toxic levels of acetaminophen deplete glutathione in the ￼liver (inactivates the toxic metabolite: NAPQI)
 - Liver spot: acetaminophen causes hepatotoxicity (via the toxic metabolite: NAPQI)
-
-<!-- acetaminophen toxicity treatment.. b:714400270521-->
 
 ![](https://i.imgur.com/t7MSOYP.jpg)
 
@@ -753,8 +619,6 @@ Bone:
 - ￼Charcoal lines: activated charcoal can be used to absorb acetaminophen in setting of acute toxicity
 
 ## Gout
-
-<!-- uric acid breakdown pathway.. b:84083420332-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 
@@ -767,19 +631,13 @@ Bone:
 - Larger kid passing XO note: xanthine
 - XO love letter: xanthine oxidase (converts xanthine to uric acid)
 
-<!-- 2 causes of gout.. b:635833380950-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DOSPJGn.jpg)
-
-<!-- acute gout inflammation pathogenesis.. b:229861525708-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - Tripping over yarn: acute gout with inflammation, gout crystals cause PGE production and neutrophil chemotaxis
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wp6Iqhp.jpg)
-
-<!-- acute gout treatment, MOA.. b:1052521766324-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 
@@ -790,13 +648,9 @@ Bone:
 - Binding palm fronds: colchicine binds intracellular tubulin preventing polymerization of microtubules
 - First responders blocked by choir: colchicine disrupts the cytoskeleton of neutrophils thereby inhibiting neutrophil migration, phagocytosis, and degranulation
 
-<!-- colchicine SE.. b:571150498664-->
-
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - Muddy floor: colchicine can cause diarrhea (brush border epithelium high mitosis rate affected)
-
-<!-- pseudogout is, symptoms, crystal difference from gout.. b:1419038571364-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 
@@ -807,8 +661,6 @@ Bone:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/z1OEBr5.jpg)
 
-<!-- chronic gout treatment.. b:901558837895-->
-
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - Pure nun: allopurinol manages chronic gout
@@ -817,8 +669,6 @@ Bone:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/shT1tbC.jpg)
 
-<!-- allopurinol other uses beside chronic gout.. b:787502756856-->
-
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - Shattered cancer crab glass: uric acid crystals can form in tumor lysis syndrome after starting cytotoxic chemotherapy
@@ -826,16 +676,12 @@ Bone:
 - Nun sweeping crystals: allopurinol prevent uric acid crystal deposition in setting of tumor lysis syndrome
 - Needle in flesh: Lesch-Nyhan syndrome (associated with hyperuricemia) is managed with allopurinol
 
-<!-- allopurinol SE.. b:1306497036444-->
-
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - Concentrated purine beads: allopurinol inhibits breakdown of purine analogs (e.g. 6mercaptopurine and azathioprine) increasing risk of toxicity
 - Sloughed off red mask: allopurinol can cause Stevens-Johnson syndrome
 - Eo-slingshot granules: eosinophilia
 - Eosinophilic dress: allopurinol can cause drug reaction with eosinophilia and systemic symptoms (DRESS syndrome)
-
-<!-- probenecid and gout, MOA, SE.. b:828694261716-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 
@@ -848,16 +694,12 @@ Bone:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/shT1tbC.jpg)
 
-<!-- aspirin and gout, MOA.. b:1056319107263-->
-
 ![](https://i.imgur.com/xWeoVja.jpg)
 
 - ASA umpire: aspirin
 - Preventing son from grabbing yarn: aspirin at high doses prevents reabsorption of uric acid
 - Little ASA umpire catching yarn: aspirin at low doses inhibits uric acid excretion
 - Do not use aspirin for acute gout treatment
-
-<!-- pegloticase and gout, given how, MOA, SE.. b:435530052166-->
 
 ![](https://i.imgur.com/xWeoVja.jpg)
 

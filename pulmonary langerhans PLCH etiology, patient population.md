@@ -8,13 +8,11 @@ date: 2024-09-15
 - tags: #literature #pulmonology
 ---
 
-<!-- PLCH pathogenesis, patient population b:527233063301-->
-
 Pulmonary Langerhans cell histiocytosis (previously histiocytosis X or eosinophilic granuloma) is a rare form of interstitial lung disease that primarily affects ==young adults==.
 
-90% of affected are ==cigarette smokers==.[^2]
+90% of affected are ==cigarette smokers==.[^1]
 
-PLCH is a rare ==sporadic cystic lung disease== of ==unknown etiology==, seen in young adult smokers, that is characterized by the infiltration and destruction of the wall of distal bronchioles by CD1a-positive Langerhans-like cells.[^1]
+PLCH is a rare ==sporadic cystic lung disease== of ==unknown etiology==, seen in young adult smokers, that is characterized by the infiltration and destruction of the wall of distal bronchioles by CD1a-positive Langerhans-like cells.[^2]
 
-[^1]: [[SEEK Questionnaires]]
-[^2]: [[Uworld Questionnaires]]
+[^1]: [[Uworld Questionnaires]]
+[^2]: [[SEEK Questionnaires]]

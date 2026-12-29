@@ -8,8 +8,6 @@ date: 2024-10-12
 - tags: #literature #pulmonology
 ---
 
-<!-- what is exploding head syndrome b:1706657384942-->
-
 A benign but distressing and often frightening clinical parasomnia known as =="exploding head syndrome"== (EHS) was given its provocative name by JM Pearce in 1988. Alternative terms in the medical literature have included "==episodic cranial sensory shock==." As with all parasomnias, a detailed clinical history is critical to diagnose the condition accurately. This phenomenon is characterized as a ==perception of loud noises when initiating sleep or awakening==. These noises are ==sudden== in onset, typically of ==very brief duration==, and ==distressing== to the person (choice D is correct). The noises are typically without any pain, but they may cause fear; confusion; and, in some cases, panic. The episodes are usually infrequent but can manifest in more chronic forms, resulting in more significant clinical consequences and sleep fragmentation. It may be confused with other entities, but a specific history often cinches the diagnosis.
 
 Hypnic headache syndrome is typically noted in older individuals and may also mimic EHS. However, this headache usually occurs 4 to 6 h after sleep onset, lasts for 30 to 60 min, and is frequently diffuse or bilateral and accompanied by nausea but no autonomic symptoms (choice A is incorrect).

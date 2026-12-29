@@ -4,14 +4,10 @@ date: 2020-09-07
 
 # 11 Stable Angina
 
-<!-- stable angina symptoms, typical case, diagnosis how b:7824534920-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9AT1j2u.jpg)
 
 - stable, no thrombus, not ruptured
 - exercise: more O2 demand, not enough supply
-
-<!-- stable angina treatment strategy b:514163714161-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ujQfLHZ.jpg)
 
@@ -23,15 +19,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GYwO6YR.jpg)
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/t3P1Nl9.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iGO5EB3.jpg)
 
 # Angina Physiology
-
-<!-- angina and diastole, HR, LVEDV changes. What are ejection time and MVO2 b:1471366122498-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FHBQYEz.jpg)
 
@@ -44,8 +36,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/qt5Hfr3.jpg)
 
 # Treatment
-
-<!-- nitrates MOA, SE b:496883112548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/qbpM0K6.jpg)
 
@@ -61,8 +51,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/spbKTNK.jpg)
 
-<!-- BB moa in angina b:1513727635401-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Z0jzLAB.jpg)
 
 - partial: can worsen angina symptoms
@@ -72,8 +60,6 @@ date: 2020-09-07
 - Agonizing plastic bugle: acebutolol (a selective beta-1 antagonist with partial agonist activity)
 - Agonizing pin: pindolol (a nonselective beta blocker with partial agonist activity)
 - Popping failing heart: beta blockers with partial agonist activity (e.g. pindolol, acebutolol) should be avoided in patients with heart failure or a history of MI
-
-<!-- CCB MOA in angina, SE b:530007873561-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/kDzq66Z.jpg)
 
@@ -102,8 +88,6 @@ date: 2020-09-07
 - Knife cutting heart: nifedipine can exacerbate myocardial ischemia due to reflex tachycardia - avoid in patients with unstable angina or MI (shorter acting, higher SE)
 - Failing heart balloon locked out of store: CCBs can worsen heart failure (increased sympathetic activity and decreased contractility)
 
-<!-- antianginal therapy overview drugs and SE b:1044729823592-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/pCRiiuX.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QQusKtX.jpg)
@@ -114,8 +98,6 @@ date: 2020-09-07
 
 # Prinzmetal
 
-<!-- prinzmetal angina EKG, pathogenesis, symptoms, treatment, diagnosis b:930185490865-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HXTYcOI.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2HaUL8F.jpg)
@@ -123,8 +105,6 @@ date: 2020-09-07
 - ergonovine: alpha agonist
 
 # Coronary Steal
-
-<!-- what is coronary steal, useful how b:1443955209958-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MI9QpYn.jpg)
 

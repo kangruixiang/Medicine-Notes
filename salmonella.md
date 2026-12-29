@@ -6,8 +6,6 @@ date: 2020-11-02
 
 - related: [[Infectious Disease ID]]
 
-<!-- typhoid fever cause, transmission, sx, dx, rx b:75379871668-->
-
 This patient most likely has typhoid fever, also known as enteric fever, caused by either of the typhoidal _Salmonella_ strains, _S. typhi_ or _S. paratyphi_. Infection is transmitted by ingestion of food or water contaminated by feces. In resource-poor areas, organisms may be spread in community food or, more frequently, by water. In developed countries, transmission is chiefly by food that has been contaminated during preparation by healthy carriers. Symptoms of enteric fever are generally nonspecific. Fever is the major manifestation, typically rising over 2 to 3 nights and persisting for several days. A pulse-temperature dissociation (relative bradycardia) is often present. A brief period of diarrhea followed by constipation, abdominal discomfort, nonproductive cough, mild confusion, and transient small blanching skin lesions (rose spots) are other clinical features. Ceftriaxone is the preferred empiric antibiotic agent, with ciprofloxacin and azithromycin as additional options if resistance is not encountered.
 
 Human brucellosis can develop after exposure to one of four _Brucella_ species through contact with viable organisms in secretions or excretions of infected animals, ingestion of undercooked meat or milk products, or, less often, inhalation. Patients experience numerous nonspecific symptoms as well as recurring or “undulating” waves of fever, but rash, gastrointestinal symptoms, and relative bradycardia are not typical.

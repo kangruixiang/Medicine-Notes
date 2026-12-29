@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- NIV has shown decreased intubation in most cases except this scenario b:481853559221-->
-
 ==Noninvasive respiratory support== methods—including noninvasive positive pressure ventilation delivered via face mask—have revolutionized the management of respiratory failure and facilitated early weaning and extubation of patients. However, benefit has not been seen in all patient groups, and ==in patients with severe acute hypoxemic respiratory== (defined as PaO2/FiO2 ratio less than 150), early use of noninvasive ventilation (NIV) ==has not been shown to reduce the high rates of intubation== (choice B is correct).
 
 Methods of noninvasive respiratory support for patients with acute respiratory failure have long included use of CPAP or bilevel inspiratory and expiratory pressure support (pressure support plus PEEP) delivered via a face mask in patients who are alert and cooperative at presentation. This approach can supply all the benefits of invasive ventilation to some patient groups while avoiding the adverse effects of intubation and the frequently coadministered sedatives and analgesics. Results from trials in which the investigators compared NIV with conventional oxygen therapy in patients with ==acute exacerbations of COPD have shown a reduction in intubation rate== and inhospital mortality (choice A is incorrect).

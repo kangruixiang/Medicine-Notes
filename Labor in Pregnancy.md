@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## First Stage
 
-<!-- first stage labor protraction cause, rx b:760893172468-->
-
 The first stage of labor begins with the onset of regular, painful contractions and ends at complete (10 cm) cervical dilation. The first stage consists of 2 phases:
 
 - Latent phase: From beginning of regular contractions to 6 cm cervical dilation; characterized by slow cervical change.
@@ -19,8 +17,6 @@ Cesarean delivery is indicated for arrest of labor (ie, no cervical change in th
 
 ## Second Stage Labor
 
-<!-- second stage of labor starts when, when to do C section b:79713908508-->
-
 The second stage of labor begins at complete (10 cm) cervical dilation and ends with fetal delivery. The duration of the second stage is affected by parity and use of neuraxial anesthesia. However, the longer the duration of the second stage, the higher the risk for neonatal (eg, sepsis) and maternal (eg, postpartum hemorrhage, chorioamnionitis) complications. An **arrested second stage of labor** occurs when there is **no fetal descent** (ie, no change in fetal station) after nulliparous patients push for >3 hours without an epidural (or >4 hours with an epidural). Second-stage labor arrest is most commonly caused by **cephalopelvic disproportion**, which is typically the result of fetal malposition (eg, occiput transverse position) or macrosomia. Management of second-stage labor arrest due to cephalopelvic disproportion is with **cesarean delivery**.
 
 Increasing the oxytocin infusion rate is indicated for inadequate contractions; this patient has adequate contractions, based on a spontaneous progression to complete dilation. Given the adequate maternal effort, the lack of fetal descent (ie, high fetal station) is due to cephalopelvic disproportion and is unlikely to respond to maternal rest or increased oxytocin.
@@ -29,8 +25,6 @@ Operative vaginal delivery (eg, vacuum, forceps) is an option for second-stage l
 
 ## Preterm labor
 
-<!-- preterm labor management by weeks b:1224991406065-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200721211021777.png)
 
 This patient presents with **preterm labor**, defined as regular uterine contractions resulting in cervical change (eg, dilation) at **<37 weeks gestation**. The majority of cases of preterm labor are spontaneous; however, associated risk factors include a history of prior preterm labor, extremes of maternal age, uterine malformations (eg, leiomyoma), and multifetal gestation.
@@ -38,8 +32,6 @@ This patient presents with **preterm labor**, defined as regular uterine contrac
 The management of preterm labor involves inhibition of uterine contractions (eg, tocolysis) for prolongation of the pregnancy to maximize fetal protection and development. Variations in management are dependent on gestational age; an earlier gestational age is associated with increased morbidity and mortality, thereby requiring more extensive intervention. Between **32 and 34 weeks gestation**, management includes corticosteroids, tocolytics, and penicillin. **Intramuscular betamethasone**, a corticosteroid, is indicated at <37 weeks gestation as it decreases the risk of respiratory distress syndrome, necrotizing enterocolitis, intraventricular hemorrhage, and neonatal mortality. **Tocolysis** between 32 and 34 weeks gestation is with nifedipine, a calcium channel blocker. **Penicillin** is indicated in patients with either a positive or unknown Group B _Streptococcus_ (GBS) rectovaginal culture to prevent neonatal infection. This patient has a recent negative GBS rectovaginal culture and does not require GBS prophylaxis with penicillin **(Choice C)**.
 
 ## Shoulder Dystocia
-
-<!-- shoulder dystocia in delivery management b:1717613123210-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200316202843640.png)
 
@@ -51,8 +43,6 @@ Shoulder dystocia is caused by impaction of the anterior fetal shoulder behind t
 
 ## Twin delivery
 
-<!-- second twin delivery b:433109603160-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200224201003126.png)
 
 The delivery of a second twin is associated with an increased risk of umbilical cord prolapse, abruptio placentae, malpresentation, and neonatal death. To minimize these risks, vaginal delivery of twin gestations is offered selectively. In patients with dichorionic/diamniotic twins, mode of delivery is dictated by fetal presentation. When dichorionic/diamniotic twins are in a vertex/vertex presentation, a **vaginal delivery** can be attempted.
@@ -63,26 +53,18 @@ Indications for cesarean delivery of twins include monoamnioticity, malpresentat
 
 ## Amnionic fluid embolism
 
-<!-- amnionic fluid embolism risks, sx, rx b:1501240756874-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200118104855922.png)
 
 This patient has acute-onset **hypoxemia**, **hypotension**, and **disseminated intravascular coagulopathy** (eg, hematuria, hemorrhage), a presentation consistent with **amniotic fluid embolism syndrome** (AFES). AFES, a rare but catastrophic complication of pregnancy, typically occurs during **labor** or in the **immediate postpartum period**. Amniotic fluid enters the maternal circulation through the endocervical veins, the placental implantation site, or areas of uterine trauma (eg, cesarean incision site). The amniotic fluid triggers a massive anaphylactoid reaction that results in vasospasm, cardiogenic shock, pulmonary edema, respiratory failure, seizures, and disseminated intravascular coagulation. Risk factors for AFES include cesarean/operative delivery, placenta previa, and abruptio placentae. **Treatment is supportive**, focused on correcting hypoxemia (eg, oxygen, intubation) and hypotension (eg, vasopressors, transfusion). AFES is associated with a high risk of maternal and neonatal mortality and, among survivors, a high risk of significant neurological sequelae.
 
 ## FFN
 
-<!-- fetal fibronectin is b:1455328197587-->
-
 Fetal fibronectin (FFN) in the cervicovaginal discharge of patients at <34 weeks gestation with preterm contractions correlates with a high risk for preterm delivery. However, blood can cause a false positive FFN test result and is not indicated in this patient due to the gestational age.
 
 ## Big baby C section
 
-<!-- Big baby C section weight b:187002512168-->
-
 To avoid these risks, it is recommended that diabetic patients with an ultrasound **estimated fetal weight >4.5 kg** (9.9 lb) undergo **cesarean delivery** at 39 weeks gestation.
 
 ## Neuraxial analgesia
-
-<!-- epidural analgesia in labor CI b:683997624081-->
 
 Pregnant women in active labor receive the **most effective pain relief**, with a **low risk of adverse effects** to the mother and fetus, from **neuraxial analgesia**. **Contraindications** to neuraxial analgesia in thrombocytopenic patients include **severe thrombocytopenia** (platelets <70,000/mm3) or **rapidly dropping platelet count** (often associated with preeclampsia with severe features). In these patients, there is an increased **risk of spinal epidural hematoma**. In this patient with a platelet count >100,000/mm3 and no evidence of platelet dysfunction (eg, bleeding, bruising), neuraxial analgesia can be administered safely.

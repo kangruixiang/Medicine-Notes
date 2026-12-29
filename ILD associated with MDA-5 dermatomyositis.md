@@ -8,8 +8,6 @@ date: 2024-10-22
 - tags: #literature #pulmonology
 ---
 
-<!-- anti MDA-5 associated ILD symptoms, different from antisynthetase syndrome how b:1497420264862-->
-
 - sx: fever, rapidly progressive pulmonary disease, hyperkeratosis/periungual erythema
 - labs: anti-MDA-5 antibody
 - important: little to no myositis in comparison to other myositis associated lung disease

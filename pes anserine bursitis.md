@@ -10,8 +10,6 @@ date: 2020-09-07
 
 ## Pes Anserine Bursitis
 
-<!-- pes anserine bursitis symptoms, diagnosis b:1141435353215-->
-
 - aka anserine pain
 - patient:
 - pathogenesis: PAPS can be caused by an abnormal gait, overuse, or trauma.

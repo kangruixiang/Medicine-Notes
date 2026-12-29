@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #icu
 ---
 
-<!-- what is stroke volume variability in estimating fluid responsiveness? -->
-
 A growing body of literature demonstrates the deleterious effects of indiscriminate administration of IV fluids to patients in the ICU, and a number of techniques have been developed to predict volume responsiveness. These include echocardiographic ==estimates of ejection fraction== and/or ==stroke volume== (SV), change in inferior vena cava (IVC) diameter, ==pulse pressure variability==, and various techniques involving ==SV variability==, SV, or SV index (SVI).
 
 ==SV can be measured or estimated== in a variety of ways: ==echocardiography==, ==flow analysis== at the aortic root via Doppler ultrasonography, ==chest wall electrical bioimpedance==, ==flow-directed pulmonary artery catheter==, and ==arterial pulse contour analysis==. Most of these techniques, when combined with either a ==passive leg raise maneuver== or a 4 mL/kg fluid bolus, demonstrate high area under the receiver operating characteristic curve (meaning high sensitivity and specificity) for predicting a response to IV fluid administration.

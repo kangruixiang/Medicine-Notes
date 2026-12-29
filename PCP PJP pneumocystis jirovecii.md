@@ -13,16 +13,18 @@ date: 2020-10-26
 - more hypoxemic than imaging suggest: think PCP or PE
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20260317133731.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20260317133945.png)
+
 - Fungitell has great negative predicative value but not positive predicative value
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20260317134042.png)
+
 - bactrim has mortality benefit and all cause bacterial pna and superinfection in HIV
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20260317134222.png)
-- micafungin should work [^1]
 
-<!-- PCP and HIV, when, imaging, diagnosis, rx b:1507106963797-->
+- micafungin should work [^1]
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010150836.png)
 
@@ -40,13 +42,9 @@ _Pneumocystis jirovecii_ pneumonia:
 
 ## PCP Steroids when
 
-<!-- PCP pneumonia steroids when b:565357801266-->
-
 Patients with HIV who have moderate or severe _Pneumocystis_ pneumonia (PCP) often have **respiratory decompensation** during the first 2-3 days of treatment due to organism lysis, which stimulates an inflammatory response. To reduce the risk of intubation and death, **corticosteroids** are used in those with arterial blood gas (ABG) evidence of **alveolar-arterial oxygen gradient >35 mm Hg** and/or arterial oxygen tension (PaO2) <70 mm Hg (on room air). Give steroids if patient very hypoxemic.
 
 Some research suggests that pulse oxymetry readings <92% indicate a need for corticosteroids (without ABG). However, ABG remains the standard of care and helps determine whether intravenous antibiotics and hospitalization in the intensive care unit are needed.
-
-<!-- PJP prophylaxis b:1480212021662-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010151012.png)
 

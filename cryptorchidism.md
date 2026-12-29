@@ -5,9 +5,6 @@ date: 2020-09-06
 # cryptorchidism
 
 - related: [[Pediatric]]
-
-<!-- cryptorchidism pt, cause, sx, dx, rx, prognosis b:365361743247-->
-
 - pt: premature, SGA
 - cause: undescended testes
 - sx: hypoplastic, hypopigmented, poorly rugated, and empty scrotum

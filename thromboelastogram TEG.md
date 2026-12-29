@@ -8,8 +8,6 @@ date: 2023-03-29
 - tags: #literature #hemeonc
 ---
 
-<!-- What are the three main parts of TEG and what products to give for each abnormality? b:104110905037-->
-
 Thromboelastography (TEG) or the similar rotational thromboelastometry are functional viscoelastic hemostatic assays that can identify fibrinolysis and hence guide the clinician to employ agents such as tranexamic acid, an inhibitor of fibrinolysis, to treat this contribution to hemorrhage (choice C is correct). In the performance of TEG, a small sample of blood is taken and placed in a device that rotates slowly, simulating venous stasis, and the clot formed can be characterized in a number of ways, typically by computer analysis of the dimensional aspects of the formed clot. This technology is readily available for use at the bedside; is readily available as a point-of-care test; and has been adopted in many trauma, liver transplant, and postoperative ICUs. An example of reported measurements is shown (Figure 1).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250911083647.png)

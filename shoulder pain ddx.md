@@ -7,8 +7,6 @@ date: 2020-09-07
 - folder: [[MSK]]
 - related: [[shoulder pain tests]], [[02 Shoulder]]
 
-<!-- common causes of shoulder pain, sx b:549872027159-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200901083051684.png)
 
 ## aehesive capsulitis

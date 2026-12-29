@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Cause
 
-<!-- PNH cause, mutation, type of hemolysis.. b:1580411007481-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/OCzULN1.jpg)
 
 - normally complement does not lyse RBC
@@ -19,8 +17,6 @@ date: 2020-09-07
 - stem cell: RBC, platelets, WBC also involved
 
 ## Pathogenesis, Symptoms
-
-<!-- PNH pathogenesis and symptoms, associations.. b:750812096944-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TXT68QS.jpg)
 
@@ -39,8 +35,6 @@ date: 2020-09-07
 
 ## Diagnosis, treatment
 
-<!-- PNH diagnosis and treatment.. b:1455243515254-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/wKk9urA.jpg)
 
 - antibodies not part of problem
@@ -48,8 +42,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/IBXf9MV.jpg)
 
 # Pyruvate Kinase Deficiency
-
-<!-- pyruvate kinase deficiency cause, inheritance, demographics, type of hemolysis, symptoms.. b:7669580548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/fFLUg14.jpg)
 
@@ -62,8 +54,6 @@ date: 2020-09-07
 - disease severity based on how low enzyme activity is
 
 # G6PD Deficiency
-
-<!-- G6PD deficiency pathogenesis, triggers, demographics, inheritance, type of hemolysis, classic case.. b:1277891687898-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/W4PJidk.jpg)
 
@@ -102,8 +92,6 @@ date: 2020-09-07
 - "Color queen" - chloroquine, beads join together as polymer, blocking plasmodium heme polymerase. High resistance
 - "Primal queen" - primaquine, can cause anemia in G6PD deficiency
 
-<!-- G6PD diagnosis, histology.. b:725015442616-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bdtDD5G.jpg)
 
 - fluorescent spot: screening test
@@ -114,8 +102,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/c67Wx0T.jpg)
 
 # Hereditary Spherocytosis
-
-<!-- hereditary spherocytosis pathogenesis, type of hemolysis.. b:173276875067-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Vi1xZeA.jpg)
 
@@ -128,8 +114,6 @@ date: 2020-09-07
 - problem lies in chronic extravascular hemolysis, not O2 carrying capacity
 
 ## Diagnosis
-
-<!-- hereditary spherocytosis histology, RDW, MCHC, MCV, volume, labs, blood viscosity.. b:402247921738-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HoL4UuB.jpg)
 
@@ -153,13 +137,9 @@ date: 2020-09-07
 
 - viscosity of blood go up with rigid cells
 
-<!-- hereditary spherocytosis risk infection.. b:280133960898-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TBHaWlj.jpg)
 
 - no spherocytes in G6PD with infection
-
-<!-- hereditary spherocytosis treatment, findings after treatment.. b:1497955292057-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AubSNjf.jpg)
 

@@ -29,8 +29,6 @@ date: 2020-09-07
 
 ## Histrionic and borderline
 
-<!-- histrionic disorder characteristics, difference from borderline b:1368719950287-->
-
 - Pattern of excessive emotionality & attention-seeking behavior since early adulthood
 - Inappropriate, sexually seductive or provocative behavior; uses appearance to draw attention
 - Shallow, shifting, dramatic emotions
@@ -44,27 +42,19 @@ Individuals with borderline personality disorder can also exhibit attention seek
 
 ## Steroids
 
-<!-- steroids psych disorder b:1014586061012-->
-
 This patient's new onset of **mood symptoms** is most likely due to **corticosteroid** use. **High doses** of prednisone (>40 mg/day), often given for allergic, inflammatory, or autoimmune conditions (such as systemic lupus erythematosis), may cause psychiatric symptoms in a dose-dependent fashion, with or without any history of underlying psychiatric disorders. **Longer duration** of use can increase the risk; however, psychiatric symptoms secondary to corticosteroids may begin at any time during the course of treatment. Corticosteroid-induced psychiatric symptoms are more common in women than in men. In addition to mood symptoms, **psychosis** and **anxiety** can also occur. Other neuropsychiatric symptoms seen in patients taking glucocorticoids include **sleep disturbances**, **restlessness**, and memory loss.
 
 Whenever possible, the first step in the treatment of corticosteroid-induced psychiatric symptoms is **dose reduction** (or discontinuation if appropriate) of the offending medication. Once the corticosteroid has been reduced, then psychiatric symptoms can be treated if they persist.
 
 ## MDD
 
-<!-- MDD treatment duration b:1465409407947-->
-
 This patient has a first episode of major depression that has responded to acute treatment with citalopram. To reduce the risk of depressive relapse, guidelines recommend that patients with a **single episode** of **major depressive disorder** should **continue antidepressant** treatment for approximately **6 months following acute response** (referred to as "continuation phase treatment"). The dosage that achieved response should be maintained and not reduced (ie, the dose that gets the patient well keeps the patient well) **(Choice A)**.
 
 Patients with a history of multiple episodes (recurrent major depressive disorder), chronic episodes (≥2 years), strong family history, or severe episodes (eg, suicide attempt) should be considered for maintenance treatment. This typically involves continuing antidepressant medication for 1-3 years following remission to reduce the risk of recurrence **(Choice D)**. Patients with a history of highly recurrent (eg, ≥3 lifetime episodes) and very severe, chronic major depressive episodes may need to continue maintenance treatment indefinitely.
 
-<!-- lithium and suicide b:38128589562-->
-
 Randomized, controlled trials support the use of **lithium** as either monotherapy or augmentation in **preventing suicide**. Its protective effect may result from treating or preventing mood episodes and/or decreasing impulsivity and aggression.
 
 ## Therapies
-
-<!-- DBT vs interpersonal vs psychodynamic vs exposure and response b:654971650469-->
 
 **Exposure and response prevention therapy**, a specific form of **cognitive-behavioral therapy** (CBT), is considered **first-line** psychotherapy for OCD. Exposure and response prevention therapy involves gradual and repetitive exposure to anxiety-provoking stimuli that produce obsessional thoughts (eg, contamination fears), followed by prevention of performing the associated compulsion or ritual (eg, compulsive cleaning, repetitive showers).
 
@@ -75,8 +65,6 @@ Interpersonal psychotherapy focuses on improving dysfunctional relationships and
 Psychodynamic psychotherapy, which traces problems back to their origins in childhood, may provide the patient with insight but is not effective in changing the compulsive behaviors seen in OCD.
 
 ## Acute Grief
-
-<!-- acute grief vs MDD b:358981078136-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713163905872.png)
 

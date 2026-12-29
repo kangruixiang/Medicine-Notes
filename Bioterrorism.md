@@ -15,8 +15,6 @@ Unusually severe illness, rapid increase in disease incidence, atypical clinical
 
 ## Anthrax
 
-<!-- Anthrax stain, spread, sx b:107194355750-->
-
 Anthrax infection is caused by ==_Bacillus anthracis_== spores (**[Figure 15](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f15)** panel A and **[Figure 15](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f15)** panel B). Spores may be spread by ==aerosolization== or in the mail, with ==infection following inhalation==; any case of inhalation anthrax must be considered potential bioterrorism. Infection may also occur by ==cutaneous contact==, with a characteristic ==black eschar forming== (**[Figure 15](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f15)** panel C), or by ingestion. ==Person-to-person transmission does not occur==.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515100514.png)
@@ -25,8 +23,6 @@ _A_, “box-car”–shaped, gram-positive _Bacillus anthracis_ bacilli in the c
 
 The clinical presentation of inhalational anthrax includes ==malaise, myalgia, fever, cough, dyspnea, and substernal chest discomfort==. ==Meningitis== occurs in up to 50% of persons. Rapid clinical deterioration leads to shock and death. Diagnosis is made by culture or polymerase chain reaction (PCR) of blood, tissues, or fluid samples. Radiographic imaging reveals a ==widened mediastinum== (**[Figure 15](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f15)** panel D).
 
-<!-- anthrax treatment, post exposure ppx b:1498976326105-->
-
 Treatment is outlined in **[Table 40](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t40)**. Toxin-neutralizing human monoclonal antibodies and anthrax immune globulin are approved for treatment and prevention of inhalation anthrax in conjunction with antibiotics. Postexposure prophylaxis consists of a fluoroquinolone or doxycycline in conjunction with vaccination.
 
 In cases of proven or suspected anthrax in a family member, ==no specific treatment or isolation procedures are required for others in the household== because spread in health care or household settings has never been demonstrated. In patients with confirmed or suspected bioterrorism-related anthrax exposure, ==postexposure prophylactic antibiotics==, taken for 60 days, should be started as soon as possible. ==Ciprofloxacin==, levofloxacin, and doxycycline are the approved drugs for postexposure prophylaxis in adult patients. In ==pregnant women==, ==ciprofloxacin== is the drug of choice, and although tetracyclines are not recommended during pregnancy, ==doxycycline== can be used with caution when ciprofloxacin is contraindicated. Therapy can be completed with ==amoxicillin== if the isolate is found to be penicillin susceptible. Because of the possibility that residual dormant spores may become active after antibiotics are completed, three subcutaneous injections of anthrax vaccine should be given at 2-week intervals as part of postexposure prophylaxis.
@@ -34,8 +30,6 @@ In cases of proven or suspected anthrax in a family member, ==no specific treatm
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515100349.png)
 
 ## Smallpox (Variola)
-
-<!-- smallpox sx, treatment b:352455547081-->
 
 Routine smallpox vaccination ceased in 1980, after the World Health Organization declared the disease eradicated, leaving much of the world's population without immunity. Following inhalation, multiplication in regional lymph nodes results in viremia.
 
@@ -47,13 +41,9 @@ Treatment is listed in **[Table 40](https://mksap18.acponline.org/app/topics/id
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515100349.png)
 
-<!-- smallpox ppx b:1526136003312-->
-
 Ideally, vaccinia vaccination should be administered ==no more than 7 days== (but preferably within 3) ==after the presumed exposure==. In 1980, the World Health Organization declared that smallpox had been eradicated worldwide. However, because of its ease of deliberate airborne spread, highly contagious nature, and expected significant morbidity and mortality, smallpox has been identified as a member of the A list of potential agents of bioterrorism. Because ==routine childhood vaccination immunization is no longer required== or recommended in the United States, most of the population is not immune. ==Smallpox vaccines are available in the event of exposure==. Although none of these vaccines contains the actual variola virus, when properly administered the vaccines elicit a significant protective immune response. Although serious adverse events are a greater risk after administration of any live virus vaccine, including those containing vaccinia, persons at high risk for complications from replication-component vaccines are also at higher risk for severe smallpox. ==Unless the patient is severely immunodeficient== (within 4 months of bone marrow transplantation, HIV infection with CD4 cell counts <50/µL, or severe combined immunodeficiency), the ==vaccine should be given==. This patient's use of infliximab would not exclude him from vaccination.
 
 ## Plague
-
-<!-- Pneumonic plague stain, sx, rx b:608166042159-->
 
 Primary pneumonic plague occurs after _Yersinia pestis_ (**[Figure 17](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f17)**) exposure through ==infectious aerosols== and ==person-to-person transmission== through ==respiratory droplets==, which are likely scenarios for ==bioterrorism==. Patients with suspected pneumonic plague require droplet precautions.
 
@@ -70,8 +60,6 @@ Untreated, pneumonic plague is uniformly fatal. Treatment is outlined in **[Tabl
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515100349.png)
 
 ## Botulism
-
-<!-- ignore -->
 
 Botulism may spread in a bioterrorism attack through inhalation or ingestion of botulinum neurotoxin after deliberate aerosol release or purposeful food contamination. Patients present with symmetric, descending flaccid paralysis with prominent bulbar signs (the “4 Ds”: diplopia, dysarthria, dysphonia, and dysphagia), which may progress to respiratory failure. Patients remain afebrile and mental status remains normal, but nausea, abdominal pain, and dry mouth often accompany the paralysis. Autonomic dysfunction may also occur.
 

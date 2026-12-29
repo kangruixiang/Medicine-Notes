@@ -5,9 +5,6 @@ date: 2020-09-07
 # patellofemoral pain
 
 - Keywords: [[Step 3]], [[Medicine]], [[MSK]]
-
-<!-- patellofemoral pain syndrome sx, dx, rx b:915284962215-->
-
 - Patient population: common cause of knee pain in young athletes and predominantly affects women.
 - Pathogenesis: chronic **overuse or malalignment** (eg, angular deformities, weakness of hip abductors) but can also be seen acutely following trauma.
 - Sx:

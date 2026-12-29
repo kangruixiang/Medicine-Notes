@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #cardiology
 ---
 
-<!-- ultrasound findings in pericardial effusion -->
-
 Still images of the echocardiogram show a four-chamber view demonstrating a ==large anterior pericardial effusion== (Figure 1) and significant ==respirophasic variation of mitral valve inflow== (Figure 2). The ==variation in mitral== (and tricuspid) ==inflow with respiration== has the same mechanism as pulsus paradoxus.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251018140036.png)

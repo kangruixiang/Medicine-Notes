@@ -8,8 +8,6 @@ date: 2025-07-21
 - tags: #literature #cardiology
 ---
 
-<!-- how does nitroglycerin work in heart failure b:349835605394-->
-
 - increase venous circuit capacitance
 - **reduce ventricular preload**
 - hopefully increase cardiac output this way[^1]

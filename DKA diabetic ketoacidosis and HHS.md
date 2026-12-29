@@ -16,6 +16,4 @@ date: 2020-09-07
 - [[transition DKA patients using weight based method]]
 - [[starting insulin differs between DKA and HHS]]
 
-<!-- DKA management b:1280989320724-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200826072509343.png)

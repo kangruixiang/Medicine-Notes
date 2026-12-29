@@ -8,8 +8,6 @@ date: 2025-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- what is diaphragmatic paradox on ultrasound? -->
-
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/a189382e-2e47-4aca-9492-422d81524c9f.mp4"></video>
 
 The video is an ultrasound clip taken from the right midaxillary line in the ninth intercostal space. What are shown are a right pleural effusion, diaphragm, liver, and ascites between diaphragm and liver. There is obvious respiratory motion and, from the timing, it is possible to determine that the diaphragm, liver, and ascites move cephalad ==(to the left)== ==during inspiration==. Normally the diaphragm contracts and moves caudally during inspiration. In this case, the ==diaphragm moves paradoxically==. As other inspiratory muscles lower the pleural pressure, the diaphragm, unable to contract, is pulled passively upward, along with the liver (or spleen). In this case, the presence of ascites makes it especially easy to appreciate the forces at work.

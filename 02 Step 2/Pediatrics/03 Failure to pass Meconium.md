@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 03 Failure to pass Meconium
 
-<!-- newborn constipation 2 major categories, causes, timeline.. b:1517708854416-->
-
 Newborn constipation has to causes:
 
 - Failure to pass meconium: nothing comes out in **first 24 - 48 hrs**
@@ -22,8 +20,6 @@ Newborn constipation has to causes:
 
 # Imperforate anus
 
-<!-- imperforate anus path, symptoms, diagnosis, treatment.. b:1612265245829-->
-
 - Path: part of VACTRL
 - symptoms: no hole, maybe stool if fistula present
 - diagnosis: xray (cross table)
@@ -38,8 +34,6 @@ cross table X-ray:
 
 ## VACTERL
 
-<!-- VACTERL management in imperforate anus.. b:113077964991-->
-
 Prepare for intubation vs surgery. See if heart and tracheal look good
 
 - Vertebral: US sacrum
@@ -51,13 +45,9 @@ Prepare for intubation vs surgery. See if heart and tracheal look good
 
 ## Colostomy
 
-<!-- colostomy is b:403736384930-->
-
 a surgical operation in which a piece of the colon is diverted to an artificial opening in the abdominal wall so as to bypass a damaged part of the colon.,
 
 # Meconium Ileus
-
-<!-- meconium ileus path, demo, diagnosis, treatment.. b:175465276920-->
 
 - path: CF
 - Demographics: infant failure to pass meconium with prenal screen positive or no prenatal care
@@ -72,8 +62,6 @@ a surgical operation in which a piece of the colon is diverted to an artificial 
 
 # Hirschsprung
 
-<!-- hirschprung path, demo, diagnosis, treatment.. b:1138531417556-->
-
 - path: failure of migration of Auerbach and Meissner plexus inhibitory neurons that allow relaxation. Fails to innervate distal colon
 - demographics:
 	- 90%: failure to pass meconium: palpable colon, distended, explosive diarrhea on digital rectal exam
@@ -86,8 +74,6 @@ a surgical operation in which a piece of the colon is diverted to an artificial 
 - treatment: surgical resect bad colon
 
 # Voluntary holding
-
-<!-- voluntary holding path, demo, diagnosis, treatment.. b:972264479437-->
 
 - path: fear of pain, defecation, embarrassment. Water absorbed as stool sits = hard stool = constipation
 - demographics: cognitive impaired higher risk

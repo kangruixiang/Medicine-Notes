@@ -8,8 +8,6 @@ date: 2025-10-16
 - tags: #literature #cardiology
 ---
 
-<!-- what does WPW look like normally -->
-
 The ECG in Figure 1 demonstrates ventricular preexcitation, signaling an accessory cardiac pathway (choice B is correct).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251016143330.png)

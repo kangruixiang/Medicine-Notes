@@ -8,8 +8,6 @@ date: 2024-10-21
 - tags: #literature #biostat
 ---
 
-<!-- calculations for sensitivity, specificity, NPV, PPV. What do they mean. Relationships between them and true false positive negative b:1205789194668-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251101163937.png)
 
 - sensitivity: a / (a + c) (all the patients with the disease)

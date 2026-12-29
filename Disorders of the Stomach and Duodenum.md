@@ -25,8 +25,6 @@ The list of possible organic causes of dyspepsia is extensive (**[Table 5](http
 
 ### Evaluation and Management
 
-<!-- dyspepsia management. Functional dyspepsia management b:1350783094560-->
-
 The approach to testing for dyspepsia should be based on patient age, severity of symptoms, and risk for gastric cancer. Upper endoscopy is commonly ordered to exclude upper gastrointestinal neoplasia; however, it is invasive and costly. Given the low incidence of malignancy and consideration for cost effectiveness in the evaluation of dyspepsia in younger adults, the American College of Gastroenterology (ACG) and the Canadian Association of Gastroenterology (CAG) have jointly ==recommended routine use of upper endoscopy only in patients aged 60 years and older to exclude malignancy==. The ACG/CAG guidelines recommend ==against the routine use of upper endoscopy in patients younger than age 60 years==, even in the presence of alarm features including weight loss, anemia, dysphagia, persistent vomiting, and severe symptoms, because these features are poor predictors of organic pathology, such as malignancy, peptic ulcer disease, or esophagitis. ==Consideration of endoscopy at a younger age is reasonable for patients at higher risk of malignancy==, such as those with childhood years spent in a region where gastric cancer is endemic (Asia, Russia, and South America) or those with a positive family history.
 
 For patients ==younger than age 60 years== with dyspepsia symptoms, the ACG/CAG guidelines recommend noninvasive testing for ==_Helicobacter pylori_==. Other testing, such as routine laboratory testing, screening for celiac disease, abdominal imaging, or gastric emptying, should be considered on an individual basis.
@@ -44,8 +42,6 @@ FODMAP = Fermentable Oligosaccharides, Disaccharides, Monosaccharides, And Polyo
 ## Peptic Ulcer Disease
 
 ### Clinical Features, Diagnosis, and Complications
-
-<!-- ignore -->
 
 The most frequently reported symptom of peptic ulcer disease (PUD) is epigastric pain, frequently described as worse during fasting and improved with eating or use of antacid or antisecretory therapy. Pain may be accompanied by other dyspeptic symptoms, such as early satiety, abdominal bloating, nausea, belching, or heartburn (from coexistent esophagitis). Epigastric pain may be minimal or absent in the elderly, immunosuppressed patients, and chronic NSAID users.
 
@@ -93,13 +89,9 @@ Testing for eradication of _H. pylori_ should be done ==after completion of erad
 
 ### Atrophic Gastritis
 
-<!-- atrophic gastritis is, types, sx, management b:1613702170312-->
-
 ==Chronic atrophic gastritis== can present as either an environmental metaplastic atrophic gastritis ==(EMAG)==, also called multifocal atrophic gastritis, or an autoimmune atrophic gastritis ==(AMAG)==. EMAG is the result of _H. pylori_ infection, and typically improves after _H. pylori_ eradication. ==AMAG== is caused by ==autoantibody formation to parietal cell== antigens, and is commonly ==associated with pernicious anemia== and has no cure. The ==achlorhydria (reduced gastric acid production)== from chronic atrophic gastritis can lead to iron deficiency, small intestinal bacterial overgrowth, and enteric infections. The ==secondary hypergastrinemia== associated with AMAG can promote the development of gastric carcinoid. Goals of therapy for patients with AMAG include the ==prevention of pernicious anemia== and ==iron deficiency with vitamin B12 supplementation== and iron replacement, and ==surveillance for gastric neoplasm==. It is prudent to perform ==upper endoscopy and gastric biopsy== at the time of pernicious anemia diagnosis to evaluate for these cancers; however, the benefit on ongoing surveillance endoscopy is unclear. Autoimmune-related pernicious anemia and associated iron deficiency anemia are likely to require lifelong vitamin B12 and iron replacement, respectively.
 
 ### Intestinal Metaplasia
-
-<!-- ignore -->
 
 Gastric intestinal metaplasia is a preneoplastic gastropathy arising from chronic inflammation associated with _H. pylori_ infection. As such, patients with gastric intestinal metaplasia should be tested and treated for _H. pylori_ if the infection is identified. Other causes of chronic inflammation, including other gastric infections, chemical agents, and autoimmune disease, may also promote progression to gastric intestinal metaplasia. There is no conclusive evidence that long-term PPI use promotes the development of intestinal metaplasia. Gastric intestinal metaplasia is believed to be an intermediary stage in the multistage progression from chronic atrophic gastritis to gastric adenocarcinoma. If metaplasia is secondary to _H. pylori_ infection, eradication therapy may decrease progression to gastric adenocarcinoma. Given the rarity of gastric adenocarcinoma in the United States, current guidelines recommend against the routine use of surveillance endoscopy in gastric intestinal metaplasia. Surveillance programs do exist in other parts of the world, and endoscopic surveillance should be considered in patients at increased risk (such as those with complete or extensive gastric intestinal metaplasia on endoscopy; those with a family history of gastric cancer; racial/ethnic minorities; or those who have emigrated from East Asia, Russia, or South America).
 
@@ -148,8 +140,6 @@ Gastroparesis is a heterogeneous clinical syndrome with three components to the 
 
 ### Diagnostic Testing
 
-<!-- suspected gastroparesis evaluation b:393011820858-->
-
 The first study performed to evaluate suspected gastroparesis is an ==upper endoscopy== to exclude a gastric outlet obstruction. Once a structural cause for symptoms has been excluded, an objective test to assess ==gastric emptying== is performed. There are three testing modalities available to assess gastric emptying: ==gastric scintigraphy, wireless motility capsule, and the radiolabeled carbon breath test== using 13C-labeled _Spirulina platensis_ (**[Table 14](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t14)**). Gastric scintigraphy is the most commonly used modality. Narcotic and anticholinergic agents must be stopped at least 72 hours before a gastric emptying study. Once delayed emptying is objectively confirmed, additional testing maybe required to determine the underlying cause of the gastroparesis.
 
 Gastric emptying scintigraphy is the most appropriate next step in management. The diagnosis of gastroparesis requires: (1) the presence of specific symptoms; (2) the absence of mechanical outlet obstruction; and (3) objective evidence of delay in gastric emptying into the duodenum.
@@ -157,8 +147,6 @@ Gastric emptying scintigraphy is the most appropriate next step in management. T
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220511165018.png)
 
 ### Management
-
-<!-- gastroparesis management b:1205868027446-->
 
 The severity of gastroparesis-related symptoms does not correlate with the severity of delayed gastric emptying, particularly with regard to the symptoms of abdominal bloating and epigastric pain. This suggests that gastroparesis is not simply a motility disorder but one of altered sensation as well. Because poor glycemic control (blood glucose level >200 mg/dL, 11.1 mmol/L) can worsen symptoms as well as gastric emptying, tight glycemic control is the most important element of treatment of diabetic gastroparesis. Initial management also includes ==correction of dehydration== and ==electrolyte abnormalities==, and nutritional support if needed. Initial dietary intervention should consist of ==small, frequent meals that are low in fat and soluble fiber==. Referral to a dietician may be beneficial.
 
@@ -173,8 +161,6 @@ Interventional therapy, such enteral feeding via jejunostomy, gastric stimulator
 ## Gastric Polyps and Subepithelial Lesions
 
 ### Gastric Polyps
-
-<!-- ignore -->
 
 Polyps in the stomach include fundic gland polyps, hyperplastic polyps, and adenomas. Fundic gland polyps and hyperplastic polyps account for 70% to 90% of stomach polyps. Fundic gland polyps are commonly seen in the setting of PPI use and are also found in patients with familial adenomatous polyposis. All gastric polyps should be biopsied to determine polyp histology.
 
@@ -211,8 +197,6 @@ Symptoms of gastric adenocarcinoma may be vague. They include poor appetite, wei
 ## Gastric Surgery Complications
 
 Partial or complete gastric resections are performed for benign and malignant disease. The extent of resection, type of reconstruction, and nature of the disease affect postoperative morbidity and mortality. ==Partial gastric resection== allows for preservation of some function of the stomach, but in the setting of malignancy, it requires lifelong surveillance of the remaining stomach for recurrence. Patients who undergo partial gastrectomy for benign disease have an increased risk for cancer in the gastric remnant 15 to 20 years after surgery, with reported frequency ranging from 0.8% to 8.9%.
-
-<!-- dumping syndrome cause, sx, rx b:248822726125-->
 
 ==Dumping syndrome==, which results from ==rapid gastric emptying== after gastric surgery, can cause significant postprandial gastrointestinal and vasomotor symptoms. Clinical features of early dumping syndrome occur ==within 30 minutes of eating== due to gastrointestinal hormone ==hypersecretion==, ==autonomic dysregulation==, and bowel distention. Symptoms include ==palpitations, flushing or pallor, diaphoresis, lightheadedness, hypotension, and fatigue, followed by diarrhea, nausea, abdominal bloating, cramping, and borborygmus==. Late symptoms occur 1 to 3 hours after meals because of reactive hypoglycemia and can include decreased concentration, faintness, and altered consciousness. In severe cases, ==protein-wasting malnutrition== can occur. It is estimated that 25% to 50% of all patients who have undergone gastric surgery experience some symptoms of dumping syndrome, but severe, persistent symptoms occur in only about 10%. ==Oral glucose challenge testing== is useful to make the diagnosis, with a sensitivity as high as 100% and a specificity of 94%.
 

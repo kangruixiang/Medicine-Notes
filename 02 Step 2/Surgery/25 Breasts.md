@@ -16,6 +16,4 @@ A diagnostic mammogram should be ordered in a woman **over the age of 30** who p
 
 # Invasive Ductal
 
-<!-- invasive ductal treatment.. b:913646173136-->
-
 - lumpectomy, sentinal node biopsy, radiation to breast, chemo

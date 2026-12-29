@@ -19,8 +19,6 @@ In as-treated analysis, subjects are treated based on the intervention they rece
 
 ## source
 
-<!-- intention to treat analysis uses b:208481785070-->
-
 **Intention-to-treat** (ITT) analysis compares intervention groups in a randomized trial by including all subjects **as initially allocated** after **randomization**, **regardless** of what happens during the study period. The rationale is that if subjects are doing so poorly as to switch interventions or to drop out of the study, then their outcome should be attributed to that intervention. Therefore, ITT analysis is usually conducted to avoid the effects of crossover (eg, noncompliance to assigned intervention) and attrition (eg, loss to follow-up, drop-out), which may disrupt the benefit of randomization and introduce bias in the estimation of the effect of the intervention.
 
 ITT analysis may lead to a more **conservative** estimate of the **effect** of the intervention. If attrition or crossover is significant, ITT analysis may be less likely to identify a statistically significant difference between interventions (shift toward the null hypothesis and **reduced** chances of **false-positive** conclusions). However, results will reflect the **real** effect of the intervention as intended in the population.

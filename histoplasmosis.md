@@ -8,8 +8,6 @@ date: 2020-11-02
 - tags: #literature #pulmonology
 ---
 
-<!-- histoplasmosis epidemiology, sx, dx, histology, rx b:1590468278936-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010091449.png)
 
 Grocott's Methenamine Silver (GMS) stain of the lung showing histoplasmosis.

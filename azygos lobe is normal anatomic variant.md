@@ -8,8 +8,6 @@ date: 2024-12-18
 - tags: #literature #pulmonology
 ---
 
-<!-- azygos lobe chest imaging b:219860915786-->
-
 - azygos vein is displaced laterally, creating pleural fissure in the apical segment of right upper lobe
 - not true lung lobe because it doesn't have its own bronchus
 

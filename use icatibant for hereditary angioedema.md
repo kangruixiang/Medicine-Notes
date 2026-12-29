@@ -8,8 +8,6 @@ date: 2024-10-19
 - tags: #literature #pulmonology
 ---
 
-<!-- hereditary angioedema pathogenesis and treatment b:247280505576-->
-
 The pathophysiology of edemagenesis in patients with ==hereditary angioedema== (HAE) and either a ==deficiency or dysfunction of C1 inhibitor== involves activation of the plasma contact system and consequent ==excessive generation of bradykinin==, which mediates an increase in vascular permeability. This understanding of the underlying cause of edema formation in HAE, which has been investigated in detail over the last decade, has provided a number of targets for newer treatments as both prophylaxis preventing acute attacks and treating acute attacks themselves. Prior treatments used for HAE that largely modify allergic phenomena mediated via mast cell activation—including β-agonists and corticosteroids, which were largely ineffective—have been replaced by specific and more effective treatments. ==Icatibant==, a bradykinin receptor antagonist, is such a new therapy employed for acute attacks in patients with HAE.
 
 HAE is a rare autosomal dominant genetic disorder that produces episodic cutaneous angioedema and bouts of severe abdominal pain in affected individuals. While laryngeal edema with a risk for life-threatening airway obstruction occurs in only a small fraction of episodes, the fact that HAE patients in the past experienced so many episodes over their lives resulted in more than half of patients experiencing airway compromise. It is during these episodes that HAE patients are often managed by pulmonary and critical care physicians.

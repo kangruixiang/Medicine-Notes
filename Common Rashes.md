@@ -17,8 +17,6 @@ Treatment includes avoidance of known triggers, use of mild cleansers followed b
 
 ### Atopic Dermatitis
 
-<!-- atopic dermatitis sx, treatment b:485983347149-->
-
 Atopic dermatitis commonly presents on the ==face and flexural surfaces==, such as the ==popliteal and antecubital fossae== (**[Figure 2](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f02)**). Excoriations and thickening ==(lichenification)== of the skin from scratching often accompany other signs of the atopic triad ==(allergic rhinitis, asthma, and eczema)==. The pathogenesis is thought to be caused by a mutation in ==filaggrin==, a protein in the epidermis important in the barrier function of the skin. Affected skin is often secondarily infected by _Staphylococcus aureus_ due to a decrease in antimicrobial peptides. The use of fragrance-free, non–soap-based ==cleansers and moisturizers== along with ==topical glucocorticoids== is the primary treatment.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220406092911.png)
@@ -28,8 +26,6 @@ Atopic dermatitis showing skin thickening (lichenification) due to scratching an
 Topical calcineurin inhibitors, such as tacrolimus and pimecrolimus, are steroid-sparing agents useful for areas such as the face and skin folds where permanent atrophy from long-term or potent topical glucocorticoid use is a concern.
 
 ### Contact Dermatitis
-
-<!-- ignore -->
 
 #### Pathophysiology and Evaluation
 
@@ -133,8 +129,6 @@ Most patients do not need treatment, as these lesions are often asymptomatic and
 
 ### Seborrheic Dermatitis
 
-<!-- seborrheic dermatitis sx, cause, rx b:1514870701691-->
-
 Seborrheic dermatitis is a common condition characterized by greasy yellow, scaly, erythematous patches in seborrheic areas (the scalp, face, ears, upper chest, axillae, and inguinal folds) (**[Figure 15](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f15)**). Specific areas of involvement on the face are the eyebrows, medial aspects of the cheeks, inter-eyebrow region, and the nasal ala. Men are more frequently affected than women. This disease is believed to be caused by a heightened sensitivity to lipophilic yeasts such as _Malassezia_. It is more prevalent in patients who are immunocompromised, such as those with HIV/AIDS or organ transplant patients. In HIV/AIDS patients, the severity of seborrheic dermatitis is inversely correlated with the CD4 counts, may extend beyond typical locations, and may be difficult to control. Patients with Parkinson disease or Down syndrome also have a higher prevalence of seborrheic dermatitis. Diagnosis is made clinically based on the distribution and appearance. Factors contributing to flares include sleep deprivation and stress.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220424211804.png)
@@ -144,8 +138,6 @@ Seborrheic dermatitis, with fine, oily scale around the medial eyebrows.
 Treatment includes over-the-counter medications such as selenium sulfide or zinc pyrithione shampoos. Ketoconazole shampoo and cream are effective as well. Patients should be counseled to apply the shampoo on the skin and allow it to sit for 5 minutes before washing off. Weak or low-potency topical glucocorticoids can be used in combination with antifungal treatments when severely inflamed. Oral ketoconazole is not recommended owing to the risk of liver and adrenal gland toxicity, although other oral antifungal agents may be used for severe or refractory disease. If conventional therapies are not effective, other diagnoses must be considered including rosacea, lupus erythematosus, atopic dermatitis, and contact dermatitis.
 
 ## Miliaria
-
-<!-- miliaria is, sx b:1539028489507-->
 
 ==Miliaria== (prickly heat, heat rash) is caused by the ==occlusion and subsequent rupture of the eccrine sweat ducts== at various levels. An ==overgrowth of _Staphylococcus epidermis_== may contribute to the pathogenesis in miliaria. Clinically, it presents as numerous nonfollicular 1to 3-mm papules or pustules that can arise with any condition causing sweating and skin occlusion. Miliaria can be subtyped by the level at which the eccrine sweat glands are occluded. Miliaria crystallina is caused by an occlusion at the stratum corneum and is characterized by asymptomatic clear subcorneal vesicles that can be easily ruptured (**[Figure 16](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f16)**). This tends to be more common in neonates. Miliaria pustulosa describes the condition when vesicles have turbid fluid within them (**[Figure 17](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f17)**). Miliaria rubra is characterized by multiple small pink papules. It is the most common form and usually found on the trunk, particularly the back. It is the result of a deeper occlusion of the eccrine duct causing an intraepidermal-dermal vesicle.
 
@@ -162,8 +154,6 @@ Miliaria pustulosa showing numerous 1-mm non-inflammatory pustules on the back o
 Supportive therapy involves eliminating predisposing factors such as sweating and removal of occluding agents or conditions. Low-potency topical glucocorticoids can be used sparingly if symptomatic.
 
 ## Transient Acantholytic Dermatosis
-
-<!-- Grover disease is, sx b:777126325683-->
 
 Transient acantholytic dermatosis, also known as Grover disease, is a relatively common benign eruption that is most often seen in ==middle-aged to elderly white men==. The eruption presents as ==discrete papules==, some of which may be scaly, and papulovesicles on the trunk (**[Figure 18](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f18)**). Symptomatically there are varying degrees of ==pruritus== that may be associated with seasonal flares during the ==winter and spring==. The cause is unknown, but there are specific conditions that are commonly associated including ==chronic sun damage, eczema, and psoriasis==. Transient acantholytic dermatosis can be triggered by ==dry skin, sweating, increased body temperature, acute sun exposure, certain medications, and internal neoplasms==. The diagnosis can be confirmed by a skin biopsy that characteristically shows acantholysis of the epidermis with variable amounts of dyskeratosis.
 

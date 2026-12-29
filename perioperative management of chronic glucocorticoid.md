@@ -9,8 +9,6 @@ date: 2022-06-13
 
 ---
 
-<!-- perioperative management of chronic glucocorticoid therapy. Different risk groups b:556047327207-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220613135843.png)
 
 Suppression of adrenal function is likely to develop in patients receiving corticosteroids for a prolonged period.  This is especially true for those who receive **high doses** and those who are **dosed at night** rather than during the morning hours.  In addition, patients with a **Cushingoid appearance** are more likely to have a suppressed hypothalamic-pituitary-adrenal (HPA) axis.  Patients treated with corticosteroids for <3 weeks are less likely to develop HPA suppression.  More importantly, normal HPA axis function after corticosteroid use may not fully recover for up to **6-12 months** after discontinuation of the medication.  During the recovery period, a patient may be asymptomatic under normal conditions but can develop adrenal crisis during stressful situations such as severe illness or surgery.

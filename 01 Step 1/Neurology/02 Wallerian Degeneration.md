@@ -6,13 +6,9 @@ date: 2020-09-07
 
 ---
 
-<!-- ignore.. b:793996112534-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/928CD34E-4482-47AB-9B1E-C94E36389955.jpg)
 
 # Peripheral
-
-<!-- PNS damage mild to severe terms.. b:1449135545811-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FBD9F8AA-0A62-4685-8467-80A9C5CE8877.jpg)
 
@@ -22,23 +18,17 @@ date: 2020-09-07
 
 ## Neurapraxia
 
-<!-- neurapraxia is, prognosis.. b:712163942515-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F59B7030-42B5-4630-A396-40CF01A18A7D.jpg)
 
 - Continuity: rest of nerve not severed
 
 ## Neurotmesis
 
-<!-- neurotmesis is, prognosis.. b:550007840053-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E59B0107-CACA-4116-8FDA-B34B76A49520.jpg)
 
 - entire nerve damaged, including epineurium
 
 ## Axonotmesis
-
-<!-- axonotmesis is, result, what's chromatolysis.. b:1675024951264-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4518B324-26E1-4F9D-9619-117593B31126.jpg)
 
@@ -60,13 +50,9 @@ date: 2020-09-07
 
 ## Injury
 
-<!-- CNS injury most sensitive cells and locations.. b:494997088381-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F78B8F30-8491-4981-A19D-A6D139A52FA7.jpg)
 
 - ischemia
-
-<!-- CNS injury by time.. b:361880653585-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B7408425-BED0-4AFB-A0C2-725B7F933AC3.jpg)
 
@@ -82,13 +68,9 @@ date: 2020-09-07
 
 ## UMN vs LMN
 
-<!-- ignore.. b:1654598592690-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/12D2EF7C-E55A-4E76-B5DD-C18BEC62CE56.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7D595A4F-2A47-46D9-99EA-5CC286F1D164.jpg)
-
-<!-- UMN vs LMN injury symptoms.. b:685200996609-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2EB8F760-4925-40CF-ADCB-5BB5B0988664.jpg)
 
@@ -100,14 +82,10 @@ date: 2020-09-07
 
 ## Bulbar
 
-<!-- what are bulbar nerves.. b:1314340492212-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C48B3369-5FA4-4FA6-B746-F9CCF484AE6B.jpg)
 
 - face and neck
 - bulbar palsy or symptoms
-
-<!-- bulbar vs pseudobulbar symptoms.. b:1552181289106-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/10E6FD62-1514-410F-9118-FD88D5721979.jpg)
 

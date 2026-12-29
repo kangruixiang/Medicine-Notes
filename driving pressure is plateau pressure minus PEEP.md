@@ -8,8 +8,6 @@ date: 2024-10-02
 - tags: #literature #pulmonology #icu
 ---
 
-<!-- how to calculate driving pressure -->
-
 Driving pressure (DP) is the pressure required to tidally ==distend and inflate the alveolar structures==. It is a static measurement (plateau pressure minus PEEP) that reflects ==only compliance properties== of the respiratory system during tidal breath delivery, not flow resistive properties. Mathematically, DP is tidal volume/compliance (Vt/C).
 
 Excessive tidal stretch (strain) of alveolar structures during mechanical ventilation can produce ventilator-induced lung injury (VILI). A practical way to address this is the use of “normal” tidal volumes based on ideal lung size (ie, 5-7 mL/kg IBW). However, this may be too simplistic in lungs with extensive regional consolidation. Under these conditions, the volume of lung capable of being ventilated may be markedly reduced (“baby lungs”). Thus, delivery of a normal-sized Vt based on IBW may produce excessive regional tidal stretch in the reduced functional lung. Because compliance may be considered a surrogate for functional lung size, ==DP has been proposed as a tool to more appropriately scale Vt==.

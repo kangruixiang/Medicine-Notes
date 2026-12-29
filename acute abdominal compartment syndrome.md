@@ -36,8 +36,6 @@ Right atrial pressure tracing in a patient with pancreatitis and abdominal compa
 
 ---
 
-<!-- acute abdominal compartment syndrome. Signs? What pressure to look for? Treatment? b:356537350236-->
-
 Acute abdominal compartment syndrome is a rare but dreaded complication of abdominal surgeries (Figure 1). It occurs in 10% to 30% of patients who are nontraumatically injured and critically ill. Intraabdominal pressure (IAP) is defined by the ==end-expiratory pressure in the abdomen in the supine position in a fully relaxed patient==. Abdominal perfusion pressure is the difference between the mean arterial pressure and IAP. A sustained IAP greater than 12 mm Hg is diagnostic of intraabdominal hypertension. Physiologic consequences of intraabdominal hypertension include clinical signs of impeded venous return, dangerously elevated pulmonary peak and plateau pressures despite full relaxation, and ==acute onset oliguria==. These signs should raise concern about the development of abdominal compartment syndrome.
 
 Abdominal compartment syndrome is diagnosed with ==serial bladder pressure measurements under heavy sedation or paralysis==. Point-of-care ultrasonography will frequently show free fluid in the abdomen. This is especially true in the postoperative patient or when there has been a large volume resuscitation or underlying cardiac or hepatic failure, but fluid alone is not diagnostic of abdominal compartment syndrome. ==Serial abdominal examinations are not sensitive enough== to diagnose abdominal compartment syndrome. ==Lactic acid== is commonly elevated in patients in shock, and an elevated lactate level is not diagnostic of abdominal compartment syndrome.

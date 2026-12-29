@@ -11,8 +11,6 @@ date: 2022-07-10
 
 - order esophogram: order CT chest wo with comment for oral contrast
 
-<!-- esophageal perforation diagnosis and management b:296232545986-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220710104032.png)
 
 This patient's presentation suggests spontaneous esophageal rupture (SER).  SER ==(Boerhaave syndrome)== is usually due to prolonged nausea and vomiting causing an acute rise of intraesophageal pressure combined with negative intrathoracic pressure.  This leads to a transmural esophageal tear and acute barotrauma with esophageal air/fluid leaking into surrounding areas (eg, mediastinum, pleura).  Although it is a rare diagnosis, SER has a 20% mortality rate, usually due to infectious complications (eg, empyema, mediastinitis, septic shock).

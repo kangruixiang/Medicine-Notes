@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 18 Seizures
 
-<!-- seizures path, types.. b:1017586611315-->
-
 - Path: synchronous firing of awake brain
 - Loc
 	- positive: complex
@@ -24,14 +22,10 @@ date: 2020-09-07
 
 ## Seizure vs. Epilepsy
 
-<!-- ignore.. b:1408946650408-->
-
 - Seizure: one time, use VITAMINS formula
 - Epilepsy: recurrent, disease
 
 ## Diagnosis and treatment
-
-<!-- seizures diagnosis and treatment.. b:1388414203672-->
 
 - diagnosis: EEG only when having seizure. Can be provoked with rapid flashing light or sleep deprivation
 - treatment: anti epileptic drug. Same in kids and adults
@@ -44,15 +38,10 @@ date: 2020-09-07
 
 ## Febrile Seizures
 
-<!-- febrile seizures path, simple vs complex diagnosis.. b:1088397977235-->
-
 - path: fever reduce seizure threshold. Developing brain more vulnerable. Not sure if rate or height of fever matters more
 - pt: fever and seizure
 	- Simple febrile seizure: 1 in 24 hrs, < 15 min, must be generalized
 	- Complex febrile seizure: any 1 of 3 criteria absent
-
-<!-- febrile seizures simple vs complex treatment.. b:365707930483-->
-
 - treatment
 	- simple
 		- actively seizing: benzo
@@ -66,8 +55,6 @@ date: 2020-09-07
 		- Antiepileptic drugs
 
 ## Infantile Spasms
-
-<!-- infantile spasm aka, pt, symptoms, diagnosis, treatment, f/u b:866692865528-->
 
 - aka West Syndrome
 - pt: < 1 yo
@@ -84,8 +71,6 @@ date: 2020-09-07
 
 ## Tuberous Sclerosis
 
-<!-- tuberous sclerosis path, pt, symptoms, diagnosis, treatment, complications b:221183519321-->
-
 - path: genetic
 - Pt: <2 yo
 - symptoms: angiofribromas, **ashleaf spot**, afebrile seizures, complex febrile seizures
@@ -94,8 +79,6 @@ date: 2020-09-07
 - f/u: die young, MR.,
 
 # Absent
-
-<!-- ignore.. b:292073202321-->
 
 - path: hundreds to thousands per day
 - pt: ADHD

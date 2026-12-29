@@ -7,7 +7,6 @@ date: 2024-10-10
 - related: [[Infectious Disease ID]]
 - tags: #literature #pulmonology
 ---
-<!-- blastomyces which states, patient, sx, diagnosis, histology b:1626877879906-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010150036.png)
 

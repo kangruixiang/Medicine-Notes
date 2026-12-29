@@ -10,15 +10,11 @@ date: 2020-09-07
 
 ## Reticulocytes
 
-<!-- reticulocytes vs RBC histology b:516222619809-->
-
 The reticulocyte is an immature RBC that is slightly larger and bluer than a mature RBC. It lacks a cell nucleus but retains a basophilic, reticular (mesh-like) network of residual ribosomal RNA. The **ribosomal RNA** appears blue microscopically after the application of the Wright-Giemsa stain.
 
 After spending a day or so in the bloodstream, the reticulocytes are transformed into mature red blood cells that have a lifespan of approximately 120 days.
 
 ## Collagen
-
-<!-- types of collagen b:60402953422-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2D6E2FAD-D85E-4314-B5D0-1443ACB4C565.png)
 
@@ -28,15 +24,11 @@ Evolution of a myocardial infarction occurs in several stages. The final stage o
 
 ## Thoracocentisis
 
-<!-- thoracocentesis levels and risk b:142135463701-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F64B40D3-18CF-46A0-9C2C-34CE3F392438.png)
 
 # Biochemistry
 
 ## Vitamin A
-
-<!-- vitamin A deficiency result b:1192912630961-->
 
 Vitamin A deficiency result:
 
@@ -46,16 +38,12 @@ Vitamin A deficiency result:
 
 ## O2 radical
 
-<!-- O2 radicals cycles b:1273808662757-->
-
 - O2 to O2to H2O2 to OHto H2O
 - O2converted by superoxide dismutase to H2O2
 - H2O2 converted to water and O2 by catalase
 - OHconverted by glutathione to water
 
 ## Collagen and vitamins
-
-<!-- vitamins and collagen deficiency b:188688187421-->
 
 - vit C: hydroxylation of proline/lysine
 - copper: lysyl oxidase: lysine/hydroxylysine cross linking
@@ -65,22 +53,16 @@ Vitamin A deficiency result:
 
 ## Scar
 
-<!-- hypertrophic scar vs keloid b:1549441561935-->
-
 - hypertrophic scar: excess production of scar tissue, localized to wound. Type 1 collagen
 - keloid: excess production of scar out of proportion. Type 2 collagen. Risks: AA, earlobe, face
 
 ## CCL4
-
-<!-- CCL4 association b:125775780148-->
 
 - organic solvent used in dry cleaning
 - free radical resulting in cell injury, impaired protein synthesis in liver
 - decreased apolipoprotein, fatty liver.
 
 ## Conus Medularis
-
-<!-- conus medullaris vs cauda equina b:950997046338-->
 
 In an adult, the spinal cord terminates in a tapering fashion at the conus medullaris at approximately the L2 vertebral level. After this point, spinal nerves from the conus medullaris exit inferiorly through their respective intervertebral foramina. This collection of spinal nerves (now considered peripheral nerves) is referred to as the cauda equina (i.e. horse's tail).
 
@@ -96,25 +78,17 @@ Classic symptoms of cauda equina syndrome include low back pain radiating to one
 
 ## Polymyositis
 
-<!-- endomysial inflammation cause, symptoms b:331293456789-->
-
 "Endomysial" inflammatory infiltration is characteristic of polymyositis (an inflammatory disease of unknown etiology that affects skeletal muscles). Manifestations are bilateral, symmetric weakness of proximal muscles. Reflexes are normal, as polymyositis involves the muscles, rather than nerves.
 
 ## Perfusion Injury
-
-<!-- perfusion injury b:731750510458-->
 
 Ischemia is characterized by the reduction of blood flow, usually as a result of mechanical obstruction within the arterial system (eg, thrombus). If the flow of blood to the ischemic tissue is restored in a timely manner, those cells that were reversibly injured will typically recover. Sometimes, however, the cells within the damaged tissue will paradoxically die at an accelerated pace through apoptosis or necrosis after resumption of blood flow. This process is termed reperfusion injury, and is thought to occur secondary to one or more of the following mechanisms: 1) oxygen free radical generation by parenchymal cells, endothelial cells, and leukocytes; 2) severe, irreversible mitochondrial damage described as "mitochondrial permeability transition"; 3) inflammation, which attracts circulating neutrophils that cause additional injury; and 4) activation of the complement pathway, causing cell injury and further inflammation. When the cells within heart, brain, or skeletal muscle are injured, the enzyme creatine kinase leaks across the damaged cell membrane and into circulation (as seen in this patient).
 
 ## ATN
 
-<!-- ATN histology b:216918316905-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/925D409D-8617-4DA7-B427-5107EA6E9DD5.png)
 
 ## Neonatal Vit K Deficient
-
-<!-- neonatal vit K deficiency symptoms b:476861765524-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/40BFD0AA-7FE7-4BC5-93DC-0A0326BCC3EF.png)
 
@@ -122,8 +96,6 @@ Ischemia is characterized by the reduction of blood flow, usually as a result of
 - increased ICP: big head
 
 ## Metabolic Alkalosis
-
-<!-- metabolic alkalosis causes b:235786635045-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C4B31503-0DDF-4759-BA58-FC234131E30C.png)
 
@@ -141,26 +113,18 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## Routes
 
-<!-- routes of metastases b:838404202653-->
-
 - carcinoma: lymph nodes
 - sarcoma: hematogenous spread. Some carcinoma
 	- rcc, hepatocellular, follicular of thyroid, choriocarcinoma
 - ovarian: body cavity, omentum cake
 
-<!-- tumor lineage, benign vs malignant b:1470509817512-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BD625516-2EBC-48B8-8F47-FC238ADEFD45.png)
-
-<!-- cancer incidence and mortality b:1021588252750-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/201F77A8-C2BF-4A4C-8AFA-77A93EBD00DC.png)
 
 - exclude skin (squamous, basal cell)
 
 ## Carcinogen
-
-<!-- common carcinogens, cancer result b:1582123621530-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/18A5B644-578F-4D0A-A708-A9CA277ECE0C.png)
 
@@ -173,8 +137,6 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## Virus and Radiation
 
-<!-- virus, radiation causes of cancers b:678710558696-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/833947D0-B6AF-463D-8CC3-26F693957B44.png)
 
 - EBV: nasopharyngeal carcinoma, Chinese male, individual in africa; neck mass
@@ -183,8 +145,6 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 - nonionizing: nicks in pyrimidine dimers
 
 ## Protooncogenes
-
-<!-- protooncogene causes, moa, resulting cancers b:220054411442-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8254B41D-5599-4884-8FC2-11068FC5C4C2.png)
 
@@ -202,8 +162,6 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## Benign vs malignant
 
-<!-- benign vs malignant tumor features b:1432651165656-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1BD77560-434A-4355-BCBF-8287F9ECC487.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2AB4D977-FCDF-4E23-BD9B-A55DD1AB6865.png)
@@ -219,8 +177,6 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## Stains
 
-<!-- cancer stains and markers b:847903243280-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0CCB2A3B-CCF3-4220-BA54-9BD4C4E17336.png)
 
 - intermediate filaments of cells differ in different types of cells
@@ -231,14 +187,10 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## MMSE
 
-<!-- concentration and comprehension tests in MMSE b:477333550714-->
-
 - concentration: counting months backwards
 - comprehension: follow commands
 
 ## Inflammation Mediators
-
-<!-- type 1 hypersensitivity inflammation mediators b:947885309648-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/39525678-953F-43EC-8B86-4FCB5720A4F7.png)
 
@@ -248,8 +200,6 @@ Evaluation for monoclonality of the lymphocyte population is important when lymp
 
 ## Diphtheria
 
-<!-- toxin penetrates blood-nerve barrier, peripheral neuropathy b:963744219948-->
-
 Toxin penetration through the blood-nerve barrier, leading to peripheral neuropathy, occurs with diphtheria.
 
 Fibrinous exudate → systemic circulation → cortical neurons: This is the route that diphtheria toxin takes from the pseudomembranous exudate it forms in the pharynx to the bloodstream and subsequently to cardiac and cerebral cortical tissues.
@@ -258,19 +208,13 @@ Fibrinous exudate → systemic circulation → cortical neurons: This is the rou
 
 ## Zileuton
 
-<!-- zileuton moa b:1026923415713-->
-
 Zileuton is a selective inhibitor of the lipoxygenase pathway that leads to decreased formation of leukotrienes. Zafirlukast and montelukast are leukotriene D4 receptor antagonists. These agents are typically used for chronic asthma prophylaxis.
 
 ## Levodopa
 
-<!-- levodopa b:631832458140-->
-
 Long-term treatment of Parkinson disease (PD) with levodopa can be complicated by periodic fluctuations in motor function: patients have good mobility during "on" periods and increased bradykinesia/rigidity during "off" periods ("on-off" phenomenon). Oftentimes, these fluctuations appear to correlate with serum drug levels (eg, reduced mobility 4 hours after the last dose). As PD progresses, the therapeutic window for levodopa narrows, possibly due to natural or levodopa-induced nigrostriatal degeneration. As a result, small changes in serum drug levels can result in motor fluctuations (eg, mild elevations may result in dyskinesia, whereas slight reductions may result in bradykinesia/rigidity). In advanced PD, motor fluctuations can occur independently of medication dosing and may become unpredictable.
 
 ## NSAIDS
-
-<!-- nsaids and renal damage moa b:1375097590711-->
 
 Over-the-counter analgesics such as nonsteroidal anti-inflammatory drugs (NSAIDs) can cause renal failure (analgesic nephropathy) if taken in large amounts over extended periods. Affected patients typically have a modest elevation in serum creatinine, mild proteinuria, and evidence of tubular dysfunction (polyuria, nocturia). Microscopic hematuria and sterile pyuria may also be seen on urinalysis.
 
@@ -278,34 +222,23 @@ NSAIDs concentrate in the renal medulla along the medullary osmotic gradient, wi
 
 ## Vitamin E
 
-<!-- vitamin E deficiency symptoms b:734723298983-->
-
 Vitamin E is a lipid-soluble, antioxidant vitamin that is widely available in the diet. Vitamin E deficiency is rare but may occur in patients with fat malabsorption and abetalipoproteinemia. The most notable manifestations include **hemolysis and neurologic dysfunction** (due to free radical damage of cell membranes).
 
 Neurologic symptoms of vitamin E deficiency closely **mimic Friedreich ataxia** (an autosomal recessive degenerative condition) as many of the same areas in the nervous system are affected. Specifically, patients with either condition may have **ataxia** (due to degeneration of spinocerebellar tracts), **loss of position and vibration sense** (due to degeneration of the dorsal columns), and **loss of deep tendon reflexes** (due to peripheral nerve degeneration). Vitamin B12 deficiency may also present similarly due to subacute combined degeneration of the dorsal and lateral spinal columns.
 
 ## Down and Heart
 
-<!-- down syndrome and heart b:322808930019-->
-
 Congenital heart defects (eg, complete atrioventricular defect, ventricular or atrial septal defect) are seen in 50% of patients.
 
 ## Capsaicin
-
-<!-- capsaicin moa b:259860942450-->
 
 Capsaicin is an irritant found in the chili pepper family. It causes excessive activation of TRPV1 (a transmembrane cation channel), causing a **buildup of intracellular calcium** that results in long-lasting **dysfunction of nociceptive nerve fibers** (defunctionalization). In addition, capsaicin causes release and subsequent **depletion of substance P**, a polypeptide neurotransmitter involved in transmission of pain signals. On initial application, topical capsaicin causes burning, stinging, and erythema, but persistent exposure leads to a moderate reduction in pain over time.
 
 ##
 
-
 ## Amyloid angiography
 
-<!-- amyloid angiography pathogenesis b:998551456795-->
-
 Amyloid angiopathy is a consequence of β-amyloid deposition in the walls of smallto medium-sized cerebral arteries, resulting in vessel wall weakening and predisposition to rupture. The disease is not associated with systemic amyloidoses; rather, the amyloidogenic proteins are usually the same as those seen in Alzheimer disease. Amyloid angiopathy is the most common cause of spontaneous lobar hemorrhage, particularly in adults age >60. Hemorrhage tends to be recurrent and most often involves the occipital and parietal lobes. Occipital lobe hemorrhage is typically associated with homonymous hemianopsia; parietal hemorrhages can cause contralateral hemisensory loss. Frontal lobe hemorrhage is less common but may result in contralateral hemiparesis.
-
-<!-- brain AV malformation demographics b:491531365388-->
 
 Brain arteriovenous malformation is the most common cause of intracranial hemorrhage in children and tends to be a single lesion.
 
@@ -323,13 +256,9 @@ The acquisition of a new viral surface protein is often all that is necessary fo
 
 ## NF1
 
-<!-- neurofibromas cell origin b:367415313156-->
-
 Cutaneous neurofibromas usually manifest during early adolescence as multiple, raised, fleshy tumors (<2 cm) that often increase in size and number with age. These are benign nerve sheath neoplasms predominantly comprised of **Schwann cells, which are embryologically derived from the neural crest.**
 
 ## Reassortment
-
-<!-- influenza reassortment how b:10580174961-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E03753DE-A667-43AA-9265-712ADC50509D.png)
 
@@ -339,8 +268,6 @@ Orthomyxoviruses contain a **segmented** genome, and HA and NA are coded by sepa
 
 ## Transformation
 
-<!-- transformation moa b:570050467485-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/072BE581-E007-41A7-9692-3612A5CBBEF4.png)
 
 Certain strains of _Streptococcus pneumoniae_ express capsular polysaccharides that inhibit phagocytosis, making it a successful pathogen. Strains lacking the capsule are not pathogenic; however, _S pneumoniae_ is able to obtain new genetic material from the environment that is released following the death and lysis of neighboring bacterial cells. This process, known as **transformation**, allows the bacterium to **take up exogenous DNA** fragments, integrate the DNA into its genome, and express the encoded proteins. Through this method, nonvirulent strains of_S pneumoniae_ that do not form a capsule can acquire the genes that code for the capsule and therefore **gain virulence**.
@@ -348,8 +275,6 @@ Certain strains of _Streptococcus pneumoniae_ express capsular polysaccharides t
 Bacteria that have the innate capacity to undergo transformation are said to be naturally competent and include _Haemophilus_, _Streptococcus_, _Bacillus_, and _Neisseria_ species.
 
 ## Insulin
-
-<!-- TNF insulin resistance how b:1209521140477-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B302D4B6-43CE-465A-BDB7-5784523B6FD2.png)
 
@@ -359,11 +284,7 @@ Tumor necrosis factor alpha (TNF-α) is a proinflammatory cytokine that induces 
 
 ## Benzos
 
-<!-- benzodiazepine short, intermediate, long b:1185257309898-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/620AF9AF-5AE4-4154-97AE-2AEE8FC29026.png)
-
-<!-- GAD SSRI taken with this drug the first few weeks b:582227341028-->
 
 **Selective serotonin reuptake inhibitors** (SSRIs) are considered first-line therapy for both generalized anxiety disorder and panic disorder. However, SSRIs must be taken for approximately 4 weeks before any noticeable therapeutic effect occurs, and their initial activating effects can lead to **increased agitation and anxiety** during this period. Therefore, a temporary course of benzodiazepines is sometimes used during SSRI initiation if there is a significant increase in anxiety-related symptoms.
 
@@ -374,8 +295,6 @@ Benzodiazepines are typically used for the treatment of anxiety, insomnia, acute
 [_]()
 
 **Huntington disease** is an autosomal-dominant neurodegenerative disease caused by an increase in the number of **CAG trinucleotide repeats** in the gene that codes for the **huntingtin** protein. Expansion of the protein's polyglutamine region results in a **gain-of-function** that leads to pathological interaction with other proteins, including various transcription factors.
-
-<!-- huntington epigenetics moa b:926468843689-->
 
 **Transcriptional repression (silencing)** is one of the mechanisms by which mutated huntingtin is thought to cause disease. Regulation of transcription occurs in part due to the presence of histones, small proteins that complex with DNA to help compact the strands. Histones can undergo a variety of modifications (eg, methylation, acetylation, phosphorylation) that affect the accessibility of the genome for transcription. Acetylation of histones weakens the DNA-histone bond and makes DNA segments more accessible for transcription factors and RNA polymerases, enhancing gene transcription. In Huntington disease, abnormal huntingtin causes increased **histone deacetylation**, silencing the genes necessary for neuronal survival. As a result, one of the treatment options under investigation includes histone deacetylase inhibitors that help upregulate survival genes.
 
@@ -393,8 +312,6 @@ Around 3 weeks gestation, the yolk sac forms a protrusion (**allantois**) that e
 
 ## ARF
 
-<!-- ARF histology b:196476632813-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5ED65ACF-4167-47ED-8E42-40583A4E66C0.png)
 
 Acute rheumatic fever (ARF) is an immune-mediated complication of an **untreated group A streptococcal pharyngeal infection**. The most serious manifestation of ARF is **pancarditis**, which can cause nonspecific fever, fatigue, and anorexia as well as altered vital signs (tachycardia, tachypnea, hypotension). Endocardial involvement resulting in valvular dysfunction (specifically acute **mitral valve regurgitation**) is the most likely cause of the patient's new **holosystolic murmur**.
@@ -403,15 +320,11 @@ This patient's myocardial biopsy shows interstitial fibrosis with central lympho
 
 ## Inorganic Dust
 
-<!-- inorganic dust cleared how b:339144899194-->
-
 **Inorganic dust** is constantly being inhaled and must be cleared by the respiratory tract to prevent disease. The clearance mechanisms used by the lung vary depending on the size of the particles. Larger particles become trapped by mucous secretions in the trachea, bronchi, and proximal bronchioles; these trapped particles are swept upward toward the pharynx by the collective beating of ciliated cells. The **finest particles** (<2 µm) reach the **respiratory bronchioles and alveoli**, where they are phagocytized by **alveolar macrophages**.
 
 Engulfment of inorganic dust causes **macrophage activation** and release of a number of cytokines that induce pulmonary inflammation. Growth factors, including platelet-derived growth factor and insulin-like growth factor, are also released, which stimulate fibroblasts to proliferate and produce collagen. This production results in **progressive interstitial lung fibrosis** that characterizes the pneumoconioses.
 
 ## MAO
-
-<!-- MAO inhibitor moa b:720574089509-->
 
 The pathophysiologic basis of depression involves the dysregulation of monoamine (eg, serotonin, norepinephrine, dopamine) neurotransmission. Most antidepressive medications act by various mechanisms to increase synaptic concentrations of these neurotransmitters, particularly serotonin. Monoamine oxidase (MAO) is an enzyme located in presynaptic nerve terminals that is responsible for the breakdown of monoamine neurotransmitters. Phenelzine is a **monoamine oxidase inhibitor** that works by irreversibly binding and inhibiting MAO A and B. This results in increased availability of monoamine neurotransmitters, thereby increasing their release into the synaptic cleft. Because phenelzine irreversibly inhibits MAO, it may take up to 2 weeks following discontinuation of the drug before the enzyme is resynthesized to levels adequate for normal monoamine degradation.
 
@@ -445,23 +358,17 @@ The pathophysiology of EML4-ALK NSCLC is most similar to the pathophysiology of 
 
 ## Laryngeal
 
-<!-- superior laryngeal nerve travel with. Innervates b:45448192292-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E4E6519A-425B-4B62-AE4D-312A86EB4380.png)
 
 The superior thyroid artery (a branch of the external carotid artery) and the inferior thyroid artery (a branch of the thyrocervical trunk) provide the blood supply to the thyroid and parathyroid glands. The **superior thyroid artery** and vein and **external branch of the superior laryngeal nerve** course together in a neurovascular triad that originates superior to the thyroid gland and lateral to the thyroid cartilage. The external branch is at risk of injury during thyroidectomy as it courses just deep to the superior thyroid artery. The **cricothyroid muscle** is the only muscle innervated by this nerve. It originates on the cricoid cartilage and inserts on the lower border of the thyroid cartilage. The cricothyroid muscle acts to tense the vocal cords, and denervation injury may cause a low, hoarse voice with limited range of pitch.
 
 The internal branch of the superior laryngeal nerve does not innervate any muscles but provides sensory innervation to the laryngeal mucosa above the vocal folds.
 
-<!-- IgA protease bacteria and result b:944778081266-->
-
 IgA antibodies usually bind to pili and other membrane proteins involved in bacterial adherence to mucosa, thus inhibiting mucosal colonization by the microorganism.
 
 Certain bacteria (eg, _N gonorrhoeae, N meningitidis, Streptococcus pneumoniae, Haemophilus influenzae_) produce **IgA proteases** that cleave IgA at its hinge region (yielding Fab and compromised Fc fragments), thus decreasing its effectiveness. This facilitates **bacterial adherence to mucosa** (possibly due to easier bacterial access to mucosal surface or immune disguise by binding to released Fab fragments, among others).
 
 ## Cushing
-
-<!-- Cushing syndrome diagnosis b:1173191038234-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F79A3E93-6DB0-4D06-9E5B-1D652F13782E.png)
 
@@ -482,15 +389,9 @@ Of these, only pituitary adenomas and ectopic ACTH production present with eleva
 
 - acute rejection: cell mediated
 
-<!-- abduction thigh how b:104968823273-->
-
 Abduction of the thigh is primarily accomplished by the gluteus medius, gluteus minimus, and tensor fascia lata, which are supplied by the superior gluteal nerve. This nerve exits the pelvis through the greater sciatic foramen above the piriformis.
 
-<!-- gluteus maximus function b:324494191540-->
-
 Extension of the thigh is mostly accomplished by the gluteus maximus muscle, which is supplied by the inferior gluteal nerve. This nerve exits the pelvis through the greater sciatic foramen below the piriformis.
-
-<!-- thigh flexion how b:1560867262917-->
 
 Flexion of the thigh is primarily accomplished by the psoas, iliacus, and sartorius muscles. The psoas is directly innervated by the lumbar plexus, and the iliacus is innervated by the femoral nerve.
 
@@ -502,11 +403,7 @@ This patient's history of recurrent fever and abdominal pain along with imaging 
 
 Patients with VUR are at much higher risk for chronic pyelonephritis. Inflammation can occur from pyelonephritis or from VUR itself due to hydrostatic pressure on the papillae. Ongoing injury leads to **renal scarring**, most commonly at the upper and lower poles of the kidney in which compound papillae are found. Compound papillae are always open, unlike simple papillae in the mid kidney, and are therefore much more susceptible to dilation and subsequent injury. If uncorrected, VUR can lead to loss of nephrons and **secondary hypertension**.
 
-<!-- posterior urethral valves demographics b:1192913602961-->
-
 Posterior urethral valves can present with bilateral hydronephrosis and calyceal dilation due to obstruction of urine flow in the urethra. However, posterior urethral valves result from a malformation of the Wolffian duct, and therefore only occur in males.
-
-<!-- neural crest origins b:1028485313456-->
 
 Structures arising from neural crest cells are summarized by the mnemonic **MOTEL PASS**:
 
@@ -520,11 +417,7 @@ Structures arising from neural crest cells are summarized by the mnemonic **MOTE
 - **S**chwann cells
 - **s**piral membrane.
 
-<!-- emphysema DLCO b:1458381138694-->
-
 In emphysema, interalveolar wall destruction decreases the alveolar-capillary surface area, reducing diffusing capacity. Patients with emphysema may have decreased DLCO even when there is little evidence of expiratory airflow obstruction on spirometry.
-
-<!-- diseases with only increased bleeding time b:577640241786-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/54DF20FF-35B2-4375-84D9-21CF38234507.png)
 
@@ -606,8 +499,6 @@ Both types of neurofibromatosis are **autosomal dominant** conditions, although 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12175.jpg)
 
 ## IVH
-
-<!-- premature infant, bleed where b:1583860452135-->
 
 A 4-day-old premature infant in the neonatal intensive care unit develops a decreased level of consciousness and hypotonia. She was delivered vaginally at 30 weeks of gestation and her birth weight was 1200 g (2 lb 10 oz). Physical examination reveals a lethargic infant with a weak and high-pitched cry, prominent scalp veins, and tense fontanels. Cranial ultrasound reveals blood in the lateral ventricles. Which of the following structures is the most likely source of the bleeding?
 

@@ -4,18 +4,12 @@ date: 2020-09-07
 
 # Preeclampsia
 
-<!-- Normal blood pressure ranges b:535447805274-->
-
 Normal BP:
 
 - Systolic: 100 - 139
 - Diastolic: 60 - 89..
 
-<!-- Biggest risk/complication with HTN b:905081155752-->
-
 **Hemorrhagic stroke** is the biggest concern/risk with hypertension..
-
-<!-- Chronic HTN is different from Gestational HTN by b:1339741085084-->
 
 Chronic Hypertension: HTN (BP ≥ 140/90 mm Hg)..
 
@@ -25,18 +19,12 @@ Chronic Hypertension: HTN (BP ≥ 140/90 mm Hg)..
 
 # Hypertensive urgency and emergency
 
-<!-- Difference in blood pressure and treatment of hypertensive urgency and emergency b:791096030851-->
-
 - Urgency: 220/110; HTN meds and send home
 - Emergency: 220/110 and **end organ damage**; ER admission
-
-<!-- Is preeclampsia hypertensive urgency or emergency? b:435712336987-->
 
 Preeclampsia is a hypertensive emergency because of proteinuria, kidney damage..
 
 # Gestational Hyptertension
-
-<!-- Gestational Hypertension is, diagnosis criteria b:1039707668252-->
 
 Pregnancy-induced hypertension that:
 
@@ -44,8 +32,6 @@ Pregnancy-induced hypertension that:
 - No **pre-existing hypertension**
 - No **proteinuria or end-organ damage**.
   Note: the abrupt onset of hypertension _before_ 20 weeks suggests molar pregnancy.. 
-
-<!-- Difference between gestational hypertension, preeclampsia, eclampsia b:1302032131369-->
 
 | Gestational Hypertension | BP > 220/110                  |
 | ------------------------ | ----------------------------- |
@@ -56,11 +42,7 @@ Pregnancy-induced hypertension that:
 
 ## FLT
 
-<!-- FLTs are b:1275529256439-->
-
 VEGF receptor in placenta. They become sFLT in soluble form
-
-<!-- Preeclampsia pathogenesis b:276366147343-->
 
 Genetic predisposes FLT to become sFLT that float around in blood stream and absorb available VEGF. This leads to loss of VEGF action that are needed to transform cytotrophoblast to endothelial cell and remodelling of spiral arteries necessary for placental growth.
 
@@ -72,8 +54,6 @@ This leads to toxin secretion that leads to:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eQs9NvQ.jpg)
 
-<!-- Preeclampsia symptoms b:1200408163194-->
-
 The clinical presentation includes the following: 
 
 - **Blurred vision**
@@ -81,8 +61,6 @@ The clinical presentation includes the following: 
 - **Edema of the face and extremities**
 - **Altered mentation**
 - **Hyperreflexia**.
-
-<!-- Preeclampsia risks b:1257201029015-->
 
 There is an increased incidence in patients with:
 
@@ -95,8 +73,6 @@ There is an increased incidence in patients with:
 
 ## Preeclampsia Treatment
 
-<!-- Treatment for chronic HTN in pregnancy b:444126774258-->
-
 For chronic, oral therapy of HTN in pregnancy, the recommended drugs are:
 
 - α-Methyldopa
@@ -105,23 +81,15 @@ For chronic, oral therapy of HTN in pregnancy, the recommended drugs are:
 
 ## α-Methyldopa
 
-<!-- α-Methyldopa MOA b:1243892155995-->
-
 Acts on α2 (Gi) autoreceptors to inhibit NE release. Has a long history of safety for the mother and the fetus.
 
 ## Labetalol
-
-<!-- Labetalol MOA b:564333106578-->
 
 α1-blocker in VSMC, causing vasodilation. Different racemic components also act as a non-selective ß-partial agonist with some ß-blocking activity as well.
 
 ## Nifedipine
 
-<!-- Nifedipine MOA b:613946660628-->
-
 L-type calcium channel blocker of the vascular type.
-
-<!-- Rx of preeclampsia b:279304717729-->
 
 - Stabilize the Mother with anti-HTN medications (labetalol, hydralazine, nifedipine)
 - Prevent seizure with MgSO4
@@ -129,17 +97,11 @@ L-type calcium channel blocker of the vascular type.
 
 Although methyldopa is available as a parenteral preparation, acute and accurate control of blood pressure is better with labetalol or hydralazine. However, if nothing else is at hand, it can be used. Drug choice depends on availability and experience with a particular drug by the physician.
 
-<!-- Why do you not use benzodiazepines and phenobarbitals for eclampsia? b:450798480857-->
-
 Seizure in eclampsia is self limiting. It will go away in 3-5 minutes. You don't need to treat that; only need to prevent it from happening with MgSO4..
-
-<!-- How do you measure effectiveness of preeclampsia treatment b:107905029672-->
 
 Use **urine output as indicator for effectiveness** of treatment..
 
 ## Hydralazine
-
-<!-- Hydralazine MOA b:219016963984-->
 
 Works via smooth muscle cell vasodilation:
 
@@ -148,17 +110,11 @@ Works via smooth muscle cell vasodilation:
 
 ## MgSO4
 
-<!-- MgSO4 MOA b:557859587886-->
-
 Antagonizes the activity of calcium. Prevents origination of seizures by reducing activity of iGlut (glutamatergic, NMDA, calcium ionotropic neurotransmission). Mg also reduces vasospasm and reverses oliguria and edema by antagonizing calcium (takes up to 2 days). However, its effect on blood pressure levels is slow via volume reduction and relief of vasospasm. That is why you need the anti-HTN drugs to quickly reduce threat of stroke from high BP.
-
-<!-- MgSO4 SE and treatment b:812969197571-->
 
 Overdose of Mg **reduces excitability of CNS**, resulting in loss of patellar reflex, respiratory and cardiac arrest. First symptom is **decreased capillary reflex**. In overdose,MgSO4 may produce nephrotoxicity of its own because of its renal clearance. In overdose, treat with **calcium gluconate** IV injection. Do not use antiepileptic medications for seizure control. MgSO4 is sufficient for seizure control and prophylaxis..
 
 ## Less than 28 weeks
-
-<!-- Eclampsia before 28 week gestation. Action? b:1395886471693-->
 
 No fetal viability
 
@@ -167,20 +123,14 @@ No fetal viability
 
 ## 28 to 34 weeks
 
-<!-- Eclampsia between 28 and 34 weeks. Action? b:1037479953530-->
-
 - If life of mother is threatened, deliver the baby.
 - Try to maintain pregnancy to at least 34 weeks, when dexamethasone is no longer needed
 
 ## 37 to 41 weeks
 
-<!-- 37 and 41 weeks pregnant is b:1407737301634-->
-
 Official full term baby.
 
 ## More than 41 weeks
-
-<!-- When is pregnancy post term? Action? b:871859641915-->
 
 Post term at 41 weeks. Induce labor via:
 
@@ -189,11 +139,7 @@ Post term at 41 weeks. Induce labor via:
 
 # HELLP Syndrome
 
-<!-- HELLP Syndrome stands for b:1326551374514-->
-
 Stands for Hemolysis, Elevated Liver enzymes, Low Platelets..
-
-<!-- HELLP is, symptoms, treatment b:397879466818-->
 
 A very serious complication of pregnancy-induced hypertension. It usually only occurs with severe preeclampsia. Can lead to hepatic subcapsular hematomas, which can rupture and result in severe hypotension. 
 
@@ -204,7 +150,5 @@ A very serious complication of pregnancy-induced hypertension. It usually only o
 ![](https://photos.thisispiggy.com/file/wikiFiles/OnPYgKu.jpg)
 
 ## Pathogenesis
-
-<!-- HELLP pathogenesis b:1443287068034-->
 
 Platelet thrombosis in liver shears RBC, leading to hemolysis and low platelet counts. Resulting liver infarct from low O2 leads to increased liver enzymes.

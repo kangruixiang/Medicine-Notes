@@ -8,8 +8,6 @@ date: 2022-12-04
 - tags: #literature #pulmonology
 ---
 
-<!-- septic emboli lung CT findings b:552688921151-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20221204102608.png)
 
 - they can have feeding vessel sign with vessels leading up to the nodule

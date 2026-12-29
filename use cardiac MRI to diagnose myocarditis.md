@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #cardiology
 ---
 
-<!-- how to diagnose myocarditis? -->
-
 From the history and clinical presentation provided, this patient is highly likely to have ==acute myocarditis==, producing congestive heart failure and cardiogenic pulmonary edema as causes of shortness of breath and hypoxemia. ==Cardiac MRI after gadolinium enhancement== would be an appropriate imaging modality to support this diagnosis.
 
 Myocarditis is an inflammatory disorder of the myocardium that in the past often required a histologic diagnosis after myocardial biopsy. In recent decades, diagnostic criteria have shifted to ==noninvasive testing==, including highly sensitive troponin measurement and ==cardiac MRI==, reserving biopsy for more diagnostically ambiguous cases. MRI criteria for diagnosing myocarditis include ==intense signal after gadolinium enhancement==, which results from hyperemia; increased myocardial T2 relaxation time or intensity associated with myocardial edema; and late gadolinium enhancement, indicating necrosis or fibrosis (Figure 3).

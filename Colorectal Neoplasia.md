@@ -83,8 +83,6 @@ A surveillance interval of 5 years is recommended for patients with ==two or few
 
 ### Lynch Syndrome
 
-<!-- Lynch syndrome is, cancer risks b:1158113601153-->
-
 Lynch syndrome is characterized by ==germline mutations== in the mismatch repair genes (_MLH1_, _MSH2_, _MSH6_, _PMS2_) or the ==epithelial cell adhesion molecule gene== (_EPCAM_), leading to an increased risk for neoplasia of the colon and other organs. Another name for this syndrome, ==hereditary nonpolyposis colorectal cancer== (HNPCC), is no longer used because the syndrome is associated with colorectal polyps as well as extracolonic cancers. The syndrome follows an autosomal dominant inheritance pattern and new mutations are rare.
 
 Individuals with Lynch syndrome are at increased risk for ==colorectal and endometrial cancers== (most common), as well as other cancers, including tumors of the stomach, ovary, hepatobiliary and urinary tracts, small bowel, brain, and pancreas, and sebaceous skin adenoma or cancer.
@@ -102,21 +100,15 @@ Clinical criteria to evaluate for Lynch syndrome include the Amsterdam and Bethe
 
 These criteria are specific but not sensitive for the diagnosis of Lynch syndrome. The Bethesda criteria have good sensitivity but poor specificity. ==Genetic counseling and testing should be offered to patients with a personal and/or family history consistent with Lynch syndrome==, as well as patients whose tumor shows evidence of microsatellite instability or loss of mismatch repair protein expression. When a mutation is identified in a family, testing of first-degree relatives should be performed and surveillance instituted.
 
-<!-- lynch syndrome management b:210593423369-->
-
 ==Screening for colorectal cancer== in patients with Lynch syndrome should begin at age ==20 to 25 years== (or 2-5 years before the age of diagnosis of the earliest cancer in the family). Screening should be done by ==colonoscopy== and ==repeated every 1 to 2 years==. Risk-reducing total hysterectomy and bilateral salpingo-oophorectomy should be considered starting at age 40 to 45 years after childbearing is completed in women who carry Lynch syndrome mutations.
 
 Screening with ==upper endoscopy== for stomach and ==small-bowel cancers== can be considered starting at age ==30 to 35 years and repeated every 2 to 5 years==. Testing for _Helicobacter pylori_ is also recommended in patients at risk for or with Lynch syndrome.
 
 ### Adenomatous Polyposis Syndromes
 
-<!-- ignore -->
-
 Syndromes that predispose to multiple adenomatous polyps in the colon include familial adenomatous polyposis (FAP), _MutYH_-associated polyposis (MAP), and polymerase proofreading-associated polyposis (PPAP).
 
 #### Familial Adenomatous Polyposis
-
-<!-- FAP pathogenesis, sx. What's AFAP b:920242356708-->
 
 FAP is an ==inherited disorder== characterized by multiple (usually more than 100) adenomatous colon polyps. FAP is caused by germline mutations in the _APC_ gene that are inherited in an autosomal dominant pattern, although _de novo_ mutations occur in about 25% of cases. Adenomas in classic FAP are more numerous in the distal colon than in the proximal colon. ==Adenoma and cancer develop in 100% of classic FAP== cases if surgery is not performed. The average age of colorectal cancer onset is 39 years, with a risk of 93% by age 50 years. An ==attenuated form of FAP== (AFAP) causes ==fewer polyps== (<100 synchronous polyps) with more ==proximal colonic distribution==. The risk for colon cancer in patients with AFAP is about 70% by age 80 years, with an average age of onset of 58 years.
 
@@ -126,21 +118,15 @@ Both FAP and AFAP are associated with ==extracolonic intestinal manifestations==
 
 Intestinal features of familial adenomatous polyposis (FAP). Patients with FAP can develop polyps throughout the gastrointestinal tract. Adenomatous polyps always develop in the colon. Duodenal adenomas can also develop in patients with FAP, especially involving the ampulla of Vater. Regular upper endoscopic surveillance is indicated to remove polyps larger than 10 mm (_left_). If a patient with FAP has had surgery and has an ileorectal anastomosis, that patient must continue to be surveyed regularly because rectal polyps can develop in the remaining rectum (_center_). Numerous fundic gland polyps of the stomach can develop in FAP (_right_).
 
-<!-- FAP cancer screening and treatment b:623120484898-->
-
 Screening in classic FAP mutation carriers ==should begin at age 10 to 12 years== with sigmoidoscopy or colonoscopy and ==repeated every 1 to 2 years==. Screening in patients with AFAP can be delayed until age 20 to 25 years and should be performed with colonoscopy. For individuals with FAP and AFAP, screening with ==upper endoscopy== should ==begin at age 25 to 30 years== and include visualization of the papilla with a duodenoscope. Fundic gland polyps in the stomach should be randomly sampled. Surveillance of the upper gastrointestinal tract is determined by findings in the duodenum. Annual thyroid ultrasound is also recommended.
 
 ==Colectomy== is the treatment of choice for classic FAP and may be pursued in patients with AFAP. Absolute ==indications== for surgery include ==cancer== and ==significant symptoms such as rectal bleeding==. Relative indications include ==multiple adenomas greater than 6 mm size==, increase in ==number of polyps==, an adenoma with ==high-grade dysplasia==, and ==multiple diminutive polyps==, which can prevent identification of adenomas. The type of surgery depends on the polyp burden in the rectum; total colectomy with ileorectal anastomosis is indicated for patients with a small rectal polyp burden, and total proctocolectomy with ileo-pouch anastomosis is indicated for patients with a large rectal polyp burden. ==Postsurgical surveillance== is ==yearly== sigmoidoscopy for those with an intact rectum and ileoscopy ==every 2 years== for patients with an ileostomy.
 
 #### _MutYH_-Associated Polyposis
 
-<!-- MutYH-associated polyposis pathogenesis, sx, screening b:848566783561-->
-
 MAP is an inherited syndrome characterized by fewer adenomas than classic FAP. MAP is caused by mutations in the _MutYH_ gene, a component of base excision repair. MAP is a recessive condition in which an affected patient has inherited two mutated copies from their parents. Most patients have between 20 and 99 adenomatous colon polyps. Some individuals can develop cancer with only a few or no synchronous adenomas. Mean age of cancer onset is about 52 years. In addition, other polyp types can be encountered in patients with MAP, including serrated and hyperplastic polyps. Duodenal cancer risk in MAP is estimated at 4% and surveillance with upper endoscopy is similar to that indicated in patients with FAP. Surgical management of the colon is similar to that of FAP.
 
 #### Polymerase Proofreading-Associated Polyposis
-
-<!-- ignore -->
 
 This more recently described syndrome is inherited in an autosomal dominant manner. PPAP appears to have features of both FAP and Lynch syndrome and is caused by mutations in polymerase proofreading genes _POLE_ and _POLD1_. Endometrial cancer has been described in this syndrome, and tumor testing has been reported to show microsatellite instability. Management guidelines have not been established for PPAP, but management of colonic polyps follows similar principles as for other adenomatous polyp syndromes.
 

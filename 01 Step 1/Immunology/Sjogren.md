@@ -6,15 +6,11 @@ date: 2020-09-07
 
 ---
 
-<!-- sjogren demographics b:714016059899-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CC5DF063-042B-47C7-BF7D-CE583B88446E.jpg)
 
 - aging
 
 # Symptoms
-
-<!-- sjogren pathogenesis, histology, symptoms b:476393247777-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9651AB70-D608-4B3B-AA21-3B257744E108.jpg)
 
@@ -34,19 +30,13 @@ date: 2020-09-07
 
 - armpit
 
-<!-- sjogren primary vs secondary. Asso b:1650579457203-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F24CD02D-68DA-4897-BAAC-F8A2E856E2B1.jpg)
 
 - secondary to other autoimmune problems
 
 # Diagnosis
 
-<!-- sjogren antibodies b:1431599717235-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/46A733C1-D3C4-411B-BF3B-A15F5B439561.jpg)
-
-<!-- sjogren diagnosis tests b:724360683453-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9C15399A-60A4-4180-8560-E4406D96DE8D.jpg)
 
@@ -62,15 +52,11 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- sjogren treatment b:596104016430-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/D928AE9B-C50B-4E14-8C16-05295917EFC9.jpg)
 
 - high risks of peridontal disease without good flow
 
 # Association
-
-<!-- sjogren association b:1536075804385-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2E9B0BCE-EFC3-465F-AFBA-758F1CEA9CB7.jpg)
 

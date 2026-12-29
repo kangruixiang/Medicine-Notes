@@ -20,7 +20,9 @@ date: 2024-10-18
 - brain is still awake but body goes to sleep
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018152740.png)
+
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018152726.png)
+
 - type 2 has no cataplexy
 
 ## Idiopathic hypersomnia

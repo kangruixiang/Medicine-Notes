@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 32 Hypertension
 
-<!-- HTN definition b:1682734242747-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hFzcvEa.jpg)
 
 - pressure changes throughout day
-
-<!-- HTN risks and association b:1662906975280-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MBhQZ0w.jpg)
 
@@ -25,8 +21,6 @@ date: 2020-09-07
 - HTN screening important because association with number of diseases
 
 # Complications
-
-<!-- HTN effect on vessels and heart b:249760445664-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/A1EzIj9.jpg)
 
@@ -59,8 +53,6 @@ date: 2020-09-07
 
 - lumen same size, wall much thicker
 
-<!-- BP change how in HTN, pathogenesis b:904936826437-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/NkT8FHG.jpg)
 
 - systolic/diastolic rises
@@ -70,8 +62,6 @@ date: 2020-09-07
 - right: vessel can't stretch, pressure increase much higher
 
 # Urgency
-
-<!-- HTN urgency vs emergency, association b:1379792705548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oX2qQsA.jpg)
 
@@ -84,16 +74,12 @@ date: 2020-09-07
 
 - microangiopathic hemolytic anemia
 
-<!-- malignant htn is b:735429809607-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XqmIjRg.jpg)
 
 - rapidly progressive and fatal in 1-2 years
 - now definition: severe HTN difficult to control
 
 # Secondary HTN
-
-<!-- HTN secondary causes b:977417139418-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bMIWcGI.jpg)
 

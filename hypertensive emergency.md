@@ -10,15 +10,11 @@ date: 2025-07-30
 
 - [[aggressive BP treatment in chronic hypertension inpatient can be harmful]]
 
-<!-- BP target in different cardiac and neurologic syndromes and preferred antihypertensive agents b:554978206572-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091829.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091952.png)
 
 ## nitroprusside
-
-<!-- IV nitroprusside toxicity: when does it happen. Symptoms. Treatment? b:1384081249538-->
 
 - converted to cyanide via kidney and then thiocyanate in liver
 - thus either liver/kidney dysfunction can lead to toxicity
@@ -27,19 +23,13 @@ date: 2025-07-30
 
 ## pregnancy
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091159.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091209.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091449.png)
 
-<!-- preeclampsia diagnosis b:401295459254-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091236.png)
-
-<!-- preeclampsia treatment, BP goal b:114527030050-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250730091402.png)
 

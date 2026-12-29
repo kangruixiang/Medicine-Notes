@@ -7,7 +7,6 @@ date: 2025-09-23
 - related: [[Oncology]]
 - tags: #literature #oncology
 ---
-<!-- how to manage warm autoimmune hemolytic anemia in ICU pts with severe anemia? What kind of symptoms do they have b:155277128609-->
 
 - transfuse O negative unmatched blood
 - avoid fluids

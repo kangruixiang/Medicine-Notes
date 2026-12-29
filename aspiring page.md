@@ -3,7 +3,7 @@
 ---
 
 # aspiring page
-- related: 
-- tags: 
----
 
+- related:
+- tags:
+---

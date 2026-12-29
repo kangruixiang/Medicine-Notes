@@ -61,8 +61,6 @@ Options for surgery include **percutaneous balloon valvuloplasty** (balloon open
 
 **Mitral stenosis is no longer considered a high risk heart condition which requires antibiotic prophylaxis for things like dental procedures.** An exception to this would be if a patient with mitral stenosis has a history of infective endocarditis.
 
-<!-- mitral stenosis sx, PE, dx b:570430526713-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200225202053528.png)
 
 This patient's presentation suggests likely mitral stenosis (MS) due to rheumatic heart disease. There is often a latency period of 10-20 years between the initial episode of symptomatic MS, with most patients manifesting during the 4th or 5th decade of life.

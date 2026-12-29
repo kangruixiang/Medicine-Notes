@@ -7,7 +7,6 @@ date: 2025-09-18
 - related: [[opioid management inpatient]]
 - tags: #literature #icu
 ---
-<!-- how to management patient on buprenorphine who have severe acute pain b:863709060747-->
 
 When patients receiving buprenorphine-naloxone treatment for opioid use disorder experience acute, severe pain that does not respond to nonopioid management, one option is to ==continue the buprenorphine-naloxone== but at a ==split dose== to take advantage of the analgesic properties of buprenorphine, and ==add short-acting opioid analgesics== for a short period of time.
 

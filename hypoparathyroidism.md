@@ -10,8 +10,6 @@ date: 2020-09-07
 
 # Hypoparathyroidism
 
-<!-- hypoparathyroidism types b:919260562123-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/6McY196.jpg)
 
 - primary: low PTH, surgery, radiation, autoimmune, congenital (Digeorge, APS-1)

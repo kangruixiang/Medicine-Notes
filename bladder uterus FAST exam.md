@@ -8,8 +8,6 @@ date: 2025-10-14
 - tags: #literature #icu
 ---
 
-<!-- what does bladder uterus fast exam look like? -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251014200311.png)
 
 Interpretation of the FAST exam relies on knowledge of abdominal anatomy. Figure 2 is a transverse view just above the symphysis pubis showing the ==uterus== suspended in ==anechoic fluid==. The star is located posterior to the uterus in the ==pouch of Douglas==, also called the ==rectouterine pouch== (choice B is correct). The urinary bladder is located anterior to the uterus, not posterior (choice A is incorrect). The sigmoid colon should not present as an anechoic structure (choice C is incorrect). The bifurcation of the inferior vena cava should be much smaller than the area shown and would not be seen this close to the uterus (choice D is incorrect). Whenever there is doubt about whether an anechoic structure is vascular, color Doppler imaging can be helpful.[^1][^2][^3]

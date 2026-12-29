@@ -8,8 +8,6 @@ date: 2025-10-03
 - tags: #literature #id
 ---
 
-<!-- neisseria meningoccocemia sx, rx? -->
-
 This patient has a clinical picture suggestive of ==meningococcemia==, with fever and rapidly progressive ==septic shock==, ==purpura fulminans==, and ==disseminated intravascular coagulation==. ==Acute adrenal insufficiency== due to acute hemorrhagic necrosis of the adrenal glands (Waterhouse-Friderichsen syndrome) is a rare but lethal complication in this setting that often requires high index of suspicion and early empiric treatment with ==hydrocortisone==.     
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251003170016.png)

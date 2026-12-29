@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 27 Acute HF
 
-<!-- acute vs chronic HF b:867962356530-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JyxaRB8.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3nTd5VH.jpg)
@@ -15,8 +13,6 @@ date: 2020-09-07
 - chronic: after treatment at hospital, feels much better, still sick and at risk of dying
 
 # Causes
-
-<!-- acute HF causes, pathogenesis b:314006483551-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bz14Ztn.jpg)
 
@@ -54,8 +50,6 @@ date: 2020-09-07
 - Trampled failing heart balloon: amiodarone can induce heart failure
 
 # Treatment
-
-<!-- acute HF treatment goal and drugs b:1701506304373-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/AHeMBaO.jpg)
 
@@ -159,14 +153,10 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/75HzrLM.jpg)
 
-<!-- inotrope risks in HF b:624689390337-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LlDzVPK.jpg)
 
 - given usually in hospitals under supervision because dangerous
 - stimulate heart in pts with sick heart vulnerable to arrythmias
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/IT1mqZu.jpg)
 
@@ -185,8 +175,6 @@ date: 2020-09-07
 - nitrate to feel better
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/g9A5wZb.jpg)
-
-<!-- digoxin and acute HF b:331337136728-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/47Z40Lz.jpg)
 

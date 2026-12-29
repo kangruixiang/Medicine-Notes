@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 12 COPD Treatment - Boards and Beyond
 
-<!-- COPD and asthma drugs, moa b:482761753394-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9rVg31F.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nz9UJGS.jpg)
@@ -32,8 +30,6 @@ date: 2020-09-07
 
 ## Asthma
 
-<!-- special asthma drugs b:567330340105-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KV0LiAP.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ieWrTsx.jpg)
@@ -54,8 +50,6 @@ date: 2020-09-07
 
 ## COPD
 
-<!-- special COPD drugs b:1371828015986-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aO9hSb0.jpg)
 
 # Treatment Stragegy
@@ -63,8 +57,6 @@ date: 2020-09-07
 ## COPD
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Rcd7Iwr.jpg)
-
-<!-- COPD acute and chronic treatment b:1147205274221-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FVJDe62.jpg)
 
@@ -83,8 +75,6 @@ date: 2020-09-07
 - remove lung volume or remove bulla created by emphysema
 
 ## Asthma
-
-<!-- asthma acute and chronic treatment b:1705912842583-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/f0PBkHB.jpg)
 

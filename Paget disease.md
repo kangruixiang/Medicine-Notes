@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## Symptoms and Diagnosis
 
-<!-- paget disease symptoms and diagnosis b:1486966026828-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220531144354.png)
 
 Symptoms
@@ -34,8 +32,6 @@ Diagnosis
 
 ## Management
 
-<!-- paget disease management b:1370936636920-->
-
 - indication for treatment: bone pain, risk of fracture, deformity, neurologic problem, elevated alk phos
 - check alk phos first to establish baseline
 - ==Bisphophonate== primary treatment
@@ -43,8 +39,6 @@ Diagnosis
 - Monitor annual alk phos levels
 
 ## Uworld
-
-<!-- ignore -->
 
 ![](https://www.uworld.com/media/L10869.jpg)
 

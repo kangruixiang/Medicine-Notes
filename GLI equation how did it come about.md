@@ -8,8 +8,6 @@ date: 2024-10-18
 - tags: #literature #pulmonology
 ---
 
-<!-- GLI equation, how did it come about b:1301835896584-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241018105641.png)
 
 The GLI was established in ==2008== and became a European Respiratory Society Task Force in 2010. It has been endorsed by several societies (including the American College of Chest Physicians [CHEST]) from around the globe. A major goal was to establish an ==international spirometry reference equation== using sophisticated statistical modelling on ==73 published reference equation data sets== derived from healthy nonsmokers from 26 countries (choice A is correct; choices B, C, and D are incorrect).

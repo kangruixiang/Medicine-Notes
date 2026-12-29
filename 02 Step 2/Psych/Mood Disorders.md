@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # Mood Disorders
 
-<!-- Bereavement is, symptoms.. b:983823278519-->
-
 **Bereavement**, or grief, is the emotional reaction to a major event in one's life, such as the death of a family member or friend. Bereavement is a **normal experience** (non-pathological). Symptoms of bereavement or normal grief include crying, insomnia, and difficulty concentrating, though the symptoms may be unique to the individual.
 
 ## VS MDD
-
-<!-- Bereavement vs major depressive disorder. Pathologic bereavement when.. b:266569483390-->
 
 Bereavement can be _pathological in **severity**_. **Major depressive disorder** can be considered soon after the grief inciting event if the patient's symptoms are beyond that of normal bereavement (e.g. anhedonia, suicidality, grossly impaired social/occupational functioning). **There is no longer a 2 month time period that must pass** before normal bereavement can be excluded in favor of major depressive disorder if a patient's symptoms warrant that diagnosis.
 
@@ -23,8 +19,6 @@ Note: Persistent complex bereavement disorder is not necessarily more severe tha
 Both bereavement and persistent complex bereavement disorder exhibit a \*\*focus on the loss of the loved one, \*\*distinguishing them from major depressive disorder. Patients' symptoms are temporally and circumstantially related to the loved one; the symptoms arise when exposed to objects, locations, or other reminders of the loved one. **Waves of grief.**
 
 ## 5 stages of grief
-
-<!-- 5 stages of grief.. b:1269944729411-->
 
 The Kubler-Ross model, or the five stages of grief, describes how individuals cope with grief or tragedy. The 5 stages of grief according to the Kubler-Ross model include:
 
@@ -39,8 +33,6 @@ _It is important to note that individuals may not experience all 5 stages of gri
 # Mania
 
 ## Diagnosis
-
-<!-- manic episode symptom requriements.. b:1290875572862-->
 
 A manic episode is defined as a period of abnormally and persistently elevated, expansive, or irritable mood and persistently increased goal-directed activity or energy. Symptoms must last for a **minimum of 1 week**.
 
@@ -57,8 +49,6 @@ In addition to mood disturbance and additional energy or activity, manic patient
 - **T**alkativeness (pressure speech)
 
 ## Cause
-
-<!-- mania organic and drug causes b:162065247422-->
 
 Can be secondary to an organic pathology. Some medical conditions to consider include:
 
@@ -79,8 +69,6 @@ Use a combination of medical history (history of medication use or drug use) and
 
 ## Hypomania
 
-<!-- hypomania diagnosis, vs mania.. b:299522567591-->
-
 A hypomanic episode is a period of elevated, expansive, or irritable mood with the _same symptoms as mania_ (3 or more DIGFAST criteria). The main two differences in diagnosis are that in hypomanic episodes:
 
 - Symptoms need only be present for **≥4 days** (as opposed to ≥1 week in mania)
@@ -94,8 +82,6 @@ Similar to mania, be wary of possible organic or pharmacological causes of secon
 
 ## Bipolar I vs II
 
-<!-- bipolar I and II disorder differneces.. b:627349084006-->
-
 Bipolar disorder is a psychiatric illness that involves episodes of mania and/or hypomania as well as major depression. A diagnosis of **bipolar I disorder** requires _only_ one episode of mania. However, most bipolar I patients experience periods of hypomania and depression as well.
 
 Bipolar II disorder is characterized by **at least one hypomanic episode** and **at least one episode of major depression**.
@@ -104,16 +90,12 @@ Occurrence (in the past or present) of **mania** or **psychosis** warrants a dia
 
 ## Bipolar I Genetics
 
-<!-- Bipolar 1 genetics b:1179014114916-->
-
 Has a significant genetic component. The risk of a patient developing this disorder is as follows:
 
 - **10%** risk if a **1st-degree relative** has it
 - **70%** risk if a **monozygotic twin** has it.,
 
 ## Treatment
-
-<!-- bipolar treatment, first line for maintenance, for maintenance nonresponsive, for mild/moderate mania, for severe mania.. b:1373910912154-->
 
 Treatment for both classes of bipolar is similar. First-line medications for maintenance therapy include:
 
@@ -132,13 +114,9 @@ Patients with bipolar disorder that inadequately respond to maintenance monother
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L17495.jpg)
 
-<!-- Bipolar treatment CI.. b:809172340220-->
-
 Choice of medication used for maintenance therapy should be guided by the patient's tolerance in side effect profile, as well as comorbidities. \*\*Lithium \*\*should not be used in patients with decreased renal function, and **valproic acid** should be avoided in patients with elevated liver enzymes.
 
 ## Pregnancy Treatment
-
-<!-- bipolar treatment pregnancy considerations, first line.. b:464774734209-->
 
 Bipolar disorder in pregnancy warrants special consideration, as the medications used in its therapy are some of the most teratogenic in psychiatry. \*\*Carbamazepine \*\*and **valproic acid** are contraindicated in pregnancy, and use of **lithium** is generally discouraged when possible.
 
@@ -146,13 +124,9 @@ Bipolar disorder in pregnancy warrants special consideration, as the medications
 
 ## Vs postpartum psychosis
 
-<!-- bipolar vs postpartum psychosis.. b:1257936379410-->
-
 _Postpartum psychosis_ is not a distinct condition, but rather a manifestation of disorders with psychotic features. **Bipolar disorder** is one of the most common underlying disorders, and postpartum psychosis may be its initial presentation. In a patient with no prior psychiatric history and new-onset postpartum psychosis, a diagnosis of bipolar disorder should be considered.
 
 # Cyclothymic disorder
-
-<!-- cyclothymic disorder diagnosis, symptoms duration.. b:164541264491-->
 
 Cyclothymic disorder is marked by **alternating periods of hypomanic symptoms and periods of depressive symptoms**.
 
@@ -164,15 +138,11 @@ Note that **borderline personality disorder** can be diagnosed concurrently with
 
 Symptoms resembling hypomania and depression must persist for **>2 years** for diagnosis of cyclothymic disorder.
 
-<!-- cyclothymic disorder treatment.. b:75345461462-->
-
 Treatment for cyclothymic disorder involves **psychotherapy** (e.g. **cognitive behavioral therapy**) and **supportive pharmacotherapy** (e.g. **lithium**, **anticonvulsants**) in some patients.
 
 # Major Depressive Disorder
 
 ## Symptoms and Diagnosis
-
-<!-- MDD disorder diagnosis.. b:1241011831335-->
 
 Major depressive disorder (MDD) is a mood disorder characterized by recurrent episodes of sadness, anhedonia, and other symptoms. Patients often struggle with adverse factors in their life in social, occupational, economical, and other realms. At least 1 major depressive episode is necessary for diagnosis, and symptoms must be present for **>2 weeks** for diagnosis of an episode.
 
@@ -191,8 +161,6 @@ Patients with depression often present to a primary care physician with headache
 
 ## Causes
 
-<!-- Major depressive disorder secondary medical causes.. b:545911912840-->
-
 Major depressive disorder (MDD) must be differentiated from MDD secondary to a medical cause. This diagnosis is fitting when an organic medical illness causes the mood disorder (the illness cannot simply cause life stress that precipitates the mood disorder). Some medical causes of MDD include:
 
 - **Hypothyroidism**
@@ -203,8 +171,6 @@ Major depressive disorder (MDD) must be differentiated from MDD secondary to a m
 
 _There are other medical causes of depression, but the above 5 are the most high-yield._
 
-<!-- major depressive disorder substance induced causes.. b:1174478970849-->
-
 Major depressive disorder (MDD) must be differentiated from substance-induced MDD. Some pharmaceutical and illicit substances that can cause depression include:
 
 - **Alcohol** (suspect in a patient who "drinks their problems away")
@@ -214,19 +180,13 @@ Major depressive disorder (MDD) must be differentiated from substance-induced MD
 
 The major complication of major depression is **higher mortality rates**. Depression is associated with increased all-cause mortality, completed suicide, homicidal death, and accidental death.
 
-<!-- MDD recurrence.. b:1029167232532-->
-
 Major depressive disorder is episodic, not a constant malady. Patients have a **50% recurrence rate within 2 years** of their first episode of MDD.
 
 ## Children
 
-<!-- MDD in children symptoms and adolescent.. b:1637946781459-->
-
 Major depression can manifest as **irritability and anger** in children and adolescents. Be suspicious of major depression in an adolescent with such personality changes concurrent with other symptoms of depression (insomnia, anhedonia, etc.) Another notable differential of behavioral change in adolescence is drug abuse.
 
 ## Treatment
-
-<!-- MDD treatment.. b:508454534352-->
 
 - The 1st line pharmacological therapy for major depression is **SSRIs**. If failed, **switch to another SSRI.** If failed again, **switch to a different class**.
 - Mirtazapine is a good choice for patients with poor sleep and appetite as it can cause drowsiness and increased appetite.
@@ -237,8 +197,6 @@ Major depression can manifest as **irritability and anger** in children and adol
 	- marked weight loss, minimal fluid intake, and refusal to eat require urgent treatment.
 - Catatonic patients: **ECT 1st line**
 
-<!-- depression treatment risks.. b:1273923616023-->
-
 The US Food and Drug Administration (FDA) issued a warning in 2007 that patients 18 to 24 years of age should be informed about a **small risk of becoming suicidal** during initial treatment with an antidepressant agent.
 
 Patients 18 to 24 years of age that are candidates for antidepressant pharmacotherapy should be warned about the small increased risk of suicide, but this **should not preclude pharmacological treatment of depression** since the small increased risk of suicide needs to be balanced against the risk of suicide associated with moderate or severe depression.
@@ -246,8 +204,6 @@ Patients 18 to 24 years of age that are candidates for antidepressant pharmacoth
 _Physicians should closely monitor patients during initial pharmacologic antidepressant treatment and follow up at short intervals._
 
 # Dysthymic
-
-<!-- Dysthymic disorder time, classic description.. b:1167294113759-->
 
 Persistent depressive disorder, (formerly dysthymic disorder) involves a chronic depressed mood that occurs almost continuously for **>2 years**. Symptoms include:
 
@@ -262,21 +218,13 @@ The classic description of a patient with persistent depressive disorder is one 
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18130.jpg)
 
-<!-- double depression is.. b:1424457286751-->
-
 Patients may meet diagnostic requirements for **major depressive disorder during dysthymic periods** (termed "double depression"). Consider this in a patient with persistent sadness or depressed mood, with episodic suicidality, anhedonia, or significantly exacerbated depression.
 
-<!-- dysthymia with mania or psychosis.. b:572382512746-->
-
 A patient with persistent depressive disorder will never have symptoms of **mania or psychosis**. The presence of these features mandates an alternate diagnosis, such as major depression w/ psychosis, schizoaffective disorder, cyclothymic disorder, etc.
-
-<!-- dysthymia treatment.. b:271335327982-->
 
 The most effective treatment of persistent depressive disorder is **psychotherapy**. If pharmacotherapy is desired, antidepressants such as SSRI's may be used.
 
 # Premenstrual Dysphoric Disorder
-
-<!-- premenstrual syndrome symptoms, time, prognosis. Vs premenstrual dysphoric disorder symptoms. PMS, PMDD diagnosis. Treatment.. b:1543456430500-->
 
 This patient's presentation is suggestive of **premenstrual syndrome** (PMS). The most common physical manifestations of PMS are bloating, fatigue, headaches, and breast tenderness. Psychological symptoms may include mood swings, anxiety, difficulty concentrating, decreased libido, and irritability. Symptoms usually **begin a week prior to menses** and **resolve** within a **few days after menses start**. Patients are symptom free during the follicular phase. **Premenstrual dysphoric disorder** (PMDD) is a **severe variant of PMS**, with prominent irritability, hopelessness, depressed mood, self-critical thoughts, anger, and greater psychosocial impairment.
 
@@ -285,8 +233,6 @@ Prior to recommending a treatment approach, a clear diagnosis of PMS/PMDD must b
 Mild PMS can be managed with exercise and stress reduction. Selective serotonin reuptake inhibitors (SSRIs) (eg, fluoxetine) are first-line treatment for moderate to severe PMS/PMDD.
 
 # Suicide
-
-<!-- suicide risks, #1 risk.. b:974005111523-->
 
 Suicide is the act of intentionally ending one's own life. Risk factors in patients associated with an increased risk to commit suicide can be remembered with the mnemonic: “**SAD PERSONS**”:
 
@@ -309,8 +255,6 @@ Suicide rates are high among patients with mental illness such as **depression**
 
 ## Assessment
 
-<!-- suicide assessment: ideation vs intent vs plan. When to hospitalize.. b:756643811894-->
-
 Evaluate **ideation**
 
 - Wish to die, not wake up (passive)
@@ -330,23 +274,15 @@ Evaluate **plan**
 
 **Hospitalization** to maintain safety is indicated for patients with **active suicidal ideation that includes a plan and intent to act**. Patients with suicidal ideation but **no specific plan or intent need intensive outpatient treatment**, but not necessarily hospitalization (eg, treat the underlying disorder with medication and/or psychotherapy, increase the frequency of clinical contact, mobilize supports).
 
-<!-- most common cause of suicide in kids.. b:1386157107655-->
-
 The most common method of suicide in children and adolescents is **drug overdose**. Therefore, consider a suicide attempt in a pediatric patient who presents with medication or drug overdose.
 
-<!-- suicide prevention.. b:544475934354-->
-
 Prevention of suicide involves careful risk assessment and a **high index of suspicion.** If you see an answer choice such as "screen for suicide risk" in a question, _carefully evaluate the question and consider it as an option._ It is most likely the right answer in a patient with **depressed mood** or **anhedonia.**
-
-<!-- suicidal patient management.. b:295575179146-->
 
 Management of an actively suicidal patient usually requires **hospitalization** for stabilization and mental recovery. An actively suicidal patient expresses suicidal ideation (e.g. "I just want to end it all"), often with a plan.
 
 Management of a patient who is not actively suicidal but who has multiple risk factors for suicide involves **close follow-up** (e.g. within a few days).
 
 # Homicide
-
-<!-- homicide risks.. b:777294513787-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18080.jpg)
 

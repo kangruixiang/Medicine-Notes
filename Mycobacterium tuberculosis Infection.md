@@ -33,8 +33,6 @@ The key to the diagnosis of tuberculosis is a high index of suspicion in patient
 
 ### Diagnosis of Latent Tuberculosis Infection
 
-<!-- latent TB diagnosis b:978299672434-->
-
 The goal of diagnosing ==latent tuberculosis infection== (LTBI) is to identify and treat persons at increased risk for reactivation tuberculosis. Testing methods include ==interferon-γ release assay== (IGRA) performed on a blood sample or ==tuberculin skin testing== (TST). LTBI is diagnosed when an ==asymptomatic patient has a positive TST result or an IGRA with no clinical or radiographic manifestations== of active tuberculosis.
 
 The Centers for Disease Control and Prevention (CDC) recommends performing an IGRA rather than a TST in persons 5 years or older who are likely to have _M. tuberculosis_ infection, have a low or intermediate risk of disease progression, have a ==history of bacillus Calmette-Guérin (BCG) vaccination==, or are unlikely to return to have their TST result interpreted. IGRAs are in vitro assays that measure T-cell release of interferon-γ in response to stimulation with highly tuberculosis-specific antigens ESAT-6 and CFP-10 (QuantiFERON-TB Gold In-Tube and T-SPOT TB test). IGRAs are more specific than TST because they have ==less cross-reactivity resulting from BCG vaccination== and sensitization by nontuberculous mycobacteria. Although not used to diagnose active tuberculosis, IGRAs appear to be at least as sensitive as the TST in patients with active tuberculosis.
@@ -44,8 +42,6 @@ TST has become the alternative diagnostic test if IGRA is not feasible or availa
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220518090856.png)
 
 ### Diagnosis of Active Tuberculosis Infection
-
-<!-- active TB diagnosis b:400568219749-->
 
 The CDC recommends ==AFB smear microscopy== in all patients suspected of having active pulmonary tuberculosis. In vitro fluorescence microscopy of sputum is the preferred methodology. ==Testing three specimens== is highly recommended because false-negative results from a single specimen are not uncommon. However, false-positive results are also not uncommon, thus a ==positive smear result requires mycobacterial culture confirmation==. At least ==3 mL of sputum== should be submitted, although 5 to 10 mL is preferred. ==Serial specimens must be obtained at least 8 hours apart==, and one must be an ==early morning specimen==. Sputum induction is preferable to bronchoscopy as the sample methodology because of its greater sensitivity in patients who are unable to expectorate sputum.
 
@@ -61,13 +57,9 @@ The classic radiographic finding in pulmonary tuberculosis is that of upper lobe
 
 ## Management
 
-<!-- ignore -->
-
 The primary goals of therapy include preventing additional morbidity, preventing mortality, and disrupting transmission of _M. tuberculosis_ by eradicating the infection. When suitable antimicrobial therapy is administered and taken appropriately, clinical trials demonstrate clinical and microbiologic cure rates of approximately 95%. Therapy depends on several factors, including the classification of infection (latent versus active), pulmonary versus extrapulmonary infection, and patient adherence.
 
 ### Treatment of Latent Tuberculosis
-
-<!-- latent TB treatment b:1604411569960-->
 
 Patients who have a positive IGRA or a positive TST result should be evaluated for active disease with a full medical history, physical examination, and chest radiography. If no sign of active infection is present, all patients should be offered treatment for LTBI. CDC guidelines include five different treatment regimens (**[Table 22](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t22)**). ==Pyridoxine== is recommended in patients who will receive ==isoniazid== and are at risk for peripheral neuropathy (diabetes mellitus, chronic kidney disease, malnutrition, HIV, and alcoholism). Baseline and monthly monitoring of liver chemistry tests are not routinely required unless patients are at risk for hepatotoxicity (HIV infection, chronic hepatitis B or C, alcohol abuse, pregnancy, concurrent hepatotoxic drugs, or underlying liver disease).
 
@@ -76,8 +68,6 @@ In ==pregnant women== with LTBI, a 6to 9-month regimen of ==isoniazid plus pyrid
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220518091253.png)
 
 ### Treatment of Active Tuberculosis
-
-<!-- active TB treatment b:190511251760-->
 
 When active tuberculosis is verified, ==in vitro susceptibility testing== of the initial isolate should be done for the first-line agents (isoniazid, rifampin, pyrazinamide, and ethambutol). This becomes increasingly important because of the advent of multidrug-resistant and extensively drug-resistant tuberculosis. If rifampin resistance has been detected during NAAT assessment, in vitro susceptibilities to first-line and second-line agents should be performed (**[Table 23](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t23)**).
 
@@ -90,8 +80,6 @@ Directly observed therapy, generally through the local health department, is rec
 It is essential to advise the patient of the possible adverse effect profiles of the various medications (see **[Table 23](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t23)**). In several studies, approximately 15% to 25% of patients receiving the four-drug regimen experienced some type of adverse effect. Most adverse effects are mild, and therapy may be continued; up to 15% are severe enough that therapy must be discontinued temporarily. If a hypersensitivity reaction is observed, then all four drugs should be discontinued and rechallenged sequentially to determine the cause.
 
 ### Drug-Resistant Tuberculosis
-
-<!-- ignore -->
 
 _M. tuberculosis_ resistance to individual drugs arises by spontaneous point mutations. Depending on the resistance, the regimen must be altered in consultation with an expert. Only regimens including drugs to which the patient's _M. tuberculosis_ isolate has a documented or high likelihood of susceptibility should be used. Drugs known to be ineffective based on in vitro growth or molecular resistance should not be used. In those with isoniazidand rifampin-resistant tuberculosis (MDR-TB), at least a five-drug regimen should be provided for 5 to 7 months after culture conversion, followed by a four-drug regimen for a total treatment duration of 15 to 21 months (see **[Table 23](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t23)**).
 

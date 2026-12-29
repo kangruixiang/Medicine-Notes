@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- peripartum cardiomyopathy risks, sx, management, recurrence b:19594827174-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200809065132704.png)
 
 - population:

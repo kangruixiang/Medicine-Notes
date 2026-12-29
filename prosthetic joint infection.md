@@ -8,8 +8,6 @@ date: 2020-10-24
 
 ## Prosthetic Joint Infection
 
-<!-- prosthetic joint infection organisms b:986217893081-->
-
 | **Prosthetic joint infection**  |                                          |                                          |                                          |
 | ------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 |                                 | **Early onset**                          | **Delayed onset**                        | **Late onset**                           |
@@ -26,19 +24,10 @@ PJI can be acquired by **perioperative contamination** of the joint or by extens
 - Infections due to **virulent organisms** (eg, _Staphylococcus aureus_, _Pseudomonas aeruginosa_) typically present within the **first 3 months** after surgery (early onset infection) with acute pain, fever, leukocytosis, and overt local signs of infection (eg, erythema, purulent drainage), not seen in this patient.
 - Infections due to less virulent organisms (eg, **coagulase-negative staphylococci**, _Propionibacterium_ species), as in this patient, are likely to have a **delayed onset** (3-12 months) and present with chronic pain, implant loosening, gait impairment, or sinus tract formation. Fever and leukocytosis are usually absent. **Staphylococcus epidermidis** is a coagulase-negative staphylococcus commonly implicated in delayed-onset PJI.
 - Late-onset infections presenting >12 months after surgery are unlikely to have been acquired perioperatively and are usually due to hematogenous spread of a distant infection (eg, urinary tract infection).
-
-<!-- prosthetic joint infection sx b:913747528678-->
-
 - prolonged, low grade onset
 - minimal swelling
 - can present acutely
-
-<!-- prosthetic joint infection dx b:1315824094170-->
-
 - xray: prosthesis loosening, periosteal reaction
-
-<!-- prosthetic joint infection treatment b:718319310698-->
-
 - removal of prosthesis
 - IV a bx 6-8 weeks
 

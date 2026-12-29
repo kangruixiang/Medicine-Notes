@@ -8,8 +8,6 @@ date: 2022-08-05
 - tags: #literature #pulmonology
 ---
 
-<!-- differential for anterior mediastinal mass b:1093047916323-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241026095337.png)
 
 The differential diagnosis for an anterior mediastinal mass includes the "4 T's":

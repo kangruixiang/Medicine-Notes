@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- metabolic alkalosis in ICU from diuresis: pathophysiology, treatment b:253819371523-->
-
 - diuresis, NG suction, vomiting leads to loss of chloride ion
 - loss of chloride in urine leads to bicarb retention
 - this results in metabolic alkalosis

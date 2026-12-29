@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 09 Brainstem
 
-<!-- ignore.. b:1407012347195-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BqMqoVl.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nz1UzLY.jpg)

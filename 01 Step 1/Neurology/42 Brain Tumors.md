@@ -4,18 +4,12 @@ date: 2020-09-07
 
 # 42 Brain Tumors
 
-<!-- Adult vs child tumors, common locations.. b:1202179267417-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C0jkjHY.jpg)
 
 - in order of frequency
 - kids: most in posterior fossa near cerebellum
 
-<!-- primary vs secondary tumors. Most common location of metastases.. b:981086292697-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xjoe5eE.jpg)
-
-<!-- symptoms and treatment of CNS tumors.. b:322141220435-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RQZ0yBw.jpg)
 
@@ -26,8 +20,6 @@ date: 2020-09-07
 # Adult
 
 ## Glioblastoma
-
-<!-- glioblastoma epidemiology, location, prognosis, demography, location in brain, marker and histology b:1649902686690-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bP898xV.jpg)
 
@@ -42,8 +34,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/ma01gdo.jpg)
 
 ## Meningioma
-
-<!-- meningioma epidemiology, location, arise from, symptoms, demographics, risks, histology.. b:858226576420-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/IqjXccr.jpg)
 
@@ -68,8 +58,6 @@ date: 2020-09-07
 
 ## Schwannoma
 
-<!-- schwannoma epidemiology, arise from, location, symptoms, marker, association.. b:1296405657769-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9C0odSa.jpg)
 
 - locate more peripherally
@@ -78,8 +66,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/yLZK2IE.jpg)
 
 ## Neurofibromatosis
-
-<!-- neurofibromatosis inheritance, mutation, symptoms, 2 types, association.. b:379348819521-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gz1dcGS.jpg)
 
@@ -96,8 +82,6 @@ date: 2020-09-07
 
 ## Oligodendroglioma
 
-<!-- oligodendroglioma arise from, symptoms, histology.. b:1161884783993-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Og4Rqju.jpg)
 
 - calcified tumors present in frontal lobe, presenting with seizures
@@ -107,8 +91,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/oCj0ztS.jpg)
 
 ## Pituitary Adnoma
-
-<!-- pituitary adenoma cause, symptoms.. b:881862667372-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/P7vY1dP.jpg)
 
@@ -124,15 +106,11 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 
 # Childhood Tumors
 
-<!-- childhood cerebellar tumors.. b:496653456462-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vB8SFhE.jpg)
 
 - most common to least common
 
 ## Pilocytic astrocytoma
-
-<!-- pilocytic astrocytoma epidemiology, location, prognosis, histology, marker.. b:1157149243991-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eLjwxJO.jpg)
 
@@ -149,8 +127,6 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 
 ## Medulloblastoma
 
-<!-- medulloblastoma epidemiology, location, symptoms, embryology layer.. b:218462747629-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iRWNxcT.jpg)
 
 - second most common
@@ -159,23 +135,17 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 - association with **Turcot** Syndrome
 - PNET: tumor suppressor gene
 
-<!-- medulloblastoma treatment, symptoms, spread.. b:737868591234-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Z2FDOUn.jpg)
 
 - hearing loss, neurocognitive impairment
 - noncommunicating hydrocephalus
 - can cause cauda equina syndrome
 
-<!-- medulloblatoma histology.. b:1083065405737-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/FpVM0Me.jpg)
 
 - left: rosettes, circulation orientation of flowers
 
 ## Ependymoma
-
-<!-- ependymoma arise from, location, symptoms, staining.. b:435691482646-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/4RSMsFG.jpg)
 
@@ -187,8 +157,6 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 
 ## Hemangioblastoma
 
-<!-- hemangioblastoma, gross, location, symptoms, association b:1316534129158-->
-
 - EPO
 - VHL.
 
@@ -197,8 +165,6 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 ![](https://photos.thisispiggy.com/file/wikiFiles/x06jg8W.jpg)
 
 ## Craniopharyngioma
-
-<!-- craniopharyngioma demographics, location, prognosis, symptoms, embryology layer.. b:1530875144805-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MyptQ4k.jpg)
 
@@ -214,48 +180,17 @@ Most patients with cavernous hemangiomas are asymptomatic, although hemangiomas 
 
 ## Pineal tumor
 
-<!-- pineal tumor arise from, pathogenesis, symptoms.. b:1621733830694-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ighmTTU.jpg)
 
 # Histology and markers
 
-<!-- .<br><img src='images/RiJYKjO.jpg' alt='_' /><br>… b:224408961037-->
-
 - craniopharyngioma
-
-<!-- .<br><img src='images/ijN7D4m.jpg' alt='_' /><br>… b:1311304753011-->
-
 - meningioma
-
-<!-- .<br><img src='images/nLrq3At.jpg' alt='_' /><br>… b:1597211033208-->
-
 - glioblastoma, pseudopallisading
-
-<!-- .<br><img src='images/jcaqxhU.jpg' alt='_' /><br>… b:1186226084398-->
-
 - oligodengroglioma, fried egg
-
-<!-- .<br><img src='images/Wep1vpf.jpg' alt='_' /><br>… b:1156338408448-->
-
 - rosenthal fibers, pilocytic astrocytoma
-
-<!-- .<br><img src='images/8bxtGdY.jpg' alt='_' /><br>… b:120151965500-->
-
 - rosettes, medulloblastoma
-
-<!-- .<br><img src='images/7BWYoOS.jpg' alt='_' /><br>… b:67913584016-->
-
 - pseudorossettes, ependymoma
-
-<!-- S100 marker.. b:678935643151-->
-
 - Schwannoma
-
-<!-- looks like teeth.. b:488492011015-->
-
 - craniopharyngioma
-
-<!-- .<br><img src='images/ixuoyZR.jpg' alt='_' /><br>… b:1274888526816-->
-
 - meningioma

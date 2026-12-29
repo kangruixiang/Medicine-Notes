@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 05 Hypoxia - Boards and Beyond
 
-<!-- O2 delivery to tissues components b:254586372223-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/MpanbtB.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/KoHfhrc.jpg)
@@ -15,8 +13,6 @@ date: 2020-09-07
 - saturation of hemoglobin depends on PaO2
 
 ## PaO2
-
-<!-- PaO2 is. Measurement and calculation of O2 in blood ways b:560117745015-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/hM1G8od.jpg)
 
@@ -33,14 +29,10 @@ date: 2020-09-07
 
 # Hypoxia
 
-<!-- hypoxemia, hypoxia, ischemia differences b:598705797769-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/iICPQdv.jpg)
 
 - hypoxemia: low number calculated from equation
 - hypoxia can be caused by hypoxemia and other things
-
-<!-- hypoxia causes, mechanisms b:1527063162519-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/GaJ24jZ.jpg)
 
@@ -68,8 +60,6 @@ date: 2020-09-07
 
 # Alveolar Gas
 
-<!-- partial pressure of O2 inspired, alveolar, arterial, symbols b:159932362061-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gzZuud7.jpg)
 
 - PAO2: O2 partial pressure in alveoli, lower because O2 exchange
@@ -77,15 +67,11 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/eEdeBT6.jpg)
 
-<!-- alveolar gas equation. How to find A-a gradient b:1045108713596-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/fIXD8HS.jpg)
 
 - gas exchange
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/czDn7lb.jpg)
-
-<!-- normal vs high A-a gradient causes b:1617708391354-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3fvg433.jpg)
 

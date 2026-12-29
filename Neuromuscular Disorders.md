@@ -103,8 +103,6 @@ Treatment of ALS is supportive and should involve multidisciplinary care. Riluzo
 
 ### Myasthenia Gravis
 
-<!-- myasthenia gravis pathogenesis, sx, dx, rx b:738446121221-->
-
 Myasthenia gravis (MG) is an autoimmune disease of the postsynaptic neuromuscular junction associated with ==antibodies to the postsynaptic acetylcholine receptors==. Onset most commonly occurs in the ==third decade of life in women== and ==after age 50 years in== men. ==Ptosis and diplopia== are the first manifestations in two thirds of patients, although only half of these patients develop generalized myasthenia, typically within 2 years. Early bulbar and cervical involvement is seen in 10% of patients. Fluctuating painless ==weakness without sensory loss is typical==. Weakness may be missed on clinical examination unless ==fatigability (fatigable diplopia)== is assessed by sustained or repeated activation of muscles. ==Spared pupillary response== helps distinguish MG from Horner syndrome, and involvement of the ==extraocular muscles== (oculomotor, trochlear, and abducens nerves [CNs III, IV, and VI]) and palate (glossopharyngeal and vagus nerves [CNs IX and X]) helps distinguish MG from Bell palsy (facial nerve [CN VII]). The presence of ==respiratory symptoms== should prompt close monitoring of respiratory parameters because of the risk of rapid respiratory failure (myasthenic crisis). This crisis can occur as part of the natural history of bulbar or generalized myasthenia or be triggered by external factors, including infection, surgery, or certain medications (especially aminoglycosides, quinolones, magnesium, beta blockers, and hydroxychloroquine).
 
 Diagnosis of MG is based on clinical, serologic, and EMG findings. Disease-specific ==antibodies== are found in 90% of patients; of these, 85% have typical MG with ==acetylcholine receptor antibodies==, but 5% have ==anti–muscle-specific kinase (MuSK) antibodies==. MuSK-positive myasthenia is more likely to cause focal or severe bulbar, cervical, or respiratory weakness. The characteristic ==EMG== finding of MG is a decremental response to repetitive stimulation. All patients with MG should undergo ==chest CT to screen for thymoma==, a tumor associated with the disease. The edrophonium and ice pack tests are no longer recommended as first-line testing due to high false-positive results.
@@ -120,8 +118,6 @@ Symptomatic treatment of ocular and mild generalized myasthenia usually starts w
 MuSK-positive myasthenia responds well to plasmapheresis and glucocorticoids but requires aggressive maintenance immunosuppression. Prolonged remission has been reported with rituximab (off-label use); thymectomy and pyridostigmine are not helpful.
 
 ### Lambert-Eaton Myasthenic Syndrome
-
-<!-- ignore -->
 
 Lambert-Eaton myasthenic syndrome is an autoimmune disorder of the presynaptic neuromuscular junction associated with antibodies against the voltage-gated calcium channel. This disorder presents similarly to MG, except that weakness improves with exercise, and hyporeflexia and dysautonomia are present. Diagnosis is confirmed by detection of serum anti–voltage-gated calcium channel antibodies (90%) and the EMG finding of augmented motor response to rapid repetitive stimulation. ==Malignancy, especially small cell lung cancer==, is found in half of patients. Treatment consists of treating any underlying malignancy or, in nonparaneoplastic disease, immunosuppression, IVIG, or plasmapheresis.
 

@@ -8,8 +8,6 @@ date: 2020-09-08
 - tags: #literature #id
 ---
 
-<!-- strongyloides symptoms, diagnosis, treatment? -->
-
 This patient from the ==Dominican Republic== has a raised, ==erythematous, linear rash== with significant ==eosinophilia==, raising suspicion for ==strongyloidiasis==.
 
 Strongyloidiasis is caused by ==Strongyloides stercoralis==, a ==roundworm== endemic to tropical and subtropical regions where prevalence can approach 25%. Inoculation occurs when ==human skin== contacts filariform larvae in soil ==contaminated by human feces== (from an infected host). After cutaneous penetration, the larvae migrate ==hematogenously to the lung== where they enter the alveoli, ascend the tracheobronchial tree, and are ==swallowed==. This results in ==chronic infection of the duodenum and jejunum== with ==periodic autoinoculation== through the ==perianal skin==.

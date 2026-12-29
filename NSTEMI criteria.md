@@ -8,8 +8,6 @@ date: 2025-06-04
 - tags: #literature #cardiology
 ---
 
-<!-- NSTEMI criteria b:89494284527-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250722081054.png)
 
 - ST depression **0.5 mm or more in ≥ 2 contiguous leads**

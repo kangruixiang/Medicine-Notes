@@ -8,8 +8,6 @@ date: 2025-11-19
 - tags: #literature #id
 ---
 
-<!-- role of tocilizumab for Covid -->
-
 In patients hospitalized with COVID-19, hypoxemia, and systemic inflammation, ==treatment with tocilizumab== was associated with a ==reduced 28-day mortality==. Tocilizumab, an ==anti-IL-6 receptor== ==monoclonal antibody==, inhibits binding of IL-6 to its receptors, thereby blocking IL-6 signaling and decreasing inflammation. Early in the COVID-19 pandemic, it became evident that some patients with COVID-19 developed an acute hyperinflammatory syndrome characterized by elevations in proinflammatory cytokines and multiorgan failure. Although data were lacking, tocilizumab was used with the intent to mitigate this hyperinflammatory syndrome.
 
 There have now been several randomized controlled trials (RCTs) investigating the role of tocilizumab in the treatment of COVID-19. Two of these RCTs, ==RECOVERY== and ==REMAP-CAP==, reported improved outcomes with tocilizumab in patients who were critically ill. Both trials permitted patients to be ==receiving mechanical ventilation== at time of random assignment, and both initiated tocilizumab ==early== in the hospital and ICU course. Taken together, these studies suggest that tocilizumab may be of greatest benefit when administered early and in patients with an inflammatory phenotype and rapidly progressive disease.

@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- histopathology of various lung cancers b:1534776914437-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241011100135.png)Histopathologic features of SCLC, adenocarcinoma, SCC, and LCC. Abbreviations: SCLC, small cell lung cancer; SCC,
 
 squamous cell carcinoma; LCC, large cell carcinoma.

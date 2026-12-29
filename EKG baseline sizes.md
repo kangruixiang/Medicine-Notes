@@ -7,7 +7,6 @@ date: 2025-07-22
 - related: [[EKG basics]]
 - tags: #literature #cardiology
 ---
-<!-- EKG what does small and big box mean b:1520860245268-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250722081449.png)
 

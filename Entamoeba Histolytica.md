@@ -4,11 +4,7 @@ date: 2020-09-07
 
 # Entamoeba Histolytica
 
-<!-- A 43-year-old man comes to the emergency department due to 4 days of fever, malaise, nausea, anorexia, and right upper quadrant abdominal pain. The patient was diagnosed with chronic hepatitis C infection 2 years ago but has not received any treatment. He has no other medical problems and takes no medications. The patient recently returned from a 4-week trip to South America where he had several episodes of diarrhea that improved with oral ciprofloxacin. He has been home for 2 months and has not had recurrences of the diarrhea. The patient does not use tobacco or alcohol but has a remote history of injection drug use. He has a dog that lives with him. Temperature is 38.3 C (101 F), blood pressure is 140/90 mm Hg, and pulse is 110/min. The abdomen is soft and nondistended with marked right upper quadrant tenderness. Ultrasonography reveals a 6-cm hypoechoic lesion in the right hepatic lobe. Fine-needle aspiration of the lesion reveals thick, dark brown fluid. Gram stain of the fluid is negative for microorganisms. Which of the following is the most likely cause of this patient's current condition? b:312391592419-->
-
 Entamoeba infection
-
-<!-- entamoeba histolytica risk, sx, dx, rx b:68488102828-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200713164843369.png)
 

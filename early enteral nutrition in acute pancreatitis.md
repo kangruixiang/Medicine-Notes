@@ -8,8 +8,6 @@ date: 2025-10-31
 - tags: #literature #GI
 ---
 
-<!-- when to start nutrition in pancreatitis? -->
-
 This patient has severe pancreatitis and has developed numerous complications from his disease, including acute respiratory failure from ARDS and acute renal failure. He has been stabilized over 2 days in the ICU and is now hemodynamically stable and improving from a respiratory standpoint. It is reasonable to consider a nutritional strategy for him at this time, as he is a few days into his disease course and is likely to be receiving ventilation for at least a few more days.
 
 Numerous studies have demonstrated that patients with severe pancreatitis can be ==fed enterally== without increasing complications or worsening outcomes. Given this patient's alcohol use disorder, he is likely at increased ==risk for refeeding syndrome==. Therefore, enteral nutrition should be started at a ==lower rate==, with close ==monitoring of serum electrolyte levels==, including potassium, phosphorus, and magnesium levels, during the first few days as nutritional support is increased to delivery of goal kilocalories.

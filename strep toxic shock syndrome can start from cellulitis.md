@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #id
 ---
 
-<!-- strep toxic shock syndrome treatment -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251017205508.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251017205515.png)

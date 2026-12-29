@@ -8,7 +8,6 @@ date: 2022-12-04
 - tags: #permanent #pulmonology
 
 ---
-<!-- LAM disease CT image characteristics b:1545304358483-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20231222194654.png)
 

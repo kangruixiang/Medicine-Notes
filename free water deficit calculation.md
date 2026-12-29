@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #nephrology
 ---
 
-<!-- how to calculate free water b:1488537281588-->
-
 Free water deficit is calculated by taking into account the patient's total body water (as a function of sex and weight) and plasma Na+:
 
 $$

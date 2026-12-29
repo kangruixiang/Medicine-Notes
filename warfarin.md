@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ---
 
-<!-- warfarin reversal how b:1692058886035-->
-
 **Warfarin** is an anticoagulant commonly used in the treatment of atrial fibrillation and venous thromboembolism. Effects arise from the inhibition of vitamin K recycling, which reduces circulating levels of vitamin K-dependent clotting factors II, VII, IX, and X. The major risk of therapy is bleeding-associated complications, particularly **intracranial hemorrhage**.
 
 Patients on warfarin with intracranial hemorrhage require urgent **warfarin reversal** to prevent the propagation of hemorrhage; this is accomplished by administering the following:

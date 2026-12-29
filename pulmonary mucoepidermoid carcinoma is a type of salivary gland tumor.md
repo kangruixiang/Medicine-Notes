@@ -7,15 +7,12 @@ date: 2024-10-21
 - related: [[lung mass and cancer]]
 - tags: #literature #pulmonology
 ---
-<!-- c:896271632067 -->
 
 - disease: ==1.pulmonary mucoepidermal carcinoma==
 - patient/sx: ==2.grow very large, can be endobronchial==
 - mutation: ==2.fusion transcript t(11;19)(q21;p13), between the mucoepidermoid carcinoma translocated 1 (_MECT1_) gene on chromosome 19p13 and mastermind-like 2 (_MAML2_) on chromosome 11q21==
 - histology: ==2.mucinous cells==
 - treatment: ==2.surgical resection==
-
-<!-- pulmonary mucoepidermal carcinoma etiology, other ddx and comparisons b:1102783085584-->
 
 Pulmonary mucoepidermoid carcinomas, particularly when high grade, can be difficult to distinguish from adenosquamous cell carcinomas of the lung. Histologically, they can be distinguished by the ==presence of mucus secreting==, ==squamous==, and ==intermediate cells in a variety of architectural patterns== (Figure 4). The mucus-secreting cells stain positive for periodic acid–Schiff and mucicarmine stains. The ==fusion transcript t(11;19)(q21;p13==), between the ==mucoepidermoid carcinoma translocated 1 (_MECT1_) gene on chromosome 19p13== and ==mastermind-like 2 (_MAML2_) on chromosome 11q21== has recently been identified in most pulmonary mucoepidermoid carcinomas.
 

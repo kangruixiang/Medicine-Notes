@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 04 Postoperative
 
-<!-- post operative chest pain causes.. b:913701678661-->
-
 Post-operative chest pain should alert the clinician to two main diagnoses: **myocardial infarction (MI)** and **pulmonary embolism (PE)**.
 
 ## MI
-
-<!-- post operative MI time, cause, diagnosis, treatment.. b:880023066755-->
 
 Myocardial infarction (MI) may occur during or after the operation. The greatest risk of MI perioperatively is **48 hours after the operation**. MI can be triggered by hypotension (e.g. blood loss, anesthetic vasodilation) and/or tachycardia (e.g. pain) which may result in a mismatch of myocardial oxygen supply and demand.
 
@@ -31,8 +27,6 @@ The treatment for MI during surgery and MI postoperatively is **statin and aspir
 
 ## PE
 
-<!-- post operative PE time, risk patients, diagnosis, prevention.. b:559564375453-->
-
 Pulmonary embolism (PE) typically occurs around post-operative day 5-7. **Cancer patients** and **immobilized patients** are at highest risk.
 
 D-dimer is typically **not useful** in the post-operative period as it is very often elevated **due to the surgery itself (i.e. bleeding, thrombosis, inflammatory response)**.
@@ -46,20 +40,14 @@ The following therapies are used to prevent atelectasis, pneumonia, and pulmonar
 
 # Malignant Hyperthermia
 
-<!-- malignant hyperthermia inheritance, pathogenesis.. b:596955208285-->
-
 Malignant hyperthermia is a hereditary condition induced by certain anesthetic agents characterized by **massive release of intracellular calcium from the sarcoplasmic reticulum**.
 
 The inheritance of malignant hyperthermia is **autosomal dominant**. Malignant hyperthermia is associated with mutations in the **ryanodine receptor** and, less commonly, the **dihydropyridine receptor**.
-
-<!-- most common malignant hyperthermia causes.. b:1335699617371-->
 
 The most common pharmacologic causes of malignant hyperthermia are:
 
 - **Inhalational halogenated anesthetics** (e.g. halothane)
 - **Succinylcholine**
-
-<!-- malignant hyperthermia symptoms.. b:1125741152717-->
 
 The increased intracellular calcium within muscle cells leads to a hypermetabolic state and is a direct cause of the presenting signs and symptoms, which include:
 
@@ -75,13 +63,9 @@ Systemic and local conditions related to unmanaged hyperthermia include:
 - **Arrhythmias** (due to hyperkalemia and hypercalcemia from rhabdomyolysis)
 - **Disseminated intravascular coagulation** (DIC)
 
-<!-- malignant hyperthermia treatment.. b:1566377713226-->
-
 The initial step in management of malignant hyperthermia is **discontinuing the offending agent**. The only treatment for malignant hyperthermia is **dantrolene**, a muscle relaxant that disrupts excitation-contraction coupling in muscle cells. Supportive management of hyperthermia (e.g. evaporative cooling, cold inhaled O2, cold GI lavage, cool IV fluids) should be initiated as needed.
 
 # Pulmonary Aspiration
-
-<!-- pulmonary aspiration risks.. b:1483089629654-->
 
 Pulmonary aspiration is the process of introducing a nonpulmonary substance to the tracheobronchial tree. Risk factors for a pulmonary aspiration include:
 
@@ -96,19 +80,13 @@ Pulmonary aspiration is the process of introducing a nonpulmonary substance to t
 - **Vomiting**
 - **Esophageal problems** (such as acid reflux)
 
-<!-- pulmonary aspiration locations with different positions.. b:739041619140-->
-
 Aspiration contents are usually located in characteristic locations due to the increased diameter and more vertical angle of the right bronchus compared to the left:
 
 - **Upper segment of the right lower lobe (if supine)**
 - **Lower segment of the right lower lobe (if standing or sitting)**
 - **Upper segment of the right upper lobe (if patient is prone)**
 
-<!-- pulmonary aspiration diagnosis.. b:1278095430074-->
-
 A pulmonary aspiration is typically diagnosed both **clinically (if witnessed) and by chest x-ray.**
-
-<!-- pulmonary aspiration PE.. b:326584478183-->
 
 On physical exam, patients with a pulmonary aspiration typically present with:
 
@@ -120,8 +98,6 @@ On physical exam, patients with a pulmonary aspiration typically present with:
 - **Crackles on auscultation**
 
 ## Treatment
-
-<!-- pulmonary aspiration treatment, prevention, complications.. b:1248922829415-->
 
 A witnessed pulmonary aspiration may be treated by **turning the patient’s head and applying suction to allow drainage of the oropharynx.**
 
@@ -143,8 +119,6 @@ If left untreated, a pulmonary aspiration may cause:
 
 # Pneumothorax
 
-<!-- intraoperative tension pneumothorax pathogenesis, symptoms, treatment.. b:806390218512-->
-
 An intraoperative tension pneumothorax may develop **in patients with weak or traumatized lungs during positive pressure ventilation** (e.g. chronic tuberculosis or recent blunt trauma with broken ribs).
 
 Classically, patients with an intraoperative tension pneumothorax become **progressively harder to ventilate with deteriorating vital signs and decreased breath sounds unilaterally.**
@@ -154,8 +128,6 @@ An intraoperative tension pneumothorax may be managed by **needle decompression 
 If a tension pneumothorax develops during an abdominal surgery, **needle decompression may be achieved through the diaphragm.**
 
 # Fever
-
-<!-- postoperative fever causes, timeline.. b:965553083548-->
 
 Causes of postoperative fever begin with **malignant hyperthermia**. Suspect this etiology in a patient that develops high fever (typically > 40°C (104°F)) shortly after administration of the anesthetic. IV dantrolene, 100% O2, and cooling blankets are warranted.
 
@@ -192,8 +164,6 @@ Drug fever is typically a diagnosis of exclusion. It is often associated with us
 
 # Atelectasis
 
-<!-- ignore.. b:1041157990416-->
-
 Atelectasis is lobar or segmental collapse of the lung that causes decreased lung volume. It is classified by pathophysiology (obstructive or nonobstructive), location, and amount of involved lung.
 
 Postoperative atelectasis is usually due to accumulation of pharyngeal secretions, the tongue prolapsing posteriorly into the pharynx, airway tissue edema, or residual anesthetic effects. Postoperative pain can also interfere with spontaneous deep breathing and coughing, which decreases the functional residual capacity and worsens the atelectasis. Atelectasis is more common following abdominal and thoracoabdominal procedures. Large areas of atelectasis may cause significant ventilation-perfusion mismatch, leading to hypoxemia and increased work of breathing (eg, dyspnea, tachypnea). These manifestations typically start after the patient has left the post-anesthesia care unit, become most severe during the **second postoperative night**, and can last up to 5 days.
@@ -202,16 +172,12 @@ As compensation for the hypoxemia, patients usually hyperventilate and develop r
 
 # Pulmonary
 
-<!-- postoperative pulmonary complications, risks, preoperative prevention, postoperative treatment.. b:1199189053094-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12161.jpg)
 
 - abx not useful to prevent pneumonia. Only use abx if obvious infections or emergency surgery
 - COPD/asthma patients: controll with glucocorticoids/beta agonists. Delay elective surgery. Use preoperative glucocorticoids if uncontrolled and emergent surgery
 
 # Ileus
-
-<!-- postoperative paralytic ileus is, causes, risks.. b:149588308681-->
 
 A postoperative paralytic ileus refers to the **severe constipation and overall intestinal atony following an abdominal or non-abdominal surgery.**
 
@@ -238,8 +204,6 @@ Contributors to PPI include increased splanchnic nerve sympathetic tone followin
 
 ## Symptoms
 
-<!-- postoperative ileus symptoms, PE.. b:716532578814-->
-
 Patients with a postoperative paralytic ileus symptomatically present with:
 
 - **Abdominal distention**
@@ -258,8 +222,6 @@ Patients with a postoperative paralytic ileus typically present with the followi
 
 ## Diagnosis
 
-<!-- postoperative ileus diagnosis.. b:1182764496573-->
-
 The diagnosis of a postoperative paralytic ileus is typically a **diagnosis of exclusion, however an abdominal x-ray may be used to rule out obstruction.**
 
 Classically on abdominal imaging, patients with a postoperative paralytic ileus demonstrate:
@@ -272,8 +234,6 @@ Notably, a mechanical small bowel obstruction will have an identifiable transiti
 
 ## Management
 
-<!-- postoperative ileus management.. b:194565245894-->
-
 The management of a postoperative paralytic ileus is typically supportive therapy including:
 
 - **Correcting electrolyte abnormalities**
@@ -285,8 +245,6 @@ Acute colonic pseudo-obstruction (aka Ogilvie's syndrome) should be suspected in
 
 # Urinary Retention
 
-<!-- postoperative urinary retention causes.. b:1008259857649-->
-
 Urinary retention is common problem postoperatively. Risk factors for postoperative urinary retention include:\*\*\*\*
 
 - **Pain medications (e.g. opioids)**
@@ -296,16 +254,12 @@ Urinary retention is common problem postoperatively. Risk factors for postoperat
 - **Pelvic surgeries/manipulation (e.g. rectal stimulation can reflexively inhibit bladder contraction)**
 - **Postoperative day 1 - 3**
 
-<!-- postoperative urinary retention symptoms.. b:599046312750-->
-
 Postoperative urinary retention is common after surgery in the abdomen, pelvis, rectum, or groin. Patients will present with:
 
 - **Urgency**
 - **Discomfort**
 - **Fullness on palpation of bladder**
 - **Inability to void**
-
-<!-- postoperative urinary retention management.. b:210306096892-->
 
 The first step in managing a postoperative patient with bladder distention and urinary retention is **“in and out” catheterization (straight catheterization).**
 
@@ -316,8 +270,6 @@ Patients with low urinary output, less than 0.5mL/kg/hour, who have had urinary 
 Urinary sodium less than **20 mEq/L** is suggestive of dehydration while more than **40 mEq/L** is suggestive of acute renal failure.
 
 # Wounds
-
-<!-- 4 types of wounds.. b:1701127545022-->
 
 The four types of wounds include:
 
@@ -333,8 +285,6 @@ A clean-contaminated wound is similar to a clean wound, but **with GI, GU, or re
 A contaminated wound is **direct contact of GI, GU, or respiratory contents with wound**. An example is traumatic wound with GI, GU, or respiratory matter.
 
 A dirty wound is **active infection within wound**. An example is infected surgical wound with abscess.
-
-<!-- 4 types of wound healing.. b:781481857323-->
 
 The four types of wound healing include:
 
@@ -355,8 +305,6 @@ Dressings are required for open wounds for the **first 48 hours after closure**.
 
 ## Delayed Healing
 
-<!-- delayed wound healing systemic and local factors.. b:1140781984682-->
-
 _Systemic_ factors that may inhibit and/or delay wound healing are:
 
 - **Malnutrition**
@@ -374,8 +322,6 @@ _Local_ factors that may inhibit and/or delay wound healing are:
 
 ## Wound Dehiscence
 
-<!-- wound dehiscience is, cause, management.. b:1405353898590-->
-
 Wound dehiscence is when a **wound breaks open along surgical suture**, typically occurs around post-operative day 5.
 
 **Wound dehiscence** can appear to be intact, but large amount of “salmon-colored” (peritoneal) fluid soaks the dressing.
@@ -387,8 +333,6 @@ Wound dehiscence requires **re-operation to prevent evisceration**.
 Surgery may not be necessary in cases where only part of the incision has opened and where the fascia remains intact. To assess whether the patient needs surgery, **sutures or staples must be removed from the affected portion of the incision and the wound must be probed with cotton-tipped applicators**.
 
 ## Fistula
-
-<!-- GI fistula cause, management.. b:1116945809291-->
 
 A gastrointestinal fistula usually occurs as a complication of **abdominal surgery** and is often recognized **when bowel contents leak through a surgical wound or drain site**.
 
@@ -404,8 +348,6 @@ Most will heal in several weeks; however, when fistulas fail to heal use the _**
 General management of a freely draining fistula centers on **ordering NPO status, fluid and electrolyte replacement, and intensive protection of the abdominal wall** to prevent erosion.
 
 # Transfusion reactions
-
-<!-- transfusion reactions and symptoms.. b:81727976973-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14871.jpg)
 

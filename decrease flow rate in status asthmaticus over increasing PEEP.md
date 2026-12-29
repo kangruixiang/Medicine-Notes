@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #icu
 ---
 
-<!-- status asthmaticus ventilator principles b:559202131822-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250917134618.png)
 
 Figure 1 demonstrates an elevated peak inspiratory pressure, a significant plateau pressure gradient, and continuing flow at end expiration. These findings in this clinical scenario are strongly suggestive of a diagnosis of ==status asthmaticus==. General principles of mechanical ventilation in status asthmaticus include controlled hypoventilation with a ==low tidal volume==, ==respiratory rate==, and ==long expiratory time== to reduce dynamic hyperinflation and the resulting risk of barotrauma. Of the choices available, decreasing the respiratory rate is the most reasonable first option to consider in this setting.

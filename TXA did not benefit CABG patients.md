@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #hemeonc
 ---
 
-<!-- TXA in CABG patients -->
-
 In the ==ATACAS trial==, >4,600 patients ==undergoing CABG== received tranexamic acid ==30 min after induction==. The ==primary outcome== was a composite of death and thrombotic complications and ==was not different== between the groups. While there was a reduction in the incidence of major hemorrhage after surgery, there was also an ==increase in the incidence of seizures==.[^1][^2]
 
 [^1]: [[SEEK Questionnaires]]

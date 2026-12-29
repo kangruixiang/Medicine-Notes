@@ -8,8 +8,6 @@ date: 2025-09-10
 - tags: #literature #icu #pulmonology
 ---
 
-<!-- GPA or Wegener treatment b:694451081905-->
-
 It's important to know if you are treating with induction or just maintenance.
 
 For patients with life-threatening disease or organ failure, such as in this case, the induction phase of treatment entails a combination of ==high dose glucocorticoids and either cyclophosphamide== or ==rituximab==.

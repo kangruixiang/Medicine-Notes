@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 24 HF Basics
 
-<!-- HF pathogenesis b:173124080986-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/201SyDy.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6bOnrZz.jpg)
@@ -72,8 +70,6 @@ date: 2020-09-07
 
 - domino effect: LV failure leads to high pressure in venous system, JVD and edema
 
-<!-- HF water retention pathogenesis b:10343189840-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/r7IW5vU.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ReBAEPy.jpg)
@@ -106,8 +102,6 @@ date: 2020-09-07
 - Salty peanut stream: nesiritide causes natriuresis
 
 # Symptoms
-
-<!-- HF symptoms, left and right. Backward and forward failure, lung biopsy, JVP b:886726590548-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LbKcMlR.jpg)
 
@@ -154,16 +148,12 @@ date: 2020-09-07
 
 ## Heart Sounds
 
-<!-- heart failure heart sounds b:30468256105-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/IYbYfix.jpg)
 
 - S3 in question: left heart failing, pressure high in LA
 - S4: more often in diastolic HF
 
 # Diagnosis
-
-<!-- HF diagnosis b:876180815602-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RxGMzhX.jpg)
 

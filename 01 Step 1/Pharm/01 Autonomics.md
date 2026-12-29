@@ -4,28 +4,20 @@ date: 2020-09-07
 
 # 01 Autonomics
 
-<!-- Sympathomimetics are, include, suffix.. b:723397637987-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - NE acts as NT (e.g. BP); E acts as hormone (e.g. stress induced)
 - fight or flight Sympathetic mime: sympathomimetic
 
-<!-- sympathetic receptors are, G receptors.. b:767477642251-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - QISS: alpha-1, alpha-2, beta-1, beta-2 receptors are coupled to Gq, Gi, Gs, Gs respectively
-
-<!-- alpha 1 receptor agonist 2nd messenger.. b:70206675538-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Alpha scouts: alpha receptor agonists
 - Single lit alpha candle: alpha-1 agonist
 - 3 "dags": alpha-1 receptor coupled to Gq -> IP3-DAG cascade
-
-<!-- alpha 1 receptor activation results.. b:1002403514522-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -41,16 +33,12 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/8fVxhte.jpg)
 
-<!-- alpha 2 receptor main function, second messenger, MOA.. b:410362837070-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Two lit alpha candles: alpha-2 agonist
 - "No sympathy": alpha-2 agonists are sympatholytics (act centrally to decrease sympathetic tone)
 - Packed up alpha-2 camp tent: alpha-2 receptor coupled to Gi -> decreased cAMP
 - Alpha-2 scout packing up presynaptic wire: presynaptic alpha-2 receptors cause inhibition of neurotransmitter release
-
-<!-- alpha 2 receptor activation result.. b:1079731106471-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -66,13 +54,9 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
 
-<!-- beta receptor activation main effect.. b:548783665796-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - βand cAMP: beta receptor agonists increase cyclic AMP (cAMP)
-
-<!-- beta 1 receptor activation result.. b:6107151211-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -85,8 +69,6 @@ date: 2020-09-07
 - Open rain umbrella: beta-1 activation increases renin release (JGA cells), increase BP/volume
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Fj6WQYq.jpg)
-
-<!-- beta 2 receptor activation result, drug suffix.. b:392399993607-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -107,14 +89,10 @@ date: 2020-09-07
 
 ## Drugs
 
-<!-- phenylephrine MOA.. b:136605999820-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Flannel friends: phenylephrine (alpha-1 agonist)
 - Flannel friend holding single alpha candle: phenylephrine is an alpha-1 agonist
-
-<!-- phenylephrine treats.. b:1528190210658-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -122,8 +100,6 @@ date: 2020-09-07
 - Flannel friend's binoculars: phenylephrine causes mydriasis (activates alpha-1 at pupillary dilator muscle)
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
-
-<!-- phenylephrine result on BP, heart.. b:843170695612-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -133,14 +109,10 @@ date: 2020-09-07
 - Flannel friend's low dangling heart watch: phenylephrine causes reflex bradycardia (response to alpha-1 increase in MAP)
 - Pts with reduced autonomic function (diabetic neuropathy) can't have baroreceptor reflex = very high pressure in response
 
-<!-- Norepinephrine MOA.. b:1328238643348-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - North compass: NORepinephrine (alpha>beta1 agonist) - a1, a2
 - North scout blowing beta-1 bugle: norepinephrine has some beta-1 activity (primarily an ALPHA AGONIST)
-
-<!-- NE result on BP, heart.. b:284199546414-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -152,21 +124,15 @@ date: 2020-09-07
 - Norepinephrine increases pulse pressure (b2 activity)
 - Norepinephrine increases PULSE PRESSURE, difference between systolic and diastolic (beta-1 increase in contractility)
 
-<!-- septic shock sympathomimetics treatment.. b:263203570163-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Septic tank: septic shock (phenylephrine and norepinephrine increase SVR and venous return to treat distributive/hypovolemic shock)
-
-<!-- dobutamine MOA.. b:676064473349-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - "Just DO BUgling": DOBUtamine (beta-1>beta-2 agonist)
 - Beta-1 bugle: dobutamine is primarily a beta-1 agonist
 - "Just DO BUgling" friend's beta-2 tuba: dobutamine has some beta-2 activity (primarily a BETA-1 AGONIST)
-
-<!-- dobutamine result on heart, BP.. b:900661656691-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -176,21 +142,15 @@ date: 2020-09-07
 - Dobutamine increases systolic pressure (beta-1 increase in CO)
 - Dobutamine can decrease diastolic pressure (beta-2 arteriolar dilation)
 
-<!-- dobutamine treats, uses.. b:809719728199-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Batteries fallen out of heart flashlight: dobutamine can be used in cardiogenic shock
 - Dead heart batteries: cardiogenic shock (dobutamine increases contractility and CO to treat cardiogenic shock)
 - Dobutamine used for stress test (make heart work more without exercise )
 
-<!-- isoproterenol MOA.. b:740477856225-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - "Iso-pro-tunnel" between beta-1 and beta-2 camps: isoproterenol (beta-1=beta-2 agonist)
-
-<!-- isoproterenol effect on heart and BP.. b:56772120767-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -202,14 +162,10 @@ date: 2020-09-07
 - Isoproterenol decreases diastolic pressure (beta-2 arteriolar dilation)
 - dangling DIAmond earrings: decreased DIAstolic pressure (beta-2 vasodilation and decreased SVR)
 
-<!-- terbutaline MOA, treats.. b:235893996836-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - "Do not disTURB": TERButaline prevents premature labor (beta-2 relaxes the uterus)
 - "I DREAM of band camp": ritoDRINE prevents premature labor (beta-2 relaxes the uterus)
-
-<!-- epinephrine MOA, result on BP, heart.. b:373050503458-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
@@ -223,16 +179,12 @@ date: 2020-09-07
 - Epinephrine can decrease diastolic pressure (beta-2 arteriolar dilation)
 - Epinephrine increases PULSE PRESSURE, difference between systolic and diastolic (beta-1 increase in contractility)
 
-<!-- epinephrine treats.. b:386891280192-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L4Nxc04.jpg)
 
 - Beta-2 tuba girl's EPIC inhaler: epinephrine causes bronchodilation (beta-2 effects)
 - "Anna + Phil": anaphylactic shock (epinephrine increases SVR and bronchodilates to treat anaphylactic shock) a1 for vasoconstriction, b1 for blood flow to tissues, b2 for bronchodilation
 
 # Indirect Sympathomimetics
-
-<!-- indirect sympathomimetics include, action site, normal cycle.. b:58285627240-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
@@ -249,20 +201,14 @@ date: 2020-09-07
 - Hauled in catfish NET: norepinephrine transporter (NET) transports norepinephrine (and dopamine) back into the presynaptic neuron
 - NET DAT catfish: dopamine transporter (DAT) transports dopamine back to the presynaptic neuron
 
-<!-- metyrosine is, MOA.. b:223118554634-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - "My tire!": metyrosine (a tyrosine analog) prevents conversion of tyrosine to L-DOPA
-
-<!-- cocaine MOA.. b:52782358729-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Hot cocoa: cocaine
 - Hot cocoa scout ignoring catfish net: cocaine inhibits the norepinephrine transporter (NET and dopamine transporter (DAT)
-
-<!-- cocaine effects.. b:506661977381-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
@@ -271,26 +217,18 @@ date: 2020-09-07
 - Constricted red crown: cocaine can cause coronary vasospasm and myocardial ischemia
 - Constricted net on anvil: cocaine induced coronary vasospasm can cause angina
 
-<!-- cocaine induced hypertension. Do not use this drug.. b:50042020854-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - High pressure blocked bugle: beta-blockers can cause severe hypertension in cocaine intoxication (unopposed alpha-1 stimulation)
-
-<!-- atomoxetine MOA, treats.. b:14117863420-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Atom next to empty net: atomoxetine (NET inhibitor)
 - Distracting HD TV: atomoxetine treats attention deficit and hyperactivity disorder (ADHD)
 
-<!-- reserpine MOA.. b:357253424338-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Serpent blocking "V" mat: reserpine inhibits VMAT, depleting neurotransmitter stores
-
-<!-- amphetamine methylphenidate MOA, treats.. b:1715279703963-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
@@ -299,28 +237,20 @@ date: 2020-09-07
 - Friend Date on HDTV: methylphenidate (an amphetamine derivative) treats ADHD
 - Untouched dinner: stimulants (e.g. amphetamines, methylphenidate, modafinil) suppress appetite
 
-<!-- modafinil treats.. b:395225182868-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Sleeping scout hitting "sleep mode": modafinil is a stimulant used to treat narcolepsy
 - Untouched dinner: stimulants (e.g. amphetamines, methylphenidate, modafinil) suppress appetite
 
-<!-- appetite suppressor includes.. b:16833419808-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Untouched dinner: stimulants (e.g. amphetamines, methylphenidate, modafinil) suppress appetite
-
-<!-- dopamine receptors, G receptors.. b:974371058491-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
 - Single rope swing: D1 receptor
 - Double rope swing: D2 receptor
 - Dope rope SwIng: D1 and D2 are coupled to Gs and Gi, respectively
-
-<!-- Dopamine low, medium, high dose result.. b:1365590355934-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/E9V42zW.jpg)
 
@@ -331,20 +261,14 @@ date: 2020-09-07
 
 # Alpha drugs
 
-<!-- clonidine MOA.. b:1464129112409-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Claw weapon: clonidine (alpha-2 agonist)
 - 2 lit alpha candles: alpha-2 receptor agonist
 
-<!-- alpha 2 activation result.. b:145440313074-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Brain-shaped platform: alpha-2 agonists given systemically affect the CNS (inhibition of sympathetic tone -> reduced blood pressure)
-
-<!-- clonidine treats.. b:1258753904995-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
@@ -354,36 +278,26 @@ date: 2020-09-07
 - Distracting mirror: clonidine can be used to treat ADHD
 - Tourette's marionette: alpha-2 agonists (e.g. clonidine) are useful in the management Tourette's syndrome
 
-<!-- a-methyldopa MOA.. b:1299171741290-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Alpha shaped rope: a-methyldopa (alpha-2 agonist)
 - 2 lit alpha candles: alpha-2 receptor agonist
-
-<!-- alpha 2 activation result.. b:430172684105-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Brain-shaped platform: alpha-2 agonists given systemically affect the CNS (inhibition of sympathetic tone -> reduced blood pressure)
 - High pressure pipes: a-methyldopa treats hypertension (reduced sympathetic tone)
 
-<!-- a-methyldopa uses, SE.. b:783771987855-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Pregnant: a-methyldopa is primarily used to treat gestational hypertension
 - Lupus wolf: a-methyldopa can cause a lupus-like syndrome
-
-<!-- tizanidine MOA, use.. b:640659562065-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - To X-tine: tizanidine (alpha-2 agonist)
 - 2 lit alpha candles: alpha-2 receptor agonist
 - Relaxing chair: tizanidine (alpha-2 agonist) is a muscle relaxant
-
-<!-- phentolamine MOA, result.. b:1146397463579-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
@@ -393,36 +307,26 @@ date: 2020-09-07
 - Hot cocoa: alpha antagonists (e.g. phentolamine) can be used to treat cocaine toxicity (avoid beta blockers due to unopposed alpha vasoconstriction)
 - Mousetrap protecting wine and cheese: MAO inhibitors can prevent the metabolism of tyramine -> hypertensive crisis (treat with alpha blockers e.g. phentolamine)
 
-<!-- phenoxybenzamine MOA, treats.. b:481215109990-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Irreversible phoenix tattoo: phenoxybenzamine (irreversible alpha-1 and alpha-2 receptor antagonist)
 - Hot cocoa: alpha antagonists (e.g. phentolamine) can be used to treat cocaine toxicity (avoid beta blockers due to unopposed alpha vasoconstriction)
-
-<!-- tyramine found in, metabolized by, result, treat with.. b:45966182959-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Wine and aged cheese contain the sympathomimetic tyramine (metabolized by monoamine oxidase-A (MAO-A))
 - Mousetrap protecting wine and cheese: MAO inhibitors can prevent the metabolism of tyramine -> hypertensive crisis (treat with alpha blockers e.g. phentolamine)
 
-<!-- pheochromocytoma is, symptoms, pathogenesis, treats with.. b:478876505017-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Frozen colorful dessert: pheochromocytoma (catecholamine secreting tumor of the adrenal medulla)
 - Brain freeze: catecholamine excess in pheochromocytoma causes headaches, hypertension, palpitations, sweating (use alpha blockers (e.g. phentolamine) preoperatively to control blood pressure)
-
-<!-- alpha receptor antagonist result.. b:156786364743-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - Tiltable: alpha receptor antagonists can cause orthostatic hypotension (alpha-1 antagonist effect)
 - Heart shaped reflex hammer: alpha blocker induced hypotension causes reflex tachycardia
 - Dilated sleeves: alpha-1 antagonists "-osins" cause vasodilation
-
-<!-- alpha 1 antagonists include, uses.. b:868422492758-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
@@ -432,8 +336,6 @@ date: 2020-09-07
 - Praying opera singer: prazosin (alpha-1 antagonist)
 - PTSD dog tags: prazosin can be used to treat PTSD
 
-<!-- alpha 2 antagonists include, treats.. b:1157711516210-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b1XQjII.jpg)
 
 - 2 extinguished alpha candles: alpha-2 receptor antagonist
@@ -442,14 +344,10 @@ date: 2020-09-07
 
 # Beta drugs
 
-<!-- beta blockers symbols and suffix.. b:1492758252616-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - Muted beta-1 bugle and beta-2 tuba: beta adrenergic receptor antagonists (beta blockers)
 - Brahm's LOLlaby : "-lol" suffix of beta blockers (e.g. propranolol, metoprolol, atenolol)
-
-<!-- beta blocker heart effect MOA.. b:53163709258-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
@@ -457,14 +355,10 @@ date: 2020-09-07
 - Music notes: beta blockers suppress activity at the SA and AV nodes (by antagonizing beta-1 receptors) (chronotropy)
 - Low dangling heart watch: inhibition of SA node activity can cause bradycardia
 
-<!-- beta 1 selective antagonists include.. b:481088812225-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - A-BEAM spotlight on beta-1 bugler: beta-1 selective antagonists (e.g. Atenolol, Betaxolol, Esmolol, Acebutolol, Metoprolol) A through M
 - Nebivolol
-
-<!-- beta 1 antagonists effect and uses.. b:677474490554-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
@@ -472,14 +366,10 @@ date: 2020-09-07
 - Broken heart strings under A-BEAM spotlight: cardioselective beta blockers are useful in the acute treatment of MI and other acute coronary syndromes (ACS)
 - Failing heart balloon in the A-BEAM spotlight: cardioselective beta blockers are useful in the management of chronic heart failure
 
-<!-- carvedilol MOA, uses.. b:961445941905-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - Extinguished alpha candle on CARVED candleholder: carvedilol is a nonselective beta blocker and alpha-1 blocker
 - CARVED candleholder next to failing heart: carvedilol (in addition to cardioselective beta blockers) is useful in the management of chronic heart failure.
-
-<!-- beta blocker angina, MI, other heart conditions, MOA.. b:1456862111950-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
@@ -490,14 +380,10 @@ date: 2020-09-07
 - Big obstructed heart bag: beta blockers are useful in the management of hypertrophic obstructive cardiomyopathy. Slow down heart, allow more filling
 - Rhythm inducing record: beta blockers have antiarrhythmic properties
 
-<!-- beta blocker and BP, MOA.. b:924166869245-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - High pressure pipes: beta blockers are useful in the treatment of hypertension (especially in patients with heart failure or post-MI). Decrease CO
 - Closed rain umbrella with blocked beta-1 bugle: beta blockers inhibit production of renin (antagonize beta-1 receptors at the JGA)
-
-<!-- labetalol MOA, effect, uses.. b:656164628455-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
@@ -507,14 +393,10 @@ date: 2020-09-07
 - Emergency stop: labetalol is useful in hypertensive emergency (due to combined alpha and beta blocking effects)
 - Dissected organ pipe with ivy: IV beta blockers (e.g. labetalol, propranolol, esmolol) are useful in the acute management of aortic dissection
 
-<!-- IV beta blockers include, uses.. b:720042276070-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - Ivy: IV beta blockers (e.g. labetalol, esmolol) treat hypertensive emergency
 - Dissected organ pipe with ivy: IV beta blockers (e.g. labetalol, propranolol, esmolol) are useful in the acute management of aortic dissection
-
-<!-- beta blocker other uses.. b:1550313327842-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
@@ -525,23 +407,17 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
 
-<!-- beta blocker SE.. b:1348784434062-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - Droopy trombone: beta blockers can cause impotence in men
 - Remain un-blocked: beta blockers can cause or exacerbate heart block (due to excessive suppression of AV node conduction)
 - Wheezing beta-2 tuba player: nonselective beta blockers can exacerbate asthma and COPD (antagonize beta-2 mediated bronchodilation). Block b1 and b2 causing vasoconstriction
 
-<!-- partial beta blocker includes, CI.. b:1165442088186-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 
 - Agonizing plastic bugle: acebutolol (a selective beta-1 antagonist with partial agonist activity)
 - Agonizing pin: pindolol (a nonselective beta blocker with partial agonist activity)
 - Popping failing heart: beta blockers with partial agonist activity (e.g. pindolol, acebutolol) should be avoided in patients with heart failure or a history of MI
-
-<!-- beta blocker toxicity treatment.. b:1084060814786-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0Yoq4n.jpg)
 

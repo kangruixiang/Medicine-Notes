@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Hirschsprung
 
-<!-- hirschsprung sx, dx b:154133545321-->
-
 This child has signs of intestinal obstruction, including bilious vomiting, abdominal distension, hypoactive bowel sounds, and failure to pass meconium for the first 48 hours of life. These features, plus the explosive expulsion of gas and stool during rectal examination, are a classic presentation of **Hirschsprung disease (HD)**, or congenital aganglionic megacolon. HD, which is usually diagnosed in the neonatal period, is due to failure of neural crest cells to migrate to the distal portion of the colon during development, causing functional obstruction.
 
 However, milder cases may present later in life as **chronic constipation**, **failure to thrive** (decreased growth [<5th percentile]), distended abdomen, **tight anal sphincter**, and **absence of stool in the rectal vault** (as in this patient).

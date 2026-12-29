@@ -8,8 +8,6 @@ date: 2024-09-02
 - tags: #literature #pulmonology
 ---
 
-<!-- when to use azithromycin in mycobacterium abscessus infections b:689412173263-->
-
 - Mycobacterium abscessus is common infection in CF patients
 - check _erm_ gene before treatment
 - if _erm_ gene negative: use azithromycin, highly effective

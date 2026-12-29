@@ -9,13 +9,9 @@ date: 2020-09-07
 
 ## Microcytic anemia
 
-<!-- microcytic anemia types, dx differences b:1065286994307-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200717143725483.png)
 
 ## Thalassemia
-
-<!-- thalassemia rdw, iron studies b:775360974455-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200118105157741.png)
 
@@ -26,7 +22,5 @@ This patient's results are consistent with thalassemia minor, which is common in
 After confirmation of maternal thalassemia, a paternal hemoglobin electrophoresis is indicated to determine the fetal risk of thalassemia major. Maternal conditions requiring partner testing include clinically significant maternal hemoglobinopathies (eg, SS, SC, hemoglobin S/β-thalassemia) as well as carrier states (α- and β-thalassemia minor).
 
 ## Thalaseemia
-
-<!-- thalassemias disorder, types, Hgb b:1570328934968-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200717143652497.png)

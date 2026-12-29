@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 15 ENT
 
-<!-- OTM treatment if pen allergy. Management if recurrence.. b:622296901191-->
-
 ## OTM
 
 - path:
@@ -23,8 +21,6 @@ date: 2020-09-07
 
 ## OTE
 
-<!-- OTE bug beside pseudomonas. Complications.. b:1488655628530-->
-
 - path
 	- infection of outer ear, pinna and canal
 	- swimmer's ear: shower, swimming. **Pseudomonas**
@@ -39,8 +35,6 @@ date: 2020-09-07
 	- rule out **mastoiditis**
 
 ## Mastoiditis
-
-<!-- mastoiditis path, pt, symptoms, diagnosis, treatment.. b:1198110427259-->
 
 - path: infection of **mastoid bones** caused by pseudomonas
 - pt: risk if has ear tubes
@@ -57,8 +51,6 @@ date: 2020-09-07
 
 ## Bacterial
 
-<!-- bacterial sinusitis path, symptoms, diagnosis, treatment b:395494898275-->
-
 - path: URI bugs, strep usually. If recurrent, **foreign body**
 - symptoms
 	- congestion
@@ -73,8 +65,6 @@ date: 2020-09-07
 
 ## Viral - "cold"
 
-<!-- viral sinusitis path, symptoms, diagnosis, treatment b:1625644779939-->
-
 - path: rhinovirus
 - symptoms
 	- congestion
@@ -82,14 +72,9 @@ date: 2020-09-07
 - diagnosis: no xray/CT, PCR, IF. No culture to see if bacterial
 - treatment
 	- Supportive.,
-
-<!-- when to use CT for sinusitis.. b:1361068016266-->
-
 - CT if recurrent viral or bacterial sinusitis to find anatomic defect.
 
 # Pharyngitis
-
-<!-- pharyngitis treatment.. b:645584394384-->
 
 - path: viral (most likely) or GAS
 - symptoms
@@ -101,9 +86,6 @@ date: 2020-09-07
 	- 2 - 3: rapid strep, f/u with culture if negative and really suspicious
 	- greater or equal to 4: treat with antibiotics (amox, clavulanic)
 	- r/out EBV: sorethroat, big spleen
-
-<!-- centor criteria.. b:51414718164-->
-
 - C: no cough
 - E: exudates
 - N: nodes, LAD
@@ -114,8 +96,6 @@ date: 2020-09-07
 
 # Foreign body
 
-<!-- ignore.. b:892209462204-->
-
 - path
 	- kids stick things in places
 	- causes bacterial infection (ear, nose)
@@ -125,8 +105,6 @@ date: 2020-09-07
 
 ## Homeless population
 
-<!-- foreign body in homeless population cause and symptoms.. b:144405498182-->
-
 - path: homeless put coins in ears to prevent insects
 - symptoms: scratching, buzzing
 - treatment
@@ -134,8 +112,6 @@ date: 2020-09-07
 	- use lidocaine to paralyze insect first
 
 # Epistaxis
-
-<!-- epistaxis management for once, recurrent, posterior recurrent.. b:233977446347-->
 
 - path: digital trauma (nose picking) or injury
 - symptoms: unilateral and < 30 min
@@ -146,8 +122,6 @@ date: 2020-09-07
 	- posterior recurrent: packing
 
 # Choanal Atresia
-
-<!-- choanal atresia path, symptoms, diagnosis, treatment.. b:1602529202933-->
 
 - path: path from nose to throat blocked due to **atresia** or **stenosis**. Can't breath through nose
 - symptoms

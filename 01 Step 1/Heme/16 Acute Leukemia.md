@@ -4,16 +4,12 @@ date: 2020-09-07
 
 # 16 Acute Leukemia
 
-<!-- leukemia vs lymphoma.. b:676962299176-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/UwkVoHq.jpg)
 
 - hallmark: increased WBC count in peripheral blood
 - lymphoma: increased WBC in lymph nodes
 
 # Classification
-
-<!-- leukemia classifications.. b:235538903112-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Jkc3I5Z.jpg)
 
@@ -32,8 +28,6 @@ date: 2020-09-07
 - CLL: more mature lymphocytes
 
 # ALL
-
-<!-- ALL demographics, symptoms, histology, surface markers, 2 types.. b:152945268092-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/T9MABEt.jpg)
 
@@ -57,8 +51,6 @@ date: 2020-09-07
 
 ## B ALL
 
-<!-- B ALL pathogenesis, surface marker, treatment, genes and prognosis, association.. b:616401895833-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/m9Jn49j.jpg)
 
 - usually pre B
@@ -80,8 +72,6 @@ date: 2020-09-07
 
 ## T ALL
 
-<!-- T ALL demographics, symptoms, markers.. b:1629277375239-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/5Fnd9Js.jpg)
 
 - older kids
@@ -92,8 +82,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q67kjBs.jpg)
 
 # AML
-
-<!-- AML pathogenesis, demographics, symptoms, histology.. b:387002218728-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/l3hfdLO.jpg)
 
@@ -111,8 +99,6 @@ date: 2020-09-07
 
 ## APML
 
-<!-- AML classification, key type, characteristics.. b:755815928567-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8olMj6K.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/flxiGV0.jpg)
@@ -126,8 +112,6 @@ date: 2020-09-07
 - suspect APML if blasts in periphery and DIC on presentation
 
 # MDS
-
-<!-- MDS is, pathogenesis, symptoms, association.. b:1271718822256-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/TFWO8Hb.jpg)
 

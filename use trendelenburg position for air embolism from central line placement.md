@@ -8,8 +8,6 @@ date: 2025-10-04
 - tags: #literature #icu
 ---
 
-<!-- what to do for air embolism from line placement. Complications? -->
-
 The CT pulmonary angiogram demonstrates a ==large volume of air== in the right atrium, ventricle, and pulmonary outflow tract, with ==leftward bowing of the interventricular septum==, suggestive of acute right heart strain (Figure 1, Figure 2, Figure 3, Figure 4).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251004103000.png)

@@ -8,8 +8,6 @@ date: 2024-10-02
 - tags: #permanent #pulmonology
 ---
 
-<!-- how does a line in relation to heart affect BP? b:461231317760-->
-
 - transducer level is critical for accurate blood pressure
 - transducer higher than level of heart => BP will be lower
 - transducer lower => BP higher

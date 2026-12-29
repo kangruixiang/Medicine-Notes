@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #literature #id
 ---
 
-<!-- lemierre syndrome demographics, pathophysiology, symptoms, imaging b:1607378296523-->
-
 This patient has ==Lemierre syndrome==, also termed postanginal sepsis or ==septic thrombophlebitis of the internal jugular vein==. Proper management requires radiologic visualization of the source of the infection in the neck and antibiotics including coverage for mouth anaerobes.
 
 Lemierre syndrome is a relatively rare infectious ==complication== of ==pharyngitis==, seen most often in otherwise ==healthy young adults==. It is usually caused by species of ==normal mouth flora==, with the most common pathogen isolated being the anaerobe ==_Fusobacterium necrophorum==._ This infection usually follows a case of typical ==pharyngitis== with a lag time of 1 to 3 weeks.  Common clinical findings are antecedent throat pain, fever, rigors, dysphagia, and trismus.  When septic embolization occurs, patients often note ==cough, dyspnea, pleurisy, and hemoptysis==. In as many as one-half of patients, throat and neck symptoms and findings may largely resolve at the time pulmonary manifestations occur. Lung findings seen radiologically are most commonly ==multiple nodules that may cavitate==. Empyema, lung abscesses, necrotizing mediastinitis, and pneumothoraces may also be seen. CT scan in this patient revealed abundant nodules with an area of pleural reaction correlating to his reported left-sided chest pain. After ==pulmonary== involvement, ==joints== are the next most common sites of metastatic infection. Less common sites of involvement are bone, liver, spleen, cardiac valves, and CNS.

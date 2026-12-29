@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Postpartum thyroiditis
 
-<!-- postpartum thyroiditis sx, rx, complications b:897531543045-->
-
 This patient's clinical features (eg, anxiety, palpitations, weight loss, decreased lactation, tremor, moist skin) and suppressed TSH are consistent with thyrotoxicosis. In light of her recent pregnancy, this is most likely due to **postpartum thyroiditis** (PT). PT is characterized by autoimmune inflammation of thyroid follicles and release of preformed thyroid hormone. It is similar to silent thyroiditis but by definition occurs within a year of pregnancy. Both PT and silent thyroiditis are associated with a positive thyroid peroxidase (TPO) antibody assay and are considered variants of chronic lymphocytic (Hashimoto) thyroiditis. PT is more common in women with preexisting autoimmune thyroid disorders and other autoimmune endocrinopathies (eg, type 1 diabetes mellitus) and women may have recurrences with subsequent pregnancies.
 
 Many of the features of hyperthyroidism in PT are mediated by increased responsiveness to catecholamines. Patients with only mild symptoms may not need specific treatment, but those with bothersome symptoms should be treated with **beta blockers** (eg, atenolol, propranolol). Although most beta blockers are excreted in breast milk in small amounts, their use during lactation is acceptable with close monitoring of the child.

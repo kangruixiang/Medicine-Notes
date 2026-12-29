@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # H pylori
 
-<!-- H pylori dx, treatment, confirmation of eradication b:618680464412-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200829083405100.png)
 
 _Helicobacter pylori_ **eradication should be confirmed** for patients with the following:

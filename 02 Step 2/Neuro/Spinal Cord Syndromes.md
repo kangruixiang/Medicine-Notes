@@ -8,13 +8,9 @@ date: 2020-09-07
 
 # Peripheral Neuropathy
 
-<!-- peripheral neuropathy is.. b:1653787259495-->
-
 **Peripheral neuropathy** is **any disorder of the peripheral nervous system including radiculopathies and mononeuropathies.** For more information on specific peripheral neuropathies see: cervical radiculopathy, lumbosacral radiculopathy, and diabetic neuropathy.
 
 ## Causes
-
-<!-- ignore.. b:1270767715164-->
 
 There are many causes of peripheral neuropathy:
 
@@ -27,8 +23,6 @@ There are many causes of peripheral neuropathy:
 - **HIV**
 - **Spinal disk lesions**
 
-<!-- peripheral neuropathy medication causes.. b:575743353667-->
-
 Common medications that cause peripheral neuropathy:
 
 - **Dapsone**
@@ -38,8 +32,6 @@ Common medications that cause peripheral neuropathy:
 - **Isoniazid**
 
 ## Symptoms
-
-<!-- peripheral neuropathy symptoms and causes.. b:1136956956667-->
 
 Peripheral neuropathy typically presents with **distal sensory loss, burning, or weakness.**
 
@@ -60,21 +52,15 @@ Patients with a **lead exposure** will present with a peripheral neuropathy that
 
 Patients with chronic neuropathy associated with weakness may present with **muscle wasting**. This is typically seen in carpal tunnel syndrome.
 
-<!-- neuropathy vs mopathy.. b:1360051841049-->
-
 If the etiology of the patient’s peripheral neuropathy is unclear, perform a nerve conduction study with EMG to differentiate between neuropathy and myopathy. **EMG in neuropathy will reveal denervation potentials, fibrillations and positive sharp waves while EMGs studies in myopathies will reveal motor unit action potentials that are small and polyphasic.**
 
 ## Treatment
-
-<!-- ignore.. b:1594315096356-->
 
 In general, the treatment for a peripheral neuropathy is to **identify and treat the underlying cause.**
 
 # Cervical Radiculopathy
 
 ## Causes
-
-<!-- cervical radiculopathy is, causes, disc herniation vs spondylosis timelne.. b:634268657167-->
 
 Cervical radiculopathy, one of the most common causes of neck pain, refers to the **damage of a cervical nerve root that transmits pain in a radicular fashion (e.g. follows a dermatome).**
 
@@ -94,8 +80,6 @@ The timeline of the onset of cervical radiculopathy can help aid in diagnosis:
 
 ## Cervical Spondylosis
 
-<!-- cervical spondylosis pathogenesis.. b:289096140867-->
-
 **Cervical spondylosis** is the result of **disk degeneration**:
 
 1. Aging disks fragment, lose water, and collapse. Initially starts in the nucleus pulposus:
@@ -108,17 +92,11 @@ The timeline of the onset of cervical radiculopathy can help aid in diagnosis:
 
 ## Disc Herniation
 
-<!-- disc herniation pathophysiology.. b:65381540582-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/388A8302-F487-48FB-9503-B9B5ED4F3F4E.jpg)
-
-<!-- cervical radiculopathy common site.. b:1653116596453-->
 
 The most common site of cervical radiculopathy is at the **level of the C7 nerve root.**
 
 ## Symptoms
-
-<!-- cervial radiculopathy symptoms and PE.. b:466159666105-->
 
 Patients with cervical radiculopathy typically present with:
 
@@ -139,8 +117,6 @@ On physical examination, patients with **cervical radiculopathy** typically have
 
 ## Diagnosis
 
-<!-- cervical radiculopathy diagnosis.. b:91612528743-->
-
 Cervical radiculopathy is typically diagnosed through **history and physical examination. Imaging and electrophysiologic** (e.g. EMG) **testing is indicated if symptoms do not resolve in 4 - 6 weeks or if there is localizing findings** (e.g. weakness along one myotome).
 
 For cervical radiculopathy, imaging studies are used to confirm the diagnosis and **show displacement of the CSF or compression of the nerve root.** The preferred imaging studies include:
@@ -151,8 +127,6 @@ For cervical radiculopathy, imaging studies are used to confirm the diagnosis an
 ![](https://photos.thisispiggy.com/file/wikiFiles/C268B0B0-CD89-4674-8A6D-ABD44007A634.jpg)
 
 ## Management
-
-<!-- cervical radiculopathy management.. b:703179937379-->
 
 Cervical radiculopathy is initially managed with conservative therapy including:
 
@@ -168,19 +142,13 @@ Cervical radiculopathy that is refractory to conservative therapy or causes seve
 
 # Lumbosacral Radiculopathy
 
-<!-- lumbosacral spinal roots exit levels, forms.. b:1693646278033-->
-
 Roots of all lumbosacral nerves **originate in the T10 – L1 region**, descend forming the **cauda equina** and then exit the spine at their respective levels
 
 ## Cause
 
-<!-- lumbosacral radiculopathy pathogenesis.. b:189961379946-->
-
 The etiology of lumbosacral radiculopathy **includes spinal stenosis or disc herniation** leading to compression of the nerve root.
 
 ## Symptoms
-
-<!-- L1 to S4 radiculopathy symptoms.. b:1710208359541-->
 
 Clinical presentation of lumbosacral radiculopathy depends on the **level of the herniation or stenosis.**
 
@@ -198,19 +166,13 @@ Radiculopathy at levels **S2, 3, 4** is rare and **presents with sacral/buttock 
 
 ## Diagnosis
 
-<!-- lumbosacral radiculopathy alarming signs, next step.. b:314472562624-->
-
 Urinary or fecal incontinence, new onset sexual dysfunction or saddle anesthesia are worrisome signs that need to be urgently addressed. **The next step would be to obtain MRI and neurosurgical consult.**
-
-<!-- lumbosacral radiculopathy diagnosis.. b:695622097541-->
 
 While the diagnosis of lumbosacral radiculopathy is most often clinical (based on sensory, motor and reflex deficits), \*\*neuroimaging with MRI (preferred)\*\*or CT scan is recommended for high-risk patients (e.g. progressive neurologic deficits, bladder dysfunction, saddle anesthesia, high suspicion for tumor or epidural abscess).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9096F327-F38C-4F8A-B562-64EE65F48E62.jpg)
 
 ## Treatment
-
-<!-- lumbosacral radiculopathy treatment.. b:1717554809330-->
 
 Conservative treatment is the first step in management of lumbosacral radiculopathy. This includes:
 
@@ -222,13 +184,9 @@ Neurosurgical intervention is warranted **if patient develops saddle anesthesia,
 
 # Diabetic Neuropathy
 
-<!-- ignore.. b:384942650546-->
-
 Diabetic neuropathy is the **progressive loss of nerve fiber function as a result of diabetes.** **Diabetic neuropathy** is the most common complication of diabetes, affecting up to 50% of patients with diabetes.
 
 ## Pathogenesis
-
-<!-- diabetic neuropathy pathogenesis.. b:1211089692851-->
 
 **As excess glucose is converted to sorbitol, the accumulation of sorbitol and fructose in neurons causes**:
 
@@ -238,8 +196,6 @@ Diabetic neuropathy is the **progressive loss of nerve fiber function as a resul
 - Structural breakdown of the nerve
 
 ## Symptoms
-
-<!-- diabetic neuropathy sensor, motor, autonomic, cranial nerve symptoms.. b:408583396707-->
 
 Neural damage and conduction defects associated with diabetic neuropathy lead to **sensory, motor, and autonomic symptoms**.
 
@@ -276,13 +232,9 @@ The most common cranial nerve impacted by diabetic neuropathy is CN III. This ne
 
 ## Diagnosis
 
-<!-- diabetic neuropathy diagnosis.. b:364439435323-->
-
 The evaluation of diabetic neuropathy should include electrophysiologic testing of nerve function, including the use of **nerve conduction velocity (NCV) or electromyography (EMG).**
 
 ## Management
-
-<!-- diabetic neuropathy treatment and prevention.. b:1505496598210-->
 
 The first line treatment for diabetic neuropathy is to **control diabetes**.
 
@@ -299,8 +251,6 @@ Preventative measures include **teaching patients how to perform regular foot ex
 
 ## Complications
 
-<!-- diabetic neuropathy complications.. b:623566464258-->
-
 Complications associated with diabetic neuropathy include:
 
 - **Charcot joints** (also known as neurogenic arthropathy)
@@ -310,13 +260,9 @@ Complications associated with diabetic neuropathy include:
 
 # Conus Medullaris
 
-<!-- conus medullaris is, gives off what part of spinal cords.. b:1263164857673-->
-
 In adults the \*\*spinal cord terminates at the level of L1-L2 in a tapered structure know as the conus medullaris. \*\*Sacral segments S1-S5 originate from the conus medullaris.
 
 ## Causes
-
-<!-- conus medullaris causes.. b:202992917647-->
 
 Causes of conus medullaris syndrome include spinal cord compression due to:
 
@@ -324,8 +270,6 @@ Causes of conus medullaris syndrome include spinal cord compression due to:
 - **Lumbar disc herniation**
 - **Tumors**
 - **Epidural abscess**
-
-<!-- conus medullaris symptoms.. b:808899935939-->
 
 Given that the conus medullaris is the last true segment of spinal cord and gives off the nerve roots S1-S5, conus medullaris syndrome generally manifests as a combination of **BOTH lower motor neuron and upper motor neuron signs**:
 
@@ -342,11 +286,7 @@ One should suspect conus medullaris syndrome in a patient who presents with the 
 
 ## Management
 
-<!-- conus medullaris management.. b:675683068295-->
-
 Like cauda equina syndrome, conus medullaris syndrome is considered a **medical emergency** and requires **urgent referral to neurosurgery** for further management.
-
-<!-- conus medullaris vs cauda equina onset, symmetry, UMN/LMN, nerve roots, reflex, sexual function, bladder/bowel.. b:1450677739811-->
 
 Conus medullaris syndrome can be confused with **cauda equina syndrome.** While both are considered medical emergencies, it is important to differentiate the two in clinical practice and for testing purposes.
 
@@ -364,13 +304,9 @@ Conus medullaris syndrome can be confused with **cauda equina syndrome.** While 
 
 # Cauda Equina
 
-<!-- cauda equina syndrome pathogenesis.. b:117952036616-->
-
 Cauda equina syndrome is an **emergent condition that refers to the compression of the lumbosacral nerve roots (L1-L5, S1-S4) distal to the conus medullaris, resulting in neuromuscular and urogenital symptoms.**
 
 ## Causes
-
-<!-- cauda equina syndrome 2ndary cause, neoplastic causes.. b:931119011431-->
 
 Cauda equina syndrome may occur secondarily to:
 
@@ -391,8 +327,6 @@ Cauda equina syndrome secondary to neoplastic compression is most commonly assoc
 
 ## Symptoms
 
-<!-- classic cauda equina triad.. b:301702909337-->
-
 The classic triad of cauda equina syndrome is:
 
 - \*\*Saddle anesthesia \*\*(anesthesia in perineal region)
@@ -400,8 +334,6 @@ The classic triad of cauda equina syndrome is:
 - **Lower extremity weakness**
 
 ## Diagnosis and Management
-
-<!-- cauda equina diagnosis and management.. b:794355202487-->
 
 **Urgent MRI of the spinal column** is the preferred initial imaging modality to evaluate a patient with suspected cauda equina syndrome.
 
@@ -416,8 +348,6 @@ If left untreated, cauda equina syndrome **may cause permanent nerve damage.**
 # ALS
 
 ## Pathogenesis
-
-<!-- ignore.. b:674248783381-->
 
 **Amyotrophic lateral sclerosis (ALS)** is a neurodegenerative disorder **causing muscle atrophy and weakness, that ultimately leads to death.**
 
@@ -439,15 +369,11 @@ Amyotrophic lateral sclerosis has a poor prognosis with **80% mortality in 5 yea
 - **Muscle atrophy**
 - **Speech and swallowing impairment**
 
-<!-- ALS intact functions.. b:1427117831702-->
-
 The following are never affected in amyotrophic lateral sclerosis:
 
 - **Sensation**
 - **Extraocular muscles**
 - **Sexual function**
-
-<!-- ignore.. b:467890012821-->
 
 End-stage amyotrophic lateral sclerosis is characterized by **respiratory failure.**
 
@@ -461,13 +387,9 @@ Neuroimaging can be done to **rule out other possible diagnoses** in a presumed 
 
 ## Treatment
 
-<!-- ALS treatment.. b:43057937233-->
-
 Treatment of amyotrophic lateral sclerosis is mainly supportive, however, **riluzole** is a glutamate-blocker agent that has been shown to delay death in amyotrophic lateral sclerosis.
 
 # Polio
-
-<!-- ignore.. b:145542595682-->
 
 Poliomyelitis, or polio, is a viral disease that causes **inflammation of the grey matter of the spinal cord**, notably the **ventral horn**.
 
@@ -489,8 +411,6 @@ Anterior spinal artery syndrome is the **most common presentation of a spinal ar
 
 The ASA is particularly dependent on blood supply from the radicular arteries that originate from the thoracic aorta, such as the artery of Adamkiewicz. **Thoracic aortic surgery** can result in reduced blood flow through the radicular arteries (eg, from aortic cross-clamping and/or systemic hypotension) and consequently lead to anterior spinal cord infarction.
 
-<!-- ASA symptoms.. b:406076172437-->
-
 In anterior spinal artery syndrome, the motor and sensory tracts of the anterior part of the spinal cord are affected, which include:
 
 - **Corticospinal tract**
@@ -507,19 +427,13 @@ The symptoms of anterior spinal artery syndrome include:
 
 # B12 Deficiency
 
-<!-- ignore.. b:149228388203-->
-
 **Vitamin B12 deficiency** leads to a spinal lesion called subacute combined degeneration, which results in **demyelination of neurons in the dorsal columns** and **corticospinal tract**.
 
 The symptoms of vitamin B12 deficiency related spinal lesions are a **loss of vibration and discrimination** and a **spastic paresis** affecting the legs first, both occurring bilaterally. Note that B12 deficiency can also lead to **ataxia, altered mental status, dementia, personality changes, fatigue, and hyperreflexia.**
 
-<!-- Subacute combined deficiency ddx.. b:1705086713118-->
-
 Subacute combined deficiency can also be caused by vitamin E deficiency. By looking at **blood work**, you can determine the cause of subacute combined degeneration - B12 deficiency causes **megaloblastic anemia** and vitamin E deficiency causes **hemolytic anemia**.
 
 # Syringomyelia
-
-<!-- ignore.. b:498392237852-->
 
 Syringomyelia is the **development of a centralized cavity (syrinx) within the spinal cord**, which expands and compresses adjacent neural tissue.
 
@@ -529,17 +443,11 @@ The symptoms of syringomyelia include **bilateral loss of pain and temperature**
 
 ## Pathogenesis
 
-<!-- syringomyelia pathogenesis.. b:1628804238656-->
-
 The exact pathophysiology of syringomyelia is unknown, but **involves post-traumatic cystic degeneration of the spinal cord.**
 
 Central cord syndrome (CCS) typically occurs with hy**perextension injuries in elderly patients** with pre-existing degenerative changes in the cervical spine.
 
-<!-- syringomyelia demographics.. b:244449934127-->
-
 Syringomyelia is most common amongst **men** between the **third and fourth decades of life**.
-
-<!-- ignore.. b:918701086381-->
 
 In the early stage, syringomyelia first presents with **loss of pain and temperature sensation** due to pressure on the anterior white commissure, which affects the spinothalamic tracts. The initial presentation is commonly referred to as a **cape like** distribution of loss, first affecting the back and arms.
 
@@ -553,13 +461,9 @@ CCS is characterized by weakness that is more pronounced in the **upper extremit
 
 MRI is used in syringomyelia to visualize **expansion of the syrinx**.
 
-<!-- syringomyelia treatment.. b:826366905883-->
-
 Treatment of syringomyelia involves **surgical decompression**, with **shunting indicated in recurrent cases**.
 
 # Brown-Sequard
-
-<!-- ignore.. b:318445088650-->
 
 Brown-Sequard is a **spinal lesion that is the result of a lateral hemisection of the spinal cord**, \*\*which affects all tracts on that side \*\*of the spinal cord.
 
@@ -571,8 +475,6 @@ Because all spinal tracts are affected in Brown-Sequard syndrome, the symptoms i
 - **Contralateral loss of pain and temperature two levels below the lesion** (the spinothalamic tract ascends contralaterally in the spinal cord)
 
 # Alcoholic Cerebellar Degeneration
-
-<!-- Alcoholic cerebellar degeneration cause, symptoms, PE, imaging, treatment.. b:1309407553663-->
 
 - cause: **>10 years** heavy alcohol use. Degeneration of Purkinje cells (**cerebellar vermis**) responsible for truncal coordination
 - symptoms:

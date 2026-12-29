@@ -8,8 +8,6 @@ date: 2025-08-15
 - tags: #literature #hemeonc
 ---
 
-<!-- when does hypercalcemia of malignancy happen? b:536723889468-->
-
 - increased PTHrP
 	- mostly from sqCC of lung. More localized tumors
 - increased osteolysis from bone metastases

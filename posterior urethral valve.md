@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # posterior urethral valve
 
-<!-- posterior urethral valve cause, sx, dx, rx b:1069465690312-->
-
 - cause: congenital urethra obstruction by residual embryologic tissue during development in boys (most likely problem with wolffian duct insertion)
 - sx: palpable bladder on exam, bilateral hydronephrosis, dilated/thickened bladder, oligohydramnios
 - dx:

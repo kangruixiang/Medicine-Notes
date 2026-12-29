@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## Causes
 
-<!-- septic arthritis spread, risks, organisms, types b:998341849345-->
-
 **Septic arthritis** is an **infection of the synovial joint space**.
 
 Septic arthritis can occur through **hematogenous spread, local extension, or direct inoculation** (trauma).
@@ -26,8 +24,6 @@ Septic arthritis can occur through **hematogenous spread, local extension, or di
 
 ## Symptoms
 
-<!-- septic arthritis sx b:226051634281-->
-
 - Acute onset, monoarticular
 - Joints affected: knee > hip > wrists > shoulder > ankles
 - triad: fever, joint pain, decreased ROM
@@ -35,8 +31,6 @@ Septic arthritis can occur through **hematogenous spread, local extension, or di
 Physical exam findings in septic arthritis include a **warm, red, and tender joint** with **possible skin lesions over the affected area**.
 
 ## Diagnosis
-
-<!-- septic arthritis dx b:1415416373880-->
 
 - Serum:
 	- WBC count > 10,000
@@ -49,8 +43,6 @@ Physical exam findings in septic arthritis include a **warm, red, and tender joi
 - Imaging: Ultrasound and MRI can help **confirm joint effusion** in septic arthritis.
 
 ## Treatment
-
-<!-- septic arthritis rx b:1054758334798-->
 
 - 2 sets of blood cultures to assess origin
 - **surgical irrigation and drainage of the affected joint**.

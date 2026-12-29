@@ -8,8 +8,6 @@ date: 2020-09-07
 
 # Osgood Schlatter
 
-<!-- osgood schlatter pt, pathogenesis, sx, dx, rx b:519338373220-->
-
 - patient: adolescent male athletes. Early adolescence (typically ages 13-14 for affected males, and ages 10-11 for affected females)
 - pathogenesis: This condition is caused by chronic/repetitive strain at the insertion of the patellar tendon on the tibial tubercle and is seen in pre-adolescent and adolescent patients undergoing rapid growth spurts. 
 - Sx: **worsened by sports** that involve repetitive running, jumping, or kneeling, and it **improves with rest**.  Approximately one fourth of affected individuals have bilateral disease. 

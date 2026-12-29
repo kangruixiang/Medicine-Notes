@@ -8,8 +8,6 @@ date: 2024-09-02
 - tags: #literature #pulmonology
 ---
 
-<!-- Langerhan vs LAM image findings b:1474042600711-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240902085547.png)
 
 - LAM has more cysts. Lung parenchyma is usually normal

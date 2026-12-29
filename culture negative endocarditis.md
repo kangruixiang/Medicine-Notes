@@ -9,8 +9,6 @@ date: 2022-05-30
 
 ---
 
-<!-- culture negative endocarditis dx criteria, causes, workup b:1318683984973-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220530153214.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220530153304.png)

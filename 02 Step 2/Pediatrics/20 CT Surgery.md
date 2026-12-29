@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 20 CT Surgery
 
-<!-- ignore.. b:391104919971-->
-
 - path
 	- hole between left and right. Noncyanotic
 	- increased flow and O2 to lungs
@@ -52,8 +50,6 @@ date: 2020-09-07
 
 ## Transposition of Great Vessels
 
-<!-- transposition of great vessels path, pt, symptoms, treatment b:1454973273633-->
-
 - path
 	- RA to RV to aorta to Vena Cava to RA
 	- LA to LV to PA to PV to LA
@@ -68,8 +64,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/wwPnQJa.png)
 
 ## Tetralogy
-
-<!-- ignore.. b:129107030308-->
 
 - path: EDC defect
 	- large VSD

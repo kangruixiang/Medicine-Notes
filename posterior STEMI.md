@@ -8,8 +8,6 @@ date: 2025-06-04
 - tags: #literature #cardiology #icu
 ---
 
-<!-- posterior STEMI EKG b:875320788914-->
-
 - ST depression in V1-V3 equivalent to ST elevation in others
 - V1-V3 horizontal ST depression
 - tall R wave

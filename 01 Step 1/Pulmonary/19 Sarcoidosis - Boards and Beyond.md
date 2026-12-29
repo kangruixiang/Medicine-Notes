@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 19 Sarcoidosis - Boards and Beyond
 
-<!-- sarcoidosis histology, pathology b:1549207871302-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0rVOBJ6.jpg)
 
 - granuloma disease: sarcoid, TB
@@ -17,8 +15,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/fQy9KfF.jpg)
 
 # Symptoms
-
-<!-- sarcoidosis symptoms, demographics, classic case b:722135645562-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WvnuYm7.jpg)
 
@@ -39,8 +35,6 @@ date: 2020-09-07
 - 30s-40s, younger pts
 
 # Treatment
-
-<!-- sarcoidosis treatment b:1357247547850-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/tyd4WoA.jpg)
 

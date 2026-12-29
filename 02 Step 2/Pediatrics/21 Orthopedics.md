@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## Osgood-Schlatter
 
-<!-- osgood schlatter aka, pt, symptoms, diagnosis, treatment b:768187763338-->
-
 - aka osteochondrosis
 - pt: teenage athletes
 - symptoms: knee pain, tibial swelling
@@ -19,8 +17,6 @@ date: 2020-09-07
 ![](https://i.imgur.com/kF8OkWt.png)
 
 ## Scoliosis
-
-<!-- scoliosis pt, moderate vs severe, diagnosis, treatment.. b:983605656290-->
 
 - path: deformity of spine
 - pt: teenage girl
@@ -33,8 +29,6 @@ date: 2020-09-07
 	- surgery
 
 # Fracture
-
-<!-- peds bone fracture when to do surgery or cast.. b:1219805547525-->
 
 - Surgery: open reduction, internal fixation (ORIF). Give if
 	- open fracture

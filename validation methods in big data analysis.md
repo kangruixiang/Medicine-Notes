@@ -8,8 +8,6 @@ date: 2024-10-22
 - tags: #literature #pulmonology
 ---
 
-<!-- what are the different types of validation methods for big data models b:1629659227213-->
-
 Pulmonary and critical care physicians are increasingly encountering publications that report models derived from very large data sets ("big data") that can predict various outcomes based on prior experience with the cohort being reported. ==When the validation for the model is conducted in the same cohort==, the validation method is considered ==apparent==.
 
 Big data can be defined as digital data that are generated in high volume and high variety and that accumulate at high velocity, resulting in data sets too large for traditional data-processing systems. Some databases have great breadth—as an example, an administrative database or perhaps social media data describing more than a million patients or patient-encounters. Other databases have great depth—such as genetic information ("omics") or continuously monitored physiologic signals in the ICU derived from only a modest number of patients or encounters. In either case, novel and high-speed computing methods are needed to analyze potential associations or predictive formulations.

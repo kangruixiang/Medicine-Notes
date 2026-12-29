@@ -15,8 +15,6 @@ Multiple sclerosis (MS) is an autoimmune disorder of the central nervous system 
 
 The most common clinical manifestations of MS are ==optic neuritis==, ==myelitis==, and ==brainstem/cerebellar syndromes==.
 
-<!-- MS eye symptoms b:1237472450171-->
-
 Patients with optic neuritis typically have subacute ==visual deficits in one eye== that are occasionally associated with ==pain with eye movement== and/or ==flashing lights== (photopsia). Formal ophthalmologic examination shows a ==reduction in visual acuity==, a scotoma or visual field deficit, difficulty with color discrimination, and an afferent pupillary defect. Papillitis (flared appearance of the optic disc caused by inflammatory changes; **[Figure 22](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f22)**) can sometimes be seen, although this finding only occurs with involvement of the head of the nerve. Optic disc pallor (**[Figure 23](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f23)**) is usually seen as a late consequence of optic neuritis and is secondary to atrophy of the optic nerve.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220328093944.png)
@@ -29,25 +27,17 @@ A pale, flat optic disk characteristic of optic nerve atrophy.
 
 Brainstem syndromes often involve pathways for ==eye movement== and result in ==diplopia or oscillopsia== (a sensation of jerking of the visual field). Examination may reveal ==dysconjugate eye movements, nystagmus, and/or internuclear ophthalmoplegia== (inability to adduct one eye and nystagmus in the abducting eye).
 
-<!-- MS spinal cord and neurologic sx b:985324020774-->
-
 Spinal cord involvement or myelitis results in sensory and/or motor symptoms ==below the affected spinal level==. Unlike other spinal cord processes, MS generally causes a ==partial myelitis==, and symptoms of full-cord transection are rare; crossed sensory-motor symptoms may also occur (as in partial ==Brown-Séquard syndrome==). Neurologic examination generally reveals ==focal weakness== and/or ==reduced sensation below a specific spinal dermatome==. Muscle tone can be reduced acutely, whereas spasticity and hyperreflexia often are delayed findings. During acute inflammation, some patients will also experience a tight, ==band-like sensation around the body== involving the affected spinal level (“==MS hug==”). ==Lhermitte sign==, which also can occur with upper cervical cord lesions from other causes, manifests as a ==shock-like sensation radiating down the spine or limbs with flexion of the neck==. ==Urinary== frequency, urgency, hesitancy, or retention also may be seen.
 
 Disruption of ==vestibular or cerebellar pathways== may result in ==ataxia== and/or ==vertigo==. Neurologic examination will reveal ==appendicular or truncal ataxia==, ==dysmetria on finger-to-nose testing==, difficulty with rapid alternating movements, and impairment of tandem gait.
 
-<!-- ignore -->
-
 Most patients with MS also develop subtle, chronic symptoms that occur as a consequence of more widespread cortical demyelination and nonlesional axonal pathology. At least 50% of patients with MS experience ==cognitive deficits==, typically in domains of ==short-term memory==, visuospatial function, and processing speed. Many patients with MS also report fatigue, which can manifest as a feeling of exhaustion despite adequate sleep, a feeling of brain fog, and easy physical fatigability.
-
-<!-- what is Uhthoff phenomenon, significance b:804485549177-->
 
 Many patients with MS also experience ==Uhthoff phenomenon==, a transient worsening of baseline neurologic symptoms in the setting of ==hot weather, physical exertion, or fever==. This worsening occurs because of a temporary reduction in neuronal electrical conductance at higher temperatures, which causes magnification of symptoms from previously demyelinated pathways. Any patient with a suspected relapse should be screened for causes of Uhthoff phenomenon ==masquerading as a relapse (or “pseudorelapse”) to avoid unnecessary treatment==. Patients often need reassurance and counseling that such events are not indicative of new inflammatory damage.
 
 ## Diagnosis of Multiple Sclerosis
 
 ### Diagnostic Criteria and Testing
-
-<!-- MS diagnosis b:180707320434-->
 
 Because no specific genetic or serologic diagnostic biomarker is available for diagnosing MS, the diagnosis is made through rigorous application of diagnostic criteria that integrate ==clinical and radiologic findings==. The McDonald criteria require ==symptoms of CNS demyelination== separated in space and time from a series of clinical relapses or progression, ==signs on physical examination==, distribution of lesions on ==MRI==, and (if necessary) the presence of cerebrospinal fluid (CSF)-unique ==oligoclonal bands==. Proper application of the diagnostic criteria can prevent unnecessary neurologic testing, referrals, and misdiagnoses. A ==standardized MRI brain protocol== should be used for all diagnostic evaluations of potential MS. ==Spinal cord imaging== also should be performed in patients ==with symptoms of myelitis==, patients with insufficient features on a brain MRI to support the diagnosis, and patients older than 40 years with nonspecific brain MRI findings. Strict adherence to the McDonald criteria for MS-specific lesions is critical because many other disorders (migraine, head trauma, and cerebrovascular disease) also can cause brain (but not spinal) lesions on MRI. **[Figure 24](https://mksap18.acponline.org/app/topics/nr/figures/mk18_a_nr_f24)** shows examples of periventricular, juxtacortical, and infratentorial lesions that are specific to MS and satisfy the McDonald criteria; if visible, lesions in the cortex may substitute for juxtacortical lesions, according to the official diagnostic criteria. Ancillary testing can show objective clinical evidence of a demyelinating lesion. Demyelinating lesions of the optic nerve can be electrophysiologically confirmed with visual evoked potentials. Optic coherence tomography, which uses near-infrared light to quantify the thickness of the retinal nerve fiber layer and macula, also can confirm optic nerve damage in acute or previous optic neuritis. Conductance delay in brainstem auditory evoked potentials and somatosensory evoked potentials can act as surrogate markers of demyelination in brainstem and spinal cord pathways. Despite the usefulness of such testing for determining anatomic localization, however, MRI is the only objective measure that fulfills the diagnostic criteria.
 
@@ -56,8 +46,6 @@ Because no specific genetic or serologic diagnostic biomarker is available for d
 _Left_, fluid-attenuated inversion recovery brain MRI that shows periventricular (_red arrow_), juxtacortical (_yellow arrow_), and infratentorial (_green arrow_) lesions specific to multiple sclerosis (MS); if visible, lesions in the cortex can substitute for juxtacortical lesions, according to official diagnostic criteria. _Middle_, coronal T1-weighted postcontrast MRI of the brain showing a contrast-enhancing MS lesion (_blue arrow_). _Right_, sagittal T2-weighted MRI of the spinal cord showing an MS lesion (_gold arrow_).
 
 CSF testing is not required for a diagnosis of MS if the McDonald criteria are otherwise met. However, CSF findings can be used to support the diagnosis when the MRI criteria are not fully met. The normally functioning blood-brain barrier excludes immunoglobulins from the ==CSF in healthy persons==, which results in a ==blood to CSF IgG ratio of 500:1 or greater==. ==Oligoclonal bands indicate elevations in oligoclonal immunoglobulin concentrations== in the CSF and may result from disruption of the blood-brain barrier or intrathecal production of IgG. The presence of oligoclonal bands in the CSF that are absent in the serum occurs in 85% to 90% of persons with MS. An elevated IgG blood-to-CSF index and an elevated IgG synthesis rate also are possible. Nonspecific mild elevations in the CSF leukocyte count or protein level are sometimes seen.
-
-<!-- ignore -->
 
 ### Differential Diagnosis of Multiple Sclerosis
 
@@ -97,8 +85,6 @@ Many patients with MS are women in their childbearing years. The estrogenic stat
 
 ### Treatment of Acute Exacerbations
 
-<!-- MS acute exacerbation treatment b:1378395912988-->
-
 An MS relapse is defined as new or worsening neurologic symptoms ==lasting more than 24 hours==. Symptoms lasting only minutes to hours should not be considered or treated as a relapse. The possibility of a pseudorelapse should always be considered before initiating treatment; suspicion of this condition should trigger clinical investigation for an underlying cause. The subsequent treatment of any infection or metabolic disturbance often results in improvement in neurologic symptoms.
 
 The standard treatment for MS relapses is ==high-dose glucocorticoids==, typically intravenous methylprednisolone ==(1 g/d for 3 to 5 days)==. Multiple trials have shown that ==bioequivalent doses of oral glucocorticoids== (such as prednisone, 1250 mg/d) are equally effective and well tolerated, with reduced cost. Because of their ease of administration and reduced costs, ==high-dose oral regimens== are beginning to replace intravenous methylprednisolone, although either approach is valid. Adverse effects of high-dose glucocorticoids include insomnia, hyperglycemia, metallic taste, gastritis, fluid retention, irritability, and (rarely) psychosis. These effects are typically short lived, given the brief duration of treatment. Frequent or prolonged glucocorticoid treatment should be avoided to minimize the risks of osteopenia and early cataracts.
@@ -108,8 +94,6 @@ MS relapses also can be treated with administration of a short course of ==intra
 Patients not responding to glucocorticoid treatment may respond to ==plasmapheresis==, administered as five consecutive exchanges.
 
 ### Disease-Modifying Therapies
-
-<!-- MS prevention therapy b:1025820168404-->
 
 Prevention of MS relapse is vital. Various immunomodulatory or immunosuppressive medications have been shown to reduce the risk of relapse, disability progression, and new MRI lesion formation. Currently, many disease-modifying therapies are approved and available for use in relapsing-remitting MS (**[Table 43](https://mksap18.acponline.org/app/topics/nr/tables/mk18_a_nr_t43)**), each differing in its route of administration, mechanism of action, and potential adverse effects. ==Interferon beta preparations, glatiramer acetate, and teriflunomide== have additional utility in clinically isolated syndrome for prevention of conversion to clinically definite MS. Despite many options for those with relapsing disease, the ==options for patients with progressive forms of MS are limited==. ==Mitoxantrone== is currently the only FDA-approved therapy for secondary progressive MS, and ==ocrelizumab== is the only FDA-approved therapy for primary progressive MS. Clinical trials of interferon beta, glatiramer acetate, fingolimod, and natalizumab in progressive forms of MS have failed to show benefit, and thus prescribing these medications in progressive MS not only increases cost but burdens patients with unnecessary adverse effects.
 
@@ -136,8 +120,6 @@ Selection of an appropriate disease-modifying therapy involves consideration of 
 ==Mitoxantrone== is an anthracenedione chemotherapy drug that exerts an immunosuppressive effect by reducing lymphocyte proliferation. Although mitoxantrone is highly effective for relapsing-remitting MS and is the only drug approved for use in secondary progressive MS, it has fallen out of favor given its significant risks of cardiac toxicity and treatment-related leukemia.
 
 ### Symptomatic Management
-
-<!-- MS symptomatic management b:1110743049944-->
 
 Despite the use of disease-modifying therapies, many patients still experience both chronic and intermittent neurologic symptoms. Proper management of these symptoms with pharmacologic and nonpharmacologic approaches can increase quality of life for patients with MS.
 

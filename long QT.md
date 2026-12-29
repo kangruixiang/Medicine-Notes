@@ -16,8 +16,6 @@ Long QT syndrome is among the most common inherited arrhythmias, affecting betwe
 
 ---
 
-<!-- long QT medications -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251017092620.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251017092626.png)

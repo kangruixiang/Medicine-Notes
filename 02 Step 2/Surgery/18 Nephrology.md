@@ -8,13 +8,9 @@ date: 2020-09-07
 
 # Bladder Cancer
 
-<!-- bladder cancer types.. b:615971869179-->
-
 Bladder cancer is the most common malignancy involving the urinary system, with **transitional (urothelial) cell carcinoma** being the most common subtype.
 
 **Squamous cell carcinoma** (associated with schistosomiasis) and adenocarcinoma occur less frequently.
-
-<!-- bladder cancer risks, demographics.. b:1530420597282-->
 
 Environmental exposures account for the majority of cases. Risks associated with bladder cancer include the following:
 
@@ -28,15 +24,11 @@ Environmental exposures account for the majority of cases. Risks associated with
 
 ## Symptoms
 
-<!-- bladder cancer symptoms.. b:850094414844-->
-
 The most common presenting symptom in bladder cancer is **painless hematuria.**
 
 Other voiding symptoms such as dysuria, urge incontinence, and suprapubic pain may be present as well but **don't typically occur until the disease is advanced**.
 
 ## Diagnosis
-
-<!-- bladder cancer diagnosis.. b:1212220410314-->
 
 **Fluorescence cystoscopy** is the gold standard in diagnosing bladder cancer. Cystoscopy allows the diagnostician to directly visualize the inner bladder wall, perform urine cytology, and biopsy any suspicious lesions.
 
@@ -47,8 +39,6 @@ Other voiding symptoms such as dysuria, urge incontinence, and suprapubic pain m
 CT with and without contrast of the abdomen and pelvis is necessary \*\*to help define the exact location and extent \*\*of disease in patients with bladder cancer.
 
 ## Treatment
-
-<!-- bladder cancer 3 categories. Treatment for each.. b:1686852506683-->
 
 Bladder cancer is divided into 3 categories: **non-muscle invasive, muscle invasive bladder cancer, and metastatic disease**. The extent of disease guides treatment protocols.
 
@@ -62,19 +52,13 @@ Pharmaceutical management of metastatic bladder cancer either involves the combi
 
 # Dialysis
 
-<!-- 2 types of dialysis.. b:1011545735398-->
-
 Dialysis is an artificial filtration system **allowing fluid and toxin filtration from circulation when the kidneys are unable to do so**. The process is completed by diffusion of the fluid across a semipermeable membrane.
 
 The two types of dialysis are **hemodialysis and peritoneal dialysis** (chronic ambulatory peritoneal dialysis, CAPD).
 
-<!-- ignore.. b:749888581153-->
-
 Dialysis is most often considered in the setting of **chronic kidney disease and/or acute kidney injury**.
 
 In chronic kidney disease, dialysis serves as a **life-sustaining mechanism** before kidney transplantation. In acute kidney injury dialysis is most-often **temporary** until normal renal function is restored.
-
-<!-- dialysis indications.. b:816057220478-->
 
 Indications for dialysis can be broken down into **emergent** and **non-emergent** categories.
 
@@ -95,15 +79,11 @@ Absolute indications for dialysis can be remembered using the mnemonic **_AEIOU_
 - **O**verload
 - **U**remia
 
-<!-- hemodialysis done how, how often.. b:1308333388687-->
-
 Hemodialysis is performed after establishing access either temporarily through a **central catheter** (subclavian, jugular vein) or permanently through an **arteriovenous fistula** (connecting the brachial or radial artery to a vein in the forearm).
 
 Once access has been established, the patient’s blood is pumped through a dialyzer consisting of a network of semipermeable membranes (NOTE: **blood must be heparinized to prevent clotting**).
 
 Patients typically undergo hemodialysis **3-5x/week.**
-
-<!-- hemodialysis advantages, disadvantages.. b:287222276812-->
 
 Hemodialysis is considered **more efficient than peritoneal dialysis** but physiological differences from normal renal function may predispose the patient to **hypotension and/or hypo-osmolality.**
 
@@ -112,8 +92,6 @@ Other disadvantages of hemodialysis include:
 - **sepsis** from port-site infection
 - **first-use syndrome** (chest pain, back pain, possible anaphylaxis)
 - **amyloidosis** from beta-2 microglobin (in bones and joints)
-
-<!-- peritoneal dialysis done how, advantage, disadvantage.. b:1003280192898-->
 
 Peritoneal dialysis relies on a **temporary catheter** giving access to the peritoneal fluid.
 
@@ -125,19 +103,13 @@ Peritoneal dialysis is **advantageous because it can be self-performed** by the 
 
 Disadvantages of peritoneal dialysis include: **hyperglycemia, hypertriglyceridemia, and peritonitis.**
 
-<!-- dialysis supplements.. b:931106240297-->
-
 Because dialysis does not remedy the loss of renal synthetic function, supplementation with **erythropoietin** and **vitamin D** must be provided separately.
 
 # Hypernatremia
 
-<!-- hypernatremia levels.. b:1608987256447-->
-
 Hypernatremia is a serum Na+ concentration **> 145 mEq/L**.
 
 ## Causes
-
-<!-- hypernatremia causes.. b:1482453116575-->
 
 Remember that a derangement of Na+ concentration is most commonly related to a problem with **water** homeostasis. The normal response to hypernatremia is to retain more water. So for hypernatremia to persist there must be an abnormality in the body's normal efforts to increase water.
 
@@ -175,8 +147,6 @@ Extra-renal causes of water loss include **evaporation from the skin and respira
 
 ## Symptoms
 
-<!-- hypernatremia symptoms.. b:1072241354722-->
-
 Many symptoms of hypernatremia are neurologic. Hypernatremia results in **water shifting from the intracellular to the extracellular space**,**resulting in neuron shrinkage**.
 
 Symptoms of hypernatremia include:
@@ -189,8 +159,6 @@ Symptoms of hypernatremia include:
 - **Coma**
 
 ## Diagnosis
-
-<!-- hypernatremia diagnosis.. b:1451672315119-->
 
 **Assessing urine osmolality and the response to desmopressin (DDAVP)** can help identify an underlying etiology for hypernatremia.
 
@@ -206,8 +174,6 @@ If urine osmolality increases after DDAVP administration, it is central DI. If *
 
 ## Treatment
 
-<!-- hypernatremia management.. b:1063881935540-->
-
 Similar to treatment of hyponatremia, the correction of hypernatremia should be gradual. The rate of correction of water deficit **should not exceed 12 mEq/L in a 24 hour period**.
 
 The best treatment is **oral or nasogastric administration of water**. Dextrose in water can also be used.
@@ -216,15 +182,9 @@ If hypernatremic _and_ hypovolemic, **normal saline followed by 5% dextrose in w
 
 # Hyponatremia
 
-<!-- hyponatremia levels.. b:1319055078865-->
-
 Hyponatremia is defined as a plasma concentration of **Na+ <135 mEq/L**.
 
-<!-- ignore.. b:1668776972203-->
-
 The body responds to excess or insufficient water via renal mechanisms, maintaining a fairly constant Na+ concentration. In order to have an abnormal Na+ concentration, there needs to be a pathology in the way the body handles water. Disorders of Na+ concentration are really disorders of **water** balance.
-
-<!-- hyponatremia symptoms.. b:213444691622-->
 
 Many symptoms of hyponatremia are neurologic due to a relative increase in intracellular osmolality relative to extracellular osmolality. As result, water shifts into cells in the \*\*CNS \*\*and can cause brain edema. Symptoms include:
 
@@ -241,8 +201,6 @@ Gastrointestinal symptoms of hyponatremia include:
 - **Watery diarrhea**
 
 ## Diagnosis
-
-<!-- ignore.. b:279865502280-->
 
 The most important initial step in evaluating a patient for hyponatremia is a **history and physical**. Lab tests can help identify an underlying etiology.
 
@@ -312,8 +270,6 @@ Hypovolemic hyponatremia can be due to renal salt loss (**diuretic use, low aldo
 
 ## Treatment
 
-<!-- hyponatremia treatment.. b:259510207862-->
-
 The treatment of hyponatremia involves **fluid restriction and replacement of Na+ with hypertonic saline.**
 
 Caution must be exercised when treating hyponatremia. The sodium correction **should not exceed 9 meq in 24 hours**. In someone with symptomatic hyponatremia, it is allowable to raise the serum sodium level by 1 meq per hour the first few hours to a level of 120 meq/L.
@@ -324,13 +280,9 @@ The treatment for euvolemic hyponatremia (asymptomatic) involves the use of **fl
 
 # Hypercalcemia
 
-<!-- hypercalcemia levels.. b:165990660140-->
-
 Hypercalcemia is defined as a **_total_ serum calcium > 10.3 mg/dL** if albumin levels are normal, or an **_ionized_ calcium level > 5.2 mg/dL**.
 
 ## Causes
-
-<!-- hypercalemia causes.. b:1613224032111-->
 
 Hypercalcemia develops as a result of two factors: **increased calcium ECF levels _and_ a decrease in renal clearance of calcium**.
 
@@ -367,8 +319,6 @@ Other rare causes of hypercalcemia include **adrenal insufficiency, Paget’s di
 
 ## Symptoms
 
-<!-- hypercalcemia symptoms, starts when.. b:1277332444780-->
-
 While hypercalcemia is defined as serum calcium > 10.3 mg/dL, symptoms generally do not appear until levels are **>12 mg/dL**. Even then, primary hyperparathyroidism is often asymptomatic and discovered incidentally.
 
 Hypercalcemia-induced renal disease manifests with **polyuria and nephrolithiasis.**
@@ -390,8 +340,6 @@ Mnemonic:
 
 ## Diagnosis
 
-<!-- Calcium measurement, which one, album correction.. b:515862968678-->
-
 Since calcium levels are influenced by albumin levels, ionized calcium or a corrected calcium should be measured. This is because only the **ionized calcium** is metabolically active.
 
 The serum calcium concentrations decrease by 0.8 mg/dL for every 1.0 g/dL decrease in serum albumin concentration. As such, the equation for finding a corrected (aka adjusted) calcium concentration is:
@@ -402,8 +350,6 @@ The serum calcium concentrations decrease by 0.8 mg/dL for every 1.0 g/dL decrea
 - Measure total [Ca2+] is the measured serum concentration of total calcium
 - 4.0 is the normal value of serum albumin concentration
 - [Albumin] is the measured serum albumin concentration
-
-<!-- hypercalcemia diagnosis etiologies.. b:1707325061578-->
 
 Most often, a diagnosis of hypercalcemia can be made by a thorough **history and physical with minimal laboratory testing**.
 
@@ -427,8 +373,6 @@ Serum phosphorus levels are also helpful in identifying the etiology of hypercal
 - **Excess vitamin D**: **increased** phosphorus levels
 
 ## Treatment
-
-<!-- hypercalcemia management.. b:1045717647893-->
 
 Correction of hypercalcemia is based on severity, as indicated by the serum calcium level.
 
@@ -456,11 +400,7 @@ Gallium nitrate **inhibits bone resorption** with the same efficacy of bisphosph
 
 # Hypocalcemia
 
-<!-- hypocalcemia levels.. b:1328266878149-->
-
 Hypocalcemia is defined as a **_total_ serum calcium concentration < 8.4 mg/dL or _ionized_ calcium concentration < 4.2 mg/dL.**
-
-<!-- hypocalcemia causes.. b:348078126794-->
 
 Hypoparathyroidism (most common cause) can result from:
 
@@ -510,8 +450,6 @@ Both hypomagnesemia and hypermagnesemia can cause refractory **hypocalcemia** by
 
 ## Symptoms
 
-<!-- hypocalemia symptoms.. b:949021792105-->
-
 Moderate hypocalcemia results in increased excitability of muscles and nerves, which can lead to **peri-oral tingling, parasthesias and tetany (Chvostek's and Trousseau's signs).**
 
 Severe hypocalcemia can cause **laryngospasm, confusion, tetany, seizures, bradycardia and decompensated heart failure.**
@@ -521,11 +459,7 @@ Clinical signs helpful in the evaluation of hypocalcemia include:
 - **Trousseau** sign is when carpal spasms develop if a blood pressure cuff is inflated above systolic pressure over the upper arm for 3 minutes. A positive Trousseau sign is indicative of **hypocalcemia**.
 - Chvostek sign is the twitching of facial muscles when the facial nerve is tapped anterior to the ear. It is a sign of hypocalcemia.
 
-<!-- hypocalcemia EKG.. b:370595097997-->
-
 EKG findings in hypocalcemia include a **prolonged QT interval as well as bradycardia.**
-
-<!-- hypocalcemia management.. b:1020742534151-->
 
 Calcium supplementation is reserved as a treatment for **severe hypocalcemia** (symptomatic or with total serum calcium < 7.5mg/dL), and is given as **Ca-gluconate (preferred) or CaCl.** If severe enough, elemental calcium can be given as a bolus followed by Ca-gluconate.
 
@@ -537,11 +471,7 @@ If a patient is hypocalcemic and hypomagmesemic, **correct the hypomagnesemia be
 
 # Hyperkalemia
 
-<!-- hyperkalemia level.. b:1449692307515-->
-
 Hyperkalemia is defined as a **serum K+ > 5.0 mEq/L.**
-
-<!-- hyperkalemia causes.. b:231141192586-->
 
 Pseudohyperkalemia is a **transient**, **clinically insignificant elevation in K+ levels immediately prior to sampling**. Potential causes of pseudohyperkalemia include:
 
@@ -570,15 +500,11 @@ Medications that are notorious for increasing potassium include:
 
 ## Symptoms
 
-<!-- hyperkalemia symptoms.. b:1350282938407-->
-
 The most serious symptoms of hyperkalemia are the result of changes to **cardiac muscle** excitability.
 
 Patients can present with **palpitations, syncope, and sudden cardiac death.**
 
 Hyperkalemia can also affect the excitability of skeletal muscles, leading to **weakness** and **flaccid paralysis**. Hypoventilation can occur if muscles involved in respiration are affected.
-
-<!-- hyperkalemia diagnosis.. b:1652517127462-->
 
 Diagnosis depends on the following:
 
@@ -598,8 +524,6 @@ EKG changes associated with hyperkalemia:
 - **Prolonged QRS duration and "Sine-wave" pattern (late findings)**
 
 ## Treatment
-
-<!-- hyperkalemia treatment.. b:145831319479-->
 
 When potassium levels are >7mEq/L OR there are changes consistent with hyperkalemia on ECG, medication should be used to rapidly correct potassium levels:
 
@@ -627,11 +551,7 @@ Sodium polystyrene (Kayexalate) is the preferred treatment in patients with **se
 
 # Hypokalemia
 
-<!-- hypokalemia levels.. b:1497489541160-->
-
 Hypokalemia is defined as a serum K+ concentration **less than 3.5 mEq/L.**
-
-<!-- hypokalemia causes.. b:103077398436-->
 
 Hypokalemia can result from **decreased K+ intake, a transcellular shift, renal K+ loss, and non-renal K+ loss.**
 
@@ -656,8 +576,6 @@ GI loss of potassium may be seen in the following conditions:
 
 ## Symptoms
 
-<!-- hypokalemia symptoms.. b:500668792126-->
-
 There are a variety of presenting symptoms of hypokalemia. In general, hypokalemia has the most pronounced clinical impact on the **muscles** (including the **heart**).
 
 Common symptoms of a _less severe_ hypokalemia include **fatigue, myalgias, muscular weakness, and cramps.** Smooth muscle can also be affected, leading to **constipation.**
@@ -665,8 +583,6 @@ Common symptoms of a _less severe_ hypokalemia include **fatigue, myalgias, musc
 **Severe hypokalemia** can result in paralysis, hypoventilation, rhabdomyolysis and cardiac abnormalities: flat T waves, U waves, and QT prolongation, ventricular arrhythmias, and eventually cardiac arrest.
 
 ## Diagnosis
-
-<!-- hypokalemia diagnosis.. b:952206653439-->
 
 **Urine K+ and acid-base status** are critical in identifying the etiology of hypokalemia.
 
@@ -689,8 +605,6 @@ Hypokalemia is normally associated with metabolic alkalosis. Exceptions in which
 
 ## Treatment
 
-<!-- hypokalemia treatment.. b:963951125633-->
-
 Treatment involves treating the underlying etiology and replacing potassium. K+ replacement can be **either oral or IV**.
 
 Oral is preferred, with 40 mEq given as often as every 4 hours.
@@ -705,11 +619,7 @@ Hypomagnesemia is common in hypokalemia. Treating the **hypomagnesemia** allows 
 
 # Hematuria
 
-<!-- ignore.. b:1405593253909-->
-
 Hematuria results **when whole red blood cells leak into the urine** somewhere in the genitourinary tract.
-
-<!-- hematuria causes.. b:1368295169214-->
 
 | **Glomerular hematuria**  | **Nonglomerular hematuria**              |                                          |
 | ------------------------- | ---------------------------------------- | ---------------------------------------- |
@@ -734,11 +644,7 @@ Initial hematuria suggests urethral damage (urethritis, foley catheter injury), 
 
 Glomerular diseases can cause nephritic syndrome with microscopic or gross hematuria. Patients can also present with total hematuria. However, clots would be unusual, and urinalysis frequently shows red blood cell casts and may show proteinuria.
 
-<!-- cystoscopy indication.. b:889782714275-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L15781.jpg)
-
-<!-- hematuria 2 types.. b:905288820268-->
 
 Hematuria is divided into gross and microscopic forms.
 
@@ -750,8 +656,6 @@ _Microscopic hematuria_ refers to urine with **≥3 red blood cells per high pow
 
 ## Symptoms
 
-<!-- hematuria symptoms.. b:741006812798-->
-
 Depending on the cause of the hematuria, various other symptoms may be present.
 
 - Kidney stones can present with acute flank pain only or **flank pain with radiation to the ipsilateral inguinal area**. Pain is due to stone migration along the kidney and ureter.
@@ -760,8 +664,6 @@ Depending on the cause of the hematuria, various other symptoms may be present.
 - Cystitis often presents with dysuria, urinary frequency, and urinary urgency. If cystitis progresses to pyelonephritis, you may see **fever and flank pain.**
 
 ## Diagnosis
-
-<!-- hematuria diagnosis.. b:810543431281-->
 
 Lab studies can help identify the cause of hematuria, as well as differentiate true hematuria from false positive urine dipstick results.
 
@@ -791,8 +693,6 @@ Diagnostic interventional studies are often needed in order to obtain a final di
 
 ## Treatment
 
-<!-- hematuria treatment.. b:1195143731451-->
-
 Hematuria is rarely dangerous in itself. The treatment of hematuria centers around **finding and treating the underlying cause**.
 
 Intravascular hemolysis: Look for the underlying cause. The differential is wide and includes hereditary spherocytosis, sickle cell disease, and many others. In the meantime, **start intravenous saline to preserve kidney function and correct electrolyte abnormalities (eg, hyperkalemia) if present**.
@@ -802,8 +702,6 @@ Rhabdomyolysis: \*\*Start IV normal saline to help preserve kidney function, and
 Cystitis, pyelonephritis, prostatitis: **Urine culture and antibiotics are usually appropriate.**
 
 # Kidney Stones
-
-<!-- ignore.. b:571246896085-->
 
 The most common kidney stone is a **calcium** stone (specifically, **oxalate**). The stones consist of either calcium oxalate or calcium phosphate. Calcium stones often appear envelope-shaped.
 
@@ -823,8 +721,6 @@ Signs and symptoms of **renal stones** include renal colic, ± hydronephrosis, �
 
 ## Diagnosis
 
-<!-- renal stones diagnosis.. b:817087032568-->
-
 Abdominal x-ray will show most stones, except for **very small stones**, and **uric acid stones** which are radiolucent.
 
 **_U_**_ric acid stones are radiol**U**cent._
@@ -841,8 +737,6 @@ Intravenous pyelogram (IVP): clearly outlines the entire urinary system, making 
 A renal ultrasound can **only show the kidney and proximal aspect of the ureter.** Stones are visualized as bright echogenic foci with posterior shadowing. Ultrasound is also useful for visualizing hydronephrosis. It is not good for visualizing the lower urinary tract.
 
 ## Treatment
-
-<!-- renal stones management.. b:1516688737060-->
 
 Patients with nephrolithiasis are most commonly treated with **analgesics and hydration until the stone passes.**
 

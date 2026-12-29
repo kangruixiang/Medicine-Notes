@@ -23,8 +23,6 @@ The risk of SLE developing in genetically predisposed individuals increases at p
 
 ### Mucocutaneous Involvement
 
-<!-- lupus skin findings b:414475287468-->
-
 Lupus erythematosus (LE) is a family of autoimmune conditions featuring autoantibodies directed against nuclear targets. ==Cutaneous lupus erythematosus== (CLE) can exist with or without systemic disease; however, as many as 80% of systemic lupus erythematosus (SLE) patients have some degree of skin disease. CLE is divided into two broad categories: ==lupus-specific skin disease== and ==lupus-nonspecific skin disease==. Lupus-specific skin disease is further divided into three groups: acute cutaneous lupus erythematosus (ACLE), subacute cutaneous lupus erythematosus (SCLE), and chronic cutaneous lupus erythematosus (CCLE) (**[Figure 98](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f98)**). The lupus-specific skin diseases are defined by their clinicopathologic characteristics and are not found in other conditions. Nonspecific skin disease may appear in other unrelated disorders.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220407140936.png)
@@ -93,8 +91,6 @@ See [MKSAP 18 Dermatology](https://mksap18.acponline.org/app/topics/dm/mk18_a_d
 
 ### Musculoskeletal Involvement
 
-<!-- lupus joint sx b:752629011330-->
-
 Joints are affected in 90% of patients with SLE. The most common involvement is polyarthralgia, with frank arthritis occurring in 40%. Typical distribution is small peripheral joints, but large joints are also affected. In contrast to rheumatoid arthritis, SLE arthritis is nonerosive, but reducible subluxation of the digits, swan neck deformities, and ulnar deviation (Jaccoud arthropathy) can occur.
 
 A serious complication of SLE is ==osteonecrosis==, which most commonly affects the hips but can also involve other large joints, and should be suspected when there is otherwise ==unexplained pain and/or reduced range of motion==. Chronic prednisone doses (>20 mg/d), severe/active SLE, and vasculitis are all associated with increased risk. MRI is the modality of choice for sensitive evaluation of early disease, with plain radiography useful to diagnose and follow later stages. Small lesions can improve and resolve spontaneously, but larger lesions usually lead to bony collapse and structural sequelae.
@@ -104,8 +100,6 @@ A serious complication of SLE is ==osteonecrosis==, which most commonly affects 
 Myalgia and subjective weakness are common; frank myositis is rare. Assessment is complicated by the potential effect on muscle of antimalarials (rarely) and glucocorticoids (commonly), which must be differentiated from active SLE disease. Fibromyalgia is a common comorbidity (30%); symptoms may be similar to active SLE disease.
 
 ### Kidney Involvement
-
-<!-- lupus renal sx, dx b:1230784349035-->
 
 Kidney disease occurs frequently among patients with SLE (70%) and was the major cause of SLE mortality prior to the advent of dialysis. ==Lupus nephritis== can present with ==minimal laboratory abnormalities== (non-nephrotic proteinuria, hematuria), frank ==nephritis== (hypertension, lower extremity edema, active urine sediment, and elevated serum creatinine), and/or ==nephrosis== (nephrotic-range proteinuria, dependent edema, and thrombosis). Untreated active disease may progress to kidney failure.
 
@@ -119,8 +113,6 @@ See [MKSAP 18 Nephrology](https://mksap18.acponline.org/app/topics/np/mk18_b_np
 
 ### Neuropsychiatric Involvement
 
-<!-- lupus neuro sx, dx b:1015904229903-->
-
 Neuropsychiatric systemic lupus erythematosus (NPSLE) may involve the central and/or peripheral nervous systems and has 19 defined manifestations. NPSLE prevalence is high (75%), with the most common manifestations being ==headache, mild cognitive dysfunction, and mood disorder==. Peripheral neuropathy occurs in 10% to 14% of patients. Severe acute presentations, including ==seizures and psychosis==, happen infrequently (<5%) but require aggressive symptomatic as well as disease-specific treatment.
 
 Patients with suspected serious central NPSLE such as meningitis, stroke, and psychosis should undergo central nervous system imaging (CT, MRI, or PET) and cerebrospinal fluid analysis as appropriate. In some patients with severe disease, measurement of cerebrospinal fluid for NPSLE-associated autoantibodies (antineuronal, anti-_N_-methyl-D-aspartate receptor, antiribosomal P, and others) may be useful. For patients with suspected peripheral neuropathies, electromyography and nerve conduction studies should be performed. Neuropsychologic testing may help distinguish organic versus functional cognitive changes.
@@ -128,8 +120,6 @@ Patients with suspected serious central NPSLE such as meningitis, stroke, and ps
 This patient has no sensory or motor deficits and presents with confusion, along with a nonfocal neurologic examination. She also shows signs of active SLE disease, including clinical evidence (fatigue, rash, arthritis) and laboratory findings (low complements and a high erythrocyte sedimentation rate). She has ==elevated protein in the cerebral spinal fluid== (CSF), and radiologic studies show ==diffuse white matter changes==. These findings suggest that NPSLE is the likely cause for the mental status changes/psychosis and aseptic meningitis.
 
 ### Cardiovascular Involvement
-
-<!-- lupus cardiac sx b:119348327569-->
 
 ==Asymptomatic pericarditis== is the most frequent cardiac manifestation of SLE (40%). When symptomatic, features include chest pain, ==exudative effusion==, and rarely ==tamponade== or chronic constriction. Patients with SLE have a 2to 10-fold increased prevalence of ==coronary artery disease== (CAD), the most common cause of death among older patients. High SLE disease activity and prednisone doses greater than 10 mg/d are independent risk factors for future CAD.
 
@@ -139,8 +129,6 @@ Patients who have SLE with positive antiphospholipid antibodies are at a high ri
 
 ### Pulmonary Involvement
 
-<!-- lupus pulmonary sx b:802775486540-->
-
 Pulmonary involvement is common in SLE, with most patients presenting with pleuritis (45%-60%). ==Pleural effusions== occur in approximately half of these patients and are typically ==exudative==; fluid analysis may reveal a ==lymphocytic pleocytosis and mildly depressed glucose levels==.
 
 Parenchymal lung involvement occurs in less than 10% of patients with SLE. A ==nonspecific interstitial pneumonia== pattern is most common, and evaluation centers on assessing SLE activity and excluding other causes of diffuse parenchymal lung disease. Two rare but potentially life-threatening complications of SLE lung disease are ==acute lupus pneumonitis== (presenting as fever, cough, dyspnea, hypoxemia, pleuritic chest pain, and infiltrates) and ==diffuse alveolar hemorrhage== (presenting with dyspnea, hypoxemia, diffuse alveolar infiltrates, a dropping hematocrit, and a high DLCO). Both carry a high mortality rate (>50%); early recognition, rapid evaluation (CT and/or bronchoscopy with bronchoalveolar lavage or biopsy), and aggressive respiratory support combined with high-dose glucocorticoids and immunosuppression are required. With new pulmonary infiltrates, differentiation between these disorders and infection can be difficult, and antibiotics and immunosuppressive therapy are often administered simultaneously until the diagnosis is clear.
@@ -148,8 +136,6 @@ Parenchymal lung involvement occurs in less than 10% of patients with SLE. A ==n
 ==Shrinking lung syndrome== is a rare but characteristic syndrome consisting of pleuritic chest pain and dyspnea, with progressive ==decrease in lung volumes==. The cause is uncertain, but pleuropulmonary disease and/or diaphragmatic dysfunction may contribute. Immunosuppression may reverse the process in some patients.
 
 ### Hematologic Involvement
-
-<!-- ignore -->
 
 In patients with SLE, a normocytic, normochromic inflammatory anemia is common; autoimmune hemolytic anemia occurs in approximately 10% and correlates with SLE activity. ==Lymphopenia/leukopenia== is also common but usually mild. ==Thrombocytopenia== occurs in 30% to 50%, and approximately 10% of patients develop severe thrombocytopenia (<50,000/µL [50 × 109/L]) in isolation or in conjunction with hemolytic anemia.
 
@@ -187,13 +173,9 @@ ANA should be obtained to screen for nuclear-directed autoantibodies. The most a
 
 If ANA is positive, SLE-specific autoantibodies (anti–double-stranded DNA, anti-Smith, anti-U1-ribonucleoprotein, anti-Ro/SSA, and anti-La/SSB), as well as tests for other autoimmune diseases under consideration, should be obtained to further characterize the disease (**[Table 19](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t19)**). A small percentage of patients with SLE are negative for ANA but positive for anti-Ro/SSA antibodies. A negative ANA plus a negative anti-Ro/SSA essentially rules out SLE.
 
-<!-- lupus labs during flare b:1003498275860-->
-
 Disease activity markers (complements C3 and C4) should be assessed initially and regularly thereafter. ==Complement levels are reduced during SLE activity==, reflecting immune complex formation and complement consumption. ==Anti–double-stranded DNA antibody levels may rise== with SLE kidney disease activity. Other SLE autoantibodies, including the ANA test, do not reflect disease activity and need not be repeated. ==Erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP)== are variably associated with disease activity; some patients with SLE do not generate CRP during SLE flares, which may be helpful in distinguishing flares from infection.
 
 ### Differential Diagnosis
-
-<!-- ignore -->
 
 The differential diagnosis of SLE includes multisystem diseases, acute and chronic infections, medication effect, malignancies (particularly hematologic), and neurologic diseases (for example, multiple sclerosis). Multisystem autoimmune diseases (ANCA-associated vasculitis, rheumatoid arthritis, adult-onset Still disease, dermatomyositis, Sjögren syndrome, and mixed connective tissue disease) have overlapping features but may be distinguished through a careful assessment of their unique manifestations.
 
@@ -202,8 +184,6 @@ SLE should also be distinguished from undifferentiated connective tissue disease
 Certain medications can cause drug-induced lupus erythematosus (DILE), which mimics SLE (**[Table 20](https://mksap18.acponline.org/app/topics/rm/tables/mk18_a_rm_t20)**). The syndrome is usually mild with symptoms of malaise, fever, arthritis, and rash associated with a transient positive ANA and antihistone antibodies. Symptoms resolve after discontinuing the offending agent. Kidney and central nervous system disease are uncommon. Patients with SLE are at no more risk of DILE than the general population, and there is no contraindication to using medications associated with DILE in patients with SLE.
 
 ## Management
-
-<!-- lupus overall management. Which drug for lupus nephritis b:912924534886-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813130611.png)
 
@@ -222,8 +202,6 @@ NSAIDs can be used as adjunct therapy for arthritis and pleuropericarditis, but 
 See [Principles of Therapeutics](https://mksap18.acponline.org/app/topics/rm/mk18_a_rm_s2) for information on SLE medication toxicities, monitoring parameters, and more. See [MKSAP 18 Nephrology](https://mksap18.acponline.org/app/topics/np/mk18_b_np_s6/mk18_b_np_s6_4_4_3_4) for details on the treatment of lupus nephritis.
 
 ## Pregnancy and Childbirth Issues
-
-<!-- ignore -->
 
 SLE is associated with a fiveto eightfold increase in miscarriage, stillbirth, premature delivery, and intrauterine growth retardation. Outcomes are worse in patients with active disease, nephritis, or anti-Ro/SSA and/or APLA antibodies. The best time to consider pregnancy is when SLE is quiescent, and conception should be considered only after at least 6 months of adequate disease control.
 

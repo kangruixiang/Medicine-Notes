@@ -8,8 +8,6 @@ date: 2024-10-19
 - tags: #literature #pulmonology
 ---
 
-<!-- c:939240394294 -->
-
 - disease: ==1.idiopathic pulmonary hemosiderosis==
 - sx: ==2.recurrent hemoptysis, DAH with negative workup==
 - association: ==2.may be associated with celiac disease==

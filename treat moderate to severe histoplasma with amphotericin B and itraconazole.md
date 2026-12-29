@@ -16,4 +16,5 @@ sr-ease: 270
 - can then taper to oral itraconazole for 12 weeks to as long as 12 months[^1]
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241010150614.png)
+
 [^1]: [[SEEK Questionnaires]]

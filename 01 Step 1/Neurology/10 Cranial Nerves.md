@@ -4,21 +4,13 @@ date: 2020-09-07
 
 # 10 Cranial Nerves
 
-<!-- anterior cranial fossa contains which lobe, bones, nerves, artery, openings.. b:617615317485-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dKWSIEl.jpg)
-
-<!-- middle cranial fossa contains which lobe, bones, nerves, artery.. b:770878345335-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/B60vHWh.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9y4SnnZ.jpg)
 
-<!-- posterior cranial fossa contains which lobe, bones, nerves.. b:1301073257059-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Mg2DfVX.jpg)
-
-<!-- ignore -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/RJaIWeu.jpg)
 

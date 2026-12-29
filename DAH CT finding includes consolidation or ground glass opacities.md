@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- DAH CT findings -->
-
 - ground glass:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251017083915.png)

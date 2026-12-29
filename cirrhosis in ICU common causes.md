@@ -8,8 +8,6 @@ date: 2025-07-31
 - tags: #literature #icu #GI
 ---
 
-<!-- what are common causes and complications of cirrhosis patients in the ICU? b:332478406720-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250731093657.png)
 
 - SBP, uti, pneumonia

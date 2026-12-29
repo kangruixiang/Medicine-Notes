@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 18 TB - Boards and Beyond
 
-<!-- ignore -->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/cW3bpIR.jpg)
 
 # Characteristics
-
-<!-- TB microbe characteristics, culture, stain, virulence factors b:311276259588-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5JneetC.jpg)
 
@@ -30,8 +26,6 @@ date: 2020-09-07
 
 # Infection
 
-<!-- TB transmission, infection results b:966944765898-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jqrxC9m.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DsttLBV.jpg)
@@ -45,8 +39,6 @@ date: 2020-09-07
 - may reactivate decades later when immunocompromised
 
 ## Primary
-
-<!-- Primary TB symptoms, pathogenesis, results b:1461976563516-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lNmaOWe.jpg)
 
@@ -76,8 +68,6 @@ date: 2020-09-07
 
 ## Miliary TB
 
-<!-- miliary TB symptoms b:935800175216-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/nURQFRj.jpg)
 
 - name from xray: small white lines on xray looking like millet seeds
@@ -85,8 +75,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/vPxt2W6.jpg)
 
 ## Reactivated TB
-
-<!-- reactivated TB symptoms, cause of reactivation b:1389150928462-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2KDM0cD.jpg)
 
@@ -96,8 +84,6 @@ date: 2020-09-07
 
 # Aspergilloma
 
-<!-- aspergilloma and TB, symptoms, treatment b:526268205839-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/NEuAd80.jpg)
 
 - complication of reactivation TB
@@ -105,15 +91,11 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- TB active diagnosis b:910318528107-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/zJnrRd5.jpg)
 
 - inhalation: cough up some sputum
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CR3Y94w.jpg)
-
-<!-- TB latent diagnosis, false negatives and positives b:391354887839-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CTKiAxz.jpg)
 
@@ -131,19 +113,13 @@ date: 2020-09-07
 
 # Treatment
 
-<!-- positive PPD treatment b:854129039883-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/FcW6e4N.jpg)
-
-<!-- active TB treatment b:855171675957-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9Cy1xbu.jpg)
 
 - DOT: pt come in to make sure not miss dosage so no resistant strains
 
 ## INH
-
-<!-- INH moa, SE b:171889069657-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vqdsU2A.jpg)
 
@@ -155,26 +131,18 @@ date: 2020-09-07
 
 ## Rifampin
 
-<!-- rifampin moa, uses, SE b:374915560549-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/XHKEriB.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1tekz5R.jpg)
 
 ## Pyrazinamide
 
-<!-- pyrazinamide moa, SE b:291949693076-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/DHVyhfz.jpg)
 
 ## Ethambutol
 
-<!-- ethambutol moa, SE b:675544757804-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4CvFj1M.jpg)
 
 ## Streptomycin
-
-<!-- streptomycin TB moa, SE b:659571960769-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wLmsU78.jpg)

@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Digoxin
 
-<!-- digoxin derived from, MOA, result on heart.. b:1695099489936-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
 - DJ Foxglove: digoxin - derived from the foxglove plant. Only one approved for chronic HF
@@ -17,15 +15,11 @@ date: 2020-09-07
 - Salty peanuts sneaking in the calci-yum icecream: increased intracellular sodium promotes calcium influx at the Na+/Ca2+ exchanger
 - Flexed arm: increased cardiac contractility due to increased sarcoplasmic calcium stores
 
-<!-- digoxin treats.. b:181408306849-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
 - Deflated heart balloon: symptomatic treatment of chronic systolic heart failure
 - Las Vegas: direct stimulation of the vagus nerve allows treatment of certain arrhythmias. SA/AV, Atria more than V
 - Rhythm-inducing record: antiarrhythmic
-
-<!-- digoxin SE, CI.. b:1316528163869-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
@@ -42,29 +36,21 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/HLLJIR9.jpg)
 
-<!-- digoxin SE exacerbated by.. b:1045823587171-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
 - Kid stuffed inside banana depleted vending machine: hypokalemia exacerbates digitalis toxicity, more binding with less K competing
 - Long tapering decay flag on cracked kidney: renal insufficiency increases the serum half life of digoxin, increasing susceptibility to toxicity
 - Records in kidney jukebox: many antiarrhythmics inhibit renal clearance of digoxin, increasing susceptibility to toxicity
 
-<!-- digoxin toxicity treatment.. b:1152094200009-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
 - Fabulous: digoxin immune Fab reverses digoxin toxicity
-
-<!-- acute heart failure drugs include.. b:1669381167530-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
 - Acute issues: milrinone and nesiritide treat acute heart failure
 - One in a million: milrinone
 - Turn the tide: nesiritide
-
-<!-- milrinone MOA, result on heart, SE.. b:1544658390715-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
@@ -73,8 +59,6 @@ date: 2020-09-07
 - CAMPaign: milrinone decreases breakdown of cAMP
 - Flexing arm: milrinone increases cardiac contractility
 - Dilated red donkey ears: milrinone causes arteriolar dilation and decreased afterload. Hypotension SE
-
-<!-- nesiritide MOA, result on heart, SE.. b:352086988063-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/a053f19.jpg)
 
@@ -86,8 +70,6 @@ date: 2020-09-07
 
 ## ACE Inhibitors
 
-<!-- Renin made where, MOA.. b:131784392983-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
 - Rain umbrella: renin
@@ -96,8 +78,6 @@ date: 2020-09-07
 - **1 Tense** red tie: renin converts angiotensinogen into angio**tens**in **I**
 - Lung vest and Ace card: ACE is located in the vascular endothelium of the lungs
 - Two tense red suspenders with the winning ace: angiotensin II is converted from angiotensin I by ACE in the lungs
-
-<!-- Ang II results.. b:1558709766651-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
@@ -110,8 +90,6 @@ date: 2020-09-07
 - Suspenders at Mineral Bar: angiotensin II increases aldosterone (a mineralocorticoid) release from the adrenal cortex
 - Banana peels at the Mineral Bar: the mineralocorticoid aldosterone acts on the collecting duct to increase Na+ and fluid retention at the expense of K+, hypokalemia
 
-<!-- ACE Inhibitors suffix, MOA, results.. b:38300869563-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
 - April: -pril suffix common to all ACE inhibitors
@@ -119,8 +97,6 @@ date: 2020-09-07
 - Suspenders with the losing hand: ACE inhibitors prevent conversion of angiotensin I to angiotensin II
 - Floppy red suspenders: ACE inhibitors counteract the pressor effects of angiotensin II
 - ACE Inhibitors effects: decrease GFR, dilate efferent, decrease PCT Na/Bicarb absorption, decrease aldosterone secretion
-
-<!-- ACE Inhibitors SE.. b:486912983415-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
@@ -130,8 +106,6 @@ date: 2020-09-07
 - Cheering single tense neck tie: ACE inhibitors increase levels of angiotensin 1 and renin
 - Coughing dealer: ACE inhibitors can cause a dry cough
 - Braids: ACE inhibitors can increase bradykinins causing lung irritation (avoid by using ARBs)
-
-<!-- ACE Inhibitors treat.. b:275710484489-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
@@ -143,8 +117,6 @@ date: 2020-09-07
 - Kidney candy: ACE inhibitors slow the progression of diabetic nephropathy
 - Album: diabetic patients with albuminuria and blood pressure greater than 130/80 are started on an ACE inhibitor
 
-<!-- ACE inhibitors CI.. b:1113257512799-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
 - "C" shaped ring on fat lip: ACE inhibitors are contraindicated in hereditary angioedema (due to C1 esterase deficiency) (face, lips, tongue)
@@ -153,14 +125,10 @@ date: 2020-09-07
 - Constricted kidney purse straps: ACE inhibitors are contraindicated in bilateral renal artery stenosis (case: pt with longterm HTN and history of angina/MI)
 - Credit card: ACE inhibitors can precipitate acute renal failure in bilateral renal artery stenosis as indicated by a persistent increase in creatinine
 
-<!-- ARBs are, suffix, MOA.. b:378304670760-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
 - SoRry TAkeN: -sartan suffix common to all angiotensin receptor blockers (ARBs)
 - Raised banana daiquiri: ARBs can increase K+ retention causing hyperkalemia due to decreased aldosterone levels
-
-<!-- direct renin inhibitor drug and SE.. b:1358232717104-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/JbCySDz.jpg)
 
@@ -170,8 +138,6 @@ date: 2020-09-07
 # Diuretics
 
 ## Acetazolamide, mannitol
-
-<!-- PCT ion channels, located where.. b:1494913511162-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
@@ -184,8 +150,6 @@ date: 2020-09-07
 - Track worker distributing peanuts inside and letting H+ helmets out: Na+/H+ exchanger located on the apical membrane
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H4Tlmj7.jpg)
-
-<!-- PCT bicarb cycle how.. b:737969076420-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
@@ -204,8 +168,6 @@ date: 2020-09-07
 
 ### Acetazolamide
 
-<!-- acetazolamide acts where, MOA, result on urine pH, Na, bicarb, blood pH.. b:328171967602-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
 - **Battery acid** breaking car battery: **acetazolamide** inhibits carbonic anhydrase (preventing reabsorption of bicarb)
@@ -214,8 +176,6 @@ date: 2020-09-07
 - Dropping salty peanuts on the inside track: CA inhibitors prevent the reabsorption of sodium (with bicarb) causing natriuresis
 - "Close that gap!": CA inhibitors (e.g. acetazolamide) cause a normal anion gap metabolic acidosis (increased Cl production )
 
-<!-- acetazolamide treats.. b:1573601287195-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
 - leaves enhanced Na absorption by later nephron, efficacy decreases chronically
@@ -223,8 +183,6 @@ date: 2020-09-07
 - High pressure head balloon: CA inhibitors (e.g. acetazolamide) decreased production of CSF (useful in the management of idiopathic intracranial hypertension) (pseudotumor cerebri)
 - High altitude: CA inhibitors (e.g. acetazolamide) are useful in the treatment and prevention of mountain sickness (weakness, dizziness, nausea, pulmonary/cerebral edema)
 - increased pH leads to increased solubility of uric acid and cysteine, prevent stone formation and gout formation
-
-<!-- acetazolamide SE.. b:478196682774-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
@@ -236,15 +194,11 @@ date: 2020-09-07
 
 ### Mannitol
 
-<!-- mannitol MOA, treats.. b:827797750874-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
 - Tall man: mannitol (an osmotic diuretic) acts at the PCT and descending limb of the loop of Henle. Non absorbable, promoting diuresis
 - High pressure head balloon: mannitol draws free water out of the CNS (useful in the treatment of elevated intracranial pressure)
 - Spilled eyeball cups: mannitol draws free water out of the eye (decreases intraocular pressure)
-
-<!-- mannitol SE.. b:833737178654-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2bBuWTv.jpg)
 
@@ -254,8 +208,6 @@ date: 2020-09-07
 - Elevated salty peanuts: excessive mannitol induced water depletion can cause hypernatremia
 
 ## Loop Diuretics
-
-<!-- Loop of Henle ion channels and water absorption.. b:1693159942993-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
@@ -271,8 +223,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0jiqejQ.jpg)
 
-<!-- furosemide acts where, MOA.. b:1713436841279-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
 - Thick ascending limb (TAL) of the loop of Henle (site of action of loop diuretics)]
@@ -281,14 +231,10 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VONhsq6.jpg)
 
-<!-- ethacrynic acid MOA, difference from furosemide.. b:1503444221996-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
 - Ethics: ethacrynic acid (a loop diuretic)
 - Sulfa-less ethics: ethacrynic acid is not a sulfa drug
-
-<!-- loop diuretics and NSAIDS.. b:505426516514-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
@@ -296,16 +242,12 @@ date: 2020-09-07
 - Furious kid wielding pro-slugger: loop diuretics induce the expression of COX-2, synthesizing prostaglandins that enhance salt excretion and dilate the afferent arteriole. More blood flow = more diuresis. Enhancing loop diuretics
 - Fire extinguisher inhibiting the pro-slugger: NSAIDs decrease prostaglandin synthesis, interfering with the actions of loop diuretics
 
-<!-- loop diuretics treats.. b:632564949576-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
 - Failing heart balloon: loop diuretics are 1st line for the symptomatic treatment of acute decompensated heart failure with fluid overload
 - Wet lungs: loop diuretics treat symptoms of pulmonary edema in an acute heart failure exacerbation
 - Yellow inner tube: loop diuretics treat ascites in liver failure
 - High pressure pipes: loop diuretics can be useful in the treatment of hypertension
-
-<!-- loop diuretics electrolyte imbalance.. b:262228779564-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
@@ -316,8 +258,6 @@ date: 2020-09-07
 - Contracted bleach OH bottle: loop diuretics can cause contraction alkalosis. Increased renin, increased aldosterone, more K excretion, increased Ang II (Na absorption at PCT, **H secretion**)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/VONhsq6.jpg)
-
-<!-- loop diuretics SE.. b:1447235624810-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZnQFgok.jpg)
 
@@ -333,8 +273,6 @@ date: 2020-09-07
 
 ## Thiazides
 
-<!-- DCT ion channels, water absorption.. b:355288984479-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QqQxFuX.jpg)
 
 - Distal convoluted tube slide: distal convoluted tubule (DCT)
@@ -348,8 +286,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/c2v8pcc.jpg)
 
-<!-- thiazides include, acts where, MOA.. b:611060501322-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QqQxFuX.jpg)
 
 - pale Chloro-thighs: hydrochlorothiazide and chlorthalidone (thiazide diuretics, longer duration)
@@ -359,8 +295,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jGYkXhO.jpg)
 
-<!-- thiazides treat.. b:1137917954129-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/QqQxFuX.jpg)
 
 - High pressure pipes: thiazide diuretics are one of the first line treatments for mild or moderate hypertension
@@ -368,8 +302,6 @@ date: 2020-09-07
 - Insipidus fountain: thiazide diuretics treat nephrogenic diabetes insipidus. Reduced volume induce PCT reabsorption of Na and water, less reliance on CD
 - Removing tube slide stones: thiazide diuretics can be used to prevent calcium stones (increased calcium reabsorption causes hypocalciuria)
 - New calcium chalk: thiazide diuretics may benefit patients with osteoporosis (due to increased calcium reabsorption)
-
-<!-- thiazide SE.. b:1445585013221-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QqQxFuX.jpg)
 
@@ -384,8 +316,6 @@ date: 2020-09-07
 - Rotten sulfur eggs: thiazide diuretics are sulfa drugs
 
 ## K sparing
-
-<!-- Collecting duct cells and ion channels.. b:997329430381-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
@@ -406,8 +336,6 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yIxfnUm.jpg)
 
-<!-- aldosterone acts where, MOA.. b:1193393750397-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
 - Mineral - O - Food Court: mineralocorticoids (i.e. aldosterone) exert their effects at the collecting duct
@@ -418,8 +346,6 @@ date: 2020-09-07
 - Mineral key activating the banana vending machine: aldosterone upregulates Na+/K+ ATPase on the basolateral membrane
 - Mineral key activating the acid pump: aldosterone upregulates H+ATPase on the apical membrane, increasing H+ excretion
 
-<!-- amiloride MOA.. b:1287125895354-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
 - Almonds: amiloride (a K+ sparing diuretic)
@@ -427,8 +353,6 @@ date: 2020-09-07
 - Salty sodium peanuts falling into duct: K+ sparing diuretics inhibit Na+ reabsorption at the collecting duct, promoting natriuresis. Increased positive ion spared K excretion
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6HMTPVi.jpg)
-
-<!-- triamterene MOA.. b:1187824577759-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
@@ -438,16 +362,12 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6HMTPVi.jpg)
 
-<!-- eplerenone MOA.. b:417131345147-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
 - Apple: eplerenone (a K+ sparing diuretic)
 - Teacher with apple antagonizing the mineral court services man: eplerenone antagonizes the mineralocorticoid receptor
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6HMTPVi.jpg)
-
-<!-- K sparing diuretics treats.. b:904385365757-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
@@ -458,16 +378,12 @@ date: 2020-09-07
 - insipidus fountain: amiloride is useful in the treatment of Li+ induced nephrogenic diabetes insipidus, block Li reabsorption
 - Little gnome blocked by almonds and tangerines: amiloride and triamterene are useful in the treatment of Liddle's syndrome (overactive ENaCs)
 
-<!-- K sparing diuretics SE.. b:360550800215-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
 - Elevated bananas: K+ sparing diuretics can cause hyperkalemia
 - Acid spill into intracellular space: K+ sparing diuretics cause a normal anion gap metabolic acidosis (by decreasing the function of the H+ATPase)
 - 4 acid tubes: K+ sparing diuretics inhibit the effects of aldosterone in the collecting duct causing a type 4 renal tubular acidosis (RTA)
 - Big K: type 4 RTA is associated with hyperkalemia
-
-<!-- spironolactone MOA.. b:1136995181647-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
@@ -477,8 +393,6 @@ date: 2020-09-07
 - Health inspector inhibiting 17-a-"fry"droxylase: spironolactone inhibits 17a-hydroxylase (an enzyme in the testosterone synthesis pathway)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/6HMTPVi.jpg)
-
-<!-- spironolactone treatment for repro problem and SE.. b:519745748980-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/e65ouNz.jpg)
 
@@ -492,8 +406,6 @@ date: 2020-09-07
 
 ## CCB
 
-<!-- CCB MOA, 2 types, differences.. b:1512018430629-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
 - Calci yum: CCB
@@ -503,13 +415,9 @@ date: 2020-09-07
 - Smooth muscle tile: dihydropyridines block L-type calcium channels in smooth muscle
 - Cardiac muscle tile: non-dihydropyridines block L-type calcium channels in cardiac muscle
 
-<!-- dihydropyridines include.. b:1443377833824-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
 - Dippin' station: -dipine suffix of dihydropyridines (e.g. nifedipine, amlodipine, nicardipine)
-
-<!-- dihydropyridines effect.. b:312499629745-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
@@ -517,14 +425,10 @@ date: 2020-09-07
 - Dilated coronary crown: dihydropyridines (e.g. amlodipine, felodipine) dilate coronary arteries
 - Reduced load: dihydropyridines reduce afterload
 
-<!-- nondihydropyridines include.. b:1028955592780-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
 - Very vanilla: verapamil (a non-dihydropyridine)
 - Delicious dark chocolate: diltiazem (a non-dihydropyridine)
-
-<!-- nondihydropyridines effects.. b:136832947047-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
@@ -533,8 +437,6 @@ date: 2020-09-07
 - Music notes: non-dihydropyridines decrease activity at the SA and AV nodes
 - Low dangling heart watch: inhibition of the SA node by non-dihydropyridines causes bradycardia
 - Discarded oxygen: non-dihydropyridines decrease myocardial oxygen demand
-
-<!-- dihydropyridines treat.. b:1428447408703-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
@@ -552,8 +454,6 @@ CCB:
 - Angina anvil: CCBs treat stable angina
 - Anvil medal: CCBs treat Prinzmetal angina
 
-<!-- nonhydropyridines treat.. b:169824712994-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
 - Pounding head bell: migraine prophylaxis with verapamil
@@ -565,16 +465,12 @@ CCB:
 - Angina anvil: CCBs treat stable angina
 - Anvil medal: CCBs treat Prinzmetal angina
 
-<!-- dihydropyridine SE.. b:134023539612-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
 - Lightheaded patron: dihydropyridines can cause lightheadedness and headache
 - Baggy pants: dihydropyridines can cause peripheral edema (dilation of pre capillary vessels, arterioles, increase hydrostatic pressure)
 - Heart reflex hammer: dihydropyridines can cause reflex tachycardia
 - Knife cutting heart: nifedipine can exacerbate myocardial ischemia due to reflex tachycardia - avoid in patients with unstable angina or MI (shorter acting, higher SE)
-
-<!-- nondihydropyridines SE.. b:920073345823-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LGVL6Nf.jpg)
 
@@ -586,8 +482,6 @@ CCB:
 
 ## Antihypertensives
 
-<!-- primary HTN drugs.. b:1362892783668-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
 - High tension, high sea: anti hypertensives
@@ -597,8 +491,6 @@ CCB:
 - Dippin' pool: long acting dihydropyridines (-dipine suffix) treat primary hypertension
 - Ace-stealing dealer: ACE inhibitors treat primary HTN
 
-<!-- primary HTN treatment guidelines, demographics.. b:1618072264811-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
 - Two life preservers if > 20 lbs: two antihypertensives for BP > 20/10 mmHg above goal
@@ -606,16 +498,12 @@ CCB:
 - Chloro-thighs: black and elderly patients respond well to hydrochlorothiazide for treatment of primary HTN
 - ACE inhibitors are first line treatment for hypertension in patients with heart failure (failing heart balloon), MI (broken heart strings), and diabetes (candy jar)
 
-<!-- HTN emergency definition.. b:1617427820983-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
 - Emergency shut-off switch: treatment for hypertensive emergency
 - 180 degree protractor over 12 inch ruler: hypertensive emergency (SBP >180 or DBP >120)
 - Hole in the Titanic: hypertensive emergency is defined by end-organ damage plus elevated BP (SBP >180 or DBP >120)
 - Reduce pressure gradually. Reducing too quickly can lead to ischemia
-
-<!-- HTN emergency drugs.. b:1484060337603-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
@@ -629,16 +517,12 @@ CCB:
 - Nitro-pressure speedboat: nitroprusside can be used to in hypertensive emergency
 - Old lady Pam: fenoldopam treats hypertensive emergency
 
-<!-- HTN emergency drug common effects and SE.. b:1682540960704-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
 - Dilated red sleeves: dihydropyridine CCBs (e.g. nicardipine and clevidipine) cause arteriolar dilation
 - Dilated red smokestack: many agents used in hypertensive emergencies are potent vasodilartors
 - Unloaded scale: vasodilation reduces afterload
 - Heart-shaped reflex hammer and rain umbrella: hypotension leads to reflex tachycardia and increased renin levels
-
-<!-- hydralazine MOA, uses, SE, prevention.. b:1320555132918-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
@@ -651,15 +535,11 @@ CCB:
 - Beta-1 bugler leaving to get on hydro boat: administer beta-blocker with hydralazine to prevent reflex tachycardia
 - Muted beta-1 bugler deflecting reflex hammer and rain umbrella: beta blockers minimize the reflexive sympathetic activation
 
-<!-- heart failure and HTN emergency combination treatment.. b:1113548916071-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
 - Dynamite: nitrate (e.g. nitroglycerine)
 - Failing heart balloon: hydralazine combined with a nitrate (e.g. nitroglycerine) treats heart failure (hydralazine arteriodilation, nitrate venodilation)
 - Guardian angel: hydralazine combined with a nitrate (e.g. nitroglycerine) provides a mortality benefit for certain patients in heart failure
-
-<!-- nitroprusside MOA, uses, SE.. b:1575521185993-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
@@ -668,8 +548,6 @@ CCB:
 - Nitric oxide exhaust: nitroprusside causes vasodilation via nitric oxide
 - Sailor with dilated red sleeves and blue pants: nitroprusside causes arteriolar and venous dilation
 - Blue cyanide exhaust: cyanide poisoning is a side effect of nitroprusside, altered mental status, seizures
-
-<!-- fenoldopam MOA, effect.. b:1578918255099-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/xOP7noE.jpg)
 
@@ -683,14 +561,10 @@ CCB:
 
 # Antiarrythmics
 
-<!-- Class I, III vs II, IV.. b:1360232334755-->
-
 - Class I and III: rhythm control
 - Class II and IV: rate control
 
 ## Class I
-
-<!-- cardiac myocyte AP and channels.. b:1312187242226-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -698,8 +572,6 @@ CCB:
 - Wire: Phase 2: plateau dictated by Ca2+
 - Wire: Phase 3: repolarization dictated by K+
 	- Potassium banana curtain: K+ current present during phase 2 (plateau) and phase 3 (repolarization) of the cardiac action potential
-
-<!-- Class 1 antiarrhythmics bind where, effect on cardiac AP, where in heart.. b:1161940175554-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -710,8 +582,6 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C27ZhUl.jpg)
 
-<!-- Class 1 antiarrhytmics use dependence, explain.. b:1474900085593-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Inactivating spoon in open peanut butter jar: class I antiarrhythmics bind to open or inactivated Na+ channels, poorly to channels in resting state. Cells depolarizing are in open states. Channels are in inactivated states during refractory period
@@ -719,15 +589,11 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/WpIAoJ3.jpg)
 
-<!-- class 1 antiarrhythmic effect on ekg.. b:331869455417-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Wide QRS shaped crack: class I antiarrhythmics widen the QRS complex on the ECG (decreased AP conduction velocity) (faster cells bind more and slow down more) (QRS widen as HR increases)
 
 ### Ia
-
-<!-- class 1a antiarrythmics include.. b:187142340252-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -736,21 +602,15 @@ CCB:
 - Prom king: procainamide (class IA antiarrhythmic)
 - "Disappears!": disopyramide (class IA antiarrhythmic)
 
-<!-- class 1a effect on ion channels.. b:1470781182867-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Lightly held peanut butter jar: class IA antiarrhythmics have an intermediate binding affinity for the Na+ channel (intermediate use-dependence, moderate slowing of the phase 0 upstroke)
 - Pushing away the curtain: class IA antiarrhythmics also block K+ channels, prolonging phase 2 and 3 of the cardiac action potential -> prolonged refractory period
 
-<!-- class 1a treats, especially treats.. b:551344618259-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Illuminated top and bottom of heart: class IA antiarrhythmics treat supraventricular and ventricular arrhythmias
 - White wolf pack: class IA antiarrhythmics treat Wolff-Parkinson-White (WPW) syndrome (a type of SVT) (extra pathway stopped)
-
-<!-- class 1a SE.. b:300767098358-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -762,8 +622,6 @@ CCB:
 
 ### Ib
 
-<!-- class 1b include.. b:1106074095065-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Class IB antiarrhythmics: lidocaine, mexiletine, phenytoin
@@ -771,21 +629,15 @@ CCB:
 - Friendly Towing: phenytoin (an anti-epileptic) shows some class IB antiarrhythmic properties
 - Mexican flag: mexiletine (class IB antiarrhythmic)
 
-<!-- class 1b effect on ion channels.. b:1025384070118-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Dropped peanut butter jar: class IB antiarrhythmics have an low binding affinity for the Na+ channel (low use-dependence, modest slowing of the phase 0 upstroke)
 - Pulling in the curtain: class IB antiarrhythmics shorten phase 2 and 3 of the cardiac action potential -> shortened refractory period
 
-<!-- class 1b treat, why.. b:1122496170950-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Illuminated, cracked bottom of heart: class IB antiarrhythmics treat **ventricular** arrhythmias (especially in ischemic tissue) (rapid binding and unbinding selects for tissues with Na in open/inactive states. Ventricles/HIS has longer AP compared to atrium)
 - "DEAD": class IB antiarrhythmics treat ischemia induced ventricular arrhythmias (dead tissues have reduced AP with delayed Na channel transition from inactivated to resting)
-
-<!-- class 1b SE.. b:715823537625-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -793,22 +645,16 @@ CCB:
 
 ### Ic
 
-<!-- class 1C include.. b:456631561753-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Class IC antiarrhythmics: propafenone, flecainide
 - Flakes: flecainide (class IC antiarrhythmic)
 - purple phone: propafenone (class IC antiarrhythmic)
 
-<!-- class 1c effect on ion channels.. b:1646361168879-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - Tightly held peanut butter jar: class IC antiarrhythmics have an strong binding affinity for the Na+ channel (strong use-dependence, drastic slowing of the phase 0 upstroke)
 - Untouched potassium curtain: class IC antiarrhythmics do not affect the cardiac action potential duration
-
-<!-- class 1c treat.. b:778963264999-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
@@ -816,15 +662,11 @@ CCB:
 - Irregularly irregular signal: class IC antiarrhythmics treat atrial fibrillation (and flutter)
 - Converting the signal: class IC antiarrhythmics can restore and maintain normal sinus rhythm in atrial fibrillation and flutter
 
-<!-- class 1c SE, CI.. b:5709094186-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/C2KRST6.jpg)
 
 - "Healthy hearts only!": class IC antiarrhythmics are contraindicated in patients with history of structural or ischemic heart disease (proarrhythmic effects) (can cause delayed in conduction speed out of proportion to prolongation of refractory period)
 
 ## Class II
-
-<!-- SA, AV nodal AP generated how.. b:261624755781-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/binDCk1.jpg)
 
@@ -833,8 +675,6 @@ CCB:
 - Phase 3: repolarization dictated by K+
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CBxjdbL.jpg)
-
-<!-- class 2 antiarrythmics are, MOA, which cellular molecules affected, which phase affected.. b:818498496293-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/binDCk1.jpg)
 
@@ -849,8 +689,6 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C27ZhUl.jpg)
 
-<!-- class 2 heart effect, treats.. b:1578275959854-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/binDCk1.jpg)
 
 - Disconnected bottom: beta blockers decrease atrioventricular conduction (AV block)
@@ -859,16 +697,12 @@ CCB:
 - Irregularly irregular static: beta blockers are useful in atrial fibrillation and flutter
 - Metronome: beta blockers prevent rapid ventricular response in atrial fibrillation and flutter ("rate control") (increase AV node refractory period, slow ventricular response rate)
 
-<!-- class 2 SE.. b:759272246552-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/binDCk1.jpg)
 
 - Hat shielding heart: beta blockers can cause heart block
 - Public Relations: heart block manifests as a prolonged PR interval on ECG
 
 ## Class III
-
-<!-- class III MOA.. b:548853592160-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
@@ -882,8 +716,6 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C27ZhUl.jpg)
 
-<!-- class III includes.. b:281288795014-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
 - Amigo: amiodarone (class III antiarrhythmic)
@@ -891,21 +723,15 @@ CCB:
 - Soda: sotalol (class III antiarrhythmic)
 - Muted bugle: sotalol is also a beta blocker (-lol suffix)
 
-<!-- amiodarone MOA.. b:746434370248-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
 - Amiodarone shares properties of class I, II, III, and IV antiarrhythmics
-
-<!-- class III treats.. b:716549315107-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
 - Heart illuminated on top and bottom: class III antiarrhythmics treat both supraventricular arrhythmias and ventricular arrhythmias
 - Irregularly irregular signal: class III antiarrhythmics treat atrial fibrillation (and flutter)
 - Converting the signal: class III antiarrhythmics can restore and maintain normal sinus rhythm in atrial fibrillation and flutter
-
-<!-- amiodarone SE.. b:1069004303017-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
@@ -925,15 +751,11 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ADH5fo1.jpg)
 
-<!-- class III SE.. b:480937456494-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gRuqWDx.jpg)
 
 - Twisted streamer: sotalol, dofetilide, and ibutilide can induce torsades (although all type III antiarrhythmics can widen the QT interval)
 
 ## Class IV
-
-<!-- class 4 includes.. b:94947898687-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2MqAYY4.jpg)
 
@@ -941,8 +763,6 @@ CCB:
 - Nondairy: non-dihydropyridine calcium channel blockers (type IV antiarrhythmics)
 - Delicious dark chocolate: diltiazem (non-dihydropyridine CCB)
 - Very vanilla: verapamil (non-dihydropyridine CCB)
-
-<!-- class 4 MOA.. b:675198966063-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2MqAYY4.jpg)
 
@@ -958,15 +778,11 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C27ZhUl.jpg)
 
-<!-- class 4 treats.. b:337728799158-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2MqAYY4.jpg)
 
 - Illuminated top: non-dihydropyridine CCBs treat supraventricular arrhythmias (e.g. atrial fibrillation with RVR)
 - Irregularly irregular signal: non-dihydropyridine CCBs are useful in atrial fibrillation (and flutter)
 - Metronome: non-dihydropyridines prevent rapid ventricular response in atrial fibrillation and flutter ("rate control")
-
-<!-- class 4 SE.. b:69656363512-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2MqAYY4.jpg)
 
@@ -979,8 +795,6 @@ CCB:
 
 ## Class V
 
-<!-- digoxin effect, treats.. b:799941502965-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
 - DJ foxglove: digoxin has antiarrhythmic properties
@@ -990,14 +804,10 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R0a6ktG.jpg)
 
-<!-- magnesium treats.. b:1084982235333-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
 - Magnets: magnesium is useful for the treatment of certain arrhythmias (e.g. torsades)
 - Torn twisted torsades streamers: magnesium treats torsades de pointes
-
-<!-- hyper and hypokalemia ECG changes.. b:1281455739766-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
@@ -1010,8 +820,6 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/l3iQVbR.jpg)
 
-<!-- adenosine is, receptor, where in heart, MOA.. b:1257838299502-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
 - Swing dancing: adenosine (a purine nucleoside with antiarrhythmic properties)
@@ -1022,21 +830,15 @@ CCB:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/aNJoV02.jpg)
 
-<!-- adenosine result on heart.. b:1329101717024-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
 - Note shaped dance floor: adenosine inhibits the AV nodes (decreased AV conduction, prolonged AV refractory period)
 - Disconnected bottom of heart: adenosine decreases atrioventricular conduction
 - Dilated coronary crown: adenosine causes coronary dilation (mediated by A2 receptors)
 
-<!-- adenosine treats.. b:849146324996-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
 - Illuminated **#1** top of heart: adenosine is a **first line agent** for acute treatment of supraventricular arrhythmias (e.g. PSVT)
-
-<!-- adnosine SE.. b:1310846397351-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 
@@ -1044,8 +846,6 @@ CCB:
 - Flushed dancer: adenosine can cause cutaneous flushing
 - Dancer clutching chest: adenosine can cause shortness of breath, chest pain, and an impending sense of doom
 - Fainting dancer: adenosine can cause headache and hypotension
-
-<!-- adenosine antagonist drug.. b:1564489006605-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/b7UIFR9.jpg)
 

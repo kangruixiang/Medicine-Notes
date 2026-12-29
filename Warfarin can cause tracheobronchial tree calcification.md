@@ -7,11 +7,11 @@ date: 2024-09-18
 - related: [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- c:271666642903 -->
+
 
 - ==1.chronic warfarin use, ESRD, age== can cause ==2.tracheobronchial calcification::airway abnormality==
 
-<!-- warfarin associated airway calcification labs, treatment b:1356288229835-->
+
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240918135150.png)
 

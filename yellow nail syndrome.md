@@ -8,8 +8,6 @@ date: 2024-10-19
 - tags: #literature #pulmonology
 ---
 
-<!-- yellow nail syndrome pathogenesis, sx, associations b:1085143254049-->
-
 The findings in this patient of a triad of ==pleural effusion==, ==lymphedema==, and yellow ==nails coupled with no alternative diagnosis== supported by routine testing make the presence of yellow nail syndrome (YNS) most likely. YNS has strong associations with other respiratory system disorders, most prominently ==chronic sinusitis and bronchiectasis==.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241019170302.png)

@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Orbital cellulitis
 
-<!-- orbital cellulitis pt, patho, sx, dx, rx b:304761842055-->
-
 - patient: patients with siniusitis. Children.
 - pathophysiology: infection of fat and extraocular muscles of eyes
 	- viridans strep, strep pneumo, staph aureus
@@ -21,8 +19,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/B112CBA3-4797-440E-8ADF-384296530CBE.jpg)
 
 ## Preseptal cellulitis
-
-<!-- preseptal cellulitis cause, patho, sx, rx b:514211843824-->
 
 - patient:
 - pathophysiology: Preseptal cellulitis may be secondary to sinusitis but more commonly is due to breaks in the skin. As a result, _S aureus_ and _S pyogenes_ are common causes of preseptal cellulitis.

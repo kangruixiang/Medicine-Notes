@@ -10,8 +10,6 @@ date: 2020-09-07
 
 # Workup
 
-<!-- 4 evaluations of coma patients.. b:805040426486-->
-
 - cerebrum: higher function but not critical
 	- EEG to determine function
 - brainstem: critical. Reflexes used:
@@ -27,8 +25,6 @@ date: 2020-09-07
 	- physical exam
 
 # Different Brain Function
-
-<!-- normal, coma, vegetative state, brain death, locked in syndrome differences.. b:1658416083650-->
 
 |                             | Cerebrum  | Brainstem | Heart | Motor                                  |
 | --------------------------- | --------- | --------- | ----- | -------------------------------------- |

@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #id
 ---
 
-<!-- how does fusarium differ from aspergillus infection? Treatment? b:327639385033-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250917093851.png)
 
 Because of decreased susceptibility to antifungal therapy and increased use of prophylaxis with antifungal agents, mold infections are increasing in certain populations of patients who are immunocompromised. This has clinical importance with ==_Fusarium_ infections== because of that pathogen's lack of predictable response to antifungal agents like echinocandins or voriconazole, which are often administered empirically in the ICU when fungal infections are suspected.

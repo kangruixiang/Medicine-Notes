@@ -8,8 +8,6 @@ date: 2025-10-03
 - tags: #literature #icu
 ---
 
-<!-- problems with small ETT for extubation? How to tell? -->
-
 This patient has a clinical picture strongly suggestive of ==severe narrowing of the lumen of the ETT== as a result of ==accumulation of secretions== (Figure 1). Among the options, proceeding to extubation would be most appropriate.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251003163848.png)

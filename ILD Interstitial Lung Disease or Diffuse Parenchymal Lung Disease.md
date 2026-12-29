@@ -19,8 +19,6 @@ date: 2020-09-06
 
 ## Classification
 
-<!-- Classification of ILD b:851331399763-->
-
 Categorization of ILD are difficult because they can be classified based on etiology or radiographic/histopathology.
 
 ### Histopathology and Radiologic Classification
@@ -69,8 +67,6 @@ You can categorize ILDs based on etiology:
 - [[ILD and pulmonary hypertension ILD-PH]]
 
 ## Treatment
-
-<!-- ignore -->
 
 - [[use pirfenidone over nintedanib for less CYP interactions for pulmonary fibrosis]]
 - [[nintedanib can be used to treat fibrotic HP and CTD ILD]]

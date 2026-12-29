@@ -59,8 +59,6 @@ Newer antibiotics for skin and soft tissue infections caused by _Streptococcus_ 
 
 ## Animal Bites
 
-<!-- animal bite management b:184285313231-->
-
 Bites from cats and dogs represent approximately 1% of emergency department visits in the United States; most wounds (about 80%) will not become infected. ==Cat bites== are more likely to become infected because of ==deeper puncture wounds== created by cats' sharp, slender teeth. The microbiology of infection depends on the microbiota of the animal's mouth and of the patient's skin. ==Mixed aerobes and anaerobes==, including staphylococci, streptococci, _Bacteroides_ species, _Porphyromonas_ species, _Fusobacterium_ species, and _Pasteurella_ species, typically compose the bacteria in bite wounds. _Capnocytophaga canimorsus_ is a common constituent of canine microbiota and can cause severe infections in patients with asplenia.
 
 Wound management includes ==irrigation with sterile normal saline==. Irrigation also allows for characterization of wound extent and dimensions; signs of inflammation and infection, including edema, erythema, pain, necrosis, lymphangitis, and pus; and local neurovascular involvement. ==Surgical evaluation for possible debridement== and removal of foreign bodies is particularly important with hand bites. ==Culture of deep intraoperative tissue== and ==antibiotic susceptibilities== of isolated organisms allows for pathogen-directed therapy. ==Radiographs== may demonstrate fracture, other bony involvement, or foreign bodies. Assessment for ==tetanus and rabies prophylaxis== is essential. With the exception of facial wounds, primary ==wound closure is not generally pursued==.
@@ -73,13 +71,9 @@ Clindamycin does not have good Pasteurella coverage. Do not use as monotherapy.
 
 ## Human Bites
 
-<!-- human bite management b:1610818244078-->
-
 Intentional biting of others, self-inflicted wounds such as those occurring from ==fingernail biting==, and ==clenched-fist injuries after a punch== to another person's mouth are the most common causes of human bite wounds. These wounds are at risk for infection with ==human skin and mouth organisms==. These organisms comprise ==aerobic organisms==, including staphylococci, streptococci, and _Eikenella corrodens_, and ==anaerobic organisms==, including _Peptostreptococcus, Fusobacterium,_ and _Prevotella_ species. Short-course prophylactic antibiotic therapy with ==amoxicillin-clavulanate== is recommended for all human bites. The management of infected wounds is similar to that for animal bites, including empiric MRSA coverage in patients at increased risk for MRSA infection. Hand involvement warrants surgical evaluation. In addition to assessment for tetanus prophylaxis, evaluation for ==potential exposure to hepatitis B and C viruses, HIV, and other bodily fluid–transmitted pathogens== is warranted.
 
 ## Diabetic Foot Infections
-
-<!-- ignore -->
 
 Diabetic foot infections typically result after trauma in persons with vasculopathy, neuropathy, suboptimal glucose control, and immunologic deficits. Additional risk factors for infection include presence of an ulcer for greater than 1 month, recurrent ulcers, lower extremity amputation, kidney function impairment, walking barefoot, and a positive probe-to-bone test in the wound. Infection is diagnosed when pus or two or more inflammatory signs (warmth, induration, erythema, pain, and tenderness) are present.
 

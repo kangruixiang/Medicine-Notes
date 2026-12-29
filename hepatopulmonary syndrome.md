@@ -7,7 +7,6 @@ date: 2021-04-12
 - related: [[GI gastroenterology]], [[Pulmonary Diseases]]
 - tags: #literature #pulmonology
 ---
-<!-- hepatopulmonary syndrome pathophysiology, diagnosis, treatment b:367699469558-->
 
 ==Bubble echocardiography== is typically ==diagnostic== of hepatopulmonary syndrome (HPS), with infused microbubbles ==appearing on the heart's left side after four to six cardiac cycles==, contrasting this condition to an atrial septal defect that typically demonstrates left heart bubbles after the first or second cardiac cycle. Not all patients with HPS have significant cirrhosis or other typical features of end-stage liver disease. The clues in this patient are the ==mild ascites==, suggesting liver disease, and ==finger clubbing==, common in these types of shunts. Mortality in patients with cirrhosis is higher if they have HPS, independent of age, Model for End-Stage Liver Disease score, and hypoxemia, with an ==average survival of just 2 years== without liver transplantation.
 

@@ -8,8 +8,6 @@ date: 2024-10-21
 - tags: #literature #pulmonology
 ---
 
-<!-- management of ICU delirium b:1006543471808-->
-
 Delirium is the most common acute brain dysfunction seen in critically ill patients and is highly associated with poor outcomes. It can, in and of itself, complicate ICU management. Interestingly, in one randomized controlled trial, patients who were provided ==early physical and occupational therapy== (PT/OT), started at the time of intubation, exhibited significantly less ==delirium== than patients receiving routine physical and occupational therapy, typically delayed until the time of extubation.
 
 Delirium is estimated to affect 50-75% of adult patients undergoing mechanical ventilation and has been associated with higher mortality, longer periods of mechanical ventilation and hospital stay, higher costs, and long-term cognitive impairment. Tools for assessing delirium, such as the Confusion Assessment Method-ICU (CAM-ICU) are now widely employed in many ICUs.

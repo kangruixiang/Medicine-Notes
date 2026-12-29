@@ -8,8 +8,6 @@ date: 2025-09-18
 - tags: #literature #icu
 ---
 
-<!-- when should buprenorphine be initiated? b:204532419-->
-
 Ideally, the clinician would prescribe the combination product ==buprenorphine-naloxone==, as the naloxone would reduce the potential for misuse.
 
 Importantly, ==buprenorphine should not be prescribed to patients whose opioid receptors are still occupied by full-agonist opioids==, because buprenorphine has a higher affinity for mu opioid receptors than other opioids and may ==precipitate withdrawal==. Therefore, ==initiation of buprenorphine== for the indication of OUD requires patients to be abstinent from opioids ==until they start to develop mild to moderate symptoms of opioid withdrawal==, usually 12 to 24 hours without opioids, although longer in the case of some ER/LA opioids such as methadone. At that point, buprenorphine can be initiated and will ameliorate the withdrawal symptoms by binding to the mu receptors. The ==dose is titrated until withdrawal symptoms are controlled==.

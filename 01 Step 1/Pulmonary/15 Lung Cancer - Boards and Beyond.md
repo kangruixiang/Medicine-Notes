@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 15 Lung Cancer - Boards and Beyond
 
-<!-- cancer epidemiology b:125467038505-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SSWikqQ.jpg)
 
 - breast: most common for women
@@ -14,8 +12,6 @@ date: 2020-09-07
 
 # Risk
 
-<!-- lung cancer risks b:1540224816567-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hTGvN7O.jpg)
 
 - cigarettes contain **PAH**
@@ -23,8 +19,6 @@ date: 2020-09-07
 - radon: naturally occurring substance get to homes through ground
 
 # Symptoms and Diagnosis
-
-<!-- lung cancer symptoms and diagnosis b:1056915809711-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/INaH2cY.jpg)
 
@@ -36,8 +30,6 @@ date: 2020-09-07
 - see coin lesions, first thing to do is to compare with prior Xray
 
 # Benign Lung Nodules
-
-<!-- benign lung nodules causes b:1312623642875-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/LheK6FL.jpg)
 
@@ -51,15 +43,11 @@ date: 2020-09-07
 
 # Primary Lung Cancer
 
-<!-- primary lung cancer types b:1203685672582-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/aLUJlS8.jpg)
 
 - small cell rare but much worse
 
 ## Small Cell
-
-<!-- small cell lung cancer demographics and histology, symptoms b:1096878998739-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cUycJCa.jpg)
 
@@ -72,13 +60,9 @@ date: 2020-09-07
 
 ## Non Small Cell
 
-<!-- nonsmall cell cancers include b:333443622137-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/z2SGziv.jpg)
 
 ### Squamous
-
-<!-- squamous histology, demographics, symptoms, characteristics b:1401596581124-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/etxbDjd.jpg)
 
@@ -86,21 +70,15 @@ date: 2020-09-07
 
 ### Adenocarcinoma
 
-<!-- adenocarcinoma characteristics, demographics b:231176666434-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/oIoI6Ef.jpg)
 
 - tumor in nonsmoker and peripheral: think adeno
 
 ### Bronchioloalveolar Carcinoma
 
-<!-- bronchioloalveolar carcinoma characteristics, types b:53987305132-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/KKThqeT.jpg)
 
 ### Large Cell Carcinoma
-
-<!-- large cell carcinoma characteristics, demographics b:1152559128778-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Q7UbHUZ.jpg)
 
@@ -109,15 +87,11 @@ date: 2020-09-07
 
 ### Carcinoid
 
-<!-- carcinoid tumor in lung characteristics, symptoms b:1555668220949-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jKeHSZJ.jpg)
 
 - even though has name, rarely causes carcinoid syndrome, more common with GI tumors met to liver
 
 # Complications
-
-<!-- lung cancer complications and symptoms b:634380870177-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gnFwl8V.jpg)
 
@@ -133,8 +107,6 @@ date: 2020-09-07
 - irritating nerves: shoulder pain radiating
 
 # Metastasis
-
-<!-- lung metastasis from and to b:64064883672-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yR7cWy0.jpg)
 

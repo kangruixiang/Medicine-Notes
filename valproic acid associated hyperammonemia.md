@@ -8,8 +8,6 @@ date: 2025-09-30
 - tags: #literature #icu #pharm
 ---
 
-<!-- how does valproic acid overdose cause ammonia elevation? -->
-
 ==Valproic acid-associated hyperammonemia== is common and seen in acute overdose as well as with chronic therapy. Propionic acid, a metabolite of valproic acid, ==inhibits carbamoyl phosphate synthetase==, a mitochondrial enzyme in the ==urea cycle== (necessary for ammonia [NH3] elimination). Carbamoyl phosphate synthetase is especially inhibited in states of relative carnitine deficiency, such as due to dietary deficiency, severe liver disease, mitochondrial disorders, and certain renal tubular abnormalities. Some patients experiencing very high NH3 levels due to valproic acid may have underlying urea cycle disorders.
 
 ==Modest hyperammonemia consequent to valproic acid== is ==rather common==; even high levels may not produce clinical findings. When levels are severely elevated, as in this case of acute overdose, coma is common, and lethal cerebral edema can follow.

@@ -11,8 +11,6 @@ date: 2022-08-14
 
 ## Brain Death
 
-<!-- brain death exams b:1082494972706-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L18965.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220814151626.png)

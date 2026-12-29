@@ -6,8 +6,6 @@ date: 2020-09-07
 
 - related: [[GI gastroenterology]]
 
-<!-- celiac disease sx, dx b:687693014481-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200127194702110.png)
 
 This patient has iron and vitamin D deficiencies despite consuming a nutritious diet, suggesting a malabsorption disorder. In a young patient with **multi-nutrient malabsorption**, the most likely explanation is **celiac disease** (gluten-sensitive enteropathy). The likelihood of celiac disease is even higher in this patient with vitiligo and a family history of hypothyroidism (**associated autoimmune disorders**). Although celiac disease is classically associated with prominent gastrointestinal symptoms such as diarrhea, a substantial subset of patients develops malabsorption with minimal or no gastrointestinal symptoms.
@@ -17,8 +15,6 @@ Screening for celiac disease is performed by checking the **anti-endomysial anti
 dermatitis herpetiformis:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20200907203439_8.png)
-
-<!-- celiac disease complications b:901030669148-->
 
 Patients with **untreated celiac disease** are at risk for developing **enteropathy-associated T-cell lymphoma** (EATL), an aggressive hematologic malignancy that primarily affects the proximal **jejunum**. Manifestations typically begin with abdominal pain and B symptoms (eg, weight loss, fatigue, fever). Bowel obstruction, bowel perforation, and gastrointestinal bleeding are common as the disease progresses.
 

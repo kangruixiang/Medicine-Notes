@@ -8,8 +8,6 @@ date: 2024-10-17
 - tags: #literature #pulmonology
 ---
 
-<!-- tularensis pneumonia etiology, sx, treatment b:625037403757-->
-
 Given the epidemiologic facts, clinical course, and pleural fluid findings, this patient is highly likely to be suffering from ==severe pneumonic tularemia==, and the recommended treatment is with an aminoglycoside (choice A is correct).
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20241017095624.png)

@@ -8,8 +8,6 @@ date: 2025-09-09
 - tags: #literature #icu
 ---
 
-<!-- blunt trauma hemorrhagic shock resuscitation medicine b:1524716853011-->
-
 This patient is in ==hemorrhagic shock== as a result of multiple blunt injuries after a recent high-impact blunt trauma. ==Tranexamic acid== is an antifibrinolytic drug that was developed in Japan in 1965. It acts in a reversible and competitive manner on plasminogen, reducing the affinity of plasminogen to fibrin and resulting in reduced conversion of plasminogen to plasmin. It may be beneficial in trauma because it ==prevents the development of disseminated intravascular coagulation== associated with the fibrinolytic phenotype lethal and common among trauma patients. The ==CRASH-2 trial== was a large multinational randomized controlled trial of 20,211 patients across 274 hospitals and 40 countries in 2010 that demonstrated a 9% reduction in relative risk of mortality when tranexamic acid was administered ==within 3 h== to patients with a systolic BP <75 mm Hg and significant hemorrhage or a risk of significant hemorrhage (choice C is correct).
 
 However, ==when administered late==, tranexamic acid can exert ==detrimental effects== when used during the fibrinolytic shutdown phase. This is why it is important to administer early ==(within 3 h)== of injury. The Military Application of Tranexamic Acid in Trauma Emergency Resuscitation Study (MATTERs) trial demonstrated a reduction in in-hospital mortality but no difference in 24-h mortality and higher rates of venous thrombotic events.

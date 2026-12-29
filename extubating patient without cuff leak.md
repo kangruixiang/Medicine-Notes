@@ -8,8 +8,6 @@ date: 2024-02-05
 - tags: #literature #icu
 ---
 
-<!-- how to extubate someone without a cuff leak? -->
-
 - decadron 10 mg q8 hours x24 hours
 - keeping cuff deflated to avoid any additional trauma from cuff pressure
 

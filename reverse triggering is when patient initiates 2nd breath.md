@@ -8,8 +8,6 @@ date: 2025-09-22
 - tags: #literature #icu
 ---
 
-<!-- what does reverse triggering look like b:99682950299-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250922173706.png)Ventilator graphics including pressure vs time (top), flow vs time (second from top), volume vs time (next to bottom), and electrical activity of the diaphragm vs time (bottom) demonstrated stacked breaths (orange bar) and evidence of ==patient triggering on the second breath== (yellow arrow and white vertical line) ==but not first breath==, consistent with reverse triggering asynchrony.
 
 The ventilator waveforms demonstrate stacked breaths with several examples of 2 distinct paired tidal volumes (Figure 2, orange bar). In each case, the ==first breath is a time-triggered== mandatory (controlled) breath and the ==second breath is the result of diaphragmatic electrical activity==. The white vertical line on Figure 2 depicts the onset of the electrical activity of the diaphragm as demonstrated with the NAVA catheter (Figure 2, bottom tracing)—clearly after the first breath is being delivered—and satisfies criteria for an asynchrony called reverse triggering.

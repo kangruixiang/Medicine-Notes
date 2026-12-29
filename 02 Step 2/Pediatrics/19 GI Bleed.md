@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 19 GI Bleed
 
-<!-- ignore.. b:361197489178-->
-
 - Pt: premature + GI bleed. In NICU
 - diagnosis: babygram, pneumatosis intestinalis
 - treatment: NPO, TPN, IVF, IV antibiotics
@@ -23,9 +21,6 @@ date: 2020-09-07
 
 - path: tunneling of bowel into itself. Vascular compromise
 - pt: 3 mo to 3 yrs
-
-<!-- intussusception symptoms, diagnosis, treatment.. b:509861425123-->
-
 - symptoms
 	- abrupt, sudden onset, colicky abd pain
 	- knee-chest position relief
@@ -45,8 +40,6 @@ date: 2020-09-07
 
 # Meckel's
 
-<!-- meckel's path, pt, symptoms, diagnosis, treatment.. b:1073800171263-->
-
 - path: true diverticula, remnant of vitelline duct, consist of gastric content (secrete acid), can cause ulcers and bleed
 - pt:
 	- toddler.
@@ -61,8 +54,6 @@ date: 2020-09-07
 
 # Distractors
 
-<!-- GI bleed normal causes.. b:1215403192235-->
-
 - Reassure parents
 - During birth: babies swallow mom's blood. Symptoms of melena
 	- Apt test test for baby vs mom blood
@@ -75,19 +66,11 @@ beets:
 
 # Others
 
-<!-- ignore.. b:51266965997-->
-
 - IBD
 	- Crohn's: watery diarrhea, weight loss. Endoscopy and colonoscopy, skip lesions. Anti-immune. Surgery reserved for fistula.
 	- UC: bloody diarrhea. Colonoscopy, continuous lesions. Surgery curative. Q1y colonoscopy starting at 8 until resect
-
-<!-- infectious colitis is, management.. b:45975805592-->
-
 - Infectious Colitis: fever and bloody bowel movement (invasive organisms)
 	- don't treat unless suspect for shigella
 	- stool cultures
-
-<!-- milk protein allergy bleed management.. b:1361797688906-->
-
 - Milk protein allergy
 	- change to hydrolyzed formula

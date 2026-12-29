@@ -33,8 +33,6 @@ Risk factors for severe disease include age ==older than 55== years, medical com
 
 ### Management
 
-<!-- acute pancreatitis management: fluid, abx, feeding b:1142061113465-->
-
 Mainstays of management include fluid resuscitation, pain management, and antinausea medication.
 
 Aggressive hydration (==250-500== mL/h of intravenous lactated Ringer solution) should be given to patients with acute pancreatitis on presentation and is most beneficial in the first 12 to 24 hours. More ==rapid fluid resuscitation== (boluses) may be needed in patients with severe volume depletion. Patients with organ failure or SIRS should be admitted to an ICU or intermediary care setting, with reassessment of fluid requirements every 6 hours for the first 24 to 48 hours.
@@ -42,8 +40,6 @@ Aggressive hydration (==250-500== mL/h of intravenous lactated Ringer solution) 
 Routine use of antibiotics is not warranted in acute pancreatitis, unless there is evidence of extrapancreatic infection, such as ascending cholangitis, bacteremia, urinary tract infection, or pneumonia. Use of prophylactic antibiotics in patients with sterile pancreatic necrosis to prevent infected necrosis is not recommended.
 
 In mild acute pancreatitis, oral ==feedings can be started as soon as nausea and vomiting are controlled== and clinical symptoms begin to subside. ==Enteral feeding== should begin ==within 72 hours== if oral feeding is not tolerated; it is usually required in patients with moderately severe or severe acute pancreatitis. Feeding with a ==nasojejunal tube== has traditionally been preferred, but data suggest that ==nasogastric feedings are likely equally effective and easier to administer==. Enteral feeding promotes a healthy gut-mucosal barrier to prevent translocation of bacteria into inflamed tissues.
-
-<!-- gallstone pancreatitis management b:6025031629-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220711073049.png)
 
@@ -54,8 +50,6 @@ There is no value in rechecking serum amylase and lipase levels after the diagno
 Patients with ==mild to moderate gallstone pancreatitis should receive supportive care== (eg, analgesics, intravenous fluids) as most stones pass into the duodenum.  However, patients with evidence of **common bile duct obstruction** or **acute cholangitis** can benefit from **urgent (<24 hours) endoscopic retrograde cholangiopancreatography ==(ERCP)==** with sphincterotomy, as this has been shown to reduce disease severity.
 
 ### Complications
-
-<!-- types of pancreatitis fluid collections, management b:1312656878607-->
 
 There are two overlapping phases of acute pancreatitis with two peaks in mortality. The early phase is the first week of the disease, when the body is responding to local pancreatic injury and the cytokine cascade, and SIRS and organ failure are possible. The late phase occurs after the first week and may persist for weeks to months in patients with moderately severe or severe acute pancreatitis. Significant risk for infection in peripancreatic fluid collections and necrosis occurs in the late phase.
 
@@ -94,8 +88,6 @@ Diagnosis is confirmed via ==abdominal computed tomography== scan showing a thic
 
 ## Chronic Pancreatitis
 
-<!-- ignore -->
-
 Chronic pancreatitis is thought to develop when the inflammatory response to acute pancreatitis persists and ongoing inflammation activates stellate cells, resulting in a fibro-inflammatory response. This causes distorted tissue architecture, loss of normal parenchyma, activation of pancreatic nociceptors, and loss of acinar and islet cell function. Genetic variants affecting inflammatory response, enzyme activation, and tissue repair are thought to play important roles in the pathogenesis of chronic pancreatitis. Many genes have been identified as disease modifiers in chronic pancreatitis, but the gene-environment interaction is not fully understood.
 
 ==Alcohol use== has long been described as a risk factor for chronic pancreatitis, but less than 3% of heavy alcohol users develop pancreatic disease. Patients who drink more than five drinks per day (or 35 drinks per week) seem to be more susceptible to chronic pancreatitis. In the largest study of patients with chronic pancreatitis in North America, only 46% had a history of significant alcohol use. The higher prevalence of alcohol-associated pancreatitis among men could be partially explained by an X chromosome–linked genetic variant, the _CLDN2_ gene. Tobacco is considered an independent risk factor. **[Table 16](https://mksap18.acponline.org/app/topics/gi/tables/mk18_a_gi_t16)** lists common causes of chronic pancreatitis.
@@ -118,8 +110,6 @@ Surgery offers the best long-term results for chronic, refractory pain managemen
 
 ## Autoimmune Pancreatitis and IgG4 Disease
 
-<!-- autoimmune pancreatitis pathogenesis, sx, imaging, rx b:412772987877-->
-
 Autoimmune pancreatitis (AIP) is a frequent manifestation of ==IgG4-related disease==. Other organs that can be affected include the lacrimal and salivary glands, central nervous system, kidneys, thyroid gland, lungs, biliary tract and liver, prostate gland, retroperitoneum, and lymph nodes. Storiform fibrosis and obliterative phlebitis are characteristics seen in the pancreas and biliary tract. The most common pancreatic manifestation of IgG4-related disease is ==type 1 AIP==, with abundant infiltration of IgG4-positive plasma cells and lymphocytes. ==Type 2 AIP== has no or few IgG4-positive cells but is characterized by idiopathic duct-centric neutrophil infiltration, known as a granulocytic epithelial lesion. Type 2 AIP is a pancreas-specific disease with occasional association with ulcerative colitis. The 2011 International Consensus of Diagnostic Criteria for Autoimmune Pancreatitis endorsed the concept of type 1 and type 2 disease, but there is some debate over whether type 2 should be considered an IgG4-related disease.
 
 ### Clinical Presentation and Diagnosis
@@ -135,8 +125,6 @@ CT scan showing the homogeneous, hypodense “sausage-shaped” swelling (_arrow
 Glucocorticoids are effective treatment for types 1 and 2 AIP, starting with oral prednisolone, 0.6 to 1.0 mg/kg/d, and tapered over 2 to 3 months. Response is determined by symptom relief and imaging features. Failure of clinical symptoms to respond to glucocorticoids suggests an incorrect diagnosis, and other causes should be investigated. Up to 60% of patients may relapse. Readministration of glucocorticoids or immunomodulators, such as 6-mercaptopurine, azathioprine, mycophenolate, or rituximab, may be used to treat recurrent AIP.
 
 ## Pancreatic Adenocarcinoma
-
-<!-- ignore -->
 
 Pancreatic ductal adenocarcinoma has a poor prognosis and increasing incidence. In 2015, there were approximately 49,000 cases diagnosed in the United States and 41,000 deaths. It is predicted to become the second leading cause of cancer-related death in the United States over the next decade, with an overall 5-year survival rate of less than 6%.
 
@@ -160,8 +148,6 @@ Adenocarcinoma of the ==ampulla of Vater== accounts for 0.2% of gastrointestinal
 
 ## Cystic Lesions of the Pancreas
 
-<!-- pancratic cystic lesions and neoplasms b:218311297985-->
-
 ==Pancreatic cysts== are found incidentally in 15% of patients undergoing abdominal imaging. The detection of a cystic lesion in the pancreas causes anxiety in patients and clinicians and is a growing driver of health care use in the United States.
 
 Cystic neoplasms of the pancreas are subcategorized as ==mucin-producing and non–mucin-producing cysts==. ==Mucin-producing cysts== are thought to have malignant potential, but most never become malignant. ==Intraductal papillary mucinous neoplasms== (IPMNs) are the most commonly found cystic lesions of the pancreas. Most IPMNs arise from a ==branched duct== and have a ==very low rate of malignant transformation==. In contrast, the rate of malignant transformation is greater than 65% in IPMNs involving the ==main pancreatic duct== (**[Figure 14](https://mksap18.acponline.org/app/topics/gi/figures/mk18_a_gi_f14)**). Other high-risk features are the presence of symptoms, cyst size greater than 3 cm, and a solid component to the cyst. ==Main-duct IPMNs can be diagnosed based on diffuse dilation of the main pancreatic duct== and the characteristic feature of ==mucin exuding from the ampulla== during endoscopic visualization.
@@ -176,15 +162,11 @@ Magnetic resonance cholangiopancreatogram of a main-duct intraductal papillary m
 
 ## Pancreatic Neuroendocrine Tumors
 
-<!-- ignore -->
-
 Pancreatic neuroendocrine tumors are rare, representing 3% of primary pancreatic neoplasms. Ten to twenty-five percent of pancreatic neuroendocrine tumors are functional and hypersecrete hormones. Tumors may be sporadic or part of an inherited disorder. Initial evaluation includes blood and urine tests for chromogranin A, 5-hydroxyindoleacetic acid, gastrin, glucagon, insulin and proinsulin (if clinically indicated; requires fasting with concurrent glucose), pancreatic polypeptide, and vasoactive intestinal polypeptide to determine functional status. Most functional pancreatic neuroendocrine tumors secrete gastrin ==(gastrinoma)== or insulin ==(insulinoma)==. Genetic testing for multiple endocrine neoplasia type 1 is recommended in all young patients with gastrinomas or insulinomas, and in any patient with a family or personal history of other endocrinopathies or multiple pancreatic neuroendocrine tumors. Genetic testing for other associated inherited disorders, such as von Hippel-Lindau syndrome, tuberous sclerosis, or neurofibromatosis–1, should be considered based on clinical and family history.
 
 Imaging is recommended with multiphasic CT or MRI of the abdomen. Endoscopic ultrasonography (90% sensitive) or octreotide scintigraphy may be needed to detect small lesions. For functional pancreatic neuroendocrine tumors, surgery is recommended if more than 90% of the tumor can be resected. For nonfunctional tumors associated with multiple endocrine neoplasia type 1 and von Hippel-Lindau syndrome, surgery is usually recommended if the tumors are greater than 2 to 3 cm in size. Medical management of gastrinomas includes oral proton pump inhibitors two or three times daily or somatostatin analogs. High-volume or progressive disease is best managed in conjunction with a gastroenterologist.
 
 ### Gastrinoma
-
-<!-- gastrinoma sx, dx b:1365597842947-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220701062834.png)
 

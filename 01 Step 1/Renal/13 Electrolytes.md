@@ -13,11 +13,7 @@ date: 2020-09-07
 
 # Hyperkalemia
 
-<!-- potassium uses b:1018454220044-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/WmbkIao.jpg)
-
-<!-- hyperkalemia symptoms b:1213388610683-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zVjFZHB.jpg)
 
@@ -28,8 +24,6 @@ date: 2020-09-07
 - hyperkalemia: Na channels inactivated, slowing depolarization
 
 Reversal potential of K is shifted positive. Driving force for K to leave the cell via Leak K channels is decreased so there is less "leak" K current and the RMP is depolarized compared to normal. The more positive RMP means more Na channels will randomly open and more of them will become inactivated. This means fewer Na channels are available to respond by opening when full depolarization occurs.
-
-<!-- hyperkalemia causes b:114098310530-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/cLh2eWj.jpg)
 
@@ -49,13 +43,9 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypokalemia
 
-<!-- hypokalemia symptoms b:158305928829-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/u6Cd11K.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2pbEafI.jpg)
-
-<!-- hypokalemia causes b:413528014124-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZTtckmT.jpg)
 
@@ -63,13 +53,9 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypercalcemia
 
-<!-- hypercalcemia symptoms b:1172754477757-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/fd0m6m8.jpg)
 
 - promotes water loss and nausea: dehydrated
-
-<!-- hypercalcemia causes b:1643796158916-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MdUEJAU.jpg)
 
@@ -77,23 +63,15 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypocalcemia
 
-<!-- hypocalcemia symptoms b:1098072536983-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4HV0jEV.jpg)
-
-<!-- hypocalcemia causes b:162455028293-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nhmfRC8.jpg)
 
 # Hyperphosphatemia
 
-<!-- hyperphosphatemia symptoms b:33347473866-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/sgTCucJ.jpg)
 
 - metastatic calcification: end stage renal pts with high phosphate
-
-<!-- hyperphosphatemia causes b:154482800075-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pEDp4ab.jpg)
 
@@ -101,11 +79,7 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypophosphatemia
 
-<!-- hypophosphatemia symptoms b:90785196962-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/9mthP31.jpg)
-
-<!-- hypophosphatemia causes b:1678673768612-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/vcVVr3Y.jpg)
 
@@ -114,11 +88,7 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypermagnesemia
 
-<!-- hypermagnesemia symptoms b:255448381923-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/hgMX8SL.jpg)
-
-<!-- hypermagnesemia causes b:1719173519563-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MmQXLXy.jpg)
 
@@ -126,12 +96,8 @@ Reversal potential of K is shifted positive. Driving force for K to leave the ce
 
 # Hypomagnesemia
 
-<!-- hypomagnesemia symptoms b:1521061574351-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s35VSiY.jpg)
 
 - drags K and Ca with it
-
-<!-- hypomagnesemia causes b:75087843536-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/C34h3D8.jpg)

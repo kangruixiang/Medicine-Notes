@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 08 Pulmonary Exam - Boards and Beyond
 
-<!-- different lung exams b:945167432294-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BT4VvM6.jpg)
 
 # Percussion
-
-<!-- percussion normal and abnormal, causes b:316360839045-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/mDmLj7l.jpg)
 
@@ -18,8 +14,6 @@ date: 2020-09-07
 - dull: full of liquid
 
 # Auscultation
-
-<!-- auscultation normal and abnormal causes b:728655999287-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NtOelyT.jpg)
 
@@ -31,8 +25,6 @@ date: 2020-09-07
 
 ## Rales
 
-<!-- rales causes and pathogenesis, when b:732482564862-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/vH2BqJc.jpg)
 
 - usually on inspiratory to pop open wet alveoli
@@ -41,8 +33,6 @@ date: 2020-09-07
 
 ## Wheezes
 
-<!-- wheezes causes, when, pathogenesis b:1119156923790-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/BJx44jR.jpg)
 
 - usually expiratory when pushing air through narrow bronchi
@@ -50,21 +40,15 @@ date: 2020-09-07
 
 ## Rhonchi
 
-<!-- rhonchi causes, pathogenesis b:1474900365578-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Xnz53uB.jpg)
 
 - sounds like water flowing
 
 ## Bronchial
 
-<!-- bronchial breath sound, when, causes b:945564575947-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0flGjmL.jpg)
 
 ## Stridor
-
-<!-- stridor location, pathogenesis, when, classic causes b:1549314548116-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/H7rJT6Z.jpg)
 
@@ -91,15 +75,11 @@ date: 2020-09-07
 
 # Pectoriloquy
 
-<!-- pectoriloquy examples, abnormal causes b:355444798893-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/xL0vvbd.jpg)
 
 - usually shouldn't hear sound through chest.
 
 # Fremitus
-
-<!-- fremitus is, increased and decreased when b:1019852826194-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/R7gZAAP.jpg)
 
@@ -107,7 +87,5 @@ date: 2020-09-07
 - decreased: block transmission of vibration
 
 # Nail Clubbing
-
-<!-- nail clubbing causes b:1231237453827-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/zKkHooa.jpg)

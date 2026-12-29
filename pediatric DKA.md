@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # pediatric DKA
 
-<!-- DKA in pediatric management b:1184356942824-->
-
 This patient's clinical presentation is consistent with diabetic ketoacidosis (DKA). Mild cases of DKA with no vomiting can be managed by an experienced outpatient team or on a general inpatient ward. However, patients with severe DKA (eg, pH <7.1, bicarbonate <5 mEq/L, altered mental status) should be admitted to an intensive care unit for close monitoring as they are at greatest risk for complications (eg, **cerebral edema**).
 
 Treatment of severe DKA begins with volume repletion with **isotonic fluids** (eg, normal saline, Ringer's lactate) given over an hour followed by initiation of an **insulin drip**. A small bolus given over an hour prior to initiating insulin therapy has been shown to minimize the risk of cerebral edema compared to starting an insulin drip immediately. **Potassium**-containing intravenous (IV) fluids should be administered simultaneously with the insulin drip for patients with normal or low potassium levels as insulin moves potassium intracellularly and causes hypokalemia.

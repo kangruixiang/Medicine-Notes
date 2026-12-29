@@ -4,15 +4,11 @@ date: 2020-09-07
 
 # 38 Cardiac Tumors
 
-<!-- cardiac tumors, 3 types b:1038135242588-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Ae59q9o.jpg)
 
 - in general, rare
 
 # Myxoma
-
-<!-- myxoma location, benign or malignant, cell type, symptoms, death from b:361560857060-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nlw9wI1.jpg),
 
@@ -30,8 +26,6 @@ date: 2020-09-07
 - pt die suddenly. Autopsy finds myxoma. Cause of death: **MV obstruction**
 
 # Rhabdomyomas
-
-<!-- rhabdomyomas benign or malignant, cell type, demographics, location, symptoms, association b:997345535918-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/REl7Kls.jpg)
 

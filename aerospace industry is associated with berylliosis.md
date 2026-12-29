@@ -8,8 +8,6 @@ date: 2024-10-23
 - tags: #literature #pulmonology
 ---
 
-<!-- berylliosis exposures, CT and CXR findings, histology b:1555637836510-->
-
 ==Beryllium== is a ==rare light metal== extracted from beryl ore. With its high melting point and low density, it is suited well for ==heat shielding==, rotational blades (because of resistance to the heat of friction), radiograph tubes, parts for ==microwave== equipment, and certain parts of ==nuclear reactors==. Cohorts of workers making ==dental prostheses== and case descriptions of dental technicians developing chronic berylliosis have also been reported.
 
 The clues provided of occupational exposure to ==heat-resistant== and presumably lightweight parts used in the ==aerospace industry== with ==radiographic features of sarcoidosis== are suggestive of ==berylliosis==. In the case of suspected chronic berylliosis, the presence of ==noncaseating granulomatous inflammation== in conjunction with a ==compelling occupational and environmental history== and ==beryllium lymphocyte transformation test== results ==showing sensitization== are the cornerstones of a confirmatory diagnosis.

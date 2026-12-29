@@ -5,9 +5,6 @@ date: 2020-09-06
 # excercise in prenancy
 
 - related: [[OBGYN]]
-
-<!-- exercise in pregnancy contraindications b:1219732388260-->
-
 - Recommended exercises:
 	- **30 minutes** of **moderately intense** **aerobic exercise** (the patient should be able to converse while exercising) on **most or all days** of the week
 	- Patients who are already conditioned for long-duration, high-intensity exercise can safely continue their regimen during pregnancy.

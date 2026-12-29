@@ -8,8 +8,6 @@ date: 2020-09-07
 
 ## SSRI
 
-<!-- SSRI, SNRI includes, moa, duration.. b:1190629414012-->
-
 ![](https://i.imgur.com/XJjY3dg.jpg)
 
 - expreSS tRIps: selective serotonin reuptake inhibitors (SSRIs)
@@ -24,8 +22,6 @@ date: 2020-09-07
 - North and South: SNRIs (e.g. venlafaxine, duloxetine) inhibit the presynaptic reuptake of norepinephrine and serotonin
 - 2 month calendar: SSRIs and SNRIs (take 1-2 months to achieve maximum effect (not for acute treatment)
 
-<!-- SSRI, SNRI treats. SSRI specific ones.. b:1716409335786-->
-
 ![](https://i.imgur.com/XJjY3dg.jpg)
 
 - Happy and sad masks: SSRIs and SNRIs are first line agents for the treatment of depression
@@ -39,8 +35,6 @@ date: 2020-09-07
 - Chronically frayed wire: SNRIs treat chronic pain (e.g. neuropathic pain)
 - Pain in the Diasweetes machine: SNRIs (e.g. venlafaxine, duloxetine) treat diabetic neuropathy (both NE and 5HT)
 - Fiber bars: SNRIs (e.g. venlafaxine, duloxetine) treat fibromyalgia
-
-<!-- SSRI, SNRI SE.. b:1671275583216-->
 
 ![](https://i.imgur.com/XJjY3dg.jpg)
 
@@ -58,8 +52,6 @@ date: 2020-09-07
 
 ## TCA
 
-<!-- TCA's include, moa.. b:335266905113-->
-
 ![](https://i.imgur.com/Q2GCXrM.jpg)
 
 - Tricycle: tricyclic antidepressants (TCAs)
@@ -67,8 +59,6 @@ date: 2020-09-07
 - Tripping: amitriptyline, nortriptyline
 - Prevented from picking up smiley face and compass balls: TCAs inhibit presynaptic uptake of serotonin and norepinephrine (NET, SERT)
 - Treat depression by up monoamines (S, D, NE)
-
-<!-- TCA uses.. b:1140204110829-->
 
 ![](https://i.imgur.com/Q2GCXrM.jpg)
 
@@ -79,14 +69,10 @@ date: 2020-09-07
 - Pounding head bell: TCAs can be used for migraine prophylaxis (amitryptyline)
 - Obsessively neat: clomipramine (TCA) treats OCD (SSRIs first line)
 
-<!-- secondary amines includes, uses.. b:120828721759-->
-
 ![](https://i.imgur.com/Q2GCXrM.jpg)
 
 - Northside Prep: nortriptyline and desipramine (secondary amines)
 - Protected by secondary sign: secondary amines (e.g. nortriptyline and desipramine) are associated with less cholinergic effects (good for elderly)
-
-<!-- TCA SE.. b:1382971956269-->
 
 ![](https://i.imgur.com/Q2GCXrM.jpg)
 
@@ -108,8 +94,6 @@ date: 2020-09-07
 
 ## MAO I
 
-<!-- MAO function.. b:530763847668-->
-
 ![](https://i.imgur.com/mcpYKNq.jpg)
 
 - Albino mouse: monoamine oxidase A (MAO-A)
@@ -118,8 +102,6 @@ date: 2020-09-07
 - Albino mouse eating rope: MAO-A breaks down dopamine
 - Black mouse: MAO-B
 - Black mouse eating rope: MAO-B breaks down dopamine
-
-<!-- MAO inhibitors include, moa.. b:1603732491364-->
 
 ![](https://i.imgur.com/mcpYKNq.jpg)
 
@@ -131,16 +113,12 @@ date: 2020-09-07
 - Sledge hammer: selegiline (selective MAO-B inhibitor)
 - Brain tied with rope: selegiline (selective MAO-B inhibitor) increases dopamine levels in the CNS
 
-<!-- MAO inhibitors treat.. b:1353468186481-->
-
 ![](https://i.imgur.com/mcpYKNq.jpg)
 
 - Happy and sad masks: MAO inhibitors can treat depression (not first line)
 - "Not typical": MAO inhibitors may be useful in atypical depression
 - Resistant wine bottle: MAO inhibitors can be useful in treatment resistant depression
 - Cog wheels: selegiline is useful in the management of Parkinson's disease (increases dopamine levels in the CNS)
-
-<!-- MAO inhibitors SE, treatment.. b:111072495728-->
 
 ![](https://i.imgur.com/mcpYKNq.jpg)
 
@@ -157,8 +135,6 @@ date: 2020-09-07
 
 ## Bupropion
 
-<!-- bupropion MOA, uses, SE.. b:1426059307881-->
-
 ![](https://i.imgur.com/taool8j.jpg)
 
 - "NET DAT ball": bupropion inhibits the norepinephrine transporter (NET) and the dopamine transporter (DAT) (work like amphetamines). No effect on serotonin
@@ -172,8 +148,6 @@ date: 2020-09-07
 - Kissing couple: bupropion does not cause sexual dysfunction
 - "Lose weight": bupropion is less likely to cause weight gain
 
-<!-- mirtazapine MOA, SE.. b:302960831408-->
-
 ![](https://i.imgur.com/taool8j.jpg)
 
 - "Mirth and Misery": mirtazapine (atypical antidepressant)
@@ -185,8 +159,6 @@ date: 2020-09-07
 - Sleeping fan: mirtazapine can cause sedation
 - Hefty fan: mirtazapine can cause weight gain
 - Kissing couple: mirtazapine does not cause sexual dysfunction
-
-<!-- trazodone moa, uses, SE.. b:441469613213-->
 
 ![](https://i.imgur.com/taool8j.jpg)
 
@@ -206,8 +178,6 @@ date: 2020-09-07
 
 ## Lithium
 
-<!-- bipolar disorder drugs include.. b:93418030068-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/k3ldjGn.jpg)
 
 - Polar setting: bipolar
@@ -216,8 +186,6 @@ date: 2020-09-07
 - Classic car carving: carbamazepine treats bipolar disorder (acute mania and maintenance)
 - Llama: lamotrigine treats bipolar disorder (maintenance only)
 - Psychotic painting on the high peak: first generation (e.g. haloperidol) and second generation (e.g. quetiapine) antipsychotics treat acute mania
-
-<!-- lithium treats and SE.. b:1579206603830-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/k3ldjGn.jpg)
 
@@ -231,8 +199,6 @@ date: 2020-09-07
 - Insipidus fountain: lithium can cause nephrogenic diabetes insipidus
 - Tarantula hat: lithium is teratogenic (Ebstein’s anomaly)
 - Large right head: atrialization of the right ventricle (seen in Ebstein’s anomaly with ASD and malformed tricuspid (regurge))
-
-<!-- lithium drug interactions and treatment.. b:912831269746-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/k3ldjGn.jpg)
 
@@ -257,8 +223,6 @@ date: 2020-09-07
 
 ## Valproate
 
-<!-- broad spectrum antiepileptic includes, treats, overall SE.. b:377793503316-->
-
 ![](https://i.imgur.com/jsOYG4z.jpg)
 
 - "Seize the land": broad spectrum antiepileptic agents (e.g. valproate, topiramate, lamotrigine, levetiracetam)
@@ -270,8 +234,6 @@ date: 2020-09-07
 - Generalized body shaking: broad spectrum antiepileptic agents (e.g. valproate) treat generalized seizures
 - Juvenile shaking arms: broad spectrum antiepileptic agents (e.g. valproate) treat juvenile myoclonic epilepsy (a type of generalized seizure disorder)
 - Chrome CYP450 cannon: many antiepileptic drugs are metabolized by the hepatic cytochrome P450 system
-
-<!-- valproate MOA, SE.. b:366224817621-->
 
 ![](https://i.imgur.com/jsOYG4z.jpg)
 
@@ -287,8 +249,6 @@ date: 2020-09-07
 - Tubes: valproate therapy during pregnancy can cause neural tube defects (e.g. spina bifida)
 - Bald head: **Alopecia** (valopecia)
 
-<!-- topiramate MOA, SE.. b:1188100585519-->
-
 ![](https://i.imgur.com/jsOYG4z.jpg)
 
 - Toupee: topiramate (broad spectrum antiepileptic drug)
@@ -300,16 +260,12 @@ date: 2020-09-07
 - Kidney cannon and cannon balls: topiramate can cause urolithiasis (kidney stones)
 - High pressure eye kettle: topiramate can cause acute angle closure glaucoma
 
-<!-- lamotrigine MOA and SE.. b:1658579725180-->
-
 ![](https://i.imgur.com/jsOYG4z.jpg)
 
 - Llama: lamotrigine (broad spectrum antiepileptic drug
 - Inactivated baskets of salty peanuts: lamotrigine increases Na+ channel inactivation
 - Sloughed off red mask: lamotrigine can cause Stevens-Johnson syndrome (SJS/TEN)
 - Cross-eyed: lamotrigine can cause diplopia
-
-<!-- levatiracetam SE.. b:1662866555509-->
 
 ![](https://i.imgur.com/jsOYG4z.jpg)
 
@@ -319,8 +275,6 @@ date: 2020-09-07
 
 ## Carbamazepine
 
-<!-- narrow spectrum antiepileptic agents include, treats.. b:854996499952-->
-
 ![](https://i.imgur.com/Azzuus7.jpg)
 
 - "Seize the Night": narrow spectrum antiepileptic agents (e.g. carbamazepine, phenytoin, phenobarbital, gabapentin)
@@ -328,8 +282,6 @@ date: 2020-09-07
 - Classic tow truck: phenytoin (narrow spectrum antiepileptic drug)
 - "Grab a pint": gabapentin (narrow spectrum antiepileptic drug)
 - Focal arm shaking: narrow spectrum antiepileptic agents (e.g. carbamazepine, phenytoin) treat focal seizures (and generalized tonic-clonic), can sometimes exacerbate other seizures like JME
-
-<!-- carbamazepine MOA, treats, SE.. b:629093457414-->
 
 ![](https://i.imgur.com/Azzuus7.jpg)
 
@@ -346,8 +298,6 @@ date: 2020-09-07
 - Tarantula: carbamazepine is teratogenic
 - Neural exhaust tube: carbamazepine therapy during pregnancy can cause neural tube defects (e.g. spina bifida)
 - Sloughed off red mask asian: carbamazepine can cause Stevens-Johnson syndrome (SJS/TEN), HLA B1502 allele, Asians
-
-<!-- phenytoin mOA, treats, SE.. b:1018078600562-->
 
 ![](https://i.imgur.com/Azzuus7.jpg)
 
@@ -369,15 +319,11 @@ date: 2020-09-07
 - Fractured osteoporotic axle: phenytoin can decrease bone density (P450 and increase vit D catabolism)
 - Pseudolymphadenopathy
 
-<!-- status epilepticus treatment.. b:194463346271-->
-
 ![](https://i.imgur.com/Azzuus7.jpg)
 
 - "Status": status epilepticus (treat acutely with benzodiazepines and phenytoin for maintenance
 - Ben’s Diner: IV benzodiazepines (e.g. diazepam, lorazepam) acutely treat status epilepticus (give phenytoin for maintenance
 - Barbershop: IV phenobarbital (barbiturate) can be used in treatment refractory seizures
-
-<!-- gabapentin MOA, treats, SE.. b:1582504465637-->
 
 ![](https://i.imgur.com/Azzuus7.jpg)
 
@@ -389,8 +335,6 @@ date: 2020-09-07
 - Zeus: gabapentin treats postherpetic neuralgia (reactivated varicella-zoster virus - VZV)
 - Unbalanced scoops: gabapentin and pregabalin can cause CNS side effects (e.g. ataxia, dizziness, sedation)
 
-<!-- vagabatrin, tiagabine MOA.. b:1178348459138-->
-
 ![](https://i.imgur.com/Azzuus7.jpg)
 
 - Raised CAB: vigabatrin and tiagabine (narrow spectrum antiepileptic drugs) increase GABA
@@ -399,16 +343,12 @@ date: 2020-09-07
 
 ## Ethosuximide
 
-<!-- absence seizure symptoms, finding.. b:1125713934982-->
-
 ![](https://i.imgur.com/NV6f6MV.jpg)
 
 - "Seize the day": antiepileptic therapy for absence seizures (e.g. ethosuximide)
 - "Absences": absence seizure (a type of generalized seizure)
 - Inattentive student: absence seizures are characterized by sudden momentary lapse in awareness accompanied by staring, blinking, or clonic jerks
 - "3 spikes": absence seizure manifest as 3 Hz spike wave complexes on EEG
-
-<!-- absence seizure treatment, MOA, SE.. b:1215135485092-->
 
 ![](https://i.imgur.com/NV6f6MV.jpg)
 
@@ -424,8 +364,6 @@ date: 2020-09-07
 
 ## Antipsychotics I
 
-<!-- 1st generation antipsychotics include, 2 types.. b:1121346703014-->
-
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
 - Typical post-impressionist: first generation (typical) antipsychotics (FGAs)
@@ -435,15 +373,11 @@ date: 2020-09-07
 - "Color theory": thioridazine (low potency FGA)
 - "Color-Pro": chlorpromazine (low potency FGA)
 
-<!-- 1st gen antipsychotics MOA.. b:1610130586006-->
-
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
 - Snapping double rope: FGAs block D2 receptors in the CNS
 - Extinguished alpha flame: FGAs (low potency>high potency) block alpha-1 receptors
 - Bee swatter: FGAs (low potency>high potency) block H1 histamine receptors
-
-<!-- 1st gen antipsychotics treats.. b:266360120521-->
 
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
@@ -451,8 +385,6 @@ date: 2020-09-07
 - Crazy peak: antipsychotics treat acute psychosis in many conditions (e.g. bipolar)
 - Agitated peak: antipsychotics (e.g. haloperidol) treat acute agitation or aggression/violence
 - Marionette: FGAs can be useful for the management of Tourette syndrome
-
-<!-- 1st gen antipsychotics low potency SE.. b:1422655688580-->
 
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
@@ -467,8 +399,6 @@ low potency specific:
 - Van Gogh’s bed: FGAs (low potency>high potency) can cause sedation (h1 blockade)
 - Corn Yellow paint: chlorpromazine can cause corneal deposits
 - Deposits on retinal palette: thioridazine can cause retinal deposits (browning of vision)
-
-<!-- 1st gen antipsychotics high potency SE.. b:74147297391-->
 
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
@@ -485,8 +415,6 @@ high potency specific:
 - Sticking out tongue: FGAs (high potency>low potency) can cause tardive dyskinesia (oralfacial dyskinesia)
 - Elevated milk production: FGAs (high potency>low potency) can cause hyperprolactinemia → galactorrhea, amenorrhea, impotence
 
-<!-- NMS is, cause, symptoms.. b:966488488095-->
-
 ![](https://i.imgur.com/z0iaNLl.jpg)
 
 - "Now More Spicy": FGAs (high potency>low potency) can cause neuroleptic malignant syndrome (NMS)
@@ -496,8 +424,6 @@ high potency specific:
 
 ## Antipsychotics II
 
-<!-- second generation antipsychotics include.. b:494385821977-->
-
 ![](https://i.imgur.com/uNLbBan.jpg)
 
 - Atypical surrealist: second generation (atypical) antipsychotics (SGAs)
@@ -505,14 +431,10 @@ high potency specific:
 - Zipper: ziprasidone (SGA)
 - closet: clozapine (SGA)
 
-<!-- second generation antipsychotics MOA.. b:361826034759-->
-
 ![](https://i.imgur.com/uNLbBan.jpg)
 
 - Snapping double rope: SGAs block D2 receptors in the CNS (weak)
 - Cut smiley cake: SGAs block serotonin receptors (5-HT 2A), lead to release of other NTs (dopamine, NE, Glut, GABA, Ach)
-
-<!-- second generation antipsychotics treat.. b:1253831465730-->
 
 ![](https://i.imgur.com/uNLbBan.jpg)
 
@@ -521,8 +443,6 @@ high potency specific:
 - Resisting opening: treatment resistant depression (not to antidepressant monotherapy)
 - Obsessively neat: SGAs (e.g. risperidone) can help manage OCD (adjunctive with SSRIs)
 - Marionette: risperidone can help manage Tourette syndrome
-
-<!-- second generation antipsychotics SE.. b:462393246912-->
 
 ![](https://i.imgur.com/uNLbBan.jpg)
 

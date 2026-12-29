@@ -8,8 +8,6 @@ date: 2025-09-17
 - tags: #literature #icu #nephrology
 ---
 
-<!-- when should RRT be initiated in ICU patients? Cons of early RRT? b:233273682072-->
-
 Start RRT in ICU patients when:
 
 - mechanically ventilated or on pressors AND

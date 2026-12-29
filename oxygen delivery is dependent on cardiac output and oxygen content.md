@@ -8,13 +8,13 @@ date: 2023-05-14
 - tags: #permanent
 ---
 
-- Oxygen delivery is dependent on cardiac output and $O_2$ content[^2]
+- Oxygen delivery is dependent on cardiac output and $O_2$ content[^1]
 
 $$
 O_2\space delivery = CO\times\space O_2\space Content
 $$
 
-- Oxygen content is the difference between arterial and venous oxygen. The equation can be rewritten as follows[^1]:
+- Oxygen content is the difference between arterial and venous oxygen. The equation can be rewritten as follows:[^2]
 
 $$
 V_{O_2}\space = CO\times\space (C_{aO_2}- C_{vO_2})
@@ -26,5 +26,5 @@ $$
 O_2\space Content = 1.39\times Hgb\times \%Sat +0.003\times P_aO_2 
 $$
 
-[^1]: https://en.wikipedia.org/wiki/Fick_principle
-[^2]: [[cardiopulmonary exercise test CPET]]
+[^1]: [[cardiopulmonary exercise test CPET]]
+[^2]: https://en.wikipedia.org/wiki/Fick_principle

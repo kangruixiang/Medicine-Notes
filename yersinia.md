@@ -6,8 +6,6 @@ date: 2020-11-02
 
 - related: [[Infectious Disease ID]]
 
-<!-- yersinia pestis exposure, dx, dx, rx b:1562292894773-->
-
 Primary pneumonic plague occurs after _Yersinia pestis_ exposure through infectious aerosols and person-to-person transmission through respiratory droplets, which are likely scenarios for bioterrorism. Patients with suspected pneumonic plague require droplet precautions.
 
 Bubonic plague is characterized by lymphadenopathy (buboes), fever, rigors, and headache. Chest radiographs are nonspecific. Gram stain and cultures of sputum and blood (performed using the highest level biosafety procedures) are often diagnostic.

@@ -8,8 +8,6 @@ date: 2024-10-11
 - tags: #literature #pulmonology
 ---
 
-<!-- dupixent uses in asthma scenarios b:37707252140-->
-
 - allergic eosinophilic asthma, with elevated eos > 150
 - atopic dermatitis and chronic rhinosinusitis with nasal polyps
 - oral corticosteroid dependent asthma, regardless of types

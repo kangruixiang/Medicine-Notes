@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 26 Renal Tumors
 
-<!-- renal cell carcinomas include, kidney vs bladder cancer. Most common b:735649660493-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/4YSe5Qz.jpg)
 
 - 1st 3 kidney cancer, RCC most common
@@ -13,15 +11,11 @@ date: 2020-09-07
 
 # RCC
 
-<!-- RCC epidemiology, type of cell, location, demographics b:1287869680192-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TnyDe30.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BICvsug.jpg)
 
 - cigarette and obesity very important
-
-<!-- RCC symptoms, spreads how b:89440269972-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YR5Cbcf.jpg)
 
@@ -32,8 +26,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/8qW9T5w.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EE36q0s.jpg)
-
-<!-- RCC gross and histology b:483452441611-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/74oc7sQ.jpg)
 
@@ -47,21 +39,15 @@ date: 2020-09-07
 - circle: yellow mass
 - F: fat
 
-<!-- RCC inheritance and mutations b:1537277506614-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2L0Klvy.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YpAEAtn.jpg)
-
-<!-- VHL disease associations b:147378276830-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/MT3Z9Qj.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8udcojy.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/x06jg8W.jpg)
-
-<!-- RCC treatment b:715736390948-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/BpaK3B1.jpg)
 
@@ -73,8 +59,6 @@ date: 2020-09-07
 
 # Wilm's
 
-<!-- Wilm's tumor epidemiology, type of cell, classic case b:1193640935487-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/TJ2Rzxh.jpg)
 
 - HTN in children very rare
@@ -83,13 +67,9 @@ date: 2020-09-07
 - composed of blastema: primitive kidney tissue
 - large unilateral flank mass
 
-<!-- Wilm's histology and gross b:917236091443-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CbAsDsu.jpg)
 
 ![](https://i.imgur.com/iU7ywGX.jpg)
-
-<!-- Wilm's inheritance and mutation, association b:1395807919115-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ZWZ2oiC.jpg)
 
@@ -103,8 +83,6 @@ date: 2020-09-07
 - large tongue
 
 # Angiomyolipoma
-
-<!-- angiomyolipoma demographics, prognosis, type of cells, association b:1102094802365-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/bqJh9m0.jpg)
 
@@ -139,8 +117,6 @@ date: 2020-09-07
 
 # Transitional Cell Carcinoma
 
-<!-- transition cell carcinoma epidemiology, location, type of cells b:1706025541042-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/28z4AI8.jpg)
 
 - flat pathway: high grade flat tumor then invades. Early p53 mutation
@@ -149,8 +125,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/injo8EF.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/gW1wfQk.jpg)
-
-<!-- transition cell carcinoma risks b:389360805731-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/oeQQSmy.jpg)
 
@@ -162,8 +136,6 @@ date: 2020-09-07
 
 - Cancer crab belt buckle: cyclophosphamide increases risk of bladder cancer (high grade transitional cell carcinoma)
 
-<!-- transition cell carcinoma classic case, diagnosis, treatment b:954151777958-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/acvAyhT.jpg)
 
 - cast: glomerular source of bleeding
@@ -174,14 +146,10 @@ date: 2020-09-07
 
 # Squamous Cell
 
-<!-- squamous cell carcinoma is, cause b:1291616788066-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/O2VusdM.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pIa7Aa2.jpg)
 
 # Adenocarcinoma
-
-<!-- adenocarcinoma is, causes b:1478886422883-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nOeEmck.jpg)

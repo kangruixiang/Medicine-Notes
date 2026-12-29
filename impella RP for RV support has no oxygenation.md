@@ -8,8 +8,6 @@ date: 2025-08-07
 - tags: #literature #icu
 ---
 
-<!-- what is impella RP and RP flex? b:1158662366747-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250721081710.png)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250807135015.png)

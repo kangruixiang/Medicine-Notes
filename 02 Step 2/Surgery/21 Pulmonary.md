@@ -8,11 +8,7 @@ date: 2020-09-07
 
 # Hemoptysis
 
-<!-- hemoptysis causes.. b:199123304676-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12411.jpg)
-
-<!-- hemoptysis management.. b:1550656462694-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L12412.jpg)
 
@@ -23,8 +19,6 @@ date: 2020-09-07
   Urgent thoracotomy and surgical intervention are reserved for patients with unilateral bleeding who continue to bleed despite initial bronchoscopy and/or pulmonary artery embolization.
 
 # ARDS
-
-<!-- ARDS pathogenesis, causes.. b:279159656968-->
 
 Acute respiratory distress syndrome (ARDS) is an acute lung injury due to an inciting event causing complement activation and subsequent lung damage, leading to refractory hypoxemia.
 
@@ -41,8 +35,6 @@ Remember causes of ARDS with the mnemonic ARDS (AAAARDDDSSS):
 - **S**epsis
 - **S**moke inhalation
 
-<!-- ARDS symptoms.. b:1170778373993-->
-
 Symptoms of ARDS include:
 
 - acute dyspnea
@@ -50,8 +42,6 @@ Symptoms of ARDS include:
 - tachypnea
 - wheezing
 - rales and rhonchi
-
-<!-- ARDS labs, diagnosis.. b:1457198622066-->
 
 Lab findings consistent with ARDS include:
 
@@ -65,15 +55,11 @@ It is very difficult to oxygenate someone with ARDS: the PaO2/FIO2 ratio is < 20
 
 A CXR will show bilateral pulmonary edema and infiltrates.
 
-<!-- ARDS treatment.. b:169056444239-->
-
 Mechanical ventilation with PEEP is often required for treatment of ARDS.
 
 Fluid volumes should be kept low to prevent pulmonary edema.
 
 # Atelectasis
-
-<!-- Atelectasis causes, different types.. b:346513496626-->
 
 Atelectasis is the decrease in lung volume secondary to partial collapse of lung tissue. Atelectasis is usually secondary to:
 
@@ -86,8 +72,6 @@ Atelectasis is the decrease in lung volume secondary to partial collapse of lung
 Resorption (occlusion) atelectasis occurs when an **airway is obstructed by a foreign object, tumor, or thick mucus plug** and the alveoli collapse. This can be identified on physical exam by an area devoid of lung sounds.
 
 Compression atelectasis occurs when a **space occupying lesion in the pleural cavity (most likely air or fluid) increases pressure on the small airways** leading to alveolar collapse.
-
-<!-- atelectasis symptoms, PE, imaging.. b:304781852254-->
 
 Patients with **atelectasis** typically present with:
 
@@ -110,8 +94,6 @@ Chest X-ray findings vary depending on the location:
 - **Tracheal deviation towards the atelectasis in the upper lobes**
 - **Fluffy infiltrates**
 
-<!-- atelectasis treatment, complications.. b:1111940187608-->
-
 The treatment of atelectasis includes:
 
 - **Incentive spirometry**
@@ -126,8 +108,6 @@ Complications of atelectasis include:
 - **Respiratory failure**
 
 # Solitary Pulmonary Nodules
-
-<!-- Lung Xray nodules benign vs malignant.. b:533692835357-->
 
 A solitary pulmonary nodule is a radiological finding of a \*\*well demarcated opacity less than 3 cm in size \*\*on chest x-ray (CXR) or computed tomography (CT) that presents _without_ associated pleural effusion, adenopathy, or atelectasis.
 
@@ -145,8 +125,6 @@ A solitary pulmonary nodule has a higher probability of malignancy if it demonst
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/989F353E-8B21-4AFB-A85A-8DA766932E7F.jpg)
 
-<!-- benign and malignant causes of lung nodules.. b:729863635582-->
-
 The most common causes of benign solitary pulmonary nodules are **infectious granulomas** and **hamartomas**.
 
 The most common causes of malignant SPN are:
@@ -154,8 +132,6 @@ The most common causes of malignant SPN are:
 - **Primary lung cancer**
 - **Metastasis**
 - **Carcinoid tumor**
-
-<!-- lung solitary nodule management.. b:747916266426-->
 
 Once a solitary pulmonary nodule has been identified on CXR, the first step is to **compare previous x-rays or scans.**
 
@@ -187,16 +163,12 @@ Biopsy and surgical removal of solitary pulmonary nodules by video assisted thor
 
 # Hemothorax
 
-<!-- hemothorax causes.. b:299185194104-->
-
 A hemothorax is a collection of blood in the pleural space, and can be caused by:
 
 - **Trauma**
 - **Aortic dissection**
 - **Tuberculosis**
 - **Malignancy**
-
-<!-- ignore.. b:876803940321-->
 
 Signs and symptoms of a hemothorax include:
 
@@ -207,8 +179,6 @@ Signs and symptoms of a hemothorax include:
 - **Decreased tactile fremitus**
 
 Hemothorax is best diagnosed with upright \*\*chest x-ray \*\*which will show blunting of the costophrenic angles with as little as 300 ml of fluid in the chest wall.
-
-<!-- hemothorax management, compliations.. b:1336731793207-->
 
 The first concern in any patient who presents with hemothorax are the ABCs (airway, breathing and circulation). Following ABCs, treatment involves **tube thoracostomy (chest tube).**
 
@@ -223,8 +193,6 @@ Incomplete or inefficient drainage of hemothorax can result in a **retained hemo
 Patients with retained hemothorax require **surgical draining with video**-**assisted thoracoscopic surgery (VATS)** to remove the clotted blood and fibrinous peel.
 
 # Lung Cancer Overview
-
-<!-- ignore.. b:969444880634-->
 
 There are many different forms of lung cancer, which occur with the following frequency:
 
@@ -256,15 +224,11 @@ Patients present with general symptoms of pulmonary disease, such as:
 
 Bronchial obstruction caused by malignancy can increase the risk of pneumonia and can prevent the body's natural ability to clear infection within the lung parenchyma. Recurrent pneumonia in the same anatomic location is a red flag for **lung cancer**.
 
-<!-- lung cancer management.. b:147524230059-->
-
 The first step in working up a patient with suspected lung cancer is **CT scan of the chest.**
 
 A definitive diagnosis requires a **tissue sample**, usually obtained via endobronchial ultrasound (EBUS)-directed biopsy (central tumors). In cancers that cannot be accessed by EBUS (peripheral tumors), biopsy can be obtained by video-assisted thoracic surgery (VATS).
 
 ## Complications
-
-<!-- ignore.. b:493975721037-->
 
 Complications include **mass effects**, **paraneoplastic syndromes**, **pleural effusion**, and **metastatic disease**.
 
@@ -355,8 +319,6 @@ Adenocarcinoma of the lung is treated with **surgery**, **chemotherapy**, and **
 
 # Pleural Effusion
 
-<!-- pleural effusion pathogenesis and causes.. b:236298800944-->
-
 A pleural effusion is a collection of **fluid between the parietal and visceral pleura.**
 
 Increased vessel permeability, secondary to inflammation, causes exudative effusions. Etiologies include:
@@ -377,15 +339,11 @@ Increased hydrostatic pressure or decreased serum oncotic pressure causes transu
 
 ## chylous
 
-<!-- chylous effusion causes.. b:709978538457-->
-
 Damage to the thoracic duct preventing normal draining of lymphatic fluid causes chylous effusions, which typically have a turbid, milky appearance. Etiologies include:
 
 - **Iatrogenic** (most commonly surgery)
 - **Traumatic**
 - **Malignant**: Lung carcinoma, breast carcinoma, and lymphoma are the three tumors that cause approximately 75% of all malignant pleural effusions.
-
-<!-- ignore.. b:1630127819858-->
 
 Symptoms of a pleural effusion include:
 
@@ -406,19 +364,13 @@ Chest x-ray classically shows **blunting of the costophrenic angles**. **Fluid**
 
 **Lateral decubitus** chest x-rays are the most sensitive chest x-ray view.
 
-<!-- xray transcudative vs exudative pleural effusions.. b:1685610500541-->
-
 On chest x-ray, **transudative effusions** tend to be **bilateral**, whereas **exudative effusions** tend to be **unilateral**_._
-
-<!-- transcudative vs exudative criteria.. b:1122475824405-->
 
 Thoracentesis is used to determine whether the pleural fluid is transudative or exudative using Light’s criteria. At least 1 of the following suggests an exudative effusion:
 
 - **Pleural protein/serum protein ratio greater than 0.5**
 - **Pleural LDH/serum LDH ratio greater than 0.6**
 - **Pleural LDH greater than ⅔ of the upper limit of normal serum LDH levels**
-
-<!-- ignore.. b:187522693888-->
 
 Treatment strategies for exudative and transudative effusions are aimed at **treating the underlying cause**.
 
@@ -440,8 +392,6 @@ Aspiration is a common cause of pneumonia with **gram negative organisms and ana
 
 Aspiration pneumonia typically occurs in the **right lower lobe.**
 
-<!-- aspiration pneumonia risks.. b:412829408964-->
-
 Risk factors for aspiration pneumonia include:
 
 - **Reduced consciousness** (e.g. seizures, alcoholism)
@@ -450,11 +400,7 @@ Risk factors for aspiration pneumonia include:
 - **Poor dentition**
 - **Procedures** (e.g. bronchoscopy, upper endoscopy, nasogastric feeding)
 
-<!-- aspiration pneumonia treatment.. b:887533101149-->
-
 The drug of choice for patients with suspected aspiration pneumonia is **clindamycin** due to its coverage of anaerobic bacteria.
-
-<!-- ignore.. b:682860104816-->
 
 **Chest radiographs** are useful in diagnosing CAP. Radiographic findings on chest x-ray for typical pneumonia are:
 
@@ -466,8 +412,6 @@ Other tests for diagnosis of CAP include: **sputum sample** and **gram stain and
 
 ## Management
 
-<!-- criteria for hospitalize for pneumonia.. b:1422467933666-->
-
 To determine whether a patient is to be hospitalized for pneumonia, the CURB-65 criteria is commonly used, which includes:
 
 - **C: confusion**
@@ -477,8 +421,6 @@ To determine whether a patient is to be hospitalized for pneumonia, the CURB-65 
 - **65: Age > 65**
 
   Patients with scores of **2 or more should be admitted**, while those with scores **less than 2 can be treated as outpatients**.
-
-<!-- outpatient and inpatient pneumonia treatment.. b:55979186450-->
 
 Outpatient treatment in previously healthy patients with no use of antimicrobials for three months is **azithromycin** or **doxycycline**.
 

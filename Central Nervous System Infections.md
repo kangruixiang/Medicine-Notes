@@ -15,8 +15,6 @@ A positive Gram stain result for bacteria or yeast is seen in only 5% of patient
 
 ### Viral Meningitis
 
-<!-- viral meningitis most common, different ones, time of the year b:1023377517465-->
-
 ==Enteroviruses== are the most ==common cause== of viral meningitis, usually presenting between ==May and November== in the Western Hemisphere, with symptoms including headache, fever, nuchal rigidity, photophobia, nausea, vomiting, myalgias, pharyngitis, maculopapular rash, and cough. ==Lymphocytic pleocytosis of the CSF== with a ==normal glucose level== and mildly ==elevated protein== level is typical (**[Table 1](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t01)**). The diagnosis is confirmed by enterovirus PCR. Treatment is supportive with a benign clinical course.
 
 ==Herpesviruses== can cause meningitis ==year round== and include herpes simplex virus (HSV) types 1 and 2, varicella-zoster virus (VZV), cytomegalovirus, Epstein-Barr virus, and human herpesvirus 6. Of the herpesviruses, ==HSV-2 is the most common cause== of viral meningitis that can sometimes recur (recurrent benign lymphocytic meningitis, also called Mollaret meningitis). The CSF findings resemble enteroviral meningitis. Outcomes for HSV-2 meningitis are generally favorable without the need for acyclovir therapy.
@@ -33,17 +31,11 @@ Less common viral causes include mumps, lymphocytic choriomeningitis virus, para
 
 ### Bacterial Meningitis
 
-<!-- bacterial meningitis different ones b:81619831958-->
-
 Bacterial meningitis usually presents with acute meningeal signs (fever, nuchal rigidity) and altered mental status. Since the introduction of conjugate vaccines, _Haemophilus influenzae_ and _Neisseria meningitides_ meningitis incidence has decreased, making ==_Streptococcus pneumoniae_== the ==most common== cause of community-acquired bacterial meningitis. ==_N. meningitides_== ==serogroup B== accounts for 40% of infections in the United States because the quadrivalent conjugate vaccine (ACYW-135) does not include serogroup B. Two FDA-approved vaccines that target serogroup B are available in the United States. ==_Streptococcus agalactiae_== is now the third most common cause of bacterial meningitis in adults. ==_Listeria monocytogenes_== is an uncommon cause of meningitis in adults; however, the risk increases in older adults and those with altered cell-mediated immunity.
 
 ==Bacterial endocarditis== caused by _S. pneumoniae_ and _Staphylococcus aureus_ can present as ==purulent meningitis==. Clinical clues include a history of valvular disease, a new regurgitant murmur, embolic phenomena, or other stigmata of endocarditis. Injection drug use and hemodialysis are risk factors for _S. aureus_, and alcoholism is a risk factor for _S. pneumoniae_ endocarditis. Patients may also present with ==stroke symptoms secondary to embolic infarction==.
 
-<!-- lyme disease meningitis sx, dx b:265266275087-->
-
 ==Lyme disease==, caused by _Borrelia burgdorferi_, can present with a ==lymphocytic meningitis== approximately 2 to 10 weeks after development of ==erythema migrans==. Common clinical features include headache, photophobia, nausea, history of ==erythema migrans==, tick bite in an endemic area, and ==facial paralysis==, which can be unilateral or bilateral. Because the CSF formula resembles enteroviral meningitis, the “==rule of 7s==” was derived and validated to accurately classify a patient at low risk of having Lyme disease (headache duration <7 days, <70% CSF mononuclear cells, and absence of a seventh facial nerve palsy). Lyme meningitis usually occurs in the summer and fall.
-
-<!-- ignore -->
 
 ==_Treponema pallidum_== meningitis can occur in the secondary or tertiary phase of ==syphilis==. Headache and meningismus are common, and the CSF usually shows a ==lymphocytic pleocytosis== with an elevated protein level. In tertiary syphilis, neurosyphilis can be asymptomatic or symptomatic. Symptomatic neurosyphilis can present with primarily meningovascular (stroke presentation) or parenchymatous (tabes dorsalis, general paresis) features.
 
@@ -51,15 +43,11 @@ Leptospiral meningitis develops in the immune or second phase of the illness and
 
 #### Evaluation
 
-<!-- viral vs bacterial meningitis CSF findings b:549954857500-->
-
 All patients with suspected meningitis should undergo lumbar puncture. CSF findings characteristic of bacterial meningitis are provided in **[Table 1](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t01)**. A negative CSF Gram stain result is more common in patients with previous antibiotic therapy or in patients with _L. monocytogenes_ or gram-negative bacilli (sensitivity <50%) infections. CSF latex agglutination tests for detecting bacterial antigens are no longer recommended because of low sensitivity (70%) and specificity, although they may play a role in patients with previous antibiotic therapy or culture-negative meningitis. Multiplex PCR assay for detection of _S. pneumoniae_, _N. meningitidis_, _H. influenzae_, and _L. monocytogenes_ has high sensitivity (100%) and specificity (98%) and is increasingly available. If a head CT is indicated before lumbar puncture (focal neurologic findings, altered mental status, papilledema, new seizure, history of CNS disease, or immunocompromise), imaging should not delay empiric antibiotic therapy, which should be started after promptly obtaining blood cultures. See **[Figure 1](https://mksap18.acponline.org/app/topics/id/figures/mk18_b_id_f01)** for management of suspected bacterial meningitis.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220515103636.png)
 
 #### Management
-
-<!-- meningitis empiric therapy b:1345501288866-->
 
 Intravenous antibiotic therapy should be started as soon as possible. If the CSF Gram stain result is negative, initial ==empiric antibiotic== selection is based on age, local epidemiologic patterns of pneumococcal resistance, and the necessity for ampicillin coverage for _L. monocytogenes_ (**[Table 2](https://mksap18.acponline.org/app/topics/id/tables/mk18_b_id_t02)**). Despite antibiotic therapy, mortality for bacterial meningitis remains approximately 25%. ==Adjunctive dexamethasone== (10 mg every 6 hours for 4 days) reduces morbidity and mortality in adults with ==pneumococcal meningitis== and reduces the risk of neurologic sequelae in bacterial meningitis in developed countries; it should be given concomitantly with the first dose of antibiotic therapy.
 
@@ -67,23 +55,15 @@ Intravenous antibiotic therapy should be started as soon as possible. If the CSF
 
 ### Subacute and Chronic Meningitis
 
-<!-- ignore -->
-
 Subacute and chronic meningitis are defined by symptom duration between 5 and 30 days and more than 30 days, respectively. The most common infectious causes are _Mycobacterium tuberculosis_ and fungi.
 
 #### Tuberculous Meningitis
 
-<!-- TB meningitis CSF b:617188762802-->
-
 Mycobacterial tuberculosis meningitis classically presents as ==basilar meningitis== with ==cranial neuropathies== (particularly of cranial nerve VI), mental status changes, and the ==syndrome of inappropriate secretion of antidiuretic hormone==. A history of ==tuberculosis exposure==, an abnormal chest radiograph, a positive tuberculin skin test result, and a positive interferon-γ release assay result are suggestive but can be absent. CSF examination shows a ==lymphocytic pleocytosis== (leukocyte count of 100-500/µL, 100-500 × 106/L), ==elevated protein== level, and ==hypoglycorrhachia== (glucose levels < 45mg/dL). ==CSF acid-fast bacilli smear is insensitive==, and culture results are positive in only 38% to 88% of patients. Culture sensitivity increases when lumbar punctures are performed serially for at least 3 days. ==Nucleic acid amplification testing== should be performed when possible, especially when the acid-fast bacilli stain result is negative and suspicion is high, because it might increase diagnostic yield. ==Antituberculous therapy (4 drug combo) should be administered for 1 year==, and ==adjunctive glucocorticoids== should be given initially because of their association with improved outcomes.
-
-<!-- c:1338700054561 -->
 
 ==1.Tuberculosis and fungal infection== are the ==most common causes of chronic meningitis==.
 
 #### Fungal Meningitis
-
-<!-- ignore -->
 
 Fungal pathogens, including _Cryptococcus neoformans_, _Coccidioides immitis_, _Histoplasma capsulatum_, and endemic mycoses, are a significant cause of subacute or chronic meningitis syndromes. Fungal meningitis is discussed in the [Fungal Infections](https://mksap18.acponline.org/app/topics/id/mk18_b_id_s9) chapter.
 

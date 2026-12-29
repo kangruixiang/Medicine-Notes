@@ -6,8 +6,6 @@ date: 2020-10-26
 
 - related: [[clostridium difficile]]
 
-<!-- severe C. diff, fulminant c. diff definition, rx b:616294437761-->
-
 ## Definition
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220731150653.png)

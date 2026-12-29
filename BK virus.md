@@ -5,9 +5,6 @@ date: 2020-10-31
 # BK virus
 
 - related: [[Infectious Disease ID]]
-
-<!-- BK virus risks, sx, dx, rx b:138048455598-->
-
 - After renal transplantation, patients are at risk of allograft dysfunction from a wide variety of mechanisms.
 - The biopsy findings here of ==basophilic intranuclear inclusions== are characteristic of BK-virus induced nephropathy.
 - The BK virus is a **polyomavirus** that is well-known to cause ==nephritis== in renal transplant recipients who are immunosuppressed, with a prevalence of about 5%.

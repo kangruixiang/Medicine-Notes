@@ -8,8 +8,6 @@ date: 2025-10-17
 - tags: #literature #hemeonc
 ---
 
-<!-- what does transplant associated thrombotic microangiopathy look like? How does this compare to other transplant complications -->
-
 This patient has a clinical syndrome most consistent with ==transplant-associated thrombotic microangiopathy== (TMA), a rare but serious complication of ==bone marrow== and ==hematopoietic stem cell transplant==. Risk factors for transplant-associated TMA include the use of calcineurin inhibitors, mammalian target of rapamycin inhibitors, graft-vs-host disease, multiple previous transplants, human leukocyte antigen mismatch, opportunistic infection, and certain conditioning regimens (especially those including total body irradiation).
 
 ==Clinical features== of transplant-associated TMA include new or worsening ==hypertension==, progressive ==acute kidney injury==, worsening ==thrombocytopenia==, ==microangiopathic hemolytic anemia==, ==pulmonary hypertension==, and progressive ==neurologic dysfunction==. Transplant-associated TMA often ==does not respond to traditional management== strategies such as drug discontinuation and plasma exchange. ==Rituximab, defibrotide, and eculizumab== may be beneficial, on the basis of case reports and retrospective case series, although further evidence is needed to support routine use in this high-risk clinical setting.

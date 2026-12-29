@@ -8,8 +8,6 @@ date: 2023-08-05
 - tags: #literature #hemeonc
 ---
 
-<!-- which type of cancers have highest risk for tumor lysis syndrome? b:163616986765-->
-
 - different types of cancers have different risk factors for tumor lysis syndrome
 - acute leukemia and lymphomas have the highest risks (more cell burden and death)
 - solid tumors and multiple myeloma have lower risks

@@ -8,11 +8,7 @@ date: 2025-07-18
 - tags: #literature #cardiology
 ---
 
-<!-- what are the big differential etiologies of chest pain? b:910726479202-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250718065007.png)[^1]
-
-<!-- differences in history, physical exam, EKG, troponin, and angiography between cardiac chest pain b:1509493542755-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20250718065111.png)
 

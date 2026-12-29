@@ -8,8 +8,6 @@ date: 2025-09-27
 - tags: #literature #neuro
 ---
 
-<!-- subdural hematoma treatment b:391536744146-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251029171933.png)
 
 Subdural hematoma is a common presentation for ==elderly patients who have a fall==. Surgical or medical interventions are based on the patient's physical examination results, regardless of the size of the subdural collection or edema. Because this patient is clinically awake and oriented and the hemiparesis is mild, the correct approach is to delay treatment of the subdural hematoma until the patient develops symptoms or has evidence of recurrence.

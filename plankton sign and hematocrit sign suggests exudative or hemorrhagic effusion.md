@@ -8,13 +8,9 @@ date: 2025-09-20
 - tags: #literature #pulmonology
 ---
 
-<!-- what is plankton sign? b:1253051528094-->
-
 <video controls src="https://photos.thisispiggy.com/file/wikiFiles/9f7d10ac-fd84-46bd-bc2b-5b249a533c7e.mp4"></video>
 
 Plankton sign refers to ==floating, punctiform echoes within a pleural effusion== that ==swirl with respiratory or cardiac motion==. This finding suggests an ==exudative or hemorrhagic effusion==.[^1][^2]
-
-<!-- what is hematocrit sign on ultrasound? -->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20251029172809.png)
 

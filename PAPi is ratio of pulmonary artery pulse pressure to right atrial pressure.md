@@ -10,7 +10,6 @@ sr-ease: 310
 - related: [[cardiac hemodynamics and pressures]]
 - tags: #permanent
 ---
-<!-- what does PAPi mean and how is it calculated b:439524788687-->
 
 pulmonary artery pulse pressure/CVP: marker of how well RV is function. Wider pulse pressure/stroke volume = bigger contractility. Lower CVP = better emptying RV. Less than 0.9 = sick
 

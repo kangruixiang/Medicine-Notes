@@ -8,8 +8,6 @@ date: 2025-10-29
 - tags: #literature #icu
 ---
 
-<!-- strategies to decrease CLABSI -->
-
 More than 23,000 CLABSIs were reported in the United States in 2022. A number of strategies, both during and after central venous catheter (CVC) insertion, have been explored for CLABSI prevention. ==Chlorhexidine== is an antiseptic with broad-spectrum antimicrobial activity. The use of ==chlorhexidine-containing dressings== can ==reduce the risk of CLABSI== by up to 33% and is now considered an =="essential practice"== for CLABSI prevention (choice B is correct).
 
 Selection of the ==subclavian vein== is associated with a ==decreased rate of infectious complications== compared with both the internal jugular and femoral veins for catheters placed in the ICU setting (choice A is incorrect). It is unknown whether the internal jugular vein is preferable to the femoral vein in this regard. Although cumulative risk of CLABSI increases with catheter duration, daily incidence of CLABSI does not. Consequently, although timely removal of unnecessary CVCs is crucial, routine line replacement after any specific number of catheter days is not recommended (choice C is incorrect). It is unclear whether routinely changing the dressing every 3 days has any effect on CLABSIs in comparison with longer intervals, and repeated removal and application of dressings can cause damage to the surrounding skin (choice D is incorrect). Recommendations are to change dressings routinely every 7 days, or sooner if the dressing is soiled, damp, or loose.[^1][^2][^3][^4][^5][^6][^7]

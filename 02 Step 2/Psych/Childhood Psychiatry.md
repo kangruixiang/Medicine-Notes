@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # Childhood Psychiatry
 
-<!-- autism symptoms, buzzwords.. b:1534529145268-->
-
 Autism spectrum disorder (ASD) is characterized by:
 
 - Impaired social interaction (reduced empathy, **reduced interest in socialization**)
@@ -20,27 +18,15 @@ Some key buzzwords and phrases in recognizing **autism spectrum disorder** in a 
 - Has a notebook filled with drawings of the same object
 - Speaks in a monotone or "professorial" style
 
-<!-- autism rule outs.. b:998651892158-->
-
 Before making diagnosis of autism based on poor language/social skills, order a hearing test to **rule out deafness**.
-
-<!-- autism NT changes b:1567721989222-->
 
 Individuals smay have **increased serotonin** levels.,
 
-<!-- autism neuroanatomy b:1370632019079-->
-
 Neuroanatomical findings include **increased cortical thickness** and **increased total brain volume**.,
-
-<!-- autism treatment.. b:610437064829-->
 
 Treatment may involve **remedial education and behavioral therapy**.
 
-<!-- ignore.. b:845481886160-->
-
 Prognosis is best determined by **language development**.
-
-<!-- ignore.. b:351331752784-->
 
 In DSM-5, the following disorders were removed and instead made to fit under the umbrella of **autism spectrum disorder**:
 
@@ -50,8 +36,6 @@ In DSM-5, the following disorders were removed and instead made to fit under the
 - Pervasive Developmental Disorder NOS
 
 Patients who were previously diagnosed with these disorders fit the diagnostic criteria for autism spectrum disorder and receive the new diagnosis.
-
-<!-- rett syndrome age, pt, symptoms, mutation.. b:79673290598-->
 
 Rett syndrome is an X-linked disorder marked by **regression** in physical and psychomotor development **after around 6 months of normal development**. This is an important distinguishing factor when compared to autism spectrum disorder.
 
@@ -63,8 +47,6 @@ Associated with the **de novo** mutations of the **MECP2 gene** on the X chromos
 
 # ADHD
 
-<!-- ADHD symptoms, association.. b:362904791589-->
-
 \*\*Attention deficit hyperactivity disorder (ADHD) \*\*is characterized by:
 
 - Inattention: problems with listening, concentrating, paying attention to details, organizing tasks, easily distracted, or often forgetful
@@ -74,15 +56,9 @@ The symptoms of inattention and/or hyperactivity must be observed in multiple se
 
 Two thirds of children with ADHD also have **conduct disorder** or **oppositional defiant disorder.**
 
-<!-- ADHD similar disease.. b:287172815535-->
-
 **Lead toxicity** may produce symptoms similar to ADHD. Consider it in the differential if a patient has risk factors (e.g. living in an old house with chipping paint, using foreign pottery, etc.)
 
-<!-- ignore.. b:47616719941-->
-
 1st line treatment for ADHD is **CNS stimulants** (methylphenidate, dextroamphetamine, amphetamine salts). **Atomoxetine** is a non-stimulant that can be used if the patient cannot tolerate stimulants.
-
-<!-- amphetamine stimulants se.. b:926302086992-->
 
 Amphetamine stimulants may have the following side effects:
 
@@ -96,15 +72,11 @@ _Watching for the development of these side effects is important when starting a
 
 # MDDD
 
-<!-- MDDD symptoms, treatment b:845686327340-->
-
 Characterized by **severe, recurrent temper outbursts** that are inconsistent with the situation and the child’s developmental level. Outbursts can be **verbal rages** or **acts of physical aggression** that occur at least three times per week for at least 12 months. **In between outbursts, the patient is persistently irritable.** The diagnosis must be made between the ages of 6 and 18. Initial treatment generally involves psychotherapy such as **cognitive behavioral therapy**. If nonpharmacological treatments fail to improve symptoms, **stimulants, antipsychotics, and antidepressants** are the most effective medications for the treatment. **Methylphenidate** is a stimulant that decreases irritability in children.,
 
 # Other Disorders
 
 ## Separation Anxiety
-
-<!-- separation anxiety disorder vs physiological separation anxiety. Symptoms.. b:998552435658-->
 
 Separation anxiety disorder is characterized by excessive anxiety concerning separation from home or from those to whom the individual is attached. The anxiety is persistent and lasts ≥4 weeks in children and adolescents and ≥6 months in adults. It most commonly occurs at age 7-8 **after a stressful life event** (e.g. divorce, birth of a sibling, changing schools, etc.).
 
@@ -112,15 +84,11 @@ When forced to separate, children with separation anxiety disorder avoid separat
 
 The differential of separation anxiety disorder includes **physiological separation anxiety**. Children are expected to stop experiencing separation anxiety around _age 2-3._
 
-<!-- separation anxiety treatment, complications.. b:974246590593-->
-
 Treatment of separation anxiety disorder includes **CBT** and **SSRI 's**.
 
 Separation anxiety disorder is a risk factor for the development of **MDD** and **panic disorder** as an adult.
 
 ## Selective Mutism
-
-<!-- selective mutism is, symptoms, treatment.. b:1481152279964-->
 
 Selective mutism is characterized by refusal to speak in certain situations for at least 1 month, despite the presence of normal language ability. The classic presentation is a child with **minimal verbal interaction at school**, **but whose parents notice no problems at home**.
 
@@ -128,19 +96,13 @@ The treatment of selective mutism involves **psychotherapy**, **behavior therapy
 
 ## Imaginary friends
 
-<!-- imaginary friends for kids age.. b:538976545228-->
-
 It is normal for children to have imaginary friends from **ages 2-6**. In the absence of other concerning signs (e.g. violent command hallucinations, genital trauma, etc.), do not be fooled by question stems into thinking this behavior is indicative of psychosis, abuse, or other pathology.
 
 # Enuresis
 
-<!-- enuresis is, time, diagnosis.. b:661203288932-->
-
 Enuresis is involuntary voiding of urine (bed-wetting) in children **≥5 years of age**.
 
 To diagnose enuresis, urinary problems must occur **2x/week** for **3 months**.
-
-<!-- ignore.. b:807035273153-->
 
 First line pharmacologic interventions include **desmopressin** and behavioral modification with enuresis alarms. Tricyclic antidepressants, most commonly imipramine, are a second-line treatment.
 
@@ -148,21 +110,15 @@ Organic causes of enuresis, such as **UTI, diabetes, or seizures** should be rul
 
 # Encopresis
 
-<!-- Encopresis diagnosis.. b:815606170521-->
-
 Encopresis is involuntary or intentional passage of feces in inappropriate places by children **≥4 years of age**.
 
 To diagnose encopresis, involuntary stool passage must occur at least **1x/month** for at least **3 months**.
-
-<!-- ignore.. b:1450051280998-->
 
 Treatment involves **psychotherapy.** Address constipation if it is contributing to etiology.
 
 Rule out organic causes of abnormal defecation before diagnosing encopresis, such as **constipation, hypothyroidism, and anal fissures**.
 
 # Infant Deprivation and Childhood Regression
-
-<!-- childhood regression happens when.. b:1387895473561-->
 
 Children can regress to younger behavior under conditions including:
 
@@ -172,8 +128,6 @@ Children can regress to younger behavior under conditions including:
 - Divorce
 
 Example: A toilet-trained child suddenly experiencing encopresis or enuresis after her parents get a divorce.
-
-<!-- infant affection deprivation result.. b:478113538099-->
 
 Long term deprivation of affection in infants results in crying or **W**ah, **W**ah, **W**ah, **W**ah
 
@@ -188,13 +142,9 @@ Deprivation for **>6 months** can lead to irreversible changes or even death.
 
 ## Anaclitic depression
 
-<!-- what is anaclitic depression, aka b:1089249948981-->
-
 Hospitalism is depression in an infant attributable to continued separation from a caregiver resulting in withdrawn and unresponsive infants.,
 
 ## Disinhibited social engagement disorder
-
-<!-- disinhibited social engagement disorder is, vs reactive attachment disorder, causes.. b:1532374609222-->
 
 **Disinhibited social engagement disorder** presents as a young child (>9 months) who is overly familiar with and interactive with unfamiliar adults.
 
@@ -204,11 +154,7 @@ In contrast, reactive attachment disorder presents as a young child who is emoti
 
 # Intellectual Disability
 
-<!-- ignore.. b:1162685374740-->
-
 Intellectual Disability is a disorder of cognitive, social, and practical functioning. Patients are deficient in multiple domains of everyday living. **Specific learning disorders** must be evaluated when working up this disorder, as an apparent deficit in functioning may be most accurately due to a learning disorder, intellectual disability, or both (learning disorders may be co-morbid with intellectual disability and may be concurrently diagnosed).
-
-<!-- intellectual disability diagnosis criteria.. b:53081819425-->
 
 In order to diagnose intellectual disability, three criteria must be met:
 
@@ -220,13 +166,9 @@ Severity of intellectual disability is _no longer determined by IQ ranges_, as o
 
 ## Learning Disorder
 
-<!-- learning disorder is, most common, rule out.. b:899534668114-->
-
 Learning disorders refer to achievement in reading, math, or writing that is significantly lower than expected age and intelligence. **Reading disorder** is the most common learning disorder.
 
 **Sensory deficits** should be ruled out prior to diagnosing learning disorder.
-
-<!-- learning disorder causes, chromosomal, preventable, inherited.. b:559049887641-->
 
 Around 50% of cases of intellectual disability are **idiopathic**. Defined causes of intellectual disability range from genetic, prenatal, perinatal, and postnatal.
 
@@ -245,8 +187,6 @@ Prader-Willi syndrome can be caused by either:
 
 # Tourette
 
-<!-- tourette disorder diagnosis.. b:952221990633-->
-
 Tourette’s disorder is a disorder characterized by both motor and vocal tics. In order to diagnose Tourette's disorder, there must be the following:
 
 - **Multiple motor tic events**
@@ -256,8 +196,6 @@ Tourette’s disorder is a disorder characterized by both motor and vocal tics. 
 
 Tics must be present for **>1 year** to diagnose Tourette's disorder.
 
-<!-- ignore.. b:628189471502-->
-
 Types of vocal tics include:
 
 - _Coprolalia_: **Repetition of curse words** (uncommon)
@@ -265,19 +203,13 @@ Types of vocal tics include:
 
 Tourette's disorder shares a genetic relationship to attention deficit hyperactivity disorder **(ADHD)** and obsessive-compulsive disorder **(OCD)**.
 
-<!-- tourette neuroanatomy changes b:234676363327-->
-
 Neuroanatomical findings include **caudate nucleus atrophy** and **decreased frontal lobe mass**.,
 
 ## PANDAS
 
-<!-- PANDAS are, symptoms.. b:646481880901-->
-
 Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal infections **(PANDAS)** is group of tic and obsessive-compulsive disorders linked to Group A streptococcal infection and subsequent autoimmune damage. Classically, a patient would present with **tics that are worse in winter and spring.**
 
 ## Treatment
-
-<!-- tourette management.. b:1055687232726-->
 
 Two 1st line treatments of Tourette's disorder are:
 

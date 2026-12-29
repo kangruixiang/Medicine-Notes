@@ -31,8 +31,6 @@ After TAA is detected, noninvasive imaging is indicated to determine aortic cros
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220701152708.png)
 
-<!-- throacic aortic aneurysm surveillance b:531052021206-->
-
 Because the leading cause of death in patients with TAA is rupture, surveillance and treatment depend on the aneurysm size and risk for rupture. Once the diameter of the aneurysm has ==grown larger than 5.0 cm==, the average growth rate is 0.1 cm/year, and risk for rupture increases. Additional independent risk factors for rupture are a ==rapid rate of expansion== (>0.5 cm/year), the presence of an ==aneurysm during pregnancy==, and ==previous aortic dissection==. Annual surveillance is appropriate in patients with a first-degree relative with a history of familial thoracic aortic aneurysm and aortic dissection.
 
 ==Transthoracic echocardiography== is most commonly used for annual surveillance of TAAs ==smaller than 5.0 cm== in diameter. In patients with previous rapid rate of expansion or in patients with a TAA of 5.0 cm in diameter or larger, more frequent surveillance is often warranted. Patients with ==rapid expansion== of the TAA or aortic dimension of ==5.5 cm== should undergo additional imaging with ==CT angiography (CTA) or magnetic resonance angiography== (MRA).
@@ -40,8 +38,6 @@ Because the leading cause of death in patients with TAA is rupture, surveillance
 In patients with a TAA and a genetic condition (Marfan or Ehlers-Danlos syndrome) or bicuspid aortic valve, it is recommended that ==repeat assessment== ==occur 6 months after diagnosis== to determine the rate of enlargement. Thereafter, annual imaging is recommended if the aortic diameter has been stable and smaller than 4.5 cm. If the aortic diameter is 4.5 cm or larger or the rate of enlargement exceeds 0.5 cm/year, imaging should be performed every 6 months.
 
 ### Treatment
-
-<!-- thoracic aortic aneurysm treatment b:1369598678320-->
 
 TAAs with a diameter smaller than 5.0 cm can usually be managed with medical therapy and active surveillance. Medical therapy includes aggressive ==blood pressure control== with a goal blood pressure below ==130/80 mm== Hg. ==β-Blockers== are the preferred antihypertensive agents in patients with TAA. In patients with Marfan syndrome, β-blockers and ==losartan== have been associated with a reduced rate of aneurysm growth.
 
@@ -55,8 +51,6 @@ Abdominal aortic aneurysm (AAA) is defined as an abnormal dilatation of the aort
 
 ### Screening and Surveillance
 
-<!-- AAA surveillaince b:217146025678-->
-
 AAA is most commonly diagnosed incidentally by ==CTA or abdominal ultrasonography==. Approximately 75% of patients with AAA are asymptomatic at the time of diagnosis. Because of the high mortality rate associated with aneurysm rupture, the U.S. Preventive Services Task Force recommends one-time screening with ==duplex ultrasonography in all men aged 65 to 75 years== who have ==smoked at least 100 cigarettes== in their lifetime and selective screening in men in this age group who have never smoked (see [MKSAP 18 General Internal Medicine](https://mksap18.acponline.org/app/topics/gm/mk18_b_gm_s3/mk18_b_gm_s3_2_3_1_1)).
 
 Estimated annual risk for aortic rupture according to AAA dimension is shown in **[Table 35](https://mksap18.acponline.org/app/topics/cv/tables/mk18_a_cv_t35)**. In patients with an AAA diameter of ==4.0 cm or less==, surveillance with ==duplex ultrasonography every 2 to 3 years== is warranted. In patients with an AAA diameter of ==4.1 to 5.4 cm==, surveillance with CTA or duplex ultrasonography should be performed ==every 6 to 12 months==. Once the aortic diameter meets the threshold for aortic repair, anatomic imaging tests, such as CTA or MRA, are indicated to determine the exact location of the AAA (suprarenal, juxtarenal, or infrarenal) in planning for repair.
@@ -65,13 +59,9 @@ Estimated annual risk for aortic rupture according to AAA dimension is shown in 
 
 ### Treatment
 
-<!-- AAA treatment b:108653976264-->
-
 Medical treatment of AAA involves risk factor reduction to reduce the risk for rupture, cardiovascular morbidity, and overall mortality. Aortic repair should be performed in patients with an AAA ==diameter of 5.5 cm or larger==, in those with ==rapid expansion== in AAA size (>0.5 cm/year), and in patients presenting with ==symptoms== resulting from AAA (abdominal or back pain/tenderness). In patients with an indication for aortic repair, the choice between ==open surgical repair== and endovascular aneurysm repair ==(EVAR)== is driven by the location of the AAA and involvement of the renal and mesenteric arteries. ==Suprarenal and juxtarenal aneurysms== most often necessitate open surgical repair. Patient age, comorbid conditions, and ability to tolerate open surgical repair determine which procedure should be performed in patients with an infrarenal AAA. EVAR is associated with lower short-term (30-day) morbidity and mortality but no significant differences in long-term mortality. Additionally, EVAR is associated with increased need for repeat intervention and significantly higher rates of endoleak, device failure, and postimplantation syndrome (fever, leukocytosis, elevated serum C-reactive protein). These complications necessitate diligent follow-up with noninvasive imaging tests (CTA or ultrasonography) to evaluate the stent graft.
 
 ## Aortic Atheroma
-
-<!-- ignore -->
 
 Aortic atherosclerotic plaques commonly occur in patients with evidence of atherosclerosis in other vascular beds. The most frequent complication of aortic atheromas is systemic embolism and stroke. Aortic atheromas greater than 4 mm in diameter or with a mobile component are more likely to be associated with thromboembolism compared with smaller atheromas.
 

@@ -20,8 +20,6 @@ date: 2021-05-01
 
 ## EKG leads
 
-<!-- ignore -->
-
 - Chest leads aka precordial leads:
   ![](https://photos.thisispiggy.com/file/wikiFiles/20210501162857.png)
 - V1-V2: anteroseptal

@@ -8,8 +8,6 @@ date: 2025-09-11
 - tags: #literature #neuro #icu
 ---
 
-<!-- what is autoimmune encephalitis. When do you see it in ICU setting? Signs and symptoms? b:160908364364-->
-
 Complications of ==checkpoint inhibitor therapies== (anti-PD1 and CTLA-4 antibody therapy), when severe, lead to ICU admission. Despite substantial study of complications of these relatively new drugs, the severe manifestations occur infrequently, making it challenging for intensivists to become comfortable with their treatment. The most common side effects of checkpoint inhibitors are skin reactions, such as rashes, followed by GI problems, including colitis, all of which are often self-limited. Of the severe complications, ==myocarditis, pneumonitis, enteritis==, and ==neurological dysfunction== lead the list. A grading scale for these complications ranges from grade 1 (mild) to grade 4 (life-threatening). Typically, grade 3 (severe) and grade 4 patients are the patients who are admitted to an ICU.
 
 Among the neurological complications, many forms of autoimmune disease have been described. Myasthenic syndromes, myopathies, and Guillain-Barré are most commonly noted. In patients with ==underlying neurological conditions such as multiple sclerosis or myasthenia gravis==, worsening of symptoms has also been described. In addition, autoimmune paraneoplastic disorders, which may be subtle or unrecognized, can become more severe.

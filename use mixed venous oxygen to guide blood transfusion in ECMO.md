@@ -8,8 +8,6 @@ date: 2025-11-01
 - tags: #literature #icu
 ---
 
-<!-- ECMO when is transfusion needed -->
-
 There are a number of considerations when evaluating a patient being supported on venovenous ECMO. The goal is to improve oxygen delivery to the tissues. Factors affecting ==oxygen delivery== in patients receiving ECMO include ==integrity of the circuit==, ==right ventricular function==, ==oxygenation== by the lungs, and ==oxygen-carrying capacity==. The oxygen saturation depends on the balance between oxygen delivery and oxygen demand. ==Mixed venous oxygen saturation== reflects the adequacy of oxygen delivery; when ==oxygen demand begins to exceed oxygen delivery==, tissues extract more oxygen from the blood delivered, and ==mixed venous oxygen saturation drops==. In this case, there has been a drop in both ==arterial and mixed venous oxygen saturation==.
 
 The ECMO circuit is running normally without any problems in circuit flow, and attempts at increasing flow have been unsuccessful. The Hagen-Poiseuille law for flow states that flow of fluid (_Q_) is proportional to the fourth power of the diameter and the pressure gradient across the tubing (_P_) and inversely proportional to the length and fluid viscosity. Optimizing flow requires considering cannulation configuration, cannula size (resistance), and pump mechanics. In this case, circuit flow is near maximal, given chattering with attempts to increase flow further. Increasing the size of the inflow cannula could be a consideration to increase the circuit’s ability to tolerate more flow and address the hemodynamic needs if the patient’s vascular anatomy allows. 

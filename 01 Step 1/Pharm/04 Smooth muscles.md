@@ -6,8 +6,6 @@ date: 2020-09-07
 
 ## Nitrates
 
-<!-- nitrates MOA.. b:182766299784-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jHfVolP.jpg)
 
 - Dynamite: nitrates (e.g. nitroglycerine)
@@ -18,8 +16,6 @@ date: 2020-09-07
 - Dilated blue pants: nitrates cause venous dilation and increased venous capacitance
 - Modestly dilated red sleeves: nitrates cause some vasodilation of large arteries, but minimal dilation of arterioles
 - preload: Nitrates decrease preload
-
-<!-- nitrates given how, treat.. b:460365504618-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jHfVolP.jpg)
 
@@ -32,16 +28,12 @@ date: 2020-09-07
 - Emergency shut-off: IV nitroglycerine can be used in hypertensive emergency
 - Wet lung spots: nitroglycerine is an acute treatment for pulmonary edema
 
-<!-- oral nitrate includes, dosing.. b:110586107149-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jHfVolP.jpg)
 
 - Mouth cave: oral nitrate preparations have a longer duration of action
 - Single nitro stick in cave: isosorbide mononitrate (oral)
 - Double nitro stick in cave: isosorbide dinitrate (oral)
 - Big pile of dynamite: oral nitrate preparations require larger dosing
-
-<!-- nitrates SE, prevent how.. b:661335586219-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/jHfVolP.jpg)
 
@@ -53,8 +45,6 @@ date: 2020-09-07
 - No tolerance for 24 hr work day: avoid tolerance with daily nitrate free intervals
 - "Monday disease" - with workplace nitrate exposure, tolerance disappears over weekend (decreased drug exposure at work) causing headache and dizziness recur on monday
 
-<!-- nitrates avoid in, CI.. b:1245562920822-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jHfVolP.jpg)
 
 - No right turn: nitrates should be avoided in right sided MI (reduce right ventricular preload, use IV fluid to enhance preload)
@@ -63,15 +53,11 @@ date: 2020-09-07
 
 ## Migraine
 
-<!-- migraine MOA.. b:207769558425-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/S8fy9wr.jpg)
 
 - Pounding head shaped bell: migraine therapy
 - Three gems on hat: migraine pain due to activation of trigeminal nerve afferents in the meninges
 - Dilated sleeves: trigeminal afferents release vasoactive peptides (e.g. CGRP, substance P, neurokinin A) onto meningeal vessels -> vasodilation and protein extravasation
-
-<!-- triptans are, MOA, receptors where.. b:886318517950-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/S8fy9wr.jpg)
 
@@ -82,22 +68,16 @@ date: 2020-09-07
 - Sumo taking out the 3 gems: triptans also activate 5-HT1b and 5-HT1d receptors on the trigeminal nerve, preventing release of vasoactive peptides
 - Hair stem: triptans also activate 5-HT1b and 5-HT1d receptors in the brain stem, inhibiting pain pathways
 
-<!-- triptans SE, CI, trigger.. b:1336300698915-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/S8fy9wr.jpg)
 
 - Constricted coronary crown: triptans can cause coronary vasospasm
 - Anvil in the sumo's shadow: triptans are contraindicated in patients with angina
 - Anvil medals in the sumo's shadow: triptans are a known trigger of Prinzmetal angina
 
-<!-- other treatment for migraine beside triptans.. b:512985630104-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/S8fy9wr.jpg)
 
 - Lantern cluster: triptans (and inhaled oxygen) are also an acute treatment for cluster headaches
 - Fire extinguisher: NSAIDs are an acute treatment for migraine
-
-<!-- migraine prophylaxis include.. b:565832066573-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/S8fy9wr.jpg)
 
@@ -109,14 +89,10 @@ date: 2020-09-07
 
 ## Prostaglandins
 
-<!-- prostaglandins made how.. b:1254056647869-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
 - Head and assistant coaches: COX-1 and COX-2 produce prostanoids (e.g. prostaglandins)
 - Pro slugger: prostaglandins
-
-<!-- PGE drugs include, effects, treats.. b:504690262525-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
@@ -134,8 +110,6 @@ date: 2020-09-07
 - Dino helmet: dinoprostone (PGE2)
 - Opening uterus bag: dinoprostone promotes uterine contraction and ripens the cervix to facilitate labor or terminate pregnancy
 
-<!-- PGF drugs include, uses, SE.. b:1524446663008-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
 - "F": PGF2a
@@ -150,8 +124,6 @@ date: 2020-09-07
 
 ![](https://i.imgur.com/8xFOg0Q.jpg)
 
-<!-- PGI drugs include affects, treats, SE.. b:389600444690-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
 - High tension pulmonary rackets: pulmonary hypertension
@@ -159,16 +131,12 @@ date: 2020-09-07
 - iLOW - ePRO setting: iloprost and epoprostenol (prostacyclin analogs) treat pulmonary hypertension
 - Fainting: iloprost and epoprostenol may cause flushing, headache, hypotension
 
-<!-- PDE inhibitors include, MOA, treats.. b:53363500525-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
 - FILL: -fill suffix of phosphodiesterase isoform 5 (PDE-5) inhibitors (e.g. sildenafil, tadalafil)
 - Don't phoster disinterest: phosphodiesterase isoform 5 (PDE-5) inhibitors (e.g. sildenafil tadalafil
 - Grump: PDE-5 inhibitors increase cGMP
 - Erect bat: PDE-5 inhibitors (e.g. sildenafil, tadalafil) treat pulmonary hypertension and erectile dysfunction
-
-<!-- bosentan is, MOA, effects, SE.. b:1411018644167-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Nm44mHn.jpg)
 
@@ -180,8 +148,6 @@ date: 2020-09-07
 # Allergy and Pulmonary
 
 ## Histamines
-
-<!-- histamine 2 receptors, MOA, symptoms.. b:662114354190-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7XGSFwx.jpg)
 
@@ -195,8 +161,6 @@ date: 2020-09-07
 - Brain tree: histamine functions as a neurotransmitter (H1 receptor regulates sleep and arousal)
 - fairy rubbing nose: allergic rhinitis
 
-<!-- H1 antihistamine examples.. b:1637387253388-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7XGSFwx.jpg)
 
 - Bee swatter: H1 receptor blocker (antihistamine) treats allergy
@@ -204,15 +168,11 @@ date: 2020-09-07
 - Color fairy: chlorpheniramine (1st-generation H1 receptor blocker)
 - Fairy cuiSINE: hydroxyZINE, mecliZINE, promethaZINE (1st-generation H1 receptor blockers)
 
-<!-- H1 antihistamines treat.. b:138774035367-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7XGSFwx.jpg)
 
 - Fairy dust and dander: histamine mediates type-1 allergic reaction -> hives, allergic rhinitis (H1 receptor blockers are first line therapy)
 - Seasick fairy sailors: 1st-generation H1-blockers treat vestibular nausea or motion sickness (lipophilic -> enter CNS -> act on vestibular system and brainstem)
 - Falling "extra parking" cone: 1st-generation H1-blockers treat extrapyramidal side effects caused by antipsychotics, e.g. acute dystonia (antimuscarinic effects re-establish dopaminergic-cholinergic balance)
-
-<!-- H1 antihistamines SE, demographics.. b:750649873340-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/7XGSFwx.jpg)
 
@@ -223,16 +183,12 @@ date: 2020-09-07
 - Extinguished single alpha candle, fainted fairy: 1st-generation H1-blockers antagonize alpha-1 receptors -> dizziness and hypotension
 - Delirious elderly man: 1st-generation H1-blockers cause cognitive impairment in the elderly (central antihistamine and antimuscarinic effects)
 
-<!-- H2 histamine examples, difference from H1.. b:399269128865-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/7XGSFwx.jpg)
 
 - Fox, satyr, and rat: 2nd-generation H1-blockers: fexofenadine, cetirizine, loratidine
 - Fox, satyr, and rat stand outside of brain tree: 2nd-generation H1-blockers are less lipophilic -> do not cross BBB -> less sedating (also less antimuscarinic, antiserotonergic, or anti-alpha adrenergic properties)
 
 ## Asthma Drugs
-
-<!-- asthma acute treatment, given how, SE.. b:850316413357-->
 
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
@@ -245,8 +201,6 @@ date: 2020-09-07
 - Canadian snow: Candida albicans
 - Snow cone tongue: inhaled corticosteroids (e.g. beclomethasone, budesonide, fluticasone) can cause oropharyngeal candidiasis
 
-<!-- leukotriene pathway, pathogenesis in asthma, receptor.. b:919594263449-->
-
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
 - AA league: arachidonic acid (AA) is the precursor of leukotrienes (and prostanoid) synthesis
@@ -257,8 +211,6 @@ date: 2020-09-07
 - Hand clamping lacrosse stick bronchi: LTC4, D4, E4 increase airway vascular permeability, mucus production, and bronchoconstriction
 - Lacrosse goal CysLT1: receptor for LTD4 (most potent bronchoconstrictor)
 
-<!-- leukotriene antagonist includes, MOA, given how, SE.. b:845979815192-->
-
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
 - Monte the broadcaster: "-kast" suffix of LTD4-receptor antagonists (e.g. montelukast, zafirlukast)
@@ -268,13 +220,9 @@ date: 2020-09-07
 - Godzilla falling on Coach Lox: zileuton (a direct lipoxygenase inhibitor) is an alternative therapy for mild persistent asthma
 - Liver spot: zileuton has a risk of hepatotoxicity
 
-<!-- aspirin and asthma.. b:195905929827-->
-
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
 - ASA umpire grabbing Coach Cox: inhibition of COX shifts the AA metabolism to the LOX leukotriene pathway (exaggerated in aspirin-induced asthma)
-
-<!-- moderate, severe persistent asthma treatment.. b:1126732801849-->
 
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
@@ -283,8 +231,6 @@ date: 2020-09-07
 - Inhaler: long acting beta-2 agonists (salmeterol, formoterol) are administered as a daily controller inhaler
 - Higher moon face: an increased dose of inhaled corticosteroids treats moderate or severe persistent asthma
 - Xanthine energy drink: methylxanthines (e.g. theophylline) are an alternative therapy for mild to severe persistent asthma
-
-<!-- theophylline is, MOA, given how.. b:1616282450656-->
 
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
@@ -295,16 +241,12 @@ date: 2020-09-07
 - "Camping'": methylxanthines increase cAMP, bronchodilation
 - Open mouth: theophylline is administered orally
 
-<!-- theophylline SE.. b:328678114333-->
-
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
 - Shaking kid: methylxanthines (e.g. theophylline) have CNS side effects including nervousness and tremor
 - Holding up heart watch: methylxanthines (e.g. theophylline) can cause tachycardia
 - Chrome bumper hitting energy drinks: methylxanthines (e.g. theophylline) are metabolized by the cytochrome P-450 system
 - Treat overdose with activated charcoal
-
-<!-- mast cell degranulation antagonists include, MOA.. b:253172060140-->
 
 ![](https://i.imgur.com/6PDfuOV.jpg)
 
@@ -314,8 +256,6 @@ date: 2020-09-07
 - Grabbing end of IgE gun: omalizumab is a monoclonal antibody directed against the Fc portion of IgE, preventing mast cell sensitization
 - **chrome** Lynn's bee control dispenser: cromolyn sodium
 - Bee sedating smoke: cromolyn sulfate inhibits mast cell degranulation (preventing release of histamine)
-
-<!-- severe asthma exacerbation treatment.. b:1024673375108-->
 
 ![](https://i.imgur.com/6PDfuOV.jpg)
 

@@ -19,8 +19,6 @@ Diagnosis is made by history and examination (**[Table 26](https://mksap18.acpo
 
 ## Erythema Multiforme
 
-<!-- erythema multiforme causes, sx, rx b:564244806506-->
-
 Erythema multiforme (EM) minor is an immune-mediated condition that can be recognized by its classic ==targetoid plaques== with characteristic histopathologic features. The sharply defined circinate plaques feature two differently colored concentric rings (pale inner ring, red outer ring) surrounding a pale, dusky, vesiculated or crusted center (**[Figure 129](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f129)**). These plaques typically appear on the ==face and acral sites==, such as the back of the hands, the arms, legs, or feet. The palms and soles may also be involved. Crops of lesions persist for ==approximately 7 days== and ==resolve without scarring==. Most cases of EM minor are caused by ==infections, herpes simplex virus 1 and 2== being the most common followed by ==_Mycoplasma pneumoniae_==, particularly in children. Drug-induced cases of EM minor are less frequent and typically result from ==NSAIDs, antiepileptic agents, or sulfonamides==. Mucosal involvement is rare, but if present, is trivial.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220407092214.png)
@@ -31,13 +29,9 @@ EM major has severe ==mucosal involvement== and ==systemic symptoms== in additio
 
 ## Acute Generalized Exanthematous Pustulosis
 
-<!-- ignore -->
-
 Acute generalized exanthematous pustulosis (AGEP) refers to the rapid onset of a pustular rash following a medication exposure in a patient without a history of pustular psoriasis. Onset may be as soon as 1 day after exposure to the medication or a few days at most. Patients present with fever, erythema, and eventually develop myriad dense non-folliculocentric pustules, primarily in skin folds and on the trunk (**[Figure 132](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f132)**). A total of 80% of cases are caused by antibiotics. Most cases are self-limited and resolve within 2 weeks. Treatment consists of cessation of the causative agent and supportive care, but topical and systemic glucocorticoids may be helpful for symptomatic relief. The condition carries a mortality rate of less than 5%.
 
 ## Erythroderma
-
-<!-- erythroderma is, cause, sx, rx b:836761338242-->
 
 ==Erythroderma== is defined as ==diffuse erythema== covering 80% to 90% body surface area and is commonly associated with ==pruritus, peripheral edema, erosions, scaling, and lymphadenopathy== (**[Figure 133](https://mksap18.acponline.org/app/topics/dm/figures/mk18_a_dm_f133)**). The most common causes are ==idiopathic== (up to 40%), exacerbation of a preexisting rash, or ==medication reaction== (**[Table 31](https://mksap18.acponline.org/app/topics/dm/tables/mk18_a_dm_t31)**). Atopic dermatitis or psoriasis can flare to erythroderma following injudicious usage and abrupt cessation of systemic glucocorticoids. Alopecia, nail dystrophy, and thickening of the palms and soles are indicative of a long-standing cause such as cutaneous T-cell lymphoma, graft-versus-host disease, psoriasis, or pityriasis rubra pilaris. Drug reactions, staphylococcal scalded skin syndrome, and autoimmune bullous diseases often have a more acute onset without a long-standing history of preceding dermatosis. When erythroderma is acute, thick scaling of the palms and soles or nail changes do not occur. Complications may result from heat and fluid loss across the inflamed skin.
 

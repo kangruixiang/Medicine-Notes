@@ -8,8 +8,6 @@ date: 2024-10-15
 - tags: #literature #pulmonology
 ---
 
-<!-- thymoma chest imaging findings b:516753317186-->
-
 - anterior mediastinal mass
 - drop metastases to lower lung pleura
 

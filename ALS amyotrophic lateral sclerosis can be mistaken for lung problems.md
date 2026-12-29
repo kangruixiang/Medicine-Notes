@@ -8,8 +8,6 @@ date: 2024-09-15
 - tags: #literature #pulmonology
 ---
 
-<!-- ALS symptoms and how can it be mistaken for pulmonary disease b:174714874357-->
-
 ---
 
 ## Source

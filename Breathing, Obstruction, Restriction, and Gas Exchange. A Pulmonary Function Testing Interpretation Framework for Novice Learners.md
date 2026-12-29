@@ -20,8 +20,6 @@ date: 2024-06-30
 	- RV > 120 = air trapping
 	- TLC > 120 = hyperinflation
 
-<!-- types of restrictive lung disease based on lung volumes b:806166013957-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/20240630051004.png)
 
 - restriction

@@ -8,7 +8,6 @@ date: 2023-02-12
 - tags:
 - source:
 ---
-<!-- noninferiority test b:1194667046455-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/image-20200218202627408.png)
 

@@ -4,13 +4,9 @@ date: 2020-09-07
 
 # 06 Ventilation - Boards and Beyond
 
-<!-- 3 mechanisms for high A-a gradient b:788770831689-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/CFLstoV.jpg)
 
 # Fibrosis
-
-<!-- fibrosis is, cause, result, diagnosis b:575772765519-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/QxQnQ6P.jpg)
 
@@ -19,17 +15,11 @@ date: 2020-09-07
 
 # Shunt
 
-<!-- ventilation perfusion normal ratio b:1426327276969-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jvI2Mq1.jpg)
 
 ## V/Q < 1
 
-<!-- V/Q < 1 is b:1386248038349-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/0R7AsDd.jpg)
-
-<!-- shunting is, VQ, 2 types, result b:1624397486187-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/K7rHXOX.jpg)
 
@@ -55,11 +45,7 @@ date: 2020-09-07
 
 ## V/Q > 1
 
-<!-- VQ more than 1 is b:751883849612-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/IN2RPDq.jpg)
-
-<!-- dead space is, 2 types, common cause, result b:1601878998172-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yeepwsT.jpg)
 
@@ -76,8 +62,6 @@ date: 2020-09-07
 
 # V/Q Mismatch
 
-<!-- V/Q mismatch is, common cause, result b:178573443778-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/PkWxCkM.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/lXrCJZf.jpg)
@@ -89,13 +73,9 @@ date: 2020-09-07
 
 # Diagnosis
 
-<!-- ways to diagnosis shunt, dead space, VQ mismatch b:1360336908091-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/GCBIBxN.jpg)
 
 ## 100% O2
-
-<!-- response to O2 in different lung diseases b:1407871498931-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Jff3un7.jpg)
 
@@ -122,8 +102,6 @@ date: 2020-09-07
 
 ## Hypercapnia
 
-<!-- hypercapnea in different lung diseases b:310632994422-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/SMoLTqP.jpg)
 
 - increased dead space causes hypercapnia
@@ -144,8 +122,6 @@ date: 2020-09-07
 
 # Lung Zones
 
-<!-- lung blod flow and ventilation, TB significance b:686489098992-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/i4luOjU.jpg)
 
 - apex least blood flow: blood has to push up against gravity
@@ -156,15 +132,9 @@ date: 2020-09-07
 
 - Tb has affinity for highly oxygenated part of body, upper lobe
 
-<!-- diseases that have V/Q mismatch, shunt, dead space b:1269210678994-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/8JSuCwf.jpg)
 
-<!-- exercise and ventilation, perfusion b:557792160711-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/bDi4jUg.jpg)
-
-<!-- lung pressure zones b:876963678749-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/FyuQFF1.jpg)
 

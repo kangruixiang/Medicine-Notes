@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 01 Gm positive cocci
 
-<!-- alpha vs beta hemolysis b:924313672364-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/2O5s20N.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/wmeYtD3.jpg)
@@ -20,8 +18,6 @@ date: 2020-09-07
 
 # Staph Aureus
 
-<!-- staph aureus morphology, hemolysis, labs b:700382381273-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
 
 - Purple cloth: gram positive
@@ -32,19 +28,13 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/2O5s20N.jpg)
 
-<!-- Staph aureus virulence factor b:1700947037036-->
-
 A staph: Protein A binds Fc portion of IgG.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
 
-<!-- staph aureus colonizes where b:1125554612662-->
-
 Egyptian nose: Colonizes nares.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
-
-<!-- staph aureus causes what problems b:880466736409-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
 
@@ -58,23 +48,17 @@ Egyptian nose: Colonizes nares.
 - Lightning cape with shock: TSST (acts as super antigen) causes toxic shock syndrome
 - Kneeling, joints: Septic arthritis
 
-<!-- MRSA is resistance to penicillin how, treatment b:1111046917396-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
 
 - Pharoah: MRSA (mercy)
 - Altered PBP workers: Altered penicillin binding protein (allows methicillin resistance)
 - Caravan: Vancomycin for treatment if MRSA
 
-<!-- non-MRSA Staph treatment b:1342492293981-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/EgzwBgs.jpg)
 
 - Pencil: Nafcillin for Staph infections (not MRSA)
 
 # Staph Epidermis and Sapro
-
-<!-- Staph epidermis and saprophyticus gram stain, features, differences b:95166646425-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F4Os57X.jpg)
 
@@ -85,8 +69,6 @@ Egyptian nose: Colonizes nares.
 - Navel exposed: S. epidermidis is novobiocin sensitive
 - Navel not exposed: S. saprophyticus is novobiocin resistant
 
-<!-- Staph epidermis causes and association. What virulence factor allows this b:418324388063-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F4Os57X.jpg)
 
 - Plumber working: staph epidermis associated with prosthetic joint infection and catheters
@@ -95,13 +77,9 @@ Egyptian nose: Colonizes nares.
 - Dirty pan: Staph epidermis commonly contaminates blood cultures
 - Dirt on plumber's hands: staph epidermis part of normal skin flora
 
-<!-- Staph epidermis treatment b:40474444439-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F4Os57X.jpg)
 
 - Van: Vancomycin may be used to treat staph epidermis
-
-<!-- Staph saprophyticus causes, demographics b:83953270347-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/F4Os57X.jpg)
 
@@ -109,11 +87,7 @@ Egyptian nose: Colonizes nares.
 
 # Strep Pyogenes
 
-<!-- strep pyogenes aka b:357751568856-->
-
 aka GAS.
-
-<!-- Strep gram stain, features, hemolysis b:1656180248678-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
@@ -123,8 +97,6 @@ aka GAS.
 
 _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains. _S pyogenes_ is unique among β-hemolytic streptococci as it is susceptible to **bacitracin**. Because the bacitracin test is not very specific for _S pyogenes_, it has been replaced in many laboratories by the **pyrrolidonyl arylamidase** (PYR) test; _S pyogenes_ is PYR-positive.
 
-<!-- Strep pyogenes causes what general problems b:459078613815-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - Honey crusted lemon pie: Impetigo
@@ -133,15 +105,11 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/9xH0vhI.jpg)
 
-<!-- 3 Strep pyogenes toxigenic conditions caused by SPE, strep pyogenic exotoxin: b:612243349860-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - scarlet fever: erythrogenic toxin
 - Strep-TSST (acts as super antigen) causes Streptococcal Toxic Shock Syndrome
 - Burnt ginger with legs falling off: Necrotizing Fasciitis (Exotoxin B)
-
-<!-- Strep pyogenes scarlet fever symptoms b:121561834857-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
@@ -155,16 +123,12 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/pzXehIa.jpg)
 
-<!-- 2 complications with strep pyogenes: b:456806069147-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - rheumatic fever: master chef with M
 - PSGN: post strep glomerulonephritis: chef on phone
 
 ## Rheumatic Fever
-
-<!-- Rheumatic fever pathogenesis and result, demographics b:1495277006679-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
@@ -174,8 +138,6 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 - Red bandana: Pharyngitis precipitates RF, especially in children
 
 ## Jones criteria
-
-<!-- What are the jones critiria b:897156697366-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
@@ -191,8 +153,6 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 
 ## PSGN
 
-<!-- PSGN symptoms, time b:126065438670-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - Post-strep glomerulonephritis (PSGN)
@@ -203,15 +163,11 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 
 ## RF Vs PSGN
 
-<!-- Difference between RF and PSGN b:731934824781-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - red bandana: both can happen with strep pharyngitis
 - honey crumbs: PSGN most common after superficial skin infection (impetigo). In contrast to Acute RF which requires Strep pharyngitis.
 - Pencil: Early penicillin for treatment (prevents RF but not PSGN). Even though chef has pencil, he still has symptoms
-
-<!-- Strep pyogenes toxins b:1471575624389-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
@@ -219,19 +175,13 @@ _S pyogenes_ are catalase-negative, β-hemolytic, gram-positive cocci in chains.
 - Twisted bread: DNAse, dornase
 - Muffins with phosphate: Streptokinase, converts plasminogen to plasmin, fibrinolytic
 
-<!-- Strep pyogenes diagnosis b:1543444445861-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icnP76H.jpg)
 
 - Lady with antibody tongs: Check ASO titer
 
 # Group B Strep
 
-<!-- Group B strep aka b:383188574296-->
-
 aka strep agalactiae.
-
-<!-- Group B strep morphology, hemolysis, distinguishing feature from GAS, special test b:1325356743860-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ozGFRqX.jpg)
 
@@ -244,22 +194,16 @@ aka strep agalactiae.
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/Rn5GjMZ.jpg)
 
-<!-- GBS causes what diseases b:537329681296-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ozGFRqX.jpg)
 
 - Meningitis helmet on baby: Meningitis in newborns
 - Red baby cloth: Sepsis in newborns
 - Baby coughing: Pneumonia in newborns
 
-<!-- GBS transmitted by. How and when to screen b:626198861097-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/ozGFRqX.jpg)
 
 - Tunnel: baby gets GBS via vaginal delivery
 - 35 wk: Screen pregnant mothers at 35 weeks
-
-<!-- GBS treatment b:895420531921-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/ozGFRqX.jpg)
 
@@ -267,15 +211,11 @@ aka strep agalactiae.
 
 # Strep pneumo and viridans
 
-<!-- strep pneumo and viridans hemolysis b:1616634738972-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - green a knight tournament: Alpha hemolytic
 
 ## Strep pneumo
-
-<!-- strep pneumo features, shapes b:1594633263139-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
@@ -284,13 +224,9 @@ aka strep agalactiae.
 - 2 lances: Gram positive cocci, "lancet shaped"
 - mud on horse legs: Bile sensitive
 
-<!-- strep pneumo virulence factor b:832878546310-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - shield with IgA dimer: IgA protease is major virulence factor
-
-<!-- strep pneumo causes b:617350726214-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
@@ -298,20 +234,14 @@ aka strep agalactiae.
 - \#1 sign: #1 cause of mops
 - armor covered with rust: Produces lower lobal pneumonia with "rusty sputum"
 
-<!-- strep pneumo risk popuation b:669319291947-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - sickle: Increased risk in sickle cell population or if asplenic
-
-<!-- strep pneumo treatment b:1561363755693-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - 3 axes: Ceftriaxone may be used for treatment
 - crows: Macrolides commonly used for uncomplicated cases
-
-<!-- strep pneumo vaccine b:1265506826817-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
@@ -322,21 +252,15 @@ Adult M, children G:
 
 ## Strep viridans
 
-<!-- strep viridans features b:375327127796-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - no armor: no capsule
 - protect face with mask: Optochin resistant
 - bile resistant boot: Bile resistant
 
-<!-- 2 examples strep viridans b:1134837093605-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
 - strep mutans and bovis
-
-<!-- strep viridans causes, pathogenesis b:1158834056017-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/s5bFdHA.jpg)
 
@@ -346,8 +270,6 @@ Adult M, children G:
 
 # Enterococcus
 
-<!-- Enterococcus is, location, features b:1296384364420-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1uwBWLx.jpg)
 
 - formerly part of Group D Strep
@@ -355,20 +277,14 @@ Adult M, children G:
 - Resist bili club, bile resistant boots: bile resistant
 - 6.5%: grows on 6.5% NaCl
 
-<!-- 2 species of enterococcus. Difference b:1470050386750-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1uwBWLx.jpg)
 
 - California sign, more people: E. Faecalis - More prevalent, less pathogenic
 - Fees, buffer guy: E. Faecium - Less prevalent, more pathogenic/dangerous
 
-<!-- enterococcus causes b:1721864042803-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/1uwBWLx.jpg)
 
 - Do U heart trees: May cause of endocarditis, UTI, and biliary tree infection (insoluble in bile)
-
-<!-- Enterococcus resistant to what, treatment b:1020186303980-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/1uwBWLx.jpg)
 

@@ -8,13 +8,9 @@ date: 2020-09-07
 
 # Kaiser
 
-<!-- kaiser flescher ring b:1624725244823-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/U11887.jpg).,
 
 # Bacillary
-
-<!-- bacillary angiomatosis cause, symptoms, diagnosis, treatment.. b:617612975315-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L30302.jpg)
 
@@ -25,8 +21,6 @@ date: 2020-09-07
 ![](https://photos.thisispiggy.com/file/wikiFiles/U17351.jpg)
 
 # Tricuspid Valve Atresia
-
-<!-- tricuspid valve atresia EKG.. b:427658433431-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/L14020.jpg)
 
@@ -42,13 +36,9 @@ Ebstein's anomaly is associated with maternal lithium use during pregnancy.  T
 
 # MVO2
 
-<!-- MVO2 in shocks.. b:463998980086-->
-
 - Septic: Elevated mixed venous oxygen (MvO2) saturation due to hyperdynamic circulation (as cardiac output is increased in response to reduced SVR to maintain peripheral tissue perfusion) with an inability of tissues to adequately extract oxygen (may develop lactic acidosis from tissue hypoperfusion)
 
 # AS
-
-<!-- supravalvular AS symptoms.. b:423468255593-->
 
 **Supravalvular aortic stenosis** (AS), the second most common type of AS, usually refers to **congenital left ventricular outflow tract obstruction** due to discrete or diffuse narrowing of the ascending aorta. This causes a **systolic murmur** similar to that seen with valvular AS; however, the murmur is usually best heard at the first right intercostal space, higher than where the valvular AS murmur is best heard. Patients may also have unequal carotid pulses, **differential blood pressure** in the upper extremities (high-pressure jet in ascending aorta), and a palpable **thrill** in the suprasternal notch.
 

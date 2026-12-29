@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 18 Nephrotic Syndrome
 
-<!-- nephrotic syndrome pathogenesis and overall symptoms b:1528423551525-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/lasxxHP.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uome5aD.jpg)
@@ -18,8 +16,6 @@ date: 2020-09-07
 
 - mostly LDL not HDL
 
-<!-- nephrotic syndrome site of injury b:1325084181851-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/fDRgcgU.jpg)
 
 - diseases damage podocytes leads to nephrotic syndrome
@@ -27,13 +23,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/uKatti0.jpg)
 
-<!-- nephrotic syndrome causes b:63474506384-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/jD8znl8.jpg)
 
 # Minimal Change Disease
-
-<!-- minimal change disease pathogenesis, causes, treatment, findings b:224431322779-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yqoJNEK.jpg)
 
@@ -61,8 +53,6 @@ date: 2020-09-07
 
 # FSGS
 
-<!-- FSGS pathogenesis, cause, risks, prognosis b:1241966941230-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/icyv0zx.jpg)
 
 - more serious/dangerous version of MCD
@@ -76,8 +66,6 @@ date: 2020-09-07
 - HIV associated
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/nyvLuqW.jpg)
-
-<!-- FSGS findings b:137090839929-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/akJMYXB.jpg)
 
@@ -97,8 +85,6 @@ date: 2020-09-07
 
 # Membranous Nephropathy
 
-<!-- membranous nephropathy cause and pathogenesis, demographics, prognosis b:1597323163562-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/gH1xN8Y.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/yyy8Zvy.jpg)
@@ -115,8 +101,6 @@ date: 2020-09-07
 - 3 string: Associated with membranoproliferative glomerulonephritis. Tram track appearance
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/0uidVG6.jpg)
-
-<!-- membranous nephropathy findings b:1225196766958-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/YGmrIHZ.jpg)
 
@@ -144,12 +128,8 @@ date: 2020-09-07
 
 # Diabetic Nephropathy
 
-<!-- diabetic nephropathy cause and result b:740756671384-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/dLJI42L.jpg)
 
 # Amyloidosis
-
-<!-- amyloidosis nephropathy cause, findings, result b:1375063663559-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/3WlLgSe.jpg)

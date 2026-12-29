@@ -8,8 +8,6 @@ date: 2024-09-18
 - tags: #literature #pulmonology
 ---
 
-<!-- TIPS complication causing acute hypoxemia post procedure b:325273140097-->
-
 ---
 
 ## source

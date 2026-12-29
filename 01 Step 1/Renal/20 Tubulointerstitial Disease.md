@@ -4,8 +4,6 @@ date: 2020-09-07
 
 # 20 Tubulointerstitial Disease
 
-<!-- ATN classic presentation, causes b:447324437566-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/qdwZeZe.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/t35ZAhW.jpg)
@@ -23,8 +21,6 @@ date: 2020-09-07
 
 - Rusty downspout draining muddy water: acute tubular necrosis (ATN)
 - muddy cast on urinalysis
-
-<!-- ATN pathogenesis, location, GFR, BUN, Cr, phases, prognosis b:813497759770-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/McZCOid.jpg)
 
@@ -47,8 +43,6 @@ date: 2020-09-07
 # AIN
 
 ## Acute
-
-<!-- AIN pathogenesis, causes b:1427826807930-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/5Djmi04.jpg)
 
@@ -80,8 +74,6 @@ date: 2020-09-07
 
 - don't need to know individual bacteria
 
-<!-- AIN classic findings, presentation, prognosis b:662103881764-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/H0NATug.jpg)
 
 - WBC casts: inflammation of nephron
@@ -94,15 +86,11 @@ date: 2020-09-07
 
 ## Chronic
 
-<!-- chronic interstitial nephritis cause, symptoms, case b:771586501542-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/tmXnyTK.jpg)
 
 - longterm NSAIDS exposure
 
 ## NSAIDS
-
-<!-- NSAIDS renal SE b:875895870252-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/NWB1KaJ.jpg)
 
@@ -117,8 +105,6 @@ date: 2020-09-07
 - Big K: NSAID induced hypoaldosteronism can cause hyperkalemia. Type 4 RTA
 
 # Papillary Necrosis
-
-<!-- Papillary necrosis is, symptoms, causes b:574165153935-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8arMwkn.jpg)
 
@@ -143,14 +129,10 @@ date: 2020-09-07
 
 # Cortical Necrosis
 
-<!-- cortical necrosis is, causes, symptoms b:1357304108490-->
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/HVsPUAn.jpg)
 
 - **i** in cortical stands for **I**CU and D**I**C: critically ill
 - caused by massive tissue destruction
-
-<!-- tubulointerstitial disorders include b:1056407880361-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/iFCod1m.jpg)
 
