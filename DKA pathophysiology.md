@@ -8,7 +8,7 @@ date: 2026-12-28
 - tags: #literature #endocrine
 ---
 
-<!-- how are ketone bodies made and how does ketones relate to DKA -->
+<!-- how are ketone bodies made and how does ketones relate to DKA b:1161816688745-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DAE4E9FD-E2C7-4515-A236-23C22D6118A3.jpg)
 

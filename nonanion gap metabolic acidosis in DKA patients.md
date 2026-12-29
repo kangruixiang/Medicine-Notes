@@ -8,7 +8,7 @@ date: 2026-12-28
 - tags: #literature #endocrine
 ---
 
-<!-- how does DKA patients get NAGMA during resuscitation? -->
+<!-- how does DKA patients get NAGMA during resuscitation? b:1514146236425-->
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20261228212726.png)
 
