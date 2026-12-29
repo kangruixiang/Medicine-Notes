@@ -4,17 +4,21 @@ date: 2020-09-07
 
 # 14 Ketones
 
+- related: [[step 1 Biochemistry]]
+- tags: #endocrine
 ---
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/CCC9C507-86B3-4DBF-9912-208857CB85C6.jpg)
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/DAE4E9FD-E2C7-4515-A236-23C22D6118A3.jpg)
 
+- acetoacetate is the first of the ketone bodies to be synthesized
+- all 3 red molecules are ketone bodies. Acetone can't be used as a fuel.
+- Acetone is exhaled.
 - acetone cause of fruity smell in high ketone bodies
-
 ![](https://photos.thisispiggy.com/file/wikiFiles/F6D411A4-43F1-4D0E-AF34-25DF6EA6E4BB.jpg)
 
-- liver synthesizes ketones and release them because can't use them
+- liver synthesizes ketones and release them because can't metabolize them
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/8D956BEA-A30C-47AE-8B72-2097099CB906.jpg)
 
@@ -24,8 +28,9 @@ date: 2020-09-07
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/90FC78F4-6EC8-492D-896D-22C8ACB6F606.jpg)
 
+- Ogroups can release protons and lower pH
 ![](https://photos.thisispiggy.com/file/wikiFiles/60FF0E15-235F-4BAE-AE32-4349CF88CA90.jpg)
-
+- low insulin level => oxaloacetate diverted to make glucose => acetyl coa shunted towards ketones
 - FA oxidation produces NADH that drives OOA to malate
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/97A96B6D-43CC-47D1-B4AA-D6E06C8231B2.jpg)

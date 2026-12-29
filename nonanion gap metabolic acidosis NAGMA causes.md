@@ -25,9 +25,8 @@ USED CARP
 - RTA
 - pancreatic fistula
 - propylene glycol: ativan, diazepam preparations
+- [[nonanion gap metabolic acidosis in DKA patients]]
 
 Other medications can cause NAGAM from interstitial nephritis or RTA:
 
 ![](https://photos.thisispiggy.com/file/wikiFiles/20220813124913.png)
-
-- [[NAGMA in DKA patients from ketone excretion]]
