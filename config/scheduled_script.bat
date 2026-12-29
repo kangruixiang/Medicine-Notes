@@ -7,4 +7,5 @@ node "C:\Git\downloaded\note-link-janitor\index.ts" "C:\Git\my-wiki2\src\pages\n
 git add .
 git commit -m "commit"
 git push origin master
+node "C:\Git\Ankify\index.ts" -p "C:\Git\Medicine Notes" --convert
 pause
