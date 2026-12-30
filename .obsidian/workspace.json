@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cardiac pacemaker loss of capture and ventricular escape.md",
+                "file": "GI gastroenterology.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "cardiac pacemaker loss of capture and ventricular escape"
+              "title": "GI gastroenterology"
             }
           }
         ]
@@ -263,10 +263,21 @@
   },
   "active": "6266a7073da67bf5",
   "lastOpenFiles": [
-    "cardiac pacemaker.md",
-    "cardiac pacemaker loss of capture and ventricular escape.md",
     "_txt/cloze.txt",
     "_txt/basic.txt",
+    "Using A to F bundle implementation in ICU.md",
+    "attachments/20261230143706.png",
+    "ICU intensive care unit.md",
+    "Medicine.md",
+    "GI gastroenterology.md",
+    "types of bowel regimens.md",
+    "opioid induced constipation.md",
+    "bowel perforation following methylnaltrexone use.md",
+    "constipation.md",
+    "Disorders of the Stomach and Duodenum.md",
+    "Cardiology and Hemodynamics.md",
+    "cardiac pacemaker.md",
+    "cardiac pacemaker loss of capture and ventricular escape.md",
     "attachments/20261229110817.png",
     "cardiac pacing EKG examples.md",
     "troubleshooting pacemakers.md",
@@ -282,16 +293,6 @@
     "balanced crystalloids have no mortality benefit compared to normal saline.md",
     "nonanion gap metabolic acidosis NAGMA causes.md",
     "attachments/20261228212726.png",
-    "NAGMA in DKA patients from ketone excretion.md",
-    "anion gap metabolic acidosis.md",
-    "example calculation winters formula agma.md",
-    "euglycemic ketoacidosis.md",
-    "Index.md",
-    "pulmonary artery catheter.md",
-    "Medicine.md",
-    "tolearn.md",
-    "CRRT modes and indications.md",
-    "determining between PA and AP chest xray.md",
     "attachments/Screenshot 2026-11-27 202139.png",
     "index.conflicted",
     "Journal",
@@ -301,7 +302,6 @@
     "attachments/janssenPHTNUS3 1.jpg",
     "attachments/janssenPHTNUS2 1.jpg",
     "attachments/janssenPHTNUS1 1.jpg",
-    "attachments/janssenPHTNUS3.jpg",
     "2022 ESC",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults - A Report of the American College of Cardiology",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM",

@@ -24,6 +24,7 @@ date: 2021-12-28
 - [[neuroprognostication after cardiac arrest]]
 - [[fat emboli syndrome can manifest as shock and nonconvulsive seizure]]
 - [[icu delirium scales]]
+- [[Using A to F bundle implementation in ICU]]
 
 ## Hemodynamic monitoring
 

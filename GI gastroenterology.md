@@ -7,12 +7,27 @@ date: 2020-09-07
 - related: [[Step 3]], [[Medicine]]
 ---
 
-## GI Disorders in the ICU
+## Upper GI
 
-- [[high ammonia causes]]
-- [[splenic vein thrombosis and variceal bleed]]
-- [[hepatic vein thrombosis or Budd Chiari]]
+- [[GI bleed]]
+	- [[lower GI bleed]]
+	- [[upper GI bleed]]
+	- [[splenic vein thrombosis and variceal bleed]]
+- [[esophageal perforation]]
+- [[perforated peptic ulcer]]
+
+## Biliary
+
+- [[biliary leak after cholecystectomy]]
+- [[acute cholangitis]]
+- [[acalculous cholecystitis]]
+
+## Liver
+
 - [[portal vein thrombosis]]
+- [[high ammonia causes]]
+- [[Wilson disease]]
+- [[pseudomonas bacteremia in liver transplant patients]]
 - [[acute liver failure in the ICU]]
 - chronic liver failure aka cirrhosis
 	- [[cirrhosis in ICU common causes]]
@@ -20,29 +35,35 @@ date: 2020-09-07
 	- [[spontaneous bacterial peritonitis SBP]]
 	- [[hepatorenal syndrome HRS]]
 	- [[correct hyponatremia secondary to cirrhosis in the icu slowly]]
-- [[GI bleed]]
-	- [[lower GI bleed]]
-	- [[upper GI bleed]]
-	- [[splenic vein thrombosis and variceal bleed]]
-- [[esophageal perforation]]
-- [[perforated peptic ulcer]]
-- [[acute cholangitis]]
-- [[acalculous cholecystitis]]
+- [[splenic vein thrombosis and variceal bleed]]
+- [[hepatic vein thrombosis or Budd Chiari]]
+- [[paracentesis]]
 - [[alcoholic hepatitis]]
 - [[TIPS procedure]]
 - [[hepatic abscess following TACE procedure]]
-- [[paracentesis]]
+
+## Pancreas
+
 - [[acute pancreatitis]]
 	- [[use plamasphresis for triglyceride induced pancreatitis]]
 	- [[early enteral nutrition in acute pancreatitis]]
-- [[Ogilvie syndrome aka colonic pseudoobstruction]]
-- [[acute abdominal compartment syndrome]]
+
+## Bowel
+
+- [[opioid induced constipation]]
 - [[enteral feeding in icu]]
-- [[polymicrobial peritonitis suggests perforation]]
-- [[pseudomonas bacteremia in liver transplant patients]]
-- [[small bowel mesenteric ischemia]]
-- [[biliary leak after cholecystectomy]]
-- [[Wilson disease]]
+- Obstruction
+	- [[volvulus]]
+	- [[Ogilvie syndrome aka colonic pseudoobstruction]]
+- perforation
+	- [[abdominal pain following colonoscopy with biopsy can be sign of perforation]]
+	- [[polymicrobial peritonitis suggests perforation]]
+	- [[bowel perforation following methylnaltrexone use]]
+- mesenteric ischemia
+	- [[Chronic mesenteric ischemia]]
+	- [[small bowel mesenteric ischemia]]
+	- [[colonic ischemia vs small bowel ischemia]]
+- [[acute abdominal compartment syndrome]]
 
 ## Todos
 
@@ -71,10 +92,7 @@ date: 2020-09-07
 ## Lower GI
 
 - [[follow up for colonoscopy after polypectomy]]
-- [[abdominal pain following colonoscopy with biopsy can be sign of perforation]]
 - [[colon cancer screening]]
-- [[Chronic mesenteric ischemia]]
-- [[colonic ischemia vs small bowel ischemia]]
 - [[AVM]]
 - [[Celiac Disease]]
 - [[acute diarrhea]]
@@ -84,11 +102,9 @@ date: 2020-09-07
 - [[laxatives]]
 - [[IBS]]
 - [[microscopic colitis]]
-- [[bowel regimens]]
+- [[types of bowel regimens]]
 - [[ileal resection leads to vitamin b12 deficiency]]
 - [[metformin reduces b12 absorption]]
-- [[Ogilvie syndrome aka colonic pseudoobstruction]]
-- [[volvulus]]
 - [[ulcerative colitis flare]]
 - [[small intestinal bacterial overgrowth]]
 - [[paralytic ileus vs small bowel obstruction]]

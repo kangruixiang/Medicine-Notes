@@ -1,12 +1,48 @@
 {
   "recentFiles": [
     {
-      "basename": "cardiac pacemaker loss of capture and ventricular escape",
-      "path": "cardiac pacemaker loss of capture and ventricular escape.md"
+      "basename": "GI gastroenterology",
+      "path": "GI gastroenterology.md"
+    },
+    {
+      "basename": "Using A to F bundle implementation in ICU",
+      "path": "Using A to F bundle implementation in ICU.md"
+    },
+    {
+      "basename": "ICU intensive care unit",
+      "path": "ICU intensive care unit.md"
+    },
+    {
+      "basename": "Medicine",
+      "path": "Medicine.md"
+    },
+    {
+      "basename": "types of bowel regimens",
+      "path": "types of bowel regimens.md"
+    },
+    {
+      "basename": "opioid induced constipation",
+      "path": "opioid induced constipation.md"
+    },
+    {
+      "basename": "bowel perforation following methylnaltrexone use",
+      "path": "bowel perforation following methylnaltrexone use.md"
+    },
+    {
+      "basename": "Disorders of the Stomach and Duodenum",
+      "path": "Disorders of the Stomach and Duodenum.md"
+    },
+    {
+      "basename": "Cardiology and Hemodynamics",
+      "path": "Cardiology and Hemodynamics.md"
     },
     {
       "basename": "cardiac pacemaker",
       "path": "cardiac pacemaker.md"
+    },
+    {
+      "basename": "cardiac pacemaker loss of capture and ventricular escape",
+      "path": "cardiac pacemaker loss of capture and ventricular escape.md"
     },
     {
       "basename": "cardiac pacing EKG examples",
@@ -81,10 +117,6 @@
       "path": "pulmonary artery catheter.md"
     },
     {
-      "basename": "Medicine",
-      "path": "Medicine.md"
-    },
-    {
       "basename": "tolearn",
       "path": "tolearn.md"
     },
@@ -111,10 +143,6 @@
     {
       "basename": "esophageal perforation",
       "path": "esophageal perforation.md"
-    },
-    {
-      "basename": "GI gastroenterology",
-      "path": "GI gastroenterology.md"
     },
     {
       "basename": "Pulmonary Diseases",
@@ -171,34 +199,6 @@
     {
       "basename": "CRRT pressures and troubleshooting",
       "path": "CRRT pressures and troubleshooting.md"
-    },
-    {
-      "basename": "medical treatment summary for infective endocarditis",
-      "path": "medical treatment summary for infective endocarditis.md"
-    },
-    {
-      "basename": "use of esophageal manometry to guide PEEP",
-      "path": "use of esophageal manometry to guide PEEP.md"
-    },
-    {
-      "basename": "methemoglobinemia pathophysiology and causes",
-      "path": "methemoglobinemia pathophysiology and causes.md"
-    },
-    {
-      "basename": "Neuromuscular",
-      "path": "02 Step 2/Neuro/Neuromuscular.md"
-    },
-    {
-      "basename": "post op pleural effusion can happen in CABG patients",
-      "path": "post op pleural effusion can happen in CABG patients.md"
-    },
-    {
-      "basename": "pleural effusion",
-      "path": "pleural effusion.md"
-    },
-    {
-      "basename": "simple effusion, uncomplicated, complicated parapneumonic effusion, empyema",
-      "path": "simple effusion, uncomplicated, complicated parapneumonic effusion, empyema.md"
     }
   ],
   "omittedPaths": [],

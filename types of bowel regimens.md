@@ -5,17 +5,28 @@ sr-interval: 4
 sr-ease: 270
 ---
 
-# bowel regimens
+# types of bowel regimens
 
-- related: [[Medicine]], [[GI gastroenterology]]
-- tags: #note
+- related: [[GI gastroenterology]], [[opioid induced constipation]]
+- tags: #literature #GI
 
 ---
 
-## Strategy
+## Types
+
+- osmotic
+	- magnesium salt, lactulose
+	- avoid if stool in colon => can lead to water absorption, expansion, and perforation
+- stimulant
+	- senna, bisacodyl
+- surfactant stool softeners
+	- docusate
+- lubricant
+	- mineral oil
+
+## Strategies
 
 - Start with Miralax and senna-docusate once a day each
-- Avoid lactulose if bowel is in colon as they will just sit there, absorb water, expand, and cause perforation
 - Use manual disimpaction if bowel in rectum
 - Can use dulcolax or lactulose suppository
 - Use suppository next
