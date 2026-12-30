@@ -8,17 +8,27 @@ date: 2021-05-16
 
 ---
 
+## Basics
+
 - [[primary and secondary indication for ICD defibrillator]]
 - [[basics letters of cardiac pacemaker]]
 - [[common cardiac pacing modes]]
 - [[Output and Threshold of Pacemakers]]
 - [[increase sensitivity of pacemakers by lowering mV]]
 - [[post op pacing initial settings]]
-- [[PVARP post ventricular atrial refractory period avoids pacer induced arrythmia]]
+
+## Examples
+
 - [[cardiac pacer picture examples]]
 - [[cardiac pacing EKG examples]]
+- [[cardiac pacemaker loss of capture and ventricular escape]]
+
+## Complications
+
+## Troubleshooting Pacemakers
+
 - [[troubleshooting pacemakers]]
-- rate response: increase HR based on metabolic rate
+- [[PVARP post ventricular atrial refractory period avoids pacer induced arrythmia]]
 
 ## Defibrillator
 

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DKA diabetic ketoacidosis and HHS.md",
+                "file": "cardiac pacemaker loss of capture and ventricular escape.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "DKA diabetic ketoacidosis and HHS"
+              "title": "cardiac pacemaker loss of capture and ventricular escape"
             }
           }
         ]
@@ -263,12 +263,17 @@
   },
   "active": "6266a7073da67bf5",
   "lastOpenFiles": [
+    "cardiac pacemaker.md",
+    "cardiac pacemaker loss of capture and ventricular escape.md",
     "_txt/cloze.txt",
     "_txt/basic.txt",
+    "attachments/20261229110817.png",
+    "cardiac pacing EKG examples.md",
+    "troubleshooting pacemakers.md",
+    "DKA diabetic ketoacidosis and HHS.md",
     "DKA pathophysiology.md",
     "nonanion gap metabolic acidosis in DKA patients.md",
     "01 Step 1/Biochemistry/14 Ketones.md",
-    "DKA diabetic ketoacidosis and HHS.md",
     "step 1 Biochemistry.md",
     "Step 1.md",
     "step 1 Renal.md",
@@ -287,10 +292,6 @@
     "tolearn.md",
     "CRRT modes and indications.md",
     "determining between PA and AP chest xray.md",
-    "When to suspect pulmonary hypertension.md",
-    "pulmonary artery catheter dos and donts.md",
-    "pulmonary hypertension janssen card.md",
-    "esophageal perforation.md",
     "attachments/Screenshot 2026-11-27 202139.png",
     "index.conflicted",
     "Journal",
@@ -301,14 +302,12 @@
     "attachments/janssenPHTNUS2 1.jpg",
     "attachments/janssenPHTNUS1 1.jpg",
     "attachments/janssenPHTNUS3.jpg",
-    "attachments/janssenPHTNUS2.jpg",
     "2022 ESC",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults - A Report of the American College of Cardiology",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI/SHM",
     "2026AH~1/ACC/ACCP/ACEP/CHEST/SCAI",
-    "2026AH~1/ACC/ACCP/ACEP/CHEST",
     "00 Inbox/Clothing.canvas"
   ]
 }

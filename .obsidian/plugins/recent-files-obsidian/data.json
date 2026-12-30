@@ -1,6 +1,22 @@
 {
   "recentFiles": [
     {
+      "basename": "cardiac pacemaker loss of capture and ventricular escape",
+      "path": "cardiac pacemaker loss of capture and ventricular escape.md"
+    },
+    {
+      "basename": "cardiac pacemaker",
+      "path": "cardiac pacemaker.md"
+    },
+    {
+      "basename": "cardiac pacing EKG examples",
+      "path": "cardiac pacing EKG examples.md"
+    },
+    {
+      "basename": "troubleshooting pacemakers",
+      "path": "troubleshooting pacemakers.md"
+    },
+    {
       "basename": "DKA diabetic ketoacidosis and HHS",
       "path": "DKA diabetic ketoacidosis and HHS.md"
     },
@@ -183,22 +199,6 @@
     {
       "basename": "simple effusion, uncomplicated, complicated parapneumonic effusion, empyema",
       "path": "simple effusion, uncomplicated, complicated parapneumonic effusion, empyema.md"
-    },
-    {
-      "basename": "criteria for radiographic diagnosis of UIP includes lower lobe honeycombing and bronchiectasis",
-      "path": "criteria for radiographic diagnosis of UIP includes lower lobe honeycombing and bronchiectasis.md"
-    },
-    {
-      "basename": "UIP usual interstitial pneumonia",
-      "path": "UIP usual interstitial pneumonia.md"
-    },
-    {
-      "basename": "ILD Interstitial Lung Disease or Diffuse Parenchymal Lung Disease",
-      "path": "ILD Interstitial Lung Disease or Diffuse Parenchymal Lung Disease.md"
-    },
-    {
-      "basename": "NSIP has shared imaging features with UIP",
-      "path": "NSIP has shared imaging features with UIP.md"
     }
   ],
   "omittedPaths": [],
